@@ -412,7 +412,29 @@
     /* ---------- Ouverture et fermeture des sujets ---------- */
 
 
-    const printAssets = {"icons": ["<svg class=\"sign\" width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 11L12 5L21 11ZM4 19H20M2 22H22M6 13V17M10 13V17M14 13V17M18 13V17M12 2V4H17V2Z\"/></svg>", "<svg class=\"sign\" width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3V20M6 21H18M3 7L21 5M5 7L1 14H9L5 7M19 6L15 13H23L19 6M1 14Q5 20 9 14M15 13Q19 19 23 13\"/></svg>", "<svg class=\"sign\" width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 2L21 5V11Q20 18 12 22Q4 18 3 11V5ZM12 5V19M6 10H18\"/></svg>", "<svg class=\"sign\" width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 19H22M5 16V12H8V16ZM11 16V9H14V16ZM17 16V6H20V16ZM3 9L11 5L14 6L20 2M16 2H20V5\"/></svg>", "<svg class=\"sign\" width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M2 21H22M4 21V13L12 7L20 13V21M12 7V1M9 3H15M10 21V16A2 2 0 0 1 14 16V21M1 14L12 6L23 14M4 12V7L6 5L8 7V9\"/></svg>"], "arrow": "<svg width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 9l6 6 6-6\"/></svg>", "clock": "<svg width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 7v5l3 2 M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0\"/></svg> ", "note": "<svg width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M11 4Q12 2 13 4L22 20H2ZM12 9v5m0 3h.01\"/></svg>"};
+    const printAssets = {
+  "icons": [
+    "<svg class=\"sign\" width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 11L12 5L21 11ZM4 19H20M2 22H22M6 13V17M10 13V17M14 13V17M18 13V17M12 2V4H17V2Z\"/></svg>",
+    "<svg class=\"sign\" width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3V20M6 21H18M3 7L21 5M5 7L1 14H9L5 7M19 6L15 13H23L19 6M1 14Q5 20 9 14M15 13Q19 19 23 13\"/></svg>",
+    "<svg class=\"sign\" width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 2L21 5V11Q20 18 12 22Q4 18 3 11V5ZM12 5V19M6 10H18\"/></svg>",
+    "<svg class=\"sign\" width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 19H22M5 16V12H8V16ZM11 16V9H14V16ZM17 16V6H20V16ZM3 9L11 5L14 6L20 2M16 2H20V5\"/></svg>",
+    "<svg class=\"sign\" width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M2 21H22M4 21V13L12 7L20 13V21M12 7V1M9 3H15M10 21V16A2 2 0 0 1 14 16V21M1 14L12 6L23 14M4 12V7L6 5L8 7V9\"/></svg>",
+    "<svg class=\"sign\" width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M20.8 4.6a5.2 5.2 0 0 0-7.4 0L12 6l-1.4-1.4a5.2 5.2 0 0 0-7.4 7.4L12 21l8.8-9a5.2 5.2 0 0 0 0-7.4ZM12 9v6m-3-3h6\"/></svg>",
+    "<svg class=\"sign\" width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M3 12h18M12 3c5 5 5 13 0 18-5-5-5-13 0-18Z\"/></svg>",
+    "<svg class=\"sign\" width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 6v15M3 4c4-1 6-1 9 2 3-3 5-3 9-2v15c-4-1-6-1-9 2-3-3-5-3-9-2Z\"/></svg>",
+    "<svg class=\"sign\" width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"6\" y=\"6\" width=\"12\" height=\"12\" rx=\"1\"/><path d=\"M9 2v4m6-4v4M9 18v4m6-4v4M2 9h4m-4 6h4m12-6h4m-4 6h4M9 9h6v6H9Z\"/></svg>",
+    "<svg class=\"sign\" width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M21 3C9 1 2 8 5 15c3 7 15 5 16-12ZM3 22 16 9M9 16l-1-5m4 1 5 1\"/></svg>",
+    "<svg class=\"sign\" width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3a9 9 0 1 0 0 18h1a2 2 0 0 0 1-4c-1-1 0-3 2-3h2a3 3 0 0 0 3-3 9 9 0 0 0-9-8Z\"/><circle cx=\"8\" cy=\"8\" r=\"1\"/><circle cx=\"13\" cy=\"7\" r=\"1\"/><circle cx=\"17\" cy=\"10\" r=\"1\"/><circle cx=\"6\" cy=\"12\" r=\"1\"/></svg>",
+    "<svg class=\"sign\" width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"9\" cy=\"7\" r=\"3\"/><path d=\"M3 21v-3a6 6 0 0 1 12 0v3M17 4a3 3 0 0 1 0 6m1 4a5 5 0 0 1 3 5v2\"/></svg>",
+    "<svg class=\"sign\" width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M8 3h8v5a4 4 0 0 1-8 0ZM8 5H4v2c0 3 2 4 5 4m7-6h4v2c0 3-2 4-5 4M12 12v6m-5 3h10m-8-3h6v3\"/></svg>",
+    "<svg class=\"sign\" width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m2 6 6-3 8 3 6-3v15l-6 3-8-3-6 3ZM8 3v15m8-12v15\"/></svg>",
+    "<svg class=\"sign\" width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 4h17v17H4a2 2 0 0 1-2-2V8h2m2-4v15M9 8h4v4H9Zm7 0h2m-2 4h2m-9 4h9\"/></svg>",
+    "<svg class=\"sign\" width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"m16 8-2 6-6 2 2-6Z\"/></svg>"
+  ],
+  "arrow": "<svg width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 9l6 6 6-6\"/></svg>",
+  "clock": "<svg width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 7v5l3 2 M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0\"/></svg> ",
+  "note": "<svg width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M11 4Q12 2 13 4L22 20H2ZM12 9v5m0 3h.01\"/></svg>"
+};
 const toggle=document.querySelector('.switch'),back=document.querySelector('.toTop');
 function applyMode(dark){
  document.body.classList.toggle('night',dark);
@@ -461,8 +483,8 @@ let refreshNavigation;
 })();
 
     const {icons,clock,note,arrow}=printAssets;
-    const tones=['#a32b18','#305575','#356052','#8b5417','#754063'];
-    const light=['#ff997e','#a7cbec','#99d9bc','#f1be74','#e0a7d6'];
+    const tones=["#984d38","#3f6268","#53634b","#9b7435","#79617d","#975e70","#466c79","#6e6b8a","#4c7476","#64794e","#8a637c","#8d6470","#7a7445","#8b685f","#647178","#716b60"];
+    const light=["#dda58e","#a7c5cb","#b4c2a7","#d8bd8b","#c9b4d1","#d8afc0","#a9c8d2","#c0bbd9","#afd1cd","#b9cc9f","#d2b0c9","#d7b7c3","#d1ca99","#d7b8a8","#bdcbd0","#d0c5b0"];
     const esc=s=>asText(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
     const tone=i=>'--tone:'+tones[i]+';--pale:'+light[i];
     const paragraphs=list=>list.map(p=>'<p>'+esc(p)+'</p>').join('');
@@ -472,10 +494,26 @@ let refreshNavigation;
       const name=asText(label).replace(/\s*·\s*\d{1,2}:\d{2}(?::\d{2})?$/, '');
       return url?'<a class="source-ref" href="'+esc(url)+'" rel="noopener noreferrer" target="_blank">'+esc(name)+outward+'</a>':'<span class="source-ref">'+esc(name)+'</span>';
     }
-    function rub(s,i){
-      const title=s.title.toLowerCase();
-      const match=[/politi|élec|présid|institut|assemblée/,/justic|droit|libert/,/sécur|monde|internat|guerre|défense|europe/,/économ|budget|territ|finance/,/culture|noël|foi|patrimoine|tradition/].findIndex(r=>r.test(title));
-      return match<0?i%icons.length:match;
+    function rub(section) {
+      const title=section.title.toLowerCase();
+      const rules=[
+        [5,/santé|médec|hôpit|soin|sanitaire/],
+        [7,/éduc|enseign|école|universit/],
+        [8,/scien|techno|numérique|recherche|intelligence artificielle/],
+        [9,/environ|écolog|climat|agricult|énergie/],
+        [12,/sport|compétit|olympi/],
+        [1,/justic|droit|libert/],
+        [0,/politi|élec|présid|institut|assemblée|parlement/],
+        [2,/sécur|guerre|défense|terror/],
+        [6,/monde|internat|europe|diplomat/],
+        [3,/économ|budget|finance|emploi|industr/],
+        [4,/noël|foi|tradition|religio|spirit/],
+        [10,/culture|art|patrimoine|histoire|cinéma|musique|livre/],
+        [11,/sociét|famille|démograph|immigr|solidarit/],
+        [13,/territ|france|région|local|bretagne/],
+        [14,/média|presse|journalis|information/]
+      ];
+      return rules.find(([,pattern])=>pattern.test(title))?.[0]??15;
     }
 
     function leadPhoto(view, topic) {
@@ -531,7 +569,20 @@ let refreshNavigation;
       const additions=t.additions.map(a=>'<div class="focus"><b>'+(a.kind==='correction'?'Correction':'Complément')+' du matin</b>'+esc(a.text)+'</div>').join('');
       return '<article id="'+id+'">'+(t.isNew?'<div class="category">Nouveau ce matin</div>':'')+'<h3>'+esc(t.title)+'</h3>'+picture+'<p class="summary">'+esc(t.summary)+'</p>'+additions+'<div class="actions">'+details+references+'</div></article>';
     }
+
+    const phoneLayout=matchMedia('(max-width:740px)');
+    let mobileEssentialsOpen=false;
+    let essentialsObserver=null;
+    phoneLayout.addEventListener('change',()=>{
+      const panel=app.querySelector('.essentials-panel');
+      if(panel)panel.open=!phoneLayout.matches||mobileEssentialsOpen;
+    });
+
     function render(view){
+      const oldEssentials=app.querySelector('.essentials-panel');
+      if(phoneLayout.matches&&oldEssentials)mobileEssentialsOpen=oldEssentials.open;
+      const essentialsScroll=app.querySelector('.essentials-content')?.scrollTop||0;
+      essentialsObserver?.disconnect();
       const open=new Set([...document.querySelectorAll('article details[open]')].map(n=>n.closest('article').id));
       const expanded=new Set([...app.querySelectorAll('.expanded:not([hidden])')].map(n=>n.id));
       const topics=new Map(), navItems=[], groups=[];
@@ -545,7 +596,7 @@ let refreshNavigation;
       const selectedEssentials=selectEssentials(view,topics,lead.id);
       const mainSection=topics.get(lead.id).s;
       const date=view.generated;
-      const day=(date?dateFormatter.format(date):view.dateLabel||view.base.date||'Le Brief');
+      const day=(date?dateFormatter.format(date):view.dateLabel||view.base.date||'Le Phare');
       document.querySelector('.top b').textContent=day[0].toUpperCase()+day.slice(1);
       const stamp=document.querySelector('.stamp');
       const morning=view.hasUpdate;
@@ -553,7 +604,7 @@ let refreshNavigation;
       stamp.querySelector('textPath').textContent=morning?'ÉDITION DU MATIN':'ÉDITION DU SOIR';
       stamp.querySelector('text:last-of-type').firstChild.nodeValue=String(view.editionNumber);
       stamp.setAttribute('aria-label',(morning?'Édition du matin, ':'Édition du soir, ')+view.editionNumber+' h');
-      document.title='Le Brief · '+day+' · '+view.editionNumber+' h';
+      document.title='Le Phare · '+day+' · '+view.editionNumber+' h';
       const times=measureReading(view,selectedEssentials.morning.concat(selectedEssentials.evening,view.changed));
       let reading=describeReading(times,morning).replace(/^⏱ /,'').replaceAll(' · ',' <i>·</i> ');
       const notice=[view.notice,view.isSample?'Édition de démonstration':''].filter(Boolean).join(' ');
@@ -582,9 +633,9 @@ let refreshNavigation;
       const anchor=item=>topics.has(item.ref)?'#'+topicDomId(item.ref):'#essentiel';
       const feature=relatedTopic(topics,lead);
       const photo=leadPhoto(view,lead);
-      const leadHtml='<div class="grid"><div class="lead"><div class="row"><div class="category">'+icons[mainSection.mark]+esc(mainSection.title)+'</div><span class="sub">À la une</span></div>'+
+      const leadHtml='<div class="grid"><div class="lead"><div class="row"><div class="category" style="'+tone(mainSection.mark)+'">'+icons[mainSection.mark]+esc(mainSection.title)+'</div><span class="sub">À la une</span></div>'+
         article(lead,photo)+(feature?'<a class="focus" href="'+anchor(feature)+'"><b>À voir aussi</b>'+esc(feature.text)+'</a>':'')+
-        '</div>'+(essentialHtml?'<aside id="essentiel">'+essentialHtml+'</aside>':'')+'</div>';
+        '</div>'+(essentialHtml?'<aside id="essentiel"><details class="essentials-panel"'+(!phoneLayout.matches||mobileEssentialsOpen?' open':'')+'><summary class="essentials-toggle"><b>L’essentiel</b><span>'+String(selectedEssentials.morning.length+selectedEssentials.evening.length)+' sujets</span>'+arrow+'</summary><div class="essentials-content" role="region" aria-label="Sommaire des essentiels" tabindex="0">'+essentialHtml+'</div></details></aside>':'')+'</div>';
       view.sections.forEach((s,i)=>{
         const rest=s.topics.filter(t=>t!==lead);
         const id='rub-'+slugify(s.id)+'-'+i;
@@ -604,6 +655,20 @@ let refreshNavigation;
       navItems.push('<a href="#sources">Sources</a>');
       document.querySelector('nav div').innerHTML=navItems.join('');
       app.innerHTML=leadHtml+groups.join('');
+      const essentialsPanel=app.querySelector('.essentials-panel');
+      if(essentialsPanel){
+        const content=essentialsPanel.querySelector('.essentials-content');
+        const leadElement=app.querySelector('.lead');
+        const matchHeight=()=>leadElement.parentElement.style.setProperty('--lead-height',leadElement.getBoundingClientRect().height+'px');
+        matchHeight();
+        essentialsObserver=new ResizeObserver(matchHeight);
+        essentialsObserver.observe(leadElement);
+        content.scrollTop=essentialsScroll;
+        essentialsPanel.addEventListener('toggle',()=>{
+          if(phoneLayout.matches)mobileEssentialsOpen=essentialsPanel.open;
+        });
+        document.querySelector('nav a[href="#essentiel"]').onclick=()=>{if(phoneLayout.matches)essentialsPanel.open=true};
+      }
       const leadImage=app.querySelector('.news-photo img');
       if(leadImage){
         const hidePhoto=()=>leadImage.closest('figure').remove();
@@ -652,7 +717,7 @@ let refreshNavigation;
     function showEmpty() {
       hasRendered = false;
       showStatus(
-        "📭 Aucun brief publié pour l'instant",
+        "Aucune édition publiée pour l'instant",
         "La prochaine édition arrive à 20h. Rouvre cette page à ce moment-là."
       );
     }
@@ -691,7 +756,7 @@ let refreshNavigation;
         return;
       }
       showStatus(
-        "Le brief ne se charge pas",
+        "Le Phare ne se charge pas",
         "Les fichiers n'ont pas pu être récupérés. Vérifie ta connexion et recharge la page."
       );
     }

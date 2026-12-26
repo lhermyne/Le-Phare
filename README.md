@@ -1,4 +1,4 @@
-# Le Brief
+# Le Phare
 
 [Lire le site](https://lhermyne.github.io/L-Hermyne-Actu/) · [Dernière collecte](data/tweets-compact.json) · [Vérifier les interruptions](data/gaps.json) · [Suivre les publications](../../actions)
 
