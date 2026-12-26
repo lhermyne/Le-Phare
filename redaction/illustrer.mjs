@@ -1,4 +1,4 @@
-import {readFileSync, writeFileSync} from 'node:fs';
+import {existsSync, readFileSync, writeFileSync} from 'node:fs';
 import {pathToFileURL} from 'node:url';
 
 const read = file => JSON.parse(readFileSync(file, 'utf8'));
@@ -76,6 +76,14 @@ export async function updateImage() {
   const {topic, date, edition} = leadForEdition(read('site/brief.json'), read('site/update.json'));
   const result = {date, edition, topicId:topic?.id || '', image:null};
   if (topic) {
+    // Conserver une photo déjà trouvée si le média devient temporairement inaccessible.
+    if (existsSync(output)) {
+      const previous = read(output);
+      if (previous.date === date && previous.edition === edition && previous.topicId === topic.id
+        && previous.image && topic.sources.some(source => source.url === previous.image.sourceUrl)) {
+        result.image = previous.image;
+      }
+    }
     for (const source of topic.sources.filter(item => item.kind === 'article').slice(0, 3)) {
       try {
         const page = await articleHtml(source.url);
