@@ -18,11 +18,14 @@ jobs:
   edition:
     runs-on: ubuntu-latest
     timeout-minutes: 12
+    outputs:
+      site_file: ${{ steps.version.outputs.file }}
+      site_sha256: ${{ steps.version.outputs.sha256 }}
     steps:
       - uses: actions/checkout@v6
         with:
           ref: main
-          fetch-depth: 120
+          fetch-depth: 1000
       - uses: actions/setup-node@v4
         with:
           node-version: 22
@@ -30,6 +33,17 @@ jobs:
         run: |
           node redaction/publier.mjs
           node redaction/illustrer.mjs
+      - name: Mémoriser la version attendue en ligne
+        id: version
+        run: |
+          node --input-type=module <<'JS'
+          import {readFileSync,appendFileSync} from 'node:fs';
+          import {createHash} from 'node:crypto';
+          const draft=JSON.parse(readFileSync('redaction/envoi.json'));
+          const file=draft.edition===8?'update.json':'brief.json';
+          const hash=createHash('sha256').update(readFileSync('site/'+file)).digest('hex');
+          appendFileSync(process.env.GITHUB_OUTPUT,'file='+file+'\nsha256='+hash+'\n');
+          JS
       - name: Enregistrer uniquement les éditions
         run: |
           git config user.name "github-actions[bot]"
@@ -40,7 +54,7 @@ jobs:
           for i in 1 2 3; do
             if git push origin HEAD:main; then exit 0; fi
             git fetch origin main
-            git diff --quiet HEAD^...origin/main -- site redaction || exit 1
+            git diff --quiet HEAD^...origin/main -- site redaction ':(exclude)redaction/dossier.json' ':(exclude)redaction/lectures/**' || exit 1
             git rebase origin/main
           done
           exit 1
@@ -58,3 +72,15 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+          sparse-checkout: redaction
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Vérifier le fichier public sans IA
+        env:
+          SITE_FILE: ${{ needs.edition.outputs.site_file }}
+          SITE_SHA256: ${{ needs.edition.outputs.site_sha256 }}
+        run: node redaction/verifier-site.mjs

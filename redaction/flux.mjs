@@ -69,7 +69,7 @@ export function fromHistory(window,head='HEAD') {
   assert(head==='HEAD'||/^[a-f0-9]{40}$/.test(head));
   git('merge-base','--is-ancestor',head,'HEAD');
   const path='data/tweets-compact.json';
-  const commits=git('log','-100','--format=%H',head,'--',path).split('\n');
+  const commits=git('log','-500','--format=%H',head,'--',path).split('\n');
   const files=[];
   let runs;
   for(const commit of commits){

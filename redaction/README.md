@@ -1,6 +1,6 @@
 # Écrire et publier le journal
 
-La tâche cloud lit [les consignes](ligne.md) et le [répertoire de vérification](SOURCES.md). Elle a besoin des droits de lecture et d’écriture sur ce dépôt. Le compte connecté au poste qui collecte les tweets possède ses propres droits. La publication cloud nécessite l’autorisation du connecteur pour ce dépôt. La tâche de 8 h et 20 h utilise la connexion GitHub lhermyne et vérifie son identité et son droit d’écriture avant chaque envoi.
+La tâche cloud lit le [dossier préparé sans IA](dossier.json). Les [consignes](ligne.md) et le [répertoire de vérification](SOURCES.md) restent les références éditoriales. Le fonctionnement et les limites de coût sont décrits dans [economie.md](economie.md). Elle a besoin des droits de lecture et d’écriture sur ce dépôt. Le compte connecté au poste qui collecte les tweets possède ses propres droits. La publication cloud nécessite l’autorisation du connecteur pour ce dépôt. La tâche de 8 h et 20 h utilise la connexion GitHub lhermyne et vérifie son identité et son droit d’écriture avant chaque envoi.
 
 ## Du fil à la page
 
@@ -30,3 +30,7 @@ Exemple de structure, avec valeurs à remplacer par des informations vérifiées
 Chaque post reprend published_at, author_name et au moins 16 caractères contigus de text. Chaque sujet comporte des liens HTTPS d’articles consultés. Le compact ne fournit pas les identifiants X. Le site affiche donc le nom du compte et l’heure de la publication, avec des liens cliquables vers les articles. Les contrôles techniques vérifient la présence des extraits et le format des liens. La vérification du contenu revient à la rédaction en amont.
 
 Chaque élément de essential, brief, changed ou watch indique ref et text. Les sujets ont des identifiants uniques en minuscules ASCII et tirets, commençant par une lettre. Le matin, utiliser edition 8 et la date du matin. Les suites vont dans updates avec ref de la veille, kind égal à ajout ou correction, text, posts et articles. Seuls les nouveaux sujets vont dans sections. En l’absence de nouveauté vérifiée avec un flux présent, ajouter rienDeNouveau à true avec des listes vides. Un flux totalement absent bloque le remplacement de la page.
+
+## Format économique
+
+La tâche lit le dossier et ses lectures sur un même SHA de main pour éviter de mélanger deux collectes. Elle reprend `date`, `edition` et `revision` du dossier. Dans chaque sujet ou suite, elle peut fournir `p: ["p12", "p58"]` à la place de `posts`. Les lectures fournissent les identifiants et les textes intégraux. Les références sont résolues et contrôlées sur la révision annoncée lors de la publication. Tout le reste du format reste identique.

@@ -13,3 +13,5 @@
 Le bilan du soir couvre les 24 heures précédant 20 h à Paris. Le complément du matin reprend les nouveautés depuis 20 h la veille. Le nombre de sujets et de points essentiels dépend des faits vérifiés. Les horaires de collecte incomplets apparaissent au-dessus du journal.
 
 Le fichier courant conserve 24 heures de messages. Les anciennes versions restent accessibles dans l’historique public Git.
+
+La préparation technique des éditions se fait dans GitHub Actions, sans IA et sans poste Windows. La rédaction cloud reçoit un dossier limité, avec les textes complets consultables séparément. [Consommation et limites](redaction/economie.md).

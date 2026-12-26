@@ -1,0 +1,51 @@
+name: Préparer le dossier de rédaction
+
+on:
+  push:
+    branches: [main]
+    paths: ['data/tweets-compact.json', 'data/gaps.json', 'redaction/preparer.mjs', 'redaction/references.mjs', 'redaction/flux.mjs', '.github/workflows/dossier.yml']
+  # Les pushes faits par GITHUB_TOKEN ne déclenchent pas de nouveau workflow.
+  workflow_run:
+    workflows: ['Récupération des tweets']
+    types: [completed]
+    branches: [main]
+  schedule:
+    # Avant 8 h/20 h à Paris, heures d'été et d'hiver. Aucun appel IA.
+    - cron: '51 5,6,17,18 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: dossier-redaction
+  cancel-in-progress: false
+
+jobs:
+  preparer:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+          fetch-depth: 1000
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Préparer sans IA et publier le dossier
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          for i in 1 2 3; do
+            # Recalculer après un conflit : les identifiants dépendent de la révision.
+            git fetch origin main
+            git reset --hard origin/main
+            node redaction/preparer.mjs
+            git add redaction/dossier.json redaction/lectures
+            if git diff --cached --quiet; then exit 0; fi
+            git commit -m 'Préparer le dossier du Phare sans IA'
+            if git push origin HEAD:main; then exit 0; fi
+          done
+          exit 1

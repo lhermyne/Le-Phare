@@ -1,4 +1,4 @@
-@font-face{font-family:Play;src:url(papier/titre.woff2);font-weight:900}
+@font-face{font-family:Play;src:url(papier/titre.woff2);font-weight:900;font-display:swap}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:20px}body{margin:0;color:#221e19;background:#f7edd7;font:18px/1.53 Georgia,serif;--red:#a22c1c;--ink:#221e19}main,header,nav div,.info,footer{width:min(1140px,92%);margin:auto}
 a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}a:hover,button:hover{color:var(--red)}svg{vertical-align:middle}header{padding-top:25px}
 .top,.meta,.stamp,nav,.category,.more,.sub,footer,.note,.list em{font:700 12px/1.3 'Libre Franklin', Arial,sans-serif;letter-spacing:1.45px;text-transform:uppercase}
@@ -9,7 +9,7 @@ h1,h2,h3,p{margin:0}h1{font:900 115px/.99 Play,Georgia;letter-spacing:-.066em;pa
 .logo{width:192px;max-width:100%;margin-left:3px}.tag{font:italic 18px Georgia;text-align:center;margin-top:10px;display:flex;justify-content:center;align-items:center;gap:15px}
 .tag:before,.tag:after{content:'';height:1px;width:42px;background:#a22c1c}
 .stamp{justify-self:end;transform:rotate(6deg);margin-right:28px;color:var(--red);width:125px}
-nav{position:relative;background:#211c18 url(papier/dark.jpg) center/800px;color:#fff7e7;margin:8px 0 0}
+nav{position:relative;background:#211c18 url(papier/nuit.webp) center/800px;color:#fff7e7;margin:8px 0 0}
 nav:before,nav:after{content:'';position:absolute;left:0;right:0;height:19px;background:url(papier/edge.png) center/550px 20px repeat-x;top:-16px}
 nav:after{transform:rotate(180deg);top:auto;bottom:-16px}nav div{min-height:49px;gap:23px;overflow:auto;scrollbar-width:none}
 nav a{white-space:nowrap;font-size:11px;letter-spacing:1.05px;line-height:48px}nav a:hover,nav a:first-child{color:#f3bd7e}
@@ -22,7 +22,7 @@ aside{border-left:1px solid #7f6e5666;padding-left:32px}
 .row{padding-bottom:12px;border-bottom:2px solid;margin-bottom:17px}
 h2{font:900 34px/1.06 Play,Georgia;letter-spacing:-1.25px}h2 i{font:italic bold 35px Georgia;color:var(--red)}.category{color:var(--red);font-size:12px}.sub{font-size:10px;letter-spacing:1.1px;color:#685e51}
 figure{margin:0;position:relative}figure img{display:block;width:100%;aspect-ratio:2.2;object-fit:cover;object-position:50% 53%;mix-blend-mode:multiply}
-figcaption{position:absolute;left:15px;bottom:14px;color:#fff9eb;background:#231e19 url(papier/dark.jpg) center/420px;padding:6px 11px;font:bold 11px 'Libre Franklin', Arial;text-transform:uppercase;letter-spacing:1.6px}
+figcaption{position:absolute;left:15px;bottom:14px;color:#fff9eb;background:#231e19 url(papier/nuit.webp) center/420px;padding:6px 11px;font:bold 11px 'Libre Franklin', Arial;text-transform:uppercase;letter-spacing:1.6px}
 h3{font:900 48px/1.08 Play,Georgia;letter-spacing:-1.7px;margin:16px 0 14px;text-wrap:balance}
 article p{margin-bottom:13px}article .summary{font-size:20px;line-height:1.48}
 .list{display:block;border-top:8px solid transparent;border-bottom:1px solid #65584455;padding:6px 0 15px 44px;position:relative;line-height:1.37;font-size:16px}
@@ -60,7 +60,7 @@ section:before{top:-18px;bottom:auto;height:23px;mask:url(papier/edge.png) left 
 section:after{top:0;bottom:-48px}section:nth-of-type(odd){--sheet:linear-gradient(#9964220d,#9964220d),url(papier/clair.webp) left/780px auto}section:nth-of-type(even){--sheet:linear-gradient(#fffdf740,#fffdf740),url(papier/clair.webp) right/900px auto}section:nth-of-type(even):before{transform:scaleX(-1);mask-size:470px 24px}
 main{overflow:visible}body{overflow-x:clip}section:last-child:after{bottom:0}section .row{border-bottom:3px double var(--tone,currentColor);padding-bottom:15px}section .columns article{border-bottom:1px solid var(--filet)}
 section .columns{gap:19px 50px}section .columns article:nth-last-child(even){position:relative}section .columns article:nth-last-child(even):after{content:"";position:absolute;top:5px;bottom:14px;right:-25px;border-right:1px solid var(--filet)}
-.toTop{position:fixed;bottom:22px;right:18px;z-index:5;display:grid;place-items:center;border-radius:50%;width:45px;height:45px;background:#251e18 url(papier/dark.jpg) center/420px;color:#fff2d7;box-shadow:0 2px 7px #110b0640;border:1px solid #fae2b170;visibility:hidden;opacity:0;transition:opacity .18s}
+.toTop{position:fixed;bottom:22px;right:18px;z-index:5;display:grid;place-items:center;border-radius:50%;width:45px;height:45px;background:#251e18 url(papier/nuit.webp) center/420px;color:#fff2d7;box-shadow:0 2px 7px #110b0640;border:1px solid #fae2b170;visibility:hidden;opacity:0;transition:opacity .18s}
 .toTop.show{visibility:visible;opacity:1}.toTop svg{width:23px;height:23px}.toTop:hover{background:var(--red);color:#fff}
 .night{color-scheme:dark;background:#231f1c url(papier/nuit.webp) center top/780px auto;color:#f2e6cf;--red:#ff9277;--filet:#e9d3ac49;--ombrage:#0009}
 .night .stamp,.night .category,.night .list strong,.night .focus b,.night .actions summary,.night .lead .row span[style],.night .category span,.night aside .sub,.night a:hover,.night .note,.night button:hover{color:var(--red)!important}

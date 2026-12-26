@@ -571,7 +571,7 @@ let refreshNavigation;
       const image=illustration?.image;
       const src=safeUrl(image?.src), source=safeUrl(image?.sourceUrl);
       if(!src||!source||illustration.topicId!==topic.id||illustration.date!==edition.date||illustration.edition!==view.editionNumber)return '';
-      return '<figure class="news-photo"><div class="photo-print"><img src="'+esc(src)+'" alt="'+esc(image.alt||topic.title)+'" decoding="async" fetchpriority="high"></div><figcaption>Source de l’image · <a href="'+esc(source)+'" target="_blank" rel="noopener noreferrer">'+esc(image.source)+outward+'</a></figcaption></figure>';
+      return '<figure class="news-photo"><div class="photo-print"><img src="'+esc(src)+'" alt="'+esc(image.alt||topic.title)+'" width="1200" height="632" decoding="async" fetchpriority="high"></div><figcaption>Source de l’image · <a href="'+esc(source)+'" target="_blank" rel="noopener noreferrer">'+esc(image.source)+outward+'</a></figcaption></figure>';
     }
 
     function selectEssentials(view, topics, leadId) {
@@ -773,8 +773,9 @@ let refreshNavigation;
       );
     }
 
+    var lastDocumentsKey = null;
     function fetchDocument(path, signal) {
-      return fetch(path, { cache: "no-store", signal: signal }).then(function (response) {
+      return fetch(path, { cache: "no-cache", signal: signal }).then(function (response) {
         if (response.status === 404) {
           return { missing: true, data: null };
         }
@@ -794,7 +795,11 @@ let refreshNavigation;
       }
       var updateData = updateResult.missing ? null : updateResult.data;
       var view = buildView(baseResult.data, updateData);
-      render(view);
+      var documentsKey = JSON.stringify([baseResult.data, updateData, illustration]);
+      if (!hasRendered || documentsKey !== lastDocumentsKey) {
+        render(view);
+        lastDocumentsKey = documentsKey;
+      }
       var overdue = view.generated && Date.now() - view.generated.getTime() > 14 * HOUR_IN_MS;
       staleNote.hidden = !overdue;
       staleNote.textContent = "Cette édition date de plus de 14 h. La prochaine parution est en retard.";
@@ -826,7 +831,7 @@ let refreshNavigation;
       var baseRequest = fetchDocument(BASE_PATH, controller.signal);
       var updateRequest = fetchDocument(UPDATE_PATH, controller.signal);
 
-      var imageRequest=fetchDocument("une.json", controller.signal).catch(function(){return {data:null}});
+      var imageRequest=fetchDocument("une.json", controller.signal).catch(function(){return {data:illustration}});
       Promise.all([baseRequest, updateRequest, imageRequest])
         .then(function (results) {
           clearTimeout(timer);
