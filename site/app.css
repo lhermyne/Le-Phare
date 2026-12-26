@@ -232,15 +232,20 @@ footer>a[href="#haut"]{margin-left:auto}
 /* Une image distante, imprimée sur le papier du journal. */
 .news-photo{margin:0 0 16px}
 .news-photo .photo-print{position:relative;isolation:isolate;background:var(--papier) center/760px auto;mask:url(papier/haut.png) left top/360px 6px repeat-x,linear-gradient(black,black) center/100% calc(100% - 8px) no-repeat,url(papier/bas.png) right bottom/340px 6px repeat-x}
-.news-photo img{width:100%;height:auto;aspect-ratio:1.9;object-fit:cover;filter:grayscale(1) sepia(.22) contrast(1.08);mix-blend-mode:multiply}
-.news-photo .photo-print:after{content:"";position:absolute;inset:0;pointer-events:none;background:url(papier/clair.webp) center/430px;mix-blend-mode:multiply;opacity:.34}
+.news-photo img{width:100%;height:auto;aspect-ratio:1.9;object-fit:cover;filter:grayscale(1) sepia(.32) contrast(.86) brightness(1.04);mix-blend-mode:multiply}
+.news-photo .photo-print:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(178deg,transparent 57%,#73552e16 58%,#fff4cf30 58.5%,transparent 60%),url(papier/clair.webp) center/390px;mix-blend-mode:multiply;opacity:.46}
 .news-photo figcaption{position:static;background:none;color:inherit;padding:6px 0 0;font:11px/1.45 Arial,sans-serif;letter-spacing:0;text-transform:none}
 .news-photo figcaption a{border-bottom:1px dotted}
 .news-photo figcaption .ext{font-size:12px}
 .night .news-photo .photo-print{background:#d7c5a2}
-.night .news-photo img{filter:grayscale(1) sepia(.16) contrast(1.03);mix-blend-mode:multiply}
+.night .news-photo img{filter:grayscale(1) sepia(.28) contrast(.88) brightness(1.03);mix-blend-mode:multiply}
 .night .news-photo figcaption{color:var(--pale,currentColor)}
 
 /* Grain d'impression et usure légère de l'encre. */
 .news-photo .photo-print:before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(90deg,#ae85442b,transparent 7%,transparent 93%,#ae85442b),linear-gradient(#b7975933,transparent 10%,transparent 90%,#b7975933);box-shadow:inset 0 0 12px 3px #4c310d35;opacity:.62}
 .stamp{opacity:.94}
+
+/* Une dernière carte impaire occupe toute la largeur disponible. */
+section .columns article:last-child:nth-child(odd){grid-column:1/-1}
+section .columns article:last-child:nth-child(odd):after{display:none}
+section .columns article:last-child:nth-child(odd) p{max-width:78ch}

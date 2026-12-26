@@ -361,7 +361,7 @@
       return Math.max(1, Math.round(words / WORDS_PER_MINUTE));
     }
 
-    function measureReading(view) {
+    function measureReading(view, items) {
       var totals = { core: 0, detail: 0, fresh: 0 };
 
       function addCore(words, isNew) {
@@ -371,7 +371,6 @@
         }
       }
 
-      var items = view.essentialBase.concat(view.essentialUpdate, view.changed, view.brief, view.watch);
       items.forEach(function (item) {
         addCore(countWords(item.text), item.isNew);
       });
@@ -504,6 +503,26 @@ let refreshNavigation;
         evening:selected.filter(entry=>entry.period==='evening').map(entry=>entry.item)
       };
     }
+
+    function relatedTopic(topics, lead) {
+      const ignored=new Set('avec apres avant dans pour sans cette celui celle comme depuis deux trois quatre entre fait faits france francais paris pays jour jours mois annee vendredi samedi dimanche lundi mardi mercredi jeudi matin soir premier derniere nouveau nouvelle selon annonce toujours encore deja'.split(' '));
+      const words=text=>new Set((text.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().match(/[a-z]{4,}/g)||[])
+        .filter(word=>!ignored.has(word)).map(word=>word.length>4&&word.endsWith('s')?word.slice(0,-1):word));
+      const leadWords=words(lead.title+' '+lead.summary), leadTitle=words(lead.title);
+      const section=topics.get(lead.id).s;
+      let best=null, bestScore=2;
+      for(const {s,t} of topics.values()){
+        if(t.id===lead.id)continue;
+        const title=words(t.title), vocabulary=words(t.title+' '+t.summary);
+        let score=0;
+        for(const word of leadWords){
+          if(vocabulary.has(word))score+=1+(leadTitle.has(word)||title.has(word)?2:0);
+        }
+        if(s.id===section.id&&!/^(france|international|actualités?)$/i.test(s.title))score+=2;
+        if(score>bestScore){bestScore=score;best={ref:t.id,text:t.title}}
+      }
+      return best;
+    }
     function article(t, picture=''){
       const id=topicDomId(t.id);
       const sources=t.sources.map(s=>link(s.url,s.label));
@@ -535,7 +554,7 @@ let refreshNavigation;
       stamp.querySelector('text:last-of-type').firstChild.nodeValue=String(view.editionNumber);
       stamp.setAttribute('aria-label',(morning?'Édition du matin, ':'Édition du soir, ')+view.editionNumber+' h');
       document.title='Le Brief · '+day+' · '+view.editionNumber+' h';
-      const times=measureReading(view);
+      const times=measureReading(view,selectedEssentials.morning.concat(selectedEssentials.evening,view.changed));
       let reading=describeReading(times,morning).replace(/^⏱ /,'').replaceAll(' · ',' <i>·</i> ');
       const notice=[view.notice,view.isSample?'Édition de démonstration':''].filter(Boolean).join(' ');
       const last=asText((view.update||view.base).lastCollection);
@@ -561,10 +580,10 @@ let refreshNavigation;
       const essentialHtml=essentials(selectedEssentials.morning,'Ce matin')+essentials(selectedEssentials.evening,morning?'Hier soir':'L’essentiel');
       navItems.push(essentialHtml?'<a href="#essentiel">✦ &nbsp; L’essentiel</a>':'<a href="#'+topicDomId(lead.id)+'">✦ &nbsp; La une</a>');
       const anchor=item=>topics.has(item.ref)?'#'+topicDomId(item.ref):'#essentiel';
-      const feature=view.watch.find(item=>item.ref===lead.id);
+      const feature=relatedTopic(topics,lead);
       const photo=leadPhoto(view,lead);
       const leadHtml='<div class="grid"><div class="lead"><div class="row"><div class="category">'+icons[mainSection.mark]+esc(mainSection.title)+'</div><span class="sub">À la une</span></div>'+
-        article(lead,photo)+(feature?'<a class="focus" href="'+anchor(feature)+'"><b>À surveiller</b>'+esc(feature.text)+'</a>':'')+
+        article(lead,photo)+(feature?'<a class="focus" href="'+anchor(feature)+'"><b>À voir aussi</b>'+esc(feature.text)+'</a>':'')+
         '</div>'+(essentialHtml?'<aside id="essentiel">'+essentialHtml+'</aside>':'')+'</div>';
       view.sections.forEach((s,i)=>{
         const rest=s.topics.filter(t=>t!==lead);
@@ -573,7 +592,7 @@ let refreshNavigation;
         if(!rest.length)return;
         groups.push('<section id="'+id+'"><div class="row"><h2 style="'+tone(s.mark)+'">'+icons[s.mark]+esc(s.title)+'</h2><span class="sub">'+(s===mainSection?'À lire aussi':rest.length+' sujet'+(rest.length>1?'s':''))+'</span></div><div class="columns">'+rest.map(t=>article(t)).join('')+'</div></section>');
       });
-      for(const [title,items] of [['Ce qui a changé',view.changed],['En bref',view.brief.filter(item=>!topics.has(item.ref))],['À surveiller',view.watch.filter(i=>i!==feature)]]){
+      for(const [title,items] of [['Ce qui a changé',view.changed],['En bref',view.brief.filter(item=>!topics.has(item.ref))]]){
         if(items.length)groups.push('<section><h2>'+title+'</h2>'+items.map(i=>'<p class="short"><a href="'+anchor(i)+'">'+esc(i.text)+'</a></p>').join('')+'</section>');
       }
       const refs=new Map();
