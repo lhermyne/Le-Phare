@@ -501,19 +501,29 @@ let refreshNavigation;
       document.querySelector('.top b').textContent=day[0].toUpperCase()+day.slice(1);
       const stamp=document.querySelector('.stamp');
       const morning=view.hasUpdate;
+      stamp.classList.toggle('is-morning',morning);
       stamp.querySelector('textPath').textContent=morning?'ÉDITION DU MATIN':'ÉDITION DU SOIR';
       stamp.querySelector('text:last-of-type').firstChild.nodeValue=String(view.editionNumber);
       stamp.setAttribute('aria-label',(morning?'Édition du matin, ':'Édition du soir, ')+view.editionNumber+' h');
       document.title='Le Brief · '+day+' · '+view.editionNumber+' h';
-      let reading=describeReading(measureReading(view),morning).replace(/^⏱ /,'').replaceAll(' · ',' <i>·</i> ');
+      const times=measureReading(view);
+      let reading=describeReading(times,morning).replace(/^⏱ /,'').replaceAll(' · ',' <i>·</i> ');
       const notice=[view.notice,view.isSample?'Édition de démonstration':''].filter(Boolean).join(' ');
       const last=asText((view.update||view.base).lastCollection);
-      const alerts=view.alert+(last?'\nDernier relevé le '+last.slice(8,10)+'/'+last.slice(5,7)+' à '+last.slice(-5).replace(':',' h ')+'.':'');
       const gaps=view.alert.match(/\d\d h \d\d à \d\d h \d\d/g)||[];
-      const label=gaps.length?gaps.length+' interruption'+(gaps.length>1?'s possibles':' possible'):'voir les horaires';
-      document.querySelector('#edition-info').innerHTML='<div class="meta"><span>'+clock+reading+'</span><span class="stats">'+esc(view.period)+' · '+view.postsAnalysed+' publications · '+topics.size+' sujets</span><button id="expand-all"><span>Tout déplier</span>'+arrow+'</button></div>'+
+      const label=gaps.length?' · '+gaps.length+' créneau'+(gaps.length>1?'x':'')+' à vérifier':'';
+      const coverage=view.alert
+        .replace(/Publications potentiellement manquantes /g,'')
+        .replace(/Couverture déclarée incomplète\.\s*/g,'')
+        .replace(/Couverture déclarée incomplète sur 24 h\. Aucun créneau manquant localisé dans cette fenêtre\./g,'Signal incomplet sur 24 h, sans trou localisé.')
+        .replace(/du (\d\d\/\d\d) de (\d\d) h (\d\d) à (\d\d) h (\d\d)/g,'$1 $2:$3–$4:$5')
+        .replace(/, /g,' · ');
+      const lastLabel=last?'Relevé · '+last.slice(8,10)+'/'+last.slice(5,7)+' '+last.slice(-5):'';
+      const alerts=[coverage.trim(),lastLabel].filter(Boolean).join('\n');
+      const compactReading=times.core+' min'+(times.hasDetail&&times.full>times.core?' · '+times.full+' avec détails':'');
+      document.querySelector('#edition-info').innerHTML='<div class="meta"><span class="reading-times">'+clock+'<span class="reading-full">'+reading+'</span><span class="reading-compact" aria-hidden="true">'+esc(compactReading)+'</span></span><span class="stats">'+esc(view.period)+' · '+view.postsAnalysed+' publications · '+topics.size+' sujets</span><button id="expand-all"><span>Tout déplier</span>'+arrow+'</button></div>'+
         (notice?'<p class="note">'+esc(notice)+'</p>':'')+
-        (view.alert?'<details class="note"><summary>'+note+'<b>Couverture incomplète</b><span> · '+label+'</span>'+arrow+'</summary><p>'+esc(alerts)+'</p></details>':'');
+        (view.alert?'<details class="note coverage-note"><summary>'+note+'<b>Couverture partielle'+label+'</b>'+arrow+'</summary><p>'+esc(alerts)+'</p></details>':'');
       const essentials=(items,title)=>items.length?'<div class="row"><h2>'+title+'</h2><span class="sub" style="color:var(--red)">'+items.length+' point'+(items.length>1?'s clés':' clé')+'</span></div>'+items.map((item,i)=>{
         const found=topics.get(item.ref);
         const mark=found?.s.mark??0;
