@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import {execFileSync} from 'node:child_process';
-import {formatParis,findLastParisHour} from '../collecte/lib/paris-time.mjs';
+import {formatParis,findLastParisHour} from '../../collecte/lib/paris-time.mjs';
 
 const HOUR = 3600000;
 const stamp = time=>formatParis(new Date(time).toISOString());

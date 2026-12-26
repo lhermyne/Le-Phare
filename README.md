@@ -7,11 +7,12 @@
 | [site](site/) | Page publique. Le soir, le site lit brief.json. Le matin, update.json complète cette édition. |
 | [data](data/) | Publications brutes, version compacte pour la rédaction et relevés du crawler. |
 | [collecte](collecte/) | Programme qui récupère les posts de la liste X et les envoie sur GitHub. |
-| [redaction](redaction/) | Consignes, sources et contrôles de publication. |
+| [redaction](redaction/) | Brouillon du journal, consignes et sources de vérification. |
+| [scripts/journal](scripts/journal/) | Programmes techniques de validation et de publication, exécutés sans IA. |
 | [.github/workflows](.github/workflows/) | Opérations automatiques de GitHub, dont la mise en ligne sur Pages. |
 
 Le bilan du soir couvre les 24 heures précédant 20 h à Paris. Le complément du matin reprend les nouveautés depuis 20 h la veille. Le nombre de sujets et de points essentiels dépend des faits vérifiés. Les horaires de collecte incomplets apparaissent au-dessus du journal.
 
 Le fichier courant conserve 24 heures de messages. Les anciennes versions restent accessibles dans l’historique public Git.
 
-La préparation technique des éditions se fait dans GitHub Actions, sans IA et sans poste Windows. La rédaction cloud reçoit un dossier limité, avec les textes complets consultables séparément. [Consommation et limites](redaction/economie.md).
+La tâche cloud lit directement le compact, vérifie les sujets et écrit le brouillon. GitHub valide et déploie automatiquement le journal. Les éditions de 8 h et 20 h sont indépendantes de Codex sur le PC.

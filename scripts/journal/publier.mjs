@@ -2,7 +2,6 @@ import {readFileSync,writeFileSync} from 'node:fs';
 import assert from 'node:assert/strict';
 import {slot,fromHistory} from './flux.mjs';
 import {assemble} from './edition.mjs';
-import {resolvePosts} from './references.mjs';
 const read=p=>JSON.parse(readFileSync(p,'utf8'));
 const write=(p,value)=>writeFileSync(p,JSON.stringify(value,null,2)+'\n');
 const draft=read('redaction/envoi.json');
@@ -15,7 +14,7 @@ const morning=window.edition===8;
 const file=morning?'site/update.json':'site/brief.json';
 const old=read(file);
 assert(input.tweets.length,'Aucun message disponible pour cette période');
-const result=assemble(input,resolvePosts(draft,input.tweets),read('site/brief.json'));
+const result=assemble(input,draft,read('site/brief.json'));
 result.compactRevision=draft.revision;
 if (old.date === window.date) {
   assert.equal(process.env.GITHUB_EVENT_NAME, 'workflow_dispatch', 'Édition déjà publiée');
