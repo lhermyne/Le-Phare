@@ -1,4 +1,4 @@
-  (function () {
+(function () {
     "use strict";
 
     var BASE_PATH = "brief.json";
@@ -13,25 +13,13 @@
     var DEFAULT_MORNING_EDITION = 8;
     var DEFAULT_EVENING_EDITION = 20;
 
-    var HUE_NAMES = ["blue", "violet", "teal", "rose", "amber", "green"];
-    var DEFAULT_SECTION_EMOJI = "📌";
-
-    var SECTION_STYLES = [
-      { pattern: /pr[ée]sidentielle|[ée]lection|campagne/i, emoji: "🗳️", hue: "blue" },
-      { pattern: /g[ée]opolitique|international|monde|europe/i, emoji: "🌍", hue: "teal" },
-      { pattern: /affaire|justice|scandale|judiciaire/i, emoji: "⚖️", hue: "rose" },
-      { pattern: /[ée]conomie|finance|budget/i, emoji: "💶", hue: "amber" },
-      { pattern: /s[ée]curit[ée]|immigration|terror/i, emoji: "🚨", hue: "green" },
-      { pattern: /politique|institution|gouvernement|parlement/i, emoji: "🏛️", hue: "violet" }
-    ];
-
     var app = document.getElementById("app");
     var staleNote = document.getElementById("stale-note");
 
     var hasRendered = false;
     var isLoading = false;
     var lastLoadedAt = 0;
-    var sectionObserver = null;
+    
 
     var clockFormatter = new Intl.DateTimeFormat("fr-FR", {
       hour: "2-digit",
@@ -137,23 +125,6 @@
       return "il y a " + Math.round(hours / 24) + " j";
     }
 
-    function prefersReducedMotion() {
-      return window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    }
-
-    function scrollToElement(target) {
-      target.scrollIntoView({
-        behavior: prefersReducedMotion() ? "auto" : "smooth",
-        block: "start"
-      });
-    }
-
-    function hueClass(hue) {
-      return HUE_NAMES.indexOf(hue) === -1 ? "" : "hue-" + hue;
-    }
-
-    /* ---------- Normalisation des données ---------- */
-
     function normalizeSource(raw) {
       var label = asText(raw && raw.label);
       if (!label) {
@@ -238,26 +209,6 @@
         .filter(function (addition) {
           return addition.ref && addition.text;
         });
-    }
-
-    function resolveSectionStyle(rawSection, title, index) {
-      var emoji = asText(rawSection.emoji);
-      var hue = asText(rawSection.hue);
-      var matched = null;
-
-      SECTION_STYLES.forEach(function (style) {
-        if (!matched && style.pattern.test(title)) {
-          matched = style;
-        }
-      });
-
-      if (!emoji) {
-        emoji = matched ? matched.emoji : DEFAULT_SECTION_EMOJI;
-      }
-      if (HUE_NAMES.indexOf(hue) === -1) {
-        hue = matched ? matched.hue : HUE_NAMES[index % HUE_NAMES.length];
-      }
-      return { emoji: emoji, hue: hue };
     }
 
     function parseEditionNumber(value, generated, fallback) {
@@ -364,9 +315,7 @@
         sections = mergeSections(sections, normalizeSections(update, true));
         attachAdditions(sections, normalizeAdditions(update.updates));
       }
-      sections.forEach(function (section, index) {
-        section.style = resolveSectionStyle(section.raw, section.title, index);
-      });
+
 
       var updateEdition = update
         ? parseEditionNumber(update.edition, updateGenerated, DEFAULT_MORNING_EDITION)
@@ -399,16 +348,6 @@
         sourcesArticles: asList(base.sourcesArticles).concat(update ? asList(update.sourcesArticles) : []),
         sourcesAccounts: asList(base.sourcesAccounts).concat(update ? asList(update.sourcesAccounts) : [])
       };
-    }
-
-    function indexTopics(sections) {
-      var index = {};
-      sections.forEach(function (section) {
-        section.topics.forEach(function (topic) {
-          index[topic.id] = section.style;
-        });
-      });
-      return index;
     }
 
     /* ---------- Temps de lecture ---------- */
@@ -472,917 +411,168 @@
 
     /* ---------- Ouverture et fermeture des sujets ---------- */
 
-    function setTopicExpanded(topicNode, expanded) {
-      var button = topicNode.querySelector(".expand");
-      var region = topicNode.querySelector(".topic-more");
-      if (!button || !region) {
-        return;
-      }
-      button.setAttribute("aria-expanded", expanded ? "true" : "false");
-      button.querySelector(".expand-label").textContent = expanded ? "Replier" : "Développer";
-      region.hidden = !expanded;
-    }
 
-    function captureOpenTopics() {
-      var open = {};
-      app.querySelectorAll(".topic").forEach(function (topicNode) {
-        var button = topicNode.querySelector(".expand");
-        if (button && button.getAttribute("aria-expanded") === "true") {
-          open[topicNode.id] = true;
-        }
+    const printAssets = {"icons": ["<svg class=\"sign\" width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 11L12 5L21 11ZM4 19H20M2 22H22M6 13V17M10 13V17M14 13V17M18 13V17M12 2V4H17V2Z\"/></svg>", "<svg class=\"sign\" width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3V20M6 21H18M3 7L21 5M5 7L1 14H9L5 7M19 6L15 13H23L19 6M1 14Q5 20 9 14M15 13Q19 19 23 13\"/></svg>", "<svg class=\"sign\" width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 2L21 5V11Q20 18 12 22Q4 18 3 11V5ZM12 5V19M6 10H18\"/></svg>", "<svg class=\"sign\" width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 19H22M5 16V12H8V16ZM11 16V9H14V16ZM17 16V6H20V16ZM3 9L11 5L14 6L20 2M16 2H20V5\"/></svg>", "<svg class=\"sign\" width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M2 21H22M4 21V13L12 7L20 13V21M12 7V1M9 3H15M10 21V16A2 2 0 0 1 14 16V21M1 14L12 6L23 14M4 12V7L6 5L8 7V9\"/></svg>"], "arrow": "<svg width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 9l6 6 6-6\"/></svg>", "clock": "<svg width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 7v5l3 2 M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0\"/></svg> ", "note": "<svg width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M11 4Q12 2 13 4L22 20H2ZM12 9v5m0 3h.01\"/></svg>", "photo": "<figure><img alt=\"Cour d’honneur du palais de l’Élysée\" src=\"papier/une.jpg\"><figcaption>À la une</figcaption></figure>"};
+const toggle=document.querySelector('.switch'),back=document.querySelector('.toTop');
+function applyMode(dark){
+ document.body.classList.toggle('night',dark);
+ toggle.querySelector('span').textContent=dark?'Clair':'Sombre';
+ toggle.setAttribute('aria-pressed',String(dark));
+ toggle.title=dark?'Passer au papier clair':'Passer au papier sombre';
+}
+try{applyMode(localStorage.getItem('brief-papier')==='nuit')}catch{applyMode(false)}
+toggle.onclick=()=>{applyMode(!document.body.classList.contains('night'));try{localStorage.setItem('brief-papier',document.body.classList.contains('night')?'nuit':'jour')}catch{}};
+function scrollButton(){back.classList.toggle('show',scrollY>320)}
+window.addEventListener('scroll',scrollButton,{passive:true});scrollButton();
+
+let refreshNavigation;
+(()=>{
+ const nav=document.querySelector('nav'),tray=nav.querySelector('div'),line=document.querySelector('.reading-line');
+ function getLinks(){return Array.from(nav.querySelectorAll('a'),link=>({link,target:document.getElementById(link.hash.slice(1))}));}
+ let sections=[];
+ const reduced=matchMedia('(prefers-reduced-motion: reduce)');
+ const root=document.documentElement;
+ let pending=false,active=null;
+ function update(){
+   pending=false;
+   const available=root.scrollHeight-innerHeight;
+   const progress=available>0?Math.max(0,Math.min(1,scrollY/available)):0;
+   nav.classList.toggle('pinned',nav.getBoundingClientRect().top<=.5);
+   line.style.transform='scaleX('+progress+')';
+   const marker=nav.offsetHeight+Math.min(125,innerHeight*.18);
+   if(!sections.length)return;
+   let next=sections[0];
+   for(const s of sections)if(s.target && s.target.getBoundingClientRect().top<=marker)next=s;
+   if(available>0&&scrollY>=available-2)next=sections.at(-1);
+   if(active===next.link)return;
+   active?.removeAttribute('aria-current');
+   active=next.link;
+   active.setAttribute('aria-current','location');
+   const center=active.getBoundingClientRect().left+active.offsetWidth/2-innerWidth/2;
+   if(tray.scrollWidth>tray.clientWidth)tray.scrollBy({left:center,behavior:reduced.matches?'instant':'smooth'});
+ }
+ function schedule(){if(!pending){pending=true;requestAnimationFrame(update)}}
+ addEventListener('scroll',schedule,{passive:true});
+ addEventListener('resize',()=>{active?.removeAttribute('aria-current');active=null;schedule()});
+ new ResizeObserver(schedule).observe(document.body);
+ document.addEventListener('toggle',schedule,true);
+ function remap(){sections=getLinks();active=null;update()}
+ refreshNavigation=remap;
+})();
+
+    const {icons,clock,note,photo,arrow}=printAssets;
+    const tones=['#a32b18','#305575','#356052','#8b5417','#754063'];
+    const light=['#ff997e','#a7cbec','#99d9bc','#f1be74','#e0a7d6'];
+    const esc=s=>asText(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+    const tone=i=>'--tone:'+tones[i]+';--pale:'+light[i];
+    const paragraphs=list=>list.map(p=>'<p>'+esc(p)+'</p>').join('');
+    const outward='&nbsp;<span class="ext" aria-hidden="true">&#8594;</span>';
+    function link(href,label){
+      const url=safeUrl(href);
+      return url?'<a href="'+esc(url)+'" rel="noopener noreferrer" target="_blank">'+esc(label)+outward+'</a>':'<span>'+esc(label)+'</span>';
+    }
+    function rub(s,i){
+      const title=s.title.toLowerCase();
+      const match=[/politi|élec|présid|institut|assemblée/,/justic|droit|libert/,/sécur|monde|internat|guerre|défense|europe/,/économ|budget|territ|finance/,/culture|noël|foi|patrimoine|tradition/].findIndex(r=>r.test(title));
+      return match<0?i%icons.length:match;
+    }
+    function article(t){
+      const id=topicDomId(t.id);
+      const sources=t.sources.map(s=>link(s.url,s.label));
+      const details=t.detail.length?'<div id="d-'+id+'" class="expanded" hidden>'+paragraphs(t.detail)+'</div><button type="button" class="read-toggle" aria-expanded="false" aria-controls="d-'+id+'"><span>Lire les détails</span>'+arrow+'</button>':'';
+      const references=sources.length?'<details><summary>Sources ('+sources.length+') '+arrow+'</summary><div class="links">'+sources.join('')+'</div></details>':'';
+      const additions=t.additions.map(a=>'<div class="focus"><b>'+(a.kind==='correction'?'Correction':'Complément')+' du matin</b>'+esc(a.text)+'</div>').join('');
+      return '<article id="'+id+'">'+(t.isNew?'<div class="category">Nouveau ce matin</div>':'')+'<h3>'+esc(t.title)+'</h3><p class="summary">'+esc(t.summary)+'</p>'+additions+'<div class="actions">'+details+references+'</div></article>';
+    }
+    function render(view){
+      const open=new Set([...document.querySelectorAll('article details[open]')].map(n=>n.closest('article').id));
+      const expanded=new Set([...app.querySelectorAll('.expanded:not([hidden])')].map(n=>n.id));
+      const topics=new Map(), navItems=[], groups=[];
+      view.sections.forEach((s,i)=>{
+        s.mark=rub(s,i);
+        s.topics.forEach(t=>topics.set(t.id,{s,t}));
       });
-      return open;
-    }
-
-    function updateToggleAllLabel() {
-      var button = app.querySelector(".toggle-all");
-      if (!button) {
-        return;
-      }
-      var buttons = app.querySelectorAll(".expand");
-      var allOpen = buttons.length > 0;
-      buttons.forEach(function (expandButton) {
-        if (expandButton.getAttribute("aria-expanded") !== "true") {
-          allOpen = false;
-        }
+      const news=view.sections.flatMap(s=>s.topics).filter(t=>t.isNew);
+      const lead=news.find(t=>t.id===view.essentialUpdate[0]?.ref)||news[0]||view.sections[0]?.topics[0];
+      if(!lead)return showEmpty();
+      const mainSection=topics.get(lead.id).s;
+      const date=view.generated;
+      const day=(date?dateFormatter.format(date):view.dateLabel||view.base.date||'Le Brief');
+      document.querySelector('.top b').textContent=day[0].toUpperCase()+day.slice(1);
+      const stamp=document.querySelector('.stamp');
+      const morning=view.hasUpdate;
+      stamp.querySelector('textPath').textContent=morning?'ÉDITION DU MATIN':'ÉDITION DU SOIR';
+      stamp.querySelector('text:last-of-type').firstChild.nodeValue=String(view.editionNumber);
+      stamp.setAttribute('aria-label',(morning?'Édition du matin, ':'Édition du soir, ')+view.editionNumber+' h');
+      document.title='Le Brief · '+day+' · '+view.editionNumber+' h';
+      let reading=describeReading(measureReading(view),morning).replace(/^⏱ /,'').replaceAll(' · ',' <i>·</i> ');
+      const notice=[view.notice,view.isSample?'Édition de démonstration':''].filter(Boolean).join(' ');
+      const last=asText((view.update||view.base).lastCollection);
+      const alerts=view.alert+(last?'\nDernier relevé le '+last.slice(8,10)+'/'+last.slice(5,7)+' à '+last.slice(-5).replace(':',' h ')+'.':'');
+      const gaps=view.alert.match(/\d\d h \d\d à \d\d h \d\d/g)||[];
+      const label=gaps.length?gaps.length+' interruption'+(gaps.length>1?'s possibles':' possible'):'voir les horaires';
+      document.querySelector('#edition-info').innerHTML='<div class="meta"><span>'+clock+reading+'</span><span class="stats">'+esc(view.period)+' · '+view.postsAnalysed+' publications · '+topics.size+' sujets</span><button id="expand-all"><span>Tout déplier</span>'+arrow+'</button></div>'+
+        (notice?'<p class="note">'+esc(notice)+'</p>':'')+
+        (view.alert?'<details class="note"><summary>'+note+'<b>Couverture incomplète</b><span> · '+label+'</span>'+arrow+'</summary><p>'+esc(alerts)+'</p></details>':'');
+      const essentials=(items,title)=>items.length?'<div class="row"><h2>'+title+'</h2><span class="sub" style="color:var(--red)">'+items.length+' point'+(items.length>1?'s clés':' clé')+'</span></div>'+items.map((item,i)=>{
+        const found=topics.get(item.ref);
+        const mark=found?.s.mark??0;
+        return '<a class="list" style="'+tone(mark)+'" href="#'+(found?topicDomId(item.ref):'essentiel')+'"><strong>'+String(i+1).padStart(2,'0')+'</strong><em>'+icons[mark]+esc(found?.s.title||'Actualité')+'</em>'+esc(item.text)+'</a>';
+      }).join(''):'';
+      navItems.push('<a href="#essentiel">✦ &nbsp; L’essentiel</a>');
+      const anchor=item=>topics.has(item.ref)?'#'+topicDomId(item.ref):'#essentiel';
+      const feature=view.watch.find(item=>topics.has(item.ref));
+      const showPhoto=lead.id==='scrutin' && /présidentielle/i.test(lead.title);
+      const leadHtml='<div class="grid"><div class="lead"><div class="row"><div class="category">'+icons[mainSection.mark]+esc(mainSection.title)+'</div><span class="sub">À la une</span></div>'+
+        (showPhoto?photo:'')+article(lead)+(feature?'<a class="focus" href="'+anchor(feature)+'"><b>À surveiller</b>'+esc(feature.text)+'</a>':'')+
+        '</div><aside id="essentiel">'+essentials(view.essentialUpdate,'Ce matin')+essentials(view.essentialBase,morning?'Hier soir':'L’essentiel')+'</aside></div>';
+      view.sections.forEach((s,i)=>{
+        const rest=s.topics.filter(t=>t!==lead);
+        const id='rub-'+slugify(s.id)+'-'+i;
+        if(rest.length)navItems.push('<a href="#'+id+'">'+icons[s.mark]+esc(s.title)+'</a>');
+        if(!rest.length)return;
+        groups.push('<section id="'+id+'"><div class="row"><h2 style="'+tone(s.mark)+'">'+icons[s.mark]+esc(s.title)+'</h2><span class="sub">'+(s===mainSection?'À lire aussi':rest.length+' sujet'+(rest.length>1?'s':''))+'</span></div><div class="columns">'+rest.map(article).join('')+'</div></section>');
       });
-      button.textContent = allOpen ? "Tout replier" : "Tout déplier";
-      button.dataset.allOpen = allOpen ? "true" : "false";
-    }
-
-    function toggleAllTopics() {
-      var button = app.querySelector(".toggle-all");
-      var shouldOpen = !button || button.dataset.allOpen !== "true";
-      app.querySelectorAll(".topic").forEach(function (topicNode) {
-        setTopicExpanded(topicNode, shouldOpen);
-      });
-      updateToggleAllLabel();
-    }
-
-    function jumpToTopic(topicId) {
-      var target = document.getElementById(topicDomId(topicId));
-      if (!target) {
-        return;
+      for(const [title,items] of [['Ce qui a changé',view.changed],['En bref',view.brief],['À surveiller',view.watch.filter(i=>i!==feature)]]){
+        if(items.length)groups.push('<section><h2>'+title+'</h2>'+items.map(i=>'<p class="short"><a href="'+anchor(i)+'">↗ &nbsp;'+esc(i.text)+'</a></p>').join('')+'</section>');
       }
-      app.querySelectorAll(".topic.is-target").forEach(function (previous) {
-        previous.classList.remove("is-target");
-      });
-      target.classList.add("is-target");
-      setTopicExpanded(target, true);
-      updateToggleAllLabel();
-      scrollToElement(target);
-      target.focus({ preventScroll: true });
+      const refs=new Map();
+      for(const a of view.sourcesArticles.concat(view.sourcesAccounts)){
+        const title=[a.media||a.name,a.title||a.handle].filter(Boolean).join(' · ');
+        if(title)refs.set(a.url||title,'<p class="short">'+link(a.url,title)+'</p>');
+      }
+      groups.push('<section id="sources"><details><summary class="row"><h2>Sources</h2>'+arrow+'</summary>'+[...refs.values()].join('')+'</details></section>');
+      navItems.push('<a href="#sources">Sources</a>');
+      document.querySelector('nav div').innerHTML=navItems.join('');
+      app.innerHTML=leadHtml+groups.join('');
+      const all=document.getElementById('expand-all');
+      const buttons=[...app.querySelectorAll('.read-toggle')];
+      function set(button,on){
+        document.getElementById(button.getAttribute('aria-controls')).hidden=!on;
+        button.setAttribute('aria-expanded',String(on));
+        button.querySelector('span').textContent=on?'Moins de détails':'Lire les détails';
+      }
+      function adjust(){all.querySelector('span').textContent=buttons.every(b=>b.getAttribute('aria-expanded')==='true')?'Tout replier':'Tout déplier'}
+      for(const btn of buttons){
+        const panel=document.getElementById(btn.getAttribute('aria-controls'));
+        set(btn,expanded.has(panel.id));
+        btn.onclick=()=>{
+          const before=btn.getBoundingClientRect().top;
+          set(btn,panel.hidden);
+          const after=btn.getBoundingClientRect().top;
+          if(panel.hidden&&after<65)scrollBy({top:after-before,behavior:'instant'});
+          adjust();
+        };
+      }
+      all.hidden=!buttons.length;
+      all.onclick=()=>{const on=buttons.some(b=>b.getAttribute('aria-expanded')==='false');buttons.forEach(b=>set(b,on));adjust()};
+      adjust();
+      app.querySelectorAll('article details').forEach(d=>d.open=open.has(d.closest('article').id));
+      document.querySelector('nav a[href="#sources"]').onclick=()=>app.querySelector('#sources details').open=true;
+      refreshNavigation();
+      if(!hasRendered&&location.hash)document.getElementById(location.hash.slice(1))?.scrollIntoView();
+      hasRendered=true;
     }
-
-    /* ---------- Bandeau d'édition ---------- */
-
-    function buildCoverageSegments(view) {
-      if (!view.baseGenerated) {
-        return [];
-      }
-
-      var windowHours = Number(view.base.windowHours) || DEFAULT_WINDOW_HOURS;
-      var baseStart = new Date(view.baseGenerated.getTime() - windowHours * HOUR_IN_MS);
-
-      if (!view.hasUpdate || !view.generated) {
-        return [{
-          label: windowHours + " h prévues",
-          start: baseStart,
-          end: view.baseGenerated,
-          kind: "new"
-        }];
-      }
-
-      return [
-        { label: "brief de la veille", start: baseStart, end: view.baseGenerated, kind: "context" },
-        { label: "veille de nuit", start: view.baseGenerated, end: view.generated, kind: "new" }
-      ];
-    }
-
-    function segmentHours(segment) {
-      return Math.max(1, (segment.end.getTime() - segment.start.getTime()) / HOUR_IN_MS);
-    }
-
-    function buildCoverage(segments) {
-      if (segments.length === 0) {
-        return null;
-      }
-
-      var wrapper = createElement("div", "coverage");
-      var description = segments.map(function (segment) {
-        return segment.label + " de " + formatClock(segment.start) + " à " + formatClock(segment.end);
-      });
-      wrapper.setAttribute("role", "img");
-      wrapper.setAttribute("aria-label", "Période prévue, voir les alertes de collecte. " + description.join(", "));
-
-      var track = createElement("div", "coverage-track");
-      var labels = createElement("div", "coverage-labels");
-
-      segments.forEach(function (segment, index) {
-        var bar = createElement("div", "coverage-segment coverage-" + segment.kind, segment.label);
-        bar.style.flex = String(segmentHours(segment));
-        track.appendChild(bar);
-
-        var cell = createElement("span");
-        cell.style.flex = String(segmentHours(segment));
-        cell.appendChild(createElement("span", "", formatClock(segment.start)));
-        if (index === segments.length - 1) {
-          cell.appendChild(createElement("span", "", formatClock(segment.end)));
-        }
-        labels.appendChild(cell);
-      });
-
-      return appendAll(wrapper, [track, labels]);
-    }
-
-    function buildMasthead(view, reading) {
-      var isMorning = view.editionNumber < NOON_HOUR;
-      var header = createElement("header", "masthead " + (isMorning ? "masthead--morning" : "masthead--evening"));
-      var editionLabel = isMorning ? "☀️ Édition du matin" : "🌙 Édition du soir";
-
-      var dateLabel = view.dateLabel || (view.generated ? dateFormatter.format(view.generated) : "");
-      var strip = dateLabel ? createElement("div", "masthead-strip", dateLabel) : null;
-
-      var number = createElement("div", "edition-number");
-      number.appendChild(createElement("span", "edition-digits", String(view.editionNumber)));
-      number.appendChild(createElement("span", "edition-unit", "h"));
-      number.setAttribute("aria-hidden", "true");
-
-      var meta = createElement("div", "edition-meta");
-      appendAll(meta, [
-        createElement("strong", "", editionLabel),
-        view.period ? createElement("span", "", view.period) : null,
-        createElement("span", "", describeReading(reading, view.hasUpdate))
-      ]);
-
-      var edition = appendAll(createElement("div", "edition"), [number, meta]);
-
-      var topicCount = view.sections.reduce(function (total, section) {
-        return total + section.topics.length;
-      }, 0);
-      var statParts = [];
-      if (view.postsAnalysed > 0) {
-        statParts.push(view.postsAnalysed + " posts collectés");
-      }
-      if (topicCount > 0) {
-        statParts.push(topicCount + (topicCount > 1 ? " sujets traités" : " sujet traité"));
-      }
-
-      var collection = (view.update || view.base).lastCollection;
-      if (collection) statParts.push("relevé du " + collection.slice(8, 10) + "/" + collection.slice(5, 7) + " à " + collection.slice(-5).replace(":", " h "));
-      var footText = createElement("div", "masthead-foot-text");
-      appendAll(footText, [
-        statParts.length > 0 ? createElement("span", "", statParts.join(" · ")) : null,
-        view.generated
-          ? createElement("span", "", "bouclage à " + formatClock(view.generated) + " · " + describeAge(view.generated))
-          : null
-      ]);
-
-      var foot = createElement("div", "masthead-foot");
-      foot.appendChild(footText);
-      if (topicCount > 0) {
-        var toggle = createElement("button", "toggle-all", "Tout déplier");
-        toggle.type = "button";
-        toggle.dataset.allOpen = "false";
-        toggle.addEventListener("click", toggleAllTopics);
-        foot.appendChild(toggle);
-      }
-
-      var top = appendAll(createElement("div", "masthead-top"), [
-        createElement("span", "", "Revue de presse"),
-        createElement("span", "", "Liste X · presse française")
-      ]);
-      var nameplate = appendAll(createElement("div", "nameplate"), [
-        createElement("span", "nameplate-title", "Le Brief"),
-        createElement("span", "nameplate-tag", "l’actualité en deux éditions")
-      ]);
-
-      return appendAll(header, [top, nameplate, strip, edition, buildCoverage(buildCoverageSegments(view)), foot]);
-    }
-
-    /* ---------- Blocs ---------- */
-
-    function buildBlock(options) {
-      var block = createElement("section", "block " + hueClass(options.hue));
-      block.id = options.id;
-      if (options.decoEmoji) {
-        block.style.setProperty("--deco", JSON.stringify(options.decoEmoji));
-      }
-
-      var head = createElement("div", "block-head");
-      head.appendChild(createElement("span", "block-emoji", options.emoji));
-      head.appendChild(createElement("h2", "block-title", options.title));
-      if (options.countText) {
-        head.appendChild(createElement("span", "block-count", options.countText));
-      }
-      block.appendChild(head);
-      return block;
-    }
-
-    function buildItemText(item) {
-      var text = createElement("span", "", item.text);
-      if (item.isNew) {
-        text.appendChild(createElement("span", "badge-new", "Nouveau"));
-      }
-      return text;
-    }
-
-    function buildEssential(items, knownTopics, options) {
-      var block = buildBlock(options);
-      var list = createElement("ol", "essential-list");
-
-      items.forEach(function (item, index) {
-        var topicStyle = item.ref ? knownTopics[item.ref] : null;
-        var emoji = item.emoji || (topicStyle ? topicStyle.emoji : "🔹");
-        var row = createElement("li", "essential-row " + (topicStyle ? hueClass(topicStyle.hue) : ""));
-        var canJump = Boolean(topicStyle);
-        var content = createElement(canJump ? "button" : "div", "essential-item");
-
-        if (canJump) {
-          content.type = "button";
-          content.addEventListener("click", function () {
-            jumpToTopic(item.ref);
-          });
-        }
-
-        var text = buildItemText(item);
-        text.className = "essential-text";
-
-        appendAll(content, [
-          createElement("span", "essential-rank", String(index + 1)),
-          createElement("span", "essential-emoji", emoji),
-          text,
-          canJump ? createElement("span", "essential-jump", "↓") : createElement("span")
-        ]);
-
-        row.appendChild(content);
-        list.appendChild(row);
-      });
-
-      block.appendChild(list);
-      return block;
-    }
-
-    function buildSourceChip(source) {
-      var item = createElement("li");
-      var chip = createElement(source.url ? "a" : "span", "chip chip-" + source.kind);
-
-      if (source.url) {
-        chip.href = source.url;
-        chip.target = "_blank";
-        chip.rel = "noopener noreferrer";
-      }
-
-      if (source.kind === "post") {
-        chip.appendChild(createElement("span", "chip-badge", "X"));
-      } else {
-        chip.appendChild(createElement("span", "", "📰"));
-      }
-      chip.appendChild(createElement("span", "", source.label));
-
-      item.appendChild(chip);
-      return item;
-    }
-
-    function buildChips(sources) {
-      var chips = createElement("ul", "chips");
-      sources.forEach(function (source) {
-        chips.appendChild(buildSourceChip(source));
-      });
-      return chips;
-    }
-
-    function buildAddition(addition, updateEdition) {
-      var isCorrection = addition.kind === "correction";
-      var node = createElement("div", "addition" + (isCorrection ? " addition--correction" : ""));
-      var label = (isCorrection ? "✏️ Correction de " : "➕ Ajout de ") + updateEdition + "h";
-
-      node.appendChild(createElement("p", "addition-label", label));
-      node.appendChild(createElement("p", "", addition.text));
-      return node;
-    }
-
-    function setExpanded(trigger, expanded) {
-      var region = document.getElementById(trigger.getAttribute("aria-controls"));
-      if (!region) {
-        return;
-      }
-      trigger.setAttribute("aria-expanded", expanded ? "true" : "false");
-      region.hidden = !expanded;
-    }
-
-    function toggleExpanded(trigger) {
-      setExpanded(trigger, trigger.getAttribute("aria-expanded") !== "true");
-    }
-
-    function captureOpenDisclosures() {
-      var ids = [];
-      app.querySelectorAll('[data-persist][aria-expanded="true"]').forEach(function (trigger) {
-        ids.push(trigger.id);
-      });
-      return ids;
-    }
-
-    function restoreOpenDisclosures(ids) {
-      ids.forEach(function (id) {
-        var trigger = document.getElementById(id);
-        if (trigger) {
-          setExpanded(trigger, true);
-        }
-      });
-    }
-
-    function countLabel(count) {
-      return count + (count > 1 ? " éléments" : " élément");
-    }
-
-    function buildDisclosureButton(region, label) {
-      var button = createElement("button", "disclosure");
-      button.type = "button";
-      button.id = region.id + "-toggle";
-      button.dataset.persist = "true";
-      button.setAttribute("aria-expanded", "false");
-      button.setAttribute("aria-controls", region.id);
-      appendAll(button, [
-        createElement("span", "expand-label", label),
-        createElement("span", "expand-caret")
-      ]);
-      button.addEventListener("click", function () {
-        toggleExpanded(button);
-      });
-      return button;
-    }
-
-    function buildDetailRegion(node, detail) {
-      var region = createElement("div", "topic-more");
-      region.id = node.id + "-more";
-      region.hidden = true;
-      detail.forEach(function (paragraph) {
-        region.appendChild(createElement("p", "", paragraph));
-      });
-      return region;
-    }
-
-    function buildExpandButton(node, region) {
-      var button = createElement("button", "expand");
-      button.type = "button";
-      button.setAttribute("aria-expanded", "false");
-      button.setAttribute("aria-controls", region.id);
-      appendAll(button, [
-        createElement("span", "expand-label", "Développer"),
-        createElement("span", "expand-caret")
-      ]);
-      button.addEventListener("click", function () {
-        setTopicExpanded(node, button.getAttribute("aria-expanded") !== "true");
-        updateToggleAllLabel();
-      });
-      return button;
-    }
-
-    function buildSourcesRegion(node, sources) {
-      var region = createElement("div", "topic-sources");
-      region.id = node.id + "-sources";
-      region.hidden = true;
-      region.appendChild(buildChips(sources));
-      return region;
-    }
-
-    function buildTopicFoot(node, topic) {
-      var foot = createElement("div", "topic-foot");
-
-      if (topic.sources.length > 0) {
-        var sourcesRegion = buildSourcesRegion(node, topic.sources);
-        node.appendChild(sourcesRegion);
-        foot.appendChild(buildDisclosureButton(sourcesRegion, "Sources (" + topic.sources.length + ")"));
-      }
-
-      if (topic.detail.length > 0) {
-        var detailRegion = buildDetailRegion(node, topic.detail);
-        node.insertBefore(detailRegion, node.querySelector(".topic-sources"));
-        foot.appendChild(buildExpandButton(node, detailRegion));
-      }
-
-      return foot;
-    }
-
-    function buildKicker(section, topic) {
-      var kicker = createElement("p", "topic-kicker");
-      var sourceCount = topic.sources.length;
-      kicker.appendChild(createElement("span", "", section.style.emoji + " " + section.title));
-      if (sourceCount > 0) {
-        kicker.appendChild(
-          createElement("span", "", sourceCount + (sourceCount > 1 ? " sources" : " source"))
-        );
-      }
-      return kicker;
-    }
-
-    function buildTopic(topic, updateEdition, section) {
-      var node = createElement("article", "topic");
-      node.id = topicDomId(topic.id);
-      node.tabIndex = -1;
-
-      node.appendChild(buildKicker(section, topic));
-      var title = createElement("h3", "topic-title", topic.title);
-      if (topic.isNew) {
-        title.appendChild(createElement("span", "badge-new", "Nouveau ce matin"));
-      }
-      node.appendChild(title);
-
-      if (topic.summary) {
-        node.appendChild(createElement("p", "topic-summary", topic.summary));
-      }
-
-      topic.additions.forEach(function (addition) {
-        node.appendChild(buildAddition(addition, updateEdition));
-      });
-
-      var foot = buildTopicFoot(node, topic);
-      if (foot.childNodes.length > 0) {
-        node.appendChild(foot);
-      }
-
-      return node;
-    }
-
-    function buildSection(section, updateEdition) {
-      var count = section.topics.length;
-      var block = buildBlock({
-        id: "block-" + slugify(section.id),
-        title: section.title,
-        emoji: section.style.emoji,
-        decoEmoji: section.style.emoji,
-        hue: section.style.hue,
-        countText: count + (count > 1 ? " sujets" : " sujet")
-      });
-      var list = createElement("div", "topic-list");
-      section.topics.forEach(function (topic) {
-        list.appendChild(buildTopic(topic, updateEdition, section));
-      });
-      block.appendChild(list);
-      return block;
-    }
-
-    function buildItemRows(options, items, knownTopics) {
-      var list = createElement("ul", "plain-list");
-
-      items.forEach(function (item) {
-        var row = createElement("li");
-        var canJump = item.ref && knownTopics[item.ref];
-        var content = createElement(canJump ? "button" : "div", "plain-item");
-
-        if (canJump) {
-          content.type = "button";
-          content.addEventListener("click", function () {
-            jumpToTopic(item.ref);
-          });
-        }
-
-        appendAll(content, [
-          createElement("span", "plain-marker", item.emoji || options.defaultMarker),
-          buildItemText(item)
-        ]);
-        row.appendChild(content);
-        list.appendChild(row);
-      });
-
-      return list;
-    }
-
-    function makeBlockCollapsible(block, content, options) {
-      var body = createElement("div", "block-body");
-      body.id = options.id + "-body";
-      body.hidden = true;
-      body.appendChild(content);
-
-      var head = block.querySelector(".block-head");
-      head.classList.add("block-head--toggle");
-      head.id = options.id + "-toggle";
-      head.dataset.persist = "true";
-      head.tabIndex = 0;
-      head.setAttribute("role", "button");
-      head.setAttribute("aria-expanded", "false");
-      head.setAttribute("aria-controls", body.id);
-      head.appendChild(createElement("span", "expand-caret"));
-
-      head.addEventListener("click", function () {
-        toggleExpanded(head);
-      });
-      head.addEventListener("keydown", function (event) {
-        if (event.key === "Enter" || event.key === " ") {
-          event.preventDefault();
-          toggleExpanded(head);
-        }
-      });
-
-      block.appendChild(body);
-    }
-
-    function openCollapsedBlock(node) {
-      var head = node.querySelector(".block-head--toggle");
-      if (head && head.getAttribute("aria-expanded") !== "true") {
-        setExpanded(head, true);
-      }
-    }
-
-    function buildItemList(options, items, knownTopics) {
-      var block = buildBlock(options);
-      var list = buildItemRows(options, items, knownTopics);
-
-      if (options.collapsible) {
-        makeBlockCollapsible(block, list, options);
-      } else {
-        block.appendChild(list);
-      }
-      return block;
-    }
-
-    function buildSourceGroup(title, entries) {
-      var group = createElement("details", "source-group");
-      group.appendChild(createElement("summary", "", title + " (" + entries.length + ")"));
-      var list = createElement("ul", "source-links");
-
-      entries.forEach(function (entry) {
-        var item = createElement("li");
-        if (entry.url) {
-          var link = createElement("a", "", entry.text);
-          link.href = entry.url;
-          link.target = "_blank";
-          link.rel = "noopener noreferrer";
-          item.appendChild(link);
-        } else {
-          item.appendChild(createElement("span", "source-note", entry.text));
-        }
-        list.appendChild(item);
-      });
-
-      group.appendChild(list);
-      return group;
-    }
-
-    function buildSources(view) {
-      var articles = view.sourcesArticles
-        .map(function (raw) {
-          var media = asText(raw && raw.media);
-          var title = asText(raw && raw.title);
-          var text = media && title ? media + " — " + title : media || title;
-          return text ? { text: text, url: safeUrl(raw.url) } : null;
-        })
-        .filter(Boolean);
-
-      var accounts = view.sourcesAccounts
-        .map(function (raw) {
-          var name = asText(raw && raw.name);
-          var handle = asText(raw && raw.handle);
-          var text = name && handle ? name + " · " + handle : name || handle;
-          return text ? { text: text, url: safeUrl(raw.url) } : null;
-        })
-        .filter(Boolean);
-
-      if (articles.length === 0 && accounts.length === 0) {
-        return null;
-      }
-
-      var block = buildBlock({ id: "block-sources", title: "Sources", emoji: "📚", hue: "green" });
-      var wrapper = createElement("div");
-      if (articles.length > 0) {
-        wrapper.appendChild(buildSourceGroup("📰 Articles et documents", articles));
-      }
-      if (accounts.length > 0) {
-        wrapper.appendChild(buildSourceGroup("👤 Comptes et personnes cités", accounts));
-      }
-      block.appendChild(wrapper);
-      return block;
-    }
-
-    /* ---------- Navigation ---------- */
-
-    function buildNav(parts) {
-      var nav = createElement("nav", "nav");
-      nav.setAttribute("aria-label", "Rubriques du brief");
-      var track = createElement("div", "nav-track");
-      var chips = [];
-
-      parts.forEach(function (part) {
-        var chip = createElement("button", "nav-chip", part.emoji + " " + part.label);
-        chip.type = "button";
-        chip.dataset.target = part.node.id;
-        chip.addEventListener("click", function () {
-          openCollapsedBlock(part.node);
-          scrollToElement(part.node);
-        });
-        chips.push(chip);
-        track.appendChild(chip);
-      });
-
-      nav.appendChild(track);
-      return { node: nav, track: track, chips: chips };
-    }
-
-    function highlightNavChip(navParts, targetId) {
-      navParts.chips.forEach(function (chip) {
-        var isActive = chip.dataset.target === targetId;
-        chip.classList.toggle("is-active", isActive);
-        if (isActive) {
-          chip.setAttribute("aria-current", "true");
-          var left = chip.offsetLeft - (navParts.track.clientWidth - chip.offsetWidth) / 2;
-          navParts.track.scrollTo({ left: left, behavior: "auto" });
-        } else {
-          chip.removeAttribute("aria-current");
-        }
-      });
-    }
-
-    function watchSections(parts, navParts) {
-      if (sectionObserver) {
-        sectionObserver.disconnect();
-        sectionObserver = null;
-      }
-      if (!("IntersectionObserver" in window) || parts.length === 0) {
-        return;
-      }
-
-      sectionObserver = new IntersectionObserver(
-        function (entries) {
-          entries.forEach(function (entry) {
-            if (entry.isIntersecting) {
-              highlightNavChip(navParts, entry.target.id);
-            }
-          });
-        },
-        { rootMargin: "-25% 0px -65% 0px" }
-      );
-
-      parts.forEach(function (part) {
-        sectionObserver.observe(part.node);
-      });
-    }
-
-    function buildFootnote(view) {
-      return createElement("p", "footnote", "Revue de presse générée automatiquement avec l’aide de l’IA. Éditions à 8 h et 20 h, heure de Paris.");
-    }
-
-
-    /* ---------- Mouvement sobre ---------- */
-
-    var REVEAL_SELECTOR = ".topic, .block-head, .essential-row, .plain-list > li, .source-group";
-    var COUNT_UP_MS = 700;
-    var revealObserver = null;
-
-    function motionAllowed() {
-      return !prefersReducedMotion() && "IntersectionObserver" in window;
-    }
-
-    function revealBelowTheFold() {
-      if (revealObserver) {
-        revealObserver.disconnect();
-        revealObserver = null;
-      }
-      if (!motionAllowed()) {
-        return;
-      }
-
-      revealObserver = new IntersectionObserver(
-        function (entries) {
-          entries.forEach(function (entry) {
-            if (entry.isIntersecting) {
-              entry.target.classList.add("is-in");
-              revealObserver.unobserve(entry.target);
-            }
-          });
-        },
-        { rootMargin: "0px 0px -8% 0px" }
-      );
-
-      var position = 0;
-      app.querySelectorAll(REVEAL_SELECTOR).forEach(function (node) {
-        if (node.getBoundingClientRect().top < window.innerHeight) {
-          return;
-        }
-        node.style.setProperty("--i", String(position % 3));
-        node.classList.add("reveal");
-        revealObserver.observe(node);
-        position += 1;
-      });
-    }
-
-    function countUpEdition(finalValue) {
-      var digits = app.querySelector(".edition-digits");
-      if (!digits || !motionAllowed() || !isFinite(finalValue)) {
-        return;
-      }
-      var startedAt = null;
-
-      function step(now) {
-        if (startedAt === null) {
-          startedAt = now;
-        }
-        var progress = Math.min(1, (now - startedAt) / COUNT_UP_MS);
-        var eased = 1 - Math.pow(1 - progress, 3);
-        digits.textContent = String(Math.round(finalValue * eased));
-        if (progress < 1) {
-          requestAnimationFrame(step);
-        }
-      }
-
-      requestAnimationFrame(step);
-    }
-
-    function setupReadingProgress() {
-      if (document.getElementById("reading-progress")) {
-        return;
-      }
-      var bar = createElement("div", "reading-progress");
-      bar.id = "reading-progress";
-      bar.setAttribute("aria-hidden", "true");
-      document.body.appendChild(bar);
-
-      var pending = false;
-
-      function update() {
-        pending = false;
-        var scrollable = document.documentElement.scrollHeight - window.innerHeight;
-        var ratio = scrollable > 0 ? window.scrollY / scrollable : 0;
-        bar.style.transform = "scaleX(" + Math.min(1, Math.max(0, ratio)) + ")";
-      }
-
-      window.addEventListener(
-        "scroll",
-        function () {
-          if (!pending) {
-            pending = true;
-            requestAnimationFrame(update);
-          }
-        },
-        { passive: true }
-      );
-      update();
-    }
-
-    /* ---------- Rendu ---------- */
-
-    function collectParts(view, knownTopics) {
-      var parts = [];
-
-      if (view.essentialUpdate.length > 0) {
-        parts.push({
-          label: "Ce matin",
-          emoji: "🆕",
-          node: buildEssential(view.essentialUpdate, knownTopics, {
-            id: "block-ce-matin",
-            title: "Ce qui change ce matin",
-            emoji: "🆕",
-            hue: "rose",
-            countText: "depuis hier soir"
-          })
-        });
-      }
-
-      if (view.essentialBase.length > 0) {
-        parts.push({
-          label: "Essentiel",
-          emoji: "🔥",
-          node: buildEssential(view.essentialBase, knownTopics, {
-            id: "block-essentiel",
-            title: view.hasUpdate ? "L'essentiel d'hier soir" : "L'essentiel",
-            emoji: "🔥",
-            hue: "amber",
-            countText: countLabel(view.essentialBase.length)
-          })
-        });
-      }
-
-      view.sections.forEach(function (section) {
-        parts.push({
-          label: section.title,
-          emoji: section.style.emoji,
-          node: buildSection(section, view.updateEdition)
-        });
-      });
-
-      if (view.changed.length > 0) {
-        parts.push({
-          label: "Évolutions",
-          emoji: "🔄",
-          node: buildItemList(
-            {
-              id: "block-evolutions",
-              title: "Ce qui a bougé",
-              emoji: "🔄",
-              hue: "teal",
-              defaultMarker: "➡️",
-              collapsible: true,
-              countText: countLabel(view.changed.length)
-            },
-            view.changed,
-            knownTopics
-          )
-        });
-      }
-
-      if (view.brief.length > 0) {
-        parts.push({
-          label: "En bref",
-          emoji: "📋",
-          node: buildItemList(
-            {
-              id: "block-en-bref",
-              title: "En bref",
-              emoji: "📋",
-              hue: "blue",
-              defaultMarker: "•",
-              collapsible: true,
-              countText: countLabel(view.brief.length)
-            },
-            view.brief,
-            knownTopics
-          )
-        });
-      }
-
-      if (view.watch.length > 0) {
-        parts.push({
-          label: "À surveiller",
-          emoji: "👀",
-          node: buildItemList(
-            {
-              id: "block-a-surveiller",
-              title: "À surveiller",
-              emoji: "👀",
-              hue: "violet",
-              defaultMarker: "•",
-              collapsible: true,
-              countText: countLabel(view.watch.length)
-            },
-            view.watch,
-            knownTopics
-          )
-        });
-      }
-
-      var sourcesBlock = buildSources(view);
-      if (sourcesBlock) {
-        parts.push({ label: "Sources", emoji: "📚", node: sourcesBlock });
-      }
-      return parts;
-    }
-
-    function render(view) {
-      var openTopics = captureOpenTopics();
-      var openDisclosures = captureOpenDisclosures();
-      var knownTopics = indexTopics(view.sections);
-      var reading = measureReading(view);
-      var parts = collectParts(view, knownTopics);
-
-      var fragment = document.createDocumentFragment();
-
-      if (view.isSample) {
-        fragment.appendChild(
-          createElement(
-            "p",
-            "sample-note",
-            "🧪 Maquette : les sujets, citations et liens ci-dessous sont fictifs. Ils servent à juger la mise en page."
-          )
-        );
-      }
-      if (view.alert) {
-        fragment.appendChild(createElement("p", "alert", "⚠️ " + view.alert));
-      }
-
-      fragment.appendChild(buildMasthead(view, reading));
-      if (view.notice) fragment.appendChild(createElement("p", "footnote", view.notice));
-
-      var navParts = buildNav(parts);
-      if (parts.length > 0) {
-        fragment.appendChild(navParts.node);
-      }
-      parts.forEach(function (part) {
-        fragment.appendChild(part.node);
-      });
-      fragment.appendChild(buildFootnote(view));
-
-      app.textContent = "";
-      app.appendChild(fragment);
-
-      Object.keys(openTopics).forEach(function (topicNodeId) {
-        var topicNode = document.getElementById(topicNodeId);
-        if (topicNode) {
-          setTopicExpanded(topicNode, true);
-        }
-      });
-      restoreOpenDisclosures(openDisclosures);
-      updateToggleAllLabel();
-
-      watchSections(parts, navParts);
-      if (!hasRendered) {
-        countUpEdition(view.editionNumber);
-      }
-      revealBelowTheFold();
-      setupReadingProgress();
-      hasRendered = true;
-    }
-
-    /* ---------- Chargement des fichiers ---------- */
 
     function showStatus(title, message) {
       app.textContent = "";

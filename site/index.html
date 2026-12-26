@@ -1,28 +1,20 @@
 <!doctype html>
-<html lang="fr">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Le Brief</title>
-<meta name="description" content="La revue de presse. Le bilan des dernières 24 heures à 20 h et les nouvelles de la nuit à 8 h, heure de Paris.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;0,9..144,800;1,9..144,500&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=IBM+Plex+Mono:wght@400;500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+<html lang="fr"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Le Brief · Revue de presse</title>
+<meta name="description" content="Le bilan des dernières 24 heures à 20 h et les nouvelles de la nuit à 8 h, heure de Paris.">
 <link rel="stylesheet" href="app.css">
-
-</head>
-<body>
-<main class="page">
-  <h1 class="visually-hidden">Le Brief</h1>
-  <p class="stale" id="stale-note" hidden>⏳ Le brief n'a pas pu être rafraîchi. Ce que tu vois est peut-être en retard.</p>
-  <div id="app">
-    <div class="status">
-      <p class="status-title">Chargement du brief</p>
-      <p>Récupération de la dernière édition.</p>
-    </div>
-  </div>
-</main>
-
-<script src="app.js"></script>
-
-</body></html>
+</head><body id="haut"><header><div class="top"><span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h17v15H4a2 2 0 0 1-2-2V8h2m2-3v13M9 9h4v4H9zM16 9h2m-2 4h2m-9 3h9"/></svg> &nbsp; Revue de presse</span><b id="date-label"></b><span>Liste X · Presse française <button class="switch" aria-pressed="false" aria-label="Mode sombre"><svg class="moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 13A9 9 0 0 1 11 3A9 9 0 1 0 21 13Z"/></svg><svg class="sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 12a5 5 0 1 1-10 0 5 5 0 1 1 10 0M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></svg><span>Sombre</span></button></span></div>
+<div class="brand"><svg viewBox="0 0 220 148" class="logo" fill="currentColor" aria-hidden="true"><defs><pattern id="engrave" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 1H4" stroke="currentColor" stroke-width="1.25"/></pattern><path id="bird" d="M0 3 Q2 -1 8 1 Q11 -4 18 -4 Q11 -2 8 4 Q4 1 0 3"/></defs>
+<circle cx="101" cy="76" r="37" fill="#aa301f"/>
+<path d="M7 104L18 101 26 95 33 97 43 86 53 85 61 76 77 79 80 86 93 89 104 100 114 100 131 112 155 115 119 118 98 115 66 119 40 113 13 115Z"/>
+<g stroke="currentColor" stroke-width="1.7"><path d="M54 83L60 31H71L77 84Z" fill="#fcf2df"/><path d="M65 32H71L77 84H66Z" fill="url(#engrave)"/><path d="M69 32L74 84H78L71 32Z"/><path d="M54 29H76L72 33H58Z"/><path d="M57 26V17H73V26Z" fill="#fff3dd"/><path d="M65 17V26M69 17V26M54 17L65 9L76 17ZM65 9V4M52 29V24H78V29" fill="none"/><path d="M56 15L65 9L74 15Z"/><path d="M60 79V70H63V79M62 57V54M63 40V37"/><path d="M43 87V74L50 68L57 74V85Z" fill="#fff4de"/><path d="M40 75L49 66H59L65 75H57L50 69L43 75Z"/></g>
+<use href="#bird" x="144" y="48"/><use href="#bird" transform="translate(117 27) scale(.72)"/><use href="#bird" transform="translate(166 32) scale(.53)"/>
+<path d="M19 102L42 94L53 92L31 101L42 99L22 106ZM55 91L66 82L58 95L51 98ZM68 98L77 88L97 101L81 94L74 99Z" fill="#f6e9d1"/>
+<g stroke="currentColor" fill="none" stroke-linecap="round"><path d="M112 93h96m-71 3h60m-75 4h25m9-1h21m6 2h28m-80 4h33m12-1h22m-53 4h27m8 1h22M15 122q22-5 45-1t41 0 43 1 47-2m-152 7 40-1m8 2 30-2 40 1 28-4m-125 9 43-1m5 1 45-1m-69 5h51" stroke-width="1.65"/><path d="M15 86h21m-13-4h21m53-29h24m-30 4h34m-46 4h27m-19 4h44M9 118h23m133-5h30m-38 3h44m-61 3h35M29 118l17-1m6-3 21-1m4 5h12m34 7h18m-24-15h16"/></g></svg>
+<div><h1>Le Brief</h1><div class="tag">L’actualité en deux éditions</div></div><svg class="stamp" viewBox="0 0 140 140" fill="currentColor" aria-label="Édition du soir, 20 h"><defs><path id="arch" d="M18 70a52 52 0 1 1 104 0"/><path id="under" d="M9 70a61 61 0 0 0 122 0"/></defs><g stroke="currentColor" fill="none"><circle cx="70" cy="70" r="68" stroke-width="2.6"/><circle cx="70" cy="70" r="64"/><circle cx="70" cy="70" r="46" stroke-width="1.6"/></g><text font-size="13.6" letter-spacing="2.6"><textPath href="#arch" startOffset="50%" text-anchor="middle">ÉDITION DU SOIR</textPath></text><text font-size="12.5" letter-spacing="3"><textPath href="#under" startOffset="50%" text-anchor="middle">HEURE DE PARIS</textPath></text><text x="13" y="76" font-size="14" text-anchor="middle">★</text><text x="127" y="76" font-size="14" text-anchor="middle">★</text><path d="M74 32a12 12 0 1 0 8 17A14 14 0 0 1 74 32"/><path d="M81 33l1 5 5 1-5 1-1 5-1-5-5-1 5-1z"/><text x="70" y="92" text-anchor="middle" style="font:bold 46px Georgia;letter-spacing:-3px">20<tspan font-size="32">h</tspan></text><path d="M51 100h38l-19 3z"/></svg>
+</div></header>
+<nav aria-label="Rubriques du Brief"><div></div></nav><div class="reading-line" aria-hidden="true"></div>
+<div class="info"><p class="note" id="stale-note" role="status" hidden></p><div id="edition-info"></div></div>
+<main id="app"><p class="status">Chargement de la revue de presse…</p></main>
+<footer><a href="https://commons.wikimedia.org/wiki/File:Secretary_Pompeo_Arrives_to_Meet_with_French_Foreign_Minister_Le_Drian_in_Paris_(50610423656)_(cropped).jpg">Élysée · U.S. Department of State&nbsp;<span class="ext" aria-hidden="true">&#8594;</span></a><a href="#haut">Retour en haut ↑</a></footer><a href="#haut" class="toTop" aria-label="Remonter en haut"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l7-7 7 7M12 5v15"/></svg></a><script src="app.js"></script></body></html>
