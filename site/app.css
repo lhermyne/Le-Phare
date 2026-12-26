@@ -158,13 +158,6 @@ body main>section:nth-of-type(n)::after,body.night main>section:nth-of-type(n)::
  background:var(--fil) var(--pos,54%) top/var(--taille,675px) 29px repeat-x}
 body{--fil:url(papier/clair-bord.png)}body.night{--fil:url(papier/nuit-bord.png)}
 body nav{z-index:12}body .toTop{z-index:15}
-body main>section:nth-of-type(1){--z:8}
-body main>section:nth-of-type(2){--z:7}
-body main>section:nth-of-type(3){--z:6}
-body main>section:nth-of-type(4){--z:5}
-body main>section:nth-of-type(5){--z:4}
-body main>section:nth-of-type(6){--z:3}
-body main>section:nth-of-type(7){--z:2}
 body .actions .read-toggle[aria-expanded]{float:left;margin-right:25px}
 body main article .actions .read-toggle[aria-expanded]+details>summary{margin:0}
 body .actions .read-toggle[aria-expanded=true]+details{border-top:0}
@@ -228,3 +221,10 @@ button:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid cur
   .coverage-note summary>svg{width:14px;height:14px;flex:none}
   .coverage-note p{padding:6px 0 0 20px;font-size:11px}
 }
+
+/* Les références avec et sans lien partagent la même typographie. */
+body .actions .links .source-ref,#sources .source-ref{font:13px/1.5 Arial,sans-serif;letter-spacing:0;overflow-wrap:anywhere}
+body .actions .links .source-ref{display:inline-block;margin:0;padding:3px 0}
+body .actions details[open] .links{align-items:baseline;gap:8px 20px}
+footer>a[href="#haut"]{margin-left:auto}
+@media(max-width:740px){body .actions .links .source-ref{padding:8px 0}}

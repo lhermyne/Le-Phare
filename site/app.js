@@ -469,7 +469,8 @@ let refreshNavigation;
     const outward='&nbsp;<span class="ext" aria-hidden="true">&#8594;</span>';
     function link(href,label){
       const url=safeUrl(href);
-      return url?'<a href="'+esc(url)+'" rel="noopener noreferrer" target="_blank">'+esc(label)+outward+'</a>':'<span>'+esc(label)+'</span>';
+      const name=asText(label).replace(/\s*·\s*\d{1,2}:\d{2}(?::\d{2})?$/, '');
+      return url?'<a class="source-ref" href="'+esc(url)+'" rel="noopener noreferrer" target="_blank">'+esc(name)+outward+'</a>':'<span class="source-ref">'+esc(name)+'</span>';
     }
     function rub(s,i){
       const title=s.title.toLowerCase();
@@ -533,6 +534,7 @@ let refreshNavigation;
       const anchor=item=>topics.has(item.ref)?'#'+topicDomId(item.ref):'#essentiel';
       const feature=view.watch.find(item=>topics.has(item.ref));
       const showPhoto=lead.id==='scrutin' && /présidentielle/i.test(lead.title);
+      document.getElementById('photo-credit').hidden=!showPhoto;
       const leadHtml='<div class="grid"><div class="lead"><div class="row"><div class="category">'+icons[mainSection.mark]+esc(mainSection.title)+'</div><span class="sub">À la une</span></div>'+
         (showPhoto?photo:'')+article(lead)+(feature?'<a class="focus" href="'+anchor(feature)+'"><b>À surveiller</b>'+esc(feature.text)+'</a>':'')+
         '</div><aside id="essentiel">'+essentials(view.essentialUpdate,'Ce matin')+essentials(view.essentialBase,morning?'Hier soir':'L’essentiel')+'</aside></div>';
@@ -555,6 +557,8 @@ let refreshNavigation;
       navItems.push('<a href="#sources">Sources</a>');
       document.querySelector('nav div').innerHTML=navItems.join('');
       app.innerHTML=leadHtml+groups.join('');
+      // Chaque feuille recouvre la suivante, quel que soit le nombre de rubriques.
+      Array.from(app.children).forEach((sheet,i,sheets)=>{sheet.style.zIndex=String(sheets.length-i)});
       const all=document.getElementById('expand-all');
       const buttons=[...app.querySelectorAll('.read-toggle')];
       function set(button,on){
