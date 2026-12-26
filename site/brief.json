@@ -3,68 +3,285 @@
   "edition": 20,
   "generatedAt": "2026-12-26T19:00:00.000Z",
   "windowHours": 24,
-  "postsAnalysed": 847,
+  "postsAnalysed": 849,
   "period": "Les dernières 24 heures",
   "alert": "",
-  "lastCollection": "2026-12-26 20:17",
+  "lastCollection": "2026-12-26 22:17",
   "essential": [
     {
-      "ref": "ebola-rdc",
-      "text": "En République démocratique du Congo, l’épidémie d’Ebola Bundibugyo dépasse 7 000 morts sur près de 14 000 cas confirmés, selon les données sanitaires arrêtées au 24 décembre."
+      "ref": "blocage-ou-va-ma-france",
+      "text": "La justice ordonne le blocage de tout le site « Où va ma France ? », consacré à l’immigration et à la délinquance."
+    },
+    {
+      "ref": "finlande-russie",
+      "text": "La Finlande enquête sur une intrusion présumée d’un avion russe, deux jours après avoir abattu un missile."
     },
     {
       "ref": "ukraine-kiev",
-      "text": "À Kiev, au moins 3 000 immeubles sont privés de chauffage après la reprise des frappes russes dès la fin de la trêve de Noël."
+      "text": "À Kiev, 3 000 immeubles sont sans chauffage après la reprise des frappes russes."
     },
     {
-      "ref": "pantin-mise-en-examen",
-      "text": "Le suspect dans la défenestration de deux jumelles à Pantin a été mis en examen pour meurtre et tentatives de meurtre, puis placé en détention provisoire."
+      "ref": "houthis-riyad",
+      "text": "Un missile houthi intercepté au-dessus de Riyad fait deux morts et 24 blessés."
+    },
+    {
+      "ref": "tchad-boko-haram",
+      "text": "Au Tchad, Boko Haram tue au moins 56 soldats."
     },
     {
       "ref": "cuba-navire-americain",
-      "text": "Un bâtiment militaire américain a longé Cuba dans un contexte d’exercices annoncés par Washington et de menaces d’intervention évoquées par Donald Trump."
+      "text": "Cuba renforce sa défense alors qu’un navire de guerre américain croise au large."
     },
     {
-      "ref": "hezbollah-beyrouth",
-      "text": "Le Hezbollah a de nouveau bloqué les accès routiers à l’aéroport de Beyrouth dans son bras de fer avec le gouvernement libanais."
+      "ref": "pantin-mise-en-examen",
+      "text": "À Pantin, le suspect de la défenestration des jumelles est mis en examen et écroué."
     },
     {
-      "ref": "alpine-a390",
-      "text": "Renault demande l’immobilisation de 1 152 Alpine A390 en circulation en raison d’un défaut d’onduleur pouvant provoquer une surchauffe et un début d’incendie."
+      "ref": "garantie-emeutes",
+      "text": "La garantie émeutes, financée par les assurances, entre en vigueur au 1er janvier."
+    },
+    {
+      "ref": "dette-mission-bercy",
+      "text": "Avec une dette à 119,6 % du PIB, Bercy missionne quatre économistes."
+    },
+    {
+      "ref": "ebola-rdc",
+      "text": "En RDC, Ebola a fait plus de 7 000 morts."
     }
   ],
   "sections": [
     {
-      "id": "france",
-      "title": "France",
+      "id": "libertes",
+      "title": "Libertés",
       "topics": [
         {
-          "id": "pantin-mise-en-examen",
-          "title": "Jumelles défenestrées à Pantin : le suspect mis en examen et écroué",
-          "summary": "L’homme de 48 ans soupçonné d’avoir défenestré le 23 décembre les deux jumelles de son ancienne compagne a été mis en examen samedi pour meurtre et tentatives de meurtre. Une enfant est morte et sa sœur restait en réanimation avec un pronostic vital engagé. Le suspect, qui conteste les faits, a été placé en détention provisoire.",
+          "id": "blocage-ou-va-ma-france",
+          "title": "La justice ordonne le blocage du site « Où va ma France ? »",
+          "summary": "Le tribunal judiciaire de Paris a ordonné aux principaux opérateurs de bloquer l’ensemble du site, qui cartographiait des données sur l’immigration et la délinquance. Le jugement, daté du 9 décembre et rendu public le 22, retient des contenus « susceptibles de constituer » une provocation à la discrimination, à la haine et à la violence.",
           "detail": [
-            "L’information judiciaire vise notamment l’homicide volontaire et la tentative d’homicide volontaire sur mineures de moins de 15 ans, ainsi qu’une tentative d’homicide sur l’ancienne compagne du mis en cause et des violences sur un adolescent.",
-            "Le parquet de Bobigny indique que plusieurs témoignages mettent formellement l’homme en cause. Les analyses effectuées après les faits n’ont décelé ni alcool ni stupéfiants dans son sang. La mise en examen ne préjuge pas de sa culpabilité."
+            "La demande émanait du parquet de Paris. Le juge civil reproche notamment au site de présenter les étrangers comme une menace criminelle et démographique, de corréler des données sans méthode et de justifier la « remigration ».",
+            "Il ne s’agit pas d’une condamnation pénale et le créateur du site n’était pas partie à la procédure. Des opposants à la décision y voient une censure ; des élus et des associations à l’origine de signalements réclamaient une intervention."
           ],
           "sources": [
             {
               "kind": "article",
-              "label": "Le Parisien",
-              "url": "https://www.leparisien.fr/seine-saint-denis-93/bebes-defenestres-a-pantin-le-suspect-mis-en-examen-pour-meurtre-et-tentatives-de-meurtre-26-12-2026-TAORIAWCX5HZ7AFX6CKHL4TIZE.php"
+              "label": "Le Rempart",
+              "url": "https://www.le-rempart.org/articles/671"
+            },
+            {
+              "kind": "article",
+              "label": "TSA",
+              "url": "https://www.tsa-algerie.com/france-la-plateforme-dextreme-droite-qui-cartographiait-les-musulmans-bloquee/"
             },
             {
               "kind": "post",
-              "label": "Agence France-Presse · 15:30"
+              "label": "Psyhodelik · 13:54"
+            },
+            {
+              "kind": "post",
+              "label": "Jean-Yves Le Gallou · 23:57"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "securite",
+      "title": "Sécurité et justice",
+      "topics": [
+        {
+          "id": "pantin-mise-en-examen",
+          "title": "Jumelles défenestrées à Pantin : le suspect mis en examen et écroué",
+          "summary": "L’homme de 48 ans soupçonné d’avoir défenestré mercredi les jumelles de trois mois de son ancienne compagne a été mis en examen pour meurtre et tentatives de meurtre, puis placé en détention provisoire.",
+          "detail": [
+            "Une enfant est morte et sa sœur restait en réanimation, avec un pronostic vital engagé. La mise en examen vise aussi une tentative de meurtre sur la mère.",
+            "Le suspect, qui n’est pas le père des enfants, conteste les faits malgré des témoignages concordants. Il reste présumé innocent."
+          ],
+          "sources": [
+            {
+              "kind": "article",
+              "label": "Crimesite",
+              "url": "https://crimesite.com/fr/bebes-defenestres-a-pantin-le-suspect-mis-en-examen-pour-meurtre-65942183"
+            },
+            {
+              "kind": "post",
+              "label": "Europe 1 · 15:08"
+            },
+            {
+              "kind": "post",
+              "label": "Le Parisien · 15:08"
+            }
+          ]
+        },
+        {
+          "id": "villejuif-fusillade",
+          "title": "Villejuif : un mort et un blessé grave par balles le jour de Noël",
+          "summary": "Des tirs rue Youri-Gagarine ont fait un mort et un blessé grave vendredi en fin de matinée. Plusieurs suspects ont pris la fuite.",
+          "detail": [
+            "Le parquet de Créteil a ouvert une enquête. La piste d’un règlement de comptes était examinée."
+          ],
+          "sources": [
+            {
+              "kind": "article",
+              "label": "Actu17",
+              "url": "https://actu17.fr/faits-divers/villejuif-un-mort-et-un-blesse-grave-apres-des-coups-de-feu-en-pleine-rue.html"
+            },
+            {
+              "kind": "post",
+              "label": "Le Parisien · 22:49"
+            }
+          ]
+        },
+        {
+          "id": "saint-savournin-agression",
+          "title": "Bouches-du-Rhône : une femme meurt un mois après une attaque au marteau",
+          "summary": "Véronique Bruno, agressée devant son domicile à Saint-Savournin le 26 novembre, est morte à l’hôpital le 23 décembre.",
+          "detail": [
+            "Trois personnes avaient été attaquées, dont son mari. Un passant avait maîtrisé l’agresseur présumé, un habitant du village placé ensuite en garde à vue."
+          ],
+          "sources": [
+            {
+              "kind": "article",
+              "label": "Actu17",
+              "url": "https://actu17.fr/faits-divers/saint-savournin-agressee-a-coups-de-marteau-devant-chez-elle-une-femme-decede.html"
+            },
+            {
+              "kind": "post",
+              "label": "Le Parisien · 18:16"
+            }
+          ]
+        },
+        {
+          "id": "kessaci-menaces",
+          "title": "Amine Kessaci de nouveau menacé après son soutien à Raphaël Glucksmann",
+          "summary": "Un message adressé sur X à la DZ Mafia a visé le militant marseillais contre le narcotrafic, dont deux frères ont été tués.",
+          "detail": [
+            "Raphaël Glucksmann a dénoncé un appel au meurtre et demandé des sanctions contre les auteurs ainsi que la suppression des comptes de groupes mafieux."
+          ],
+          "sources": [
+            {
+              "kind": "article",
+              "label": "Entrevue",
+              "url": "https://entrevue.fr/politique/il-reste-encore-un-frere-amine-kessaci-vise-par-un-message-adresse-a-la-dz/"
+            },
+            {
+              "kind": "post",
+              "label": "Le Parisien | politique · 03:42"
+            }
+          ]
+        },
+        {
+          "id": "suez-cyberattaque",
+          "title": "Cyberattaque : les portails d’abonnés de Suez suspendus",
+          "summary": "Suez a confirmé un incident de sécurité sur son portail « Tout sur mon eau » et suspendu l’accès par précaution. Un relevé spécialisé recense 27 portails de services d’eau hors service.",
+          "detail": [
+            "Aucune interruption de la distribution d’eau potable n’a été établie et aucune fuite de données personnelles n’était publiquement confirmée."
+          ],
+          "sources": [
+            {
+              "kind": "article",
+              "label": "FrenchBreaches",
+              "url": "https://frenchbreaches.com/blog/cyberattaque-suez-liste-villes-sites-eau-concernes"
+            },
+            {
+              "kind": "post",
+              "label": "Tribune Populaire🌐 · 13:28"
+            }
+          ]
+        },
+        {
+          "id": "la-ciotat-piratage",
+          "title": "La Ciotat : le site de la ville piraté le jour de Noël",
+          "summary": "Le site communal affichait encore samedi un message de l’auteur présumé, qui revendique le vol de plus de 11 Go de données, dont des pièces d’identité.",
+          "detail": [
+            "La mairie n’avait pas confirmé le vol de données et les volumes annoncés restent invérifiés. La prudence s’impose face aux messages se présentant comme venant des services municipaux."
+          ],
+          "sources": [
+            {
+              "kind": "article",
+              "label": "MCE TV",
+              "url": "https://mcetv.ouest-france.fr/2026/la-ciotat-piratage-donnees-pieces-identite/"
+            },
+            {
+              "kind": "post",
+              "label": "Le Parisien · 13:34"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economie",
+      "title": "Économie et territoires",
+      "topics": [
+        {
+          "id": "garantie-emeutes",
+          "title": "Émeutes : la nouvelle garantie d’assurance s’appliquera au 1er janvier",
+          "summary": "Le décret publié le 23 décembre crée un mécanisme d’indemnisation géré par la Caisse centrale de réassurance et financé par une contribution prélevée sur les assurances de dommages.",
+          "detail": [
+            "La qualification d’émeute suppose plus de 150 participants et un préjudice dépassant un seuil fixé par arrêté. La surprime est plafonnée par la loi à 1,5 %.",
+            "Le dispositif fait débat : ses critiques y voient un transfert du coût des violences vers les assurés."
+          ],
+          "sources": [
+            {
+              "kind": "article",
+              "label": "LCP",
+              "url": "https://lcp.fr/actualites/pillages-et-degradations-du-17-octobre-la-garantie-emeutes-entrera-en-vigueur-le-1er"
+            },
+            {
+              "kind": "post",
+              "label": "Le Point · 23:13"
+            },
+            {
+              "kind": "post",
+              "label": "CNEWS · 07:00"
+            }
+          ]
+        },
+        {
+          "id": "dette-mission-bercy",
+          "title": "Dette publique : Bercy confie une nouvelle mission à quatre économistes",
+          "summary": "Xavier Jaravel, Xavier Ragot, Jean-Luc Tavernier et Natacha Valla doivent proposer des pistes de redressement d’ici au 15 février.",
+          "detail": [
+            "Selon l’Insee, la dette atteignait 3 631,2 milliards d’euros, soit 119,6 % du PIB, à la fin du troisième trimestre."
+          ],
+          "sources": [
+            {
+              "kind": "article",
+              "label": "Économie Matin",
+              "url": "https://www.economiematin.fr/dette-publique-bercy-economistes-grece-italie-reformes-2027"
+            },
+            {
+              "kind": "post",
+              "label": "Le JDD · 10:44"
+            }
+          ]
+        },
+        {
+          "id": "stellantis-arrets",
+          "title": "Stellantis suspendra des lignes à Sochaux et à Rennes en février",
+          "summary": "Annoncée le 24 décembre, la mesure vise à réduire les stocks face à une demande ralentie.",
+          "detail": [
+            "Rennes-La Janais sera à l’arrêt du 1er au 28 février 2027. Sochaux connaîtra sept jours et demi supplémentaires de chômage technique."
+          ],
+          "sources": [
+            {
+              "kind": "article",
+              "label": "Anadolu",
+              "url": "https://www.aa.com.tr/fr/france/france-stellantis-suspendra-sa-production-%C3%A0-rennes-et-%C3%A0-sochaux-en-f%C3%A9vrier/4169964"
+            },
+            {
+              "kind": "post",
+              "label": "François Asselineau 🇫🇷 · 09:28"
             }
           ]
         },
         {
           "id": "alpine-a390",
-          "title": "Risque d’incendie : 1 152 Alpine A390 en circulation doivent être immobilisées",
-          "summary": "Renault Group a demandé aux propriétaires de 1 152 Alpine A390 en circulation de cesser de conduire leur véhicule. Un défaut de l’onduleur du moteur arrière peut provoquer une surchauffe ; le constructeur dit ne pas pouvoir exclure un début d’incendie.",
+          "title": "Risque d’incendie : 1 152 Alpine A390 en circulation à immobiliser",
+          "summary": "Renault demande aux propriétaires de ne plus conduire ces véhicules en raison d’un défaut de l’onduleur du moteur arrière.",
           "detail": [
-            "Les propriétaires concernés ont été prévenus les 24 et 25 décembre. Le groupe travaille à des solutions de prise en charge et annonce un dédommagement pour chaque client touché.",
-            "Le chiffre initial d’environ 1 800 véhicules incluait des exemplaires qui ne circulent pas. Selon la précision donnée par Renault à l’AFP, 1 152 voitures effectivement en circulation sont visées par la demande d’immobilisation."
+            "Ce défaut peut provoquer une surchauffe et un risque d’incendie. Le chiffre de 1 800 véhicules, également diffusé, inclut des voitures qui ne circulent pas."
           ],
           "sources": [
             {
@@ -73,58 +290,94 @@
               "url": "https://www.boursorama.com/bourse/actualites/renault-immobilise-plus-de-1-100-voitures-alpine-pour-risque-d-incendie-1bfac8767cecb58e21d1c15524a2260e"
             },
             {
-              "kind": "article",
-              "label": "Le Figaro",
-              "url": "https://www.lefigaro.fr/societes/alpine-a390-1800-vehicules-rappeles-pour-risque-d-incendie-20261226"
-            },
-            {
               "kind": "post",
-              "label": "Sud Radio · 12:16"
+              "label": "Agence France-Presse · 13:00"
             }
           ]
         },
         {
-          "id": "la-ciotat-cyberattaque",
-          "title": "La Ciotat ferme son site après une cyberattaque et un vol de données",
-          "summary": "La ville de La Ciotat a fermé temporairement son site Internet après une cyberattaque survenue le 25 décembre. La municipalité évoquait encore samedi une attaque « probable », tandis que le média spécialisé FrenchBreaches faisait état du vol de milliers de fichiers et de données personnelles.",
+          "id": "rer-b-interruption",
+          "title": "RER B : plusieurs semaines de réparations entre Antony et Le Guichet",
+          "summary": "Aucune date de reprise n’est fixée après l’incendie survenu le 19 décembre dans un local de signalisation à Massy-Palaiseau.",
           "detail": [
-            "FrenchBreaches estime à environ 11 gigaoctets le volume dérobé, comprenant quelque 8 000 fichiers, 8 269 adresses électroniques et 5 894 numéros de téléphone. Des documents administratifs sensibles figureraient aussi parmi les données compromises.",
-            "La municipalité a demandé de ne pas ouvrir les messages provenant d’un expéditeur identifié comme « Kezuraa ». Les personnes ayant transmis des justificatifs à la ville sont appelées à la vigilance face aux risques d’usurpation d’identité et d’escroquerie ciblée."
+            "De nombreux câbles ont brûlé. La RATP devait faire un nouveau point en début de semaine prochaine."
           ],
           "sources": [
             {
               "kind": "article",
-              "label": "Le Parisien",
-              "url": "https://www.leparisien.fr/high-tech/cyberattaque-la-ville-de-la-ciotat-victime-dun-piratage-son-site-internet-inaccessible-apres-le-vol-de-milliers-de-donnees-personnelles-26-12-2026-AF54SWRJPBCJZERM4FCQOXLCSY.php"
-            },
-            {
-              "kind": "article",
-              "label": "BFM Marseille",
-              "url": "https://www.bfmtv.com/marseille/la-ville-de-la-ciotat-victime-d-une-cyberattaque-des-milliers-de-donnees-personnelles-derobees_AN-202612260090.html"
-            },
-            {
-              "kind": "post",
-              "label": "Le Parisien · 13:34"
-            }
-          ]
-        },
-        {
-          "id": "rer-b-massy",
-          "title": "RER B : l’interruption entre Antony et Le Guichet va se prolonger",
-          "summary": "La circulation du RER B reste interrompue entre Antony et Le Guichet après l’incendie du 19 décembre dans un local technique de Massy-Palaiseau. La RATP exclut une reprise au début de la semaine suivante et prévoit plusieurs semaines avant un retour complet à la normale.",
-          "detail": [
-            "Plus d’une centaine d’agents travaillent en continu. Les opérations comprennent notamment le contrôle de milliers de connexions de signalisation, avant une reprise qui devra d’abord se faire avec une offre réduite.",
-            "Des bus de substitution relient La Croix de Berny au Guichet avec un changement à Massy-Palaiseau. La RATP annonçait un passage toutes les cinq à six minutes en pointe et toutes les dix à douze minutes en heures creuses."
-          ],
-          "sources": [
-            {
-              "kind": "article",
-              "label": "Le Parisien",
-              "url": "https://www.leparisien.fr/info-paris-ile-de-france-oise/transports/rer-b-pas-de-reprise-du-trafic-en-vue-entre-antony-et-le-guichet-plusieurs-semaines-necessaires-pour-un-retour-a-la-normale-26-12-2026-D7NXG3ZBMRHUDIYOZPCCKGJ4S4.php"
+              "label": "Sortiraparis",
+              "url": "https://www.sortiraparis.com/actualites/a-paris/articles/361976-rer-b-le-point-sur-la-coupure-entre-antony-et-le-guichet-avant-le-nouvel-an"
             },
             {
               "kind": "post",
               "label": "Le Parisien · 19:17"
+            }
+          ]
+        },
+        {
+          "id": "sainte-soline-derogation",
+          "title": "Sainte-Soline : l’État ouvre la voie au remplissage de la réserve d’eau",
+          "summary": "Les préfectures concernées ont accordé une dérogation à la protection d’espèces d’oiseaux, assortie de mesures d’évitement et de compensation.",
+          "detail": [
+            "Une autorisation de prélèvement reste attendue. Les partisans des réserves y voient une assurance contre la sécheresse ; les opposants dénoncent un accaparement de l’eau et des recours sont envisagés."
+          ],
+          "sources": [
+            {
+              "kind": "article",
+              "label": "Ouest-France",
+              "url": "https://www.ouest-france.fr/environnement/eau/mega-bassine/bassines-feu-vert-au-remplissage-a-sainte-soline-passage-en-force-selon-les-opposants-007ce254-ff95-11f1-941a-fad2d65d6924"
+            },
+            {
+              "kind": "post",
+              "label": "Le JDD · 12:13"
+            }
+          ]
+        },
+        {
+          "id": "bhv-fermeture",
+          "title": "Le BHV Marais et le BHV Parly 2 ferment dimanche soir",
+          "summary": "Les deux magasins baisseront définitivement le rideau le 27 décembre, deux semaines plus tôt que prévu.",
+          "detail": [
+            "La société exploitante est en redressement judiciaire. Environ 650 salariés sont concernés et le tribunal doit statuer le 11 janvier."
+          ],
+          "sources": [
+            {
+              "kind": "article",
+              "label": "Sortiraparis",
+              "url": "https://www.sortiraparis.com/actualites/a-paris/articles/361936-bhv-marais-a-paris-vers-une-fermeture-definitive-en-janvier-2027-apres-170-ans-d-histoire"
+            },
+            {
+              "kind": "post",
+              "label": "Boulevard Voltaire · 10:47"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "politique",
+      "title": "Politique",
+      "topics": [
+        {
+          "id": "lisnard-audiovisuel",
+          "title": "Présidentielle : David Lisnard renonce à privatiser France 2",
+          "summary": "Le candidat de Nouvelle Énergie abandonne cette proposition et mise désormais sur la fermeture de chaînes publiques.",
+          "detail": [
+            "Il juge que le marché publicitaire ne permet pas cette privatisation et vise plus d’un milliard d’euros d’économies après audit. Sarah Knafo défend au contraire la privatisation de l’audiovisuel public."
+          ],
+          "sources": [
+            {
+              "kind": "article",
+              "label": "Beloud, d’après Capital",
+              "url": "https://www.beloud.com/news/154182384"
+            },
+            {
+              "kind": "post",
+              "label": "Jon De Lorraine · 14:59"
+            },
+            {
+              "kind": "post",
+              "label": "Sarah Knafo · 18:15"
             }
           ]
         }
@@ -135,62 +388,120 @@
       "title": "International",
       "topics": [
         {
-          "id": "ukraine-kiev",
-          "title": "Kiev sans chauffage après la reprise des frappes russes",
-          "summary": "Des missiles russes ont frappé Kiev moins d’une heure après l’expiration de la trêve de Noël de 48 heures. Les autorités ukrainiennes font état d’une femme tuée, de quatre blessés et d’au moins 3 000 immeubles privés de chauffage après les attaques récentes.",
+          "id": "finlande-russie",
+          "title": "Finlande : après un missile abattu, un avion russe soupçonné d’intrusion",
+          "summary": "Helsinki enquête sur une violation présumée de son espace aérien vendredi soir, deux jours après avoir abattu un missile de croisière venu de Russie.",
           "detail": [
-            "Les frappes ont endommagé des installations énergétiques, le réseau électrique et une station de pompage. Des coupures d’eau ont également touché une partie de la capitale.",
-            "La trêve, obtenue sous médiation américaine, avait fortement réduit les hostilités massives sans les faire disparaître : Kiev et Moscou se sont mutuellement accusés de milliers de violations. Deux autres cessez-le-feu étaient prévus pour le Nouvel An et le Noël orthodoxe."
+            "Le président Alexander Stubb juge que l’engin était très probablement un Kh-101 chargé d’explosifs, sans indice d’une attaque délibérée contre la Finlande.",
+            "L’ambassadeur russe a été convoqué. L’armée de l’air finlandaise indique avoir été avertie par le contrôle aérien de Saint-Pétersbourg avant l’entrée du missile."
           ],
           "sources": [
             {
               "kind": "article",
-              "label": "Courrier international avec AFP",
-              "url": "https://www.courrierinternational.com/depeche/ukraine-des-milliers-d-immeubles-sans-chauffage-a-kiev-apres-la-reprise-des-frappes-russes.afp.com.20261226.doc.e3en3ke.xml"
+              "label": "Ouest-France",
+              "url": "https://www.ouest-france.fr/europe/russie/missile-russe-nouvel-incident-aerien-ce-que-lon-sait-des-violations-presumees-de-lespace-aerien-finlandais-ca3e7a20-00fe-11f2-8655-5e6c9321deed"
             },
             {
+              "kind": "post",
+              "label": "Le Parisien | politique · 22:46"
+            }
+          ]
+        },
+        {
+          "id": "ukraine-kiev",
+          "title": "Kiev privée de chauffage dès la fin de la trêve de Noël",
+          "summary": "La Russie a repris ses frappes balistiques dans la nuit. Volodymyr Zelensky fait état de 3 000 immeubles sans chauffage.",
+          "detail": [
+            "Il affirme que des centaines de milliers d’habitants manquent d’électricité ou d’eau et réclame une désescalade. Moscou et Kiev s’accusent d’avoir violé la trêve."
+          ],
+          "sources": [
+            {
               "kind": "article",
-              "label": "Le Parisien avec AFP",
-              "url": "https://www.leparisien.fr/international/ukraine/guerre-en-ukraine-kiev-frappee-par-des-missiles-russes-des-la-fin-de-la-treve-de-noel-de-48-heures-26-12-2026-L746SXHJNNF7FMYCDRBJ5WRQMU.php"
+              "label": "Libnanews",
+              "url": "https://libnanews.com/kyiv-3-000-immeubles-prives-de-chauffage-apres-la-treve-de-noel-selon-zelensky/"
             },
             {
               "kind": "post",
               "label": "Agence France-Presse · 18:00"
+            },
+            {
+              "kind": "post",
+              "label": "Le Parisien · 00:32"
+            }
+          ]
+        },
+        {
+          "id": "houthis-riyad",
+          "title": "Riyad : deux morts après l’interception d’un missile houthi",
+          "summary": "Des débris ont tué deux femmes et blessé 24 personnes dans la capitale saoudienne.",
+          "detail": [
+            "Les Houthis présentent leurs tirs comme des représailles aux bombardements de centrales au Yémen. Il s’agit de la première attaque meurtrière sur Riyad depuis octobre."
+          ],
+          "sources": [
+            {
+              "kind": "article",
+              "label": "Ouest-France",
+              "url": "https://www.ouest-france.fr/monde/arabie-saoudite/larabie-saoudite-ciblee-par-de-nouvelles-attaques-houthies-deux-morts-et-plusieurs-blesses-apres-linterception-dun-missile-a-riyad-fd144bb8-014a-11f2-a58a-82dd8596aa49"
+            },
+            {
+              "kind": "post",
+              "label": "CNEWS · 18:34"
+            }
+          ]
+        },
+        {
+          "id": "tchad-boko-haram",
+          "title": "Tchad : au moins 56 soldats tués par Boko Haram",
+          "summary": "L’armée tchadienne fait aussi état de 145 blessés après de violents combats dans la région du lac Tchad.",
+          "detail": [
+            "Le commandant de la zone figure parmi les morts. L’armée affirme avoir tué plus de 200 combattants, un bilan non vérifié. Emmanuel Macron a condamné l’attaque."
+          ],
+          "sources": [
+            {
+              "kind": "article",
+              "label": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack"
+            },
+            {
+              "kind": "post",
+              "label": "Europe 1 · 07:40"
             }
           ]
         },
         {
           "id": "cuba-navire-americain",
-          "title": "Un navire militaire américain longe Cuba pendant des exercices régionaux",
-          "summary": "L’USS Hershel « Woody » Williams a été repéré le long des côtes cubaines avant de prendre la direction de la base de Guantánamo. Washington affirme conduire des entraînements maritimes et amphibies ordinaires, alors que Donald Trump a publiquement évoqué une possible action contre le régime cubain.",
+          "title": "Cuba se prépare, un navire de guerre américain repéré au large",
+          "summary": "L’USS Hershel « Woody » Williams a été filmé jeudi près des côtes cubaines, après des exercices américains dans la région et des menaces d’intervention de Donald Trump.",
           "detail": [
-            "Le bâtiment, capable d’emporter des hélicoptères, a été observé par les passagers d’un paquebot et suivi par les services de trafic maritime. Le Pentagone présente le déploiement comme un exercice destiné à maintenir les capacités opérationnelles américaines.",
-            "Les exercices étaient annoncés depuis le 22 décembre. Leur proximité avec Cuba alimente les inquiétudes de La Havane, mais les responsables américains cités n’ont pas confirmé qu’ils préparaient une opération contre l’île."
+            "La Havane dit avoir renforcé ses préparatifs de défense. Le président américain a déclaré : « On verra ce qui se passe avec Cuba. » Aucun plan d’intervention n’est confirmé."
           ],
           "sources": [
             {
               "kind": "article",
-              "label": "Le Parisien",
-              "url": "https://www.leparisien.fr/international/un-navire-de-guerre-americain-repere-au-large-de-cuba-les-etats-unis-indiquent-mener-des-exercices-dans-la-region-26-12-2026-2UQ6I3HG45HAVCZ4JQOCGQ3ORA.php"
+              "label": "Ouest-France",
+              "url": "https://www.ouest-france.fr/monde/cuba/un-navire-de-guerre-americain-repere-au-large-de-cuba-sur-fond-de-menaces-de-donald-trump-denvahir-lile-c0b86f2e-00d1-11f2-a58a-82dd8596aa49"
             },
             {
               "kind": "article",
-              "label": "Associated Press",
-              "url": "https://apnews.com/article/10a27465be5857c1be6d548801d0929e"
+              "label": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far"
             },
             {
               "kind": "post",
-              "label": "Le Parisien | politique · 13:12"
+              "label": "Le Figaro · 14:58"
+            },
+            {
+              "kind": "post",
+              "label": "Le JDD · 17:18"
             }
           ]
         },
         {
-          "id": "hezbollah-beyrouth",
-          "title": "Le Hezbollah bloque de nouveau les routes vers l’aéroport de Beyrouth",
-          "summary": "Des partisans du Hezbollah ont bloqué samedi les axes routiers menant à l’aéroport international de Beyrouth avec des pneus en feu et des décombres. Le mouvement pro-iranien reprenait ainsi sa mobilisation contre le gouvernement libanais après une courte suspension pour Noël.",
+          "id": "liban-aeroport",
+          "title": "Le Hezbollah bloque de nouveau l’accès à l’aéroport de Beyrouth",
+          "summary": "Ses partisans ont coupé les routes avec des pneus enflammés et des gravats, au lendemain de la trêve de Noël.",
           "detail": [
-            "Le mouvement conteste la décision des autorités de porter devant la plus haute juridiction pénale d’exception du pays l’affaire de la saisie d’une demi-tonne d’explosifs lui appartenant.",
-            "Depuis le début de la contestation, au début du mois de décembre, les accès à l’aéroport et plusieurs grandes artères de Beyrouth ont déjà été entravés à plusieurs reprises, obligeant certains voyageurs à poursuivre à pied."
+            "La crise porte sur une saisie d’explosifs revendiqués par le mouvement et, plus largement, sur son désarmement. Des vols ont été annulés."
           ],
           "sources": [
             {
@@ -205,12 +516,68 @@
           ]
         },
         {
-          "id": "ebola-rdc",
-          "title": "Ebola en RDC : plus de 7 000 morts dans la flambée de Bundibugyo",
-          "summary": "La flambée d’Ebola Bundibugyo en République démocratique du Congo totalisait 13 946 cas confirmés et 7 021 décès au 24 décembre, soit une létalité de 50,3 %, selon le ministère congolais de la Santé. Déclarée officiellement en mai, elle est devenue la plus meurtrière jamais enregistrée dans le pays.",
+          "id": "irak-ambassade",
+          "title": "Bagdad : une milice pro-iranienne menace le secteur de l’ambassade américaine",
+          "summary": "Les brigades du Hezbollah irakien ont appelé les riverains à s’éloigner à partir de 18 heures, après des arrestations dans leurs rangs.",
           "detail": [
-            "Le rapport sanitaire faisait état de 71 nouveaux cas confirmés le 24 décembre, principalement au Nord-Kivu et en Ituri. Les violences dans l’est du pays compliquent l’accès aux malades et la protection des personnels de santé.",
-            "Aucun traitement n’est encore homologué contre cette souche. Deux vaccins expérimentaux, l’un développé par Oxford et le Serum Institute of India, l’autre par Moderna, sont en cours d’essai dans l’est de la RDC."
+            "Le gouvernement irakien promet de frapper quiconque menace la sécurité du pays. Téhéran appelle toutes les parties à la retenue."
+          ],
+          "sources": [
+            {
+              "kind": "article",
+              "label": "La Libre avec AFP",
+              "url": "https://www.lalibre.be/dernieres-depeches/2026/12/26/lirak-met-en-garde-un-groupe-pro-iranien-apres-des-menaces-contre-les-interets-americains-JPLDQXJKDNFEVLWSMUJBRUCMMI/"
+            },
+            {
+              "kind": "post",
+              "label": "Le Parisien · 15:59"
+            }
+          ]
+        },
+        {
+          "id": "coree-sous-marins",
+          "title": "La Corée du Sud lance son programme de sous-marins nucléaires",
+          "summary": "Le président Lee Jae Myung affirme que le processus de construction a commencé, au nom d’une défense assurée par le pays lui-même.",
+          "detail": [
+            "L’uranium enrichi devra être acheté aux États-Unis, avec qui les modalités restent en discussion."
+          ],
+          "sources": [
+            {
+              "kind": "article",
+              "label": "Europe 1",
+              "url": "https://www.europe1.fr/international/coree-du-sud-le-president-lee-annonce-le-lancement-dun-programme-de-sous-marins-nucleaires-1264069"
+            },
+            {
+              "kind": "post",
+              "label": "Europe 1 · 15:28"
+            }
+          ]
+        },
+        {
+          "id": "gleizes-detention",
+          "title": "Algérie : Christophe Gleizes a passé un second Noël en prison",
+          "summary": "Le journaliste français, condamné à sept ans pour « apologie du terrorisme », est détenu depuis juin 2025.",
+          "detail": [
+            "Ses recours sont épuisés ; sa libération dépend d’une grâce du président Tebboune."
+          ],
+          "sources": [
+            {
+              "kind": "article",
+              "label": "Sud Radio",
+              "url": "https://www.sudradio.fr/sud-radio/noel-en-prison-christophe-gleizes-et-mourad-zeghidi-toujours-detenus-sans-perspective-de-liberation"
+            },
+            {
+              "kind": "post",
+              "label": "Alain Weber · 06:51"
+            }
+          ]
+        },
+        {
+          "id": "ebola-rdc",
+          "title": "Ebola en RDC : plus de 7 000 morts",
+          "summary": "Les autorités recensent 7 021 morts pour 13 946 cas confirmés au 24 décembre.",
+          "detail": [
+            "La flambée de souche Bundibugyo, déclarée à la mi-mai, est la plus meurtrière qu’ait connue le pays."
           ],
           "sources": [
             {
@@ -219,13 +586,27 @@
               "url": "https://www.sante.gouv.cd/epidemie/ebola-bundibugyo"
             },
             {
+              "kind": "post",
+              "label": "Agence France-Presse · 19:32"
+            }
+          ]
+        },
+        {
+          "id": "el-nino",
+          "title": "El Niño : intempéries meurtrières en Amérique du Sud",
+          "summary": "L’Équateur compte au moins 17 morts, le Pérou 73 dans une seule coulée de boue et le Paraguay 28 depuis le 8 décembre.",
+          "detail": [
+            "L’Équateur a décrété l’état d’urgence et suspendu sa principale raffinerie. Le Paraguay a ordonné des évacuations."
+          ],
+          "sources": [
+            {
               "kind": "article",
-              "label": "SWI swissinfo.ch avec Keystone-ATS",
-              "url": "https://www.swissinfo.ch/fre/rdc%3A-l%27%C3%A9pid%C3%A9mie-d%27ebola-a-fait-plus-de-7000-morts/92599708"
+              "label": "Euronews",
+              "url": "https://fr.euronews.com/2026/12/26/equateur-au-moins-17-morts-dans-des-inondations-et-des-glissements-de-terrain"
             },
             {
               "kind": "post",
-              "label": "Agence France-Presse · 19:32"
+              "label": "Europe 1 · 18:53"
             }
           ]
         }
@@ -238,59 +619,134 @@
   "changed": [],
   "sourcesArticles": [
     {
-      "media": "Le Parisien",
-      "title": "Bébés défenestrés à Pantin : le suspect mis en examen pour meurtre et tentatives de meurtre",
-      "url": "https://www.leparisien.fr/seine-saint-denis-93/bebes-defenestres-a-pantin-le-suspect-mis-en-examen-pour-meurtre-et-tentatives-de-meurtre-26-12-2026-TAORIAWCX5HZ7AFX6CKHL4TIZE.php"
+      "media": "Le Rempart",
+      "title": "La justice fait bloquer MaFrance.app, le site d’« Où va ma France ? »",
+      "url": "https://www.le-rempart.org/articles/671"
+    },
+    {
+      "media": "TSA",
+      "title": "France : un site qui cartographiait les musulmans bloqué",
+      "url": "https://www.tsa-algerie.com/france-la-plateforme-dextreme-droite-qui-cartographiait-les-musulmans-bloquee/"
+    },
+    {
+      "media": "Crimesite",
+      "title": "Bébés défenestrés à Pantin : le suspect mis en examen pour meurtre",
+      "url": "https://crimesite.com/fr/bebes-defenestres-a-pantin-le-suspect-mis-en-examen-pour-meurtre-65942183"
+    },
+    {
+      "media": "Actu17",
+      "title": "Villejuif : un mort et un blessé grave après des coups de feu en pleine rue",
+      "url": "https://actu17.fr/faits-divers/villejuif-un-mort-et-un-blesse-grave-apres-des-coups-de-feu-en-pleine-rue.html"
+    },
+    {
+      "media": "Actu17",
+      "title": "Saint-Savournin : agressée à coups de marteau devant chez elle, une femme décède",
+      "url": "https://actu17.fr/faits-divers/saint-savournin-agressee-a-coups-de-marteau-devant-chez-elle-une-femme-decede.html"
+    },
+    {
+      "media": "Entrevue",
+      "title": "« Il reste encore un frère » : Amine Kessaci visé par un message adressé à la DZ Mafia",
+      "url": "https://entrevue.fr/politique/il-reste-encore-un-frere-amine-kessaci-vise-par-un-message-adresse-a-la-dz/"
+    },
+    {
+      "media": "FrenchBreaches",
+      "title": "Cyberattaque chez SUEZ : 27 sites d’eau hors service",
+      "url": "https://frenchbreaches.com/blog/cyberattaque-suez-liste-villes-sites-eau-concernes"
+    },
+    {
+      "media": "MCE TV",
+      "title": "La Ciotat visée par un piratage revendiquant 11 Go de données",
+      "url": "https://mcetv.ouest-france.fr/2026/la-ciotat-piratage-donnees-pieces-identite/"
+    },
+    {
+      "media": "LCP",
+      "title": "Pillages et dégradations du 17 octobre : la garantie émeutes entrera en vigueur le 1er janvier",
+      "url": "https://lcp.fr/actualites/pillages-et-degradations-du-17-octobre-la-garantie-emeutes-entrera-en-vigueur-le-1er"
+    },
+    {
+      "media": "Économie Matin",
+      "title": "Dette publique : pourquoi Bercy charge quatre économistes d’étudier la Grèce et l’Italie",
+      "url": "https://www.economiematin.fr/dette-publique-bercy-economistes-grece-italie-reformes-2027"
+    },
+    {
+      "media": "Anadolu",
+      "title": "France : Stellantis suspendra sa production à Rennes et à Sochaux en février",
+      "url": "https://www.aa.com.tr/fr/france/france-stellantis-suspendra-sa-production-%C3%A0-rennes-et-%C3%A0-sochaux-en-f%C3%A9vrier/4169964"
     },
     {
       "media": "Boursorama avec AFP",
-      "title": "Renault immobilise plus de 1.100 voitures Alpine pour risque d'incendie",
+      "title": "Renault immobilise plus de 1 100 voitures Alpine pour risque d’incendie",
       "url": "https://www.boursorama.com/bourse/actualites/renault-immobilise-plus-de-1-100-voitures-alpine-pour-risque-d-incendie-1bfac8767cecb58e21d1c15524a2260e"
     },
     {
-      "media": "Le Figaro",
-      "title": "Alpine A390 : 1800 véhicules rappelés pour « risque d’incendie »",
-      "url": "https://www.lefigaro.fr/societes/alpine-a390-1800-vehicules-rappeles-pour-risque-d-incendie-20261226"
+      "media": "Sortiraparis",
+      "title": "RER B : le point sur la coupure entre Antony et Le Guichet avant le Nouvel An",
+      "url": "https://www.sortiraparis.com/actualites/a-paris/articles/361976-rer-b-le-point-sur-la-coupure-entre-antony-et-le-guichet-avant-le-nouvel-an"
     },
     {
-      "media": "Le Parisien",
-      "title": "Cyberattaque : la ville de La Ciotat victime d’un piratage",
-      "url": "https://www.leparisien.fr/high-tech/cyberattaque-la-ville-de-la-ciotat-victime-dun-piratage-son-site-internet-inaccessible-apres-le-vol-de-milliers-de-donnees-personnelles-26-12-2026-AF54SWRJPBCJZERM4FCQOXLCSY.php"
+      "media": "Ouest-France",
+      "title": "« Bassines » : feu vert au remplissage à Sainte-Soline, « passage en force » selon les opposants",
+      "url": "https://www.ouest-france.fr/environnement/eau/mega-bassine/bassines-feu-vert-au-remplissage-a-sainte-soline-passage-en-force-selon-les-opposants-007ce254-ff95-11f1-941a-fad2d65d6924"
     },
     {
-      "media": "BFM Marseille",
-      "title": "La ville de La Ciotat victime d'une cyberattaque, des milliers de données personnelles dérobées",
-      "url": "https://www.bfmtv.com/marseille/la-ville-de-la-ciotat-victime-d-une-cyberattaque-des-milliers-de-donnees-personnelles-derobees_AN-202612260090.html"
+      "media": "Sortiraparis",
+      "title": "BHV Marais : le grand magasin ferme définitivement le 27 décembre",
+      "url": "https://www.sortiraparis.com/actualites/a-paris/articles/361936-bhv-marais-a-paris-vers-une-fermeture-definitive-en-janvier-2027-apres-170-ans-d-histoire"
     },
     {
-      "media": "Le Parisien",
-      "title": "RER B : pas de reprise du trafic en vue entre Antony et Le Guichet",
-      "url": "https://www.leparisien.fr/info-paris-ile-de-france-oise/transports/rer-b-pas-de-reprise-du-trafic-en-vue-entre-antony-et-le-guichet-plusieurs-semaines-necessaires-pour-un-retour-a-la-normale-26-12-2026-D7NXG3ZBMRHUDIYOZPCCKGJ4S4.php"
+      "media": "Beloud, d’après Capital",
+      "title": "David Lisnard renonce à privatiser France 2 et vise un milliard d’euros d’économies",
+      "url": "https://www.beloud.com/news/154182384"
     },
     {
-      "media": "Courrier international avec AFP",
-      "title": "Ukraine : des milliers d'immeubles sans chauffage à Kiev après la reprise des frappes russes",
-      "url": "https://www.courrierinternational.com/depeche/ukraine-des-milliers-d-immeubles-sans-chauffage-a-kiev-apres-la-reprise-des-frappes-russes.afp.com.20261226.doc.e3en3ke.xml"
+      "media": "Ouest-France",
+      "title": "Missile russe, nouvel incident aérien : ce que l’on sait",
+      "url": "https://www.ouest-france.fr/europe/russie/missile-russe-nouvel-incident-aerien-ce-que-lon-sait-des-violations-presumees-de-lespace-aerien-finlandais-ca3e7a20-00fe-11f2-8655-5e6c9321deed"
     },
     {
-      "media": "Le Parisien avec AFP",
-      "title": "Kiev frappée par des missiles russes dès la fin de la trêve de Noël de 48 heures",
-      "url": "https://www.leparisien.fr/international/ukraine/guerre-en-ukraine-kiev-frappee-par-des-missiles-russes-des-la-fin-de-la-treve-de-noel-de-48-heures-26-12-2026-L746SXHJNNF7FMYCDRBJ5WRQMU.php"
+      "media": "Libnanews",
+      "title": "Kyiv : 3 000 immeubles privés de chauffage après la trêve de Noël, selon Zelensky",
+      "url": "https://libnanews.com/kyiv-3-000-immeubles-prives-de-chauffage-apres-la-treve-de-noel-selon-zelensky/"
     },
     {
-      "media": "Le Parisien",
+      "media": "Ouest-France",
+      "title": "L’Arabie saoudite ciblée par de nouvelles attaques houthies",
+      "url": "https://www.ouest-france.fr/monde/arabie-saoudite/larabie-saoudite-ciblee-par-de-nouvelles-attaques-houthies-deux-morts-et-plusieurs-blesses-apres-linterception-dun-missile-a-riyad-fd144bb8-014a-11f2-a58a-82dd8596aa49"
+    },
+    {
+      "media": "Al Jazeera",
+      "title": "Chad says 56 soldiers killed in Boko Haram attack",
+      "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack"
+    },
+    {
+      "media": "Ouest-France",
       "title": "Un navire de guerre américain repéré au large de Cuba",
-      "url": "https://www.leparisien.fr/international/un-navire-de-guerre-americain-repere-au-large-de-cuba-les-etats-unis-indiquent-mener-des-exercices-dans-la-region-26-12-2026-2UQ6I3HG45HAVCZ4JQOCGQ3ORA.php"
+      "url": "https://www.ouest-france.fr/monde/cuba/un-navire-de-guerre-americain-repere-au-large-de-cuba-sur-fond-de-menaces-de-donald-trump-denvahir-lile-c0b86f2e-00d1-11f2-a58a-82dd8596aa49"
     },
     {
-      "media": "Associated Press",
-      "title": "US military is carrying out exercises in the Caribbean Sea near Cuba",
-      "url": "https://apnews.com/article/10a27465be5857c1be6d548801d0929e"
+      "media": "Al Jazeera",
+      "title": "US warship seen near Cuba after Trump’s latest threat",
+      "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far"
     },
     {
       "media": "AFP via Capitol",
-      "title": "Au Liban, le Hezbollah bloque l'aéroport de Beyrouth après une trêve à Noël",
+      "title": "Au Liban, le Hezbollah bloque l’aéroport de Beyrouth après une trêve à Noël",
       "url": "https://www.capitol.fr/fr/actualites/categorie/a-la-une/au-liban-le-hezbollah-bloque-l-aeroport-de-beyrouth-apres-une-treve-a-noel-afp-9bc51f35c2dfee08232a32fe1deca75ce7ceb579"
+    },
+    {
+      "media": "La Libre avec AFP",
+      "title": "L’Irak met en garde un groupe pro-iranien après des menaces contre les intérêts américains",
+      "url": "https://www.lalibre.be/dernieres-depeches/2026/12/26/lirak-met-en-garde-un-groupe-pro-iranien-apres-des-menaces-contre-les-interets-americains-JPLDQXJKDNFEVLWSMUJBRUCMMI/"
+    },
+    {
+      "media": "Europe 1",
+      "title": "Corée du Sud : le président Lee annonce le lancement d’un programme de sous-marins nucléaires",
+      "url": "https://www.europe1.fr/international/coree-du-sud-le-president-lee-annonce-le-lancement-dun-programme-de-sous-marins-nucleaires-1264069"
+    },
+    {
+      "media": "Sud Radio",
+      "title": "Christophe Gleizes et Mourad Zeghidi passeront Noël en prison",
+      "url": "https://www.sudradio.fr/sud-radio/noel-en-prison-christophe-gleizes-et-mourad-zeghidi-toujours-detenus-sans-perspective-de-liberation"
     },
     {
       "media": "Ministère de la Santé de la RDC",
@@ -298,11 +754,11 @@
       "url": "https://www.sante.gouv.cd/epidemie/ebola-bundibugyo"
     },
     {
-      "media": "SWI swissinfo.ch avec Keystone-ATS",
-      "title": "RDC : l'épidémie d'Ebola a fait plus de 7000 morts",
-      "url": "https://www.swissinfo.ch/fre/rdc%3A-l%27%C3%A9pid%C3%A9mie-d%27ebola-a-fait-plus-de-7000-morts/92599708"
+      "media": "Euronews",
+      "title": "Équateur : au moins 17 morts dans des inondations et des glissements de terrain",
+      "url": "https://fr.euronews.com/2026/12/26/equateur-au-moins-17-morts-dans-des-inondations-et-des-glissements-de-terrain"
     }
   ],
   "sourcesAccounts": [],
-  "compactRevision": "5e1311d9255758186f60c8408fe0ff4c521e9f9f"
+  "compactRevision": "43d67941187a0ce72348378e903d8fe61793244a"
 }
