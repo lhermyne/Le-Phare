@@ -438,14 +438,61 @@
 const toggle=document.querySelector('.switch'),back=document.querySelector('.toTop');
 function applyMode(dark){
  document.body.classList.toggle('night',dark);
- toggle.querySelector('span').textContent=dark?'Clair':'Sombre';
- toggle.setAttribute('aria-pressed',String(dark));
- toggle.title=dark?'Passer au papier clair':'Passer au papier sombre';
+ document.querySelectorAll('.switch').forEach(button=>{
+  button.querySelector('span').textContent=dark?'Clair':'Sombre';
+  button.setAttribute('aria-pressed',String(dark));
+  button.title=dark?'Passer au papier clair':'Passer au papier sombre';
+  button.setAttribute('aria-label',button.title);
+ });
 }
 try{applyMode(localStorage.getItem('brief-papier')==='nuit')}catch{applyMode(false)}
 toggle.onclick=()=>{applyMode(!document.body.classList.contains('night'));try{localStorage.setItem('brief-papier',document.body.classList.contains('night')?'nuit':'jour')}catch{}};
 function scrollButton(){back.classList.toggle('show',scrollY>320)}
 window.addEventListener('scroll',scrollButton,{passive:true});scrollButton();
+
+
+const masthead=document.querySelector('header');
+const stickyShell=document.querySelector('.sticky-shell');
+const compactBrand=stickyShell.querySelector('.compact-brand');
+stickyShell.querySelector('.compact-switch').onclick=()=>toggle.click();
+
+function duplicateHeaderSvg(svg,prefix){
+ const copy=svg.cloneNode(true),ids=new Map();
+ for(const node of copy.querySelectorAll('[id]')){
+  ids.set(node.id,prefix+node.id);
+  node.id=prefix+node.id;
+ }
+ for(const node of [copy,...copy.querySelectorAll('*')]){
+  for(const attribute of [...node.attributes]){
+   let value=attribute.value;
+   for(const [before,after] of ids)value=value.replaceAll('#'+before,'#'+after);
+   if(value!==attribute.value)node.setAttribute(attribute.name,value);
+  }
+ }
+ return copy;
+}
+function syncCompactHeader(view){
+ const morning=view.hasUpdate;
+ document.body.classList.toggle('edition-matin',morning);
+ const logo=duplicateHeaderSvg(masthead.querySelector('.logo'),'compact-logo-');
+ const title=document.createElement('span');
+ title.className='compact-title';
+ title.textContent='Le Phare';
+ compactBrand.querySelector('.compact-home').replaceChildren(logo,title);
+ compactBrand.querySelector('.compact-stamp').replaceChildren(duplicateHeaderSvg(masthead.querySelector('.stamp'),'compact-stamp-'));
+ const date=compactBrand.querySelector('.compact-date');
+ date.textContent=document.getElementById('date-label').textContent;
+ date.dateTime=(view.update||view.base).date||'';
+ compactBrand.querySelector('.compact-edition-label').textContent='Édition du '+(morning?'matin':'soir')+' · heure de Paris';
+}
+function updateCompactHeader(){
+ const compact=scrollY>=masthead.offsetTop+masthead.offsetHeight;
+ if(stickyShell.classList.contains('is-compact')===compact)return;
+ stickyShell.classList.toggle('is-compact',compact);
+ document.body.classList.toggle('compact-header',compact);
+ compactBrand.inert=!compact;
+ compactBrand.setAttribute('aria-hidden',String(!compact));
+}
 
 let refreshNavigation;
 (()=>{
@@ -457,11 +504,12 @@ let refreshNavigation;
  let pending=false,active=null;
  function update(){
    pending=false;
+   updateCompactHeader();
    const available=root.scrollHeight-innerHeight;
    const progress=available>0?Math.max(0,Math.min(1,scrollY/available)):0;
-   nav.classList.toggle('pinned',nav.getBoundingClientRect().top<=.5);
+   nav.classList.toggle('pinned',stickyShell.classList.contains('is-compact'));
    line.style.transform='scaleX('+progress+')';
-   const marker=nav.offsetHeight+Math.min(125,innerHeight*.18);
+   const marker=stickyShell.offsetHeight+Math.min(125,innerHeight*.18);
    if(!sections.length)return;
    let next=sections[0];
    for(const s of sections)if(s.target && s.target.getBoundingClientRect().top<=marker)next=s;
@@ -476,7 +524,9 @@ let refreshNavigation;
  function schedule(){if(!pending){pending=true;requestAnimationFrame(update)}}
  addEventListener('scroll',schedule,{passive:true});
  addEventListener('resize',()=>{active?.removeAttribute('aria-current');active=null;schedule()});
- new ResizeObserver(schedule).observe(document.body);
+ const observer=new ResizeObserver(schedule);
+ observer.observe(document.body);
+ observer.observe(masthead);
  document.addEventListener('toggle',schedule,true);
  function remap(){sections=getLinks();active=null;update()}
  refreshNavigation=remap;
@@ -604,6 +654,7 @@ let refreshNavigation;
       stamp.querySelector('textPath').textContent=morning?'ÉDITION DU MATIN':'ÉDITION DU SOIR';
       stamp.querySelector('text:last-of-type').firstChild.nodeValue=String(view.editionNumber);
       stamp.setAttribute('aria-label',(morning?'Édition du matin, ':'Édition du soir, ')+view.editionNumber+' h');
+      syncCompactHeader(view);
       document.title='Le Phare · '+day+' · '+view.editionNumber+' h';
       const times=measureReading(view,selectedEssentials.morning.concat(selectedEssentials.evening,view.changed));
       let reading=describeReading(times,morning).replace(/^⏱ /,'').replaceAll(' · ',' <i>·</i> ');
