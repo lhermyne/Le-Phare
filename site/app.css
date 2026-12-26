@@ -248,4 +248,4 @@ footer>a[href="#haut"]{margin-left:auto}
 /* Une dernière carte impaire occupe toute la largeur disponible. */
 section .columns article:last-child:nth-child(odd){grid-column:1/-1}
 section .columns article:last-child:nth-child(odd):after{display:none}
-section .columns article:last-child:nth-child(odd) p{max-width:78ch}
+section .columns article:last-child:nth-child(odd) p{max-width:none}
