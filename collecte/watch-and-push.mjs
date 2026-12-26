@@ -23,7 +23,7 @@ import { parseArgs, promisify } from "node:util";
 import { formatParis } from "./lib/paris-time.mjs";
 
 // Le nom d'utilisateur dans l'URL fait utiliser le compte lhermyne pour ce dépôt seulement.
-const DEFAULT_REMOTE = "https://lhermyne@github.com/lhermyne/L-Hermyne-Actu.git";
+const DEFAULT_REMOTE = "https://lhermyne@github.com/lhermyne/Le-Phare.git";
 const DEFAULT_CLONE_DIR = join(homedir(), ".l-hermyne-actu");
 const DEFAULT_INTERVAL_MINUTES = "30";
 const BRANCH = "main";

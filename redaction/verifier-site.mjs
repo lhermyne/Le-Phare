@@ -7,7 +7,7 @@ export async function verifySite(file,expected,{attempts=8,delay=5000,read=fetch
  if(!/^(brief|update)\.json$/.test(file)||!/^[a-f0-9]{64}$/.test(expected))throw new Error('Cible de vérification invalide');
  for(let i=0;i<attempts;i++){
    try{
-     const response=await read('https://lhermyne.github.io/L-Hermyne-Actu/'+file+'?verification='+Date.now(),{signal:AbortSignal.timeout(10000),cache:'no-store'});
+     const response=await read('https://lhermyne.github.io/Le-Phare/'+file+'?verification='+Date.now(),{signal:AbortSignal.timeout(10000),cache:'no-store'});
      if(response.ok&&hash(Buffer.from(await response.arrayBuffer()))===expected){console.log('Édition publique identique à celle déployée.');return;}
    }catch(error){console.log('Contrôle public en attente : '+error.message);}
    if(i<attempts-1)await sleep(delay);

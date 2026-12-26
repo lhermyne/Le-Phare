@@ -47,7 +47,7 @@ export function imageMetadata(html, pageUrl) {
 async function articleHtml(url) {
   const response = await fetch(url, {
     signal: AbortSignal.timeout(8000),
-    headers: {'User-Agent':'LeBrief/1.0 (+https://lhermyne.github.io/L-Hermyne-Actu/)', Accept:'text/html'}
+    headers: {'User-Agent':'LeBrief/1.0 (+https://lhermyne.github.io/Le-Phare/)', Accept:'text/html'}
   });
   if (!response.ok || !response.headers.get('content-type')?.includes('text/html')) {
     await response.body?.cancel();

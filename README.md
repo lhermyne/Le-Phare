@@ -1,6 +1,6 @@
 # Le Phare
 
-[Lire le site](https://lhermyne.github.io/L-Hermyne-Actu/) · [Dernière collecte](data/tweets-compact.json) · [Vérifier les interruptions](data/gaps.json) · [Suivre les publications](../../actions)
+[Lire le site](https://lhermyne.github.io/Le-Phare/) · [Dernière collecte](data/tweets-compact.json) · [Vérifier les interruptions](data/gaps.json) · [Suivre les publications](../../actions)
 
 | Dossier | À quoi il sert |
 | --- | --- |

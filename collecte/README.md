@@ -84,7 +84,7 @@ Les retweets commencent par `[Retweet de @auteur]` ; les citations ajoutent `[Ci
 Les fichiers publiés sont lisibles à l'adresse :
 
 ```
-https://raw.githubusercontent.com/lhermyne/L-Hermyne-Actu/main/data/tweets-compact.json
+https://raw.githubusercontent.com/lhermyne/Le-Phare/main/data/tweets-compact.json
 ```
 
 ### Lanceur local (principal)
@@ -99,7 +99,7 @@ node watch-and-push.mjs
 |---------------|--------------------------------|----------------------------------|
 | `--interval`  | `30`                           | Minutes entre deux cycles        |
 | `--once`      | désactivé                      | Un seul cycle, puis arrêt        |
-| `--remote`    | `L-Hermyne-Actu` sur GitHub    | Dépôt à alimenter                |
+| `--remote`    | `Le-Phare` sur GitHub    | Dépôt à alimenter                |
 | `--clone-dir` | `~/.l-hermyne-actu`            | Clone réservé au lanceur         |
 
 Chaque cycle aligne le clone sur la version en ligne, fusionne les tweets sans doublon, puis fait
