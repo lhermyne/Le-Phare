@@ -17,6 +17,7 @@
     var staleNote = document.getElementById("stale-note");
 
     var hasRendered = false;
+    var illustration = null;
     var isLoading = false;
     var lastLoadedAt = 0;
     
@@ -412,7 +413,7 @@
     /* ---------- Ouverture et fermeture des sujets ---------- */
 
 
-    const printAssets = {"icons": ["<svg class=\"sign\" width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 11L12 5L21 11ZM4 19H20M2 22H22M6 13V17M10 13V17M14 13V17M18 13V17M12 2V4H17V2Z\"/></svg>", "<svg class=\"sign\" width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3V20M6 21H18M3 7L21 5M5 7L1 14H9L5 7M19 6L15 13H23L19 6M1 14Q5 20 9 14M15 13Q19 19 23 13\"/></svg>", "<svg class=\"sign\" width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 2L21 5V11Q20 18 12 22Q4 18 3 11V5ZM12 5V19M6 10H18\"/></svg>", "<svg class=\"sign\" width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 19H22M5 16V12H8V16ZM11 16V9H14V16ZM17 16V6H20V16ZM3 9L11 5L14 6L20 2M16 2H20V5\"/></svg>", "<svg class=\"sign\" width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M2 21H22M4 21V13L12 7L20 13V21M12 7V1M9 3H15M10 21V16A2 2 0 0 1 14 16V21M1 14L12 6L23 14M4 12V7L6 5L8 7V9\"/></svg>"], "arrow": "<svg width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 9l6 6 6-6\"/></svg>", "clock": "<svg width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 7v5l3 2 M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0\"/></svg> ", "note": "<svg width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M11 4Q12 2 13 4L22 20H2ZM12 9v5m0 3h.01\"/></svg>", "photo": "<figure><img alt=\"Cour d’honneur du palais de l’Élysée\" src=\"papier/une.jpg\"><figcaption>À la une</figcaption></figure>"};
+    const printAssets = {"icons": ["<svg class=\"sign\" width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 11L12 5L21 11ZM4 19H20M2 22H22M6 13V17M10 13V17M14 13V17M18 13V17M12 2V4H17V2Z\"/></svg>", "<svg class=\"sign\" width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3V20M6 21H18M3 7L21 5M5 7L1 14H9L5 7M19 6L15 13H23L19 6M1 14Q5 20 9 14M15 13Q19 19 23 13\"/></svg>", "<svg class=\"sign\" width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 2L21 5V11Q20 18 12 22Q4 18 3 11V5ZM12 5V19M6 10H18\"/></svg>", "<svg class=\"sign\" width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 19H22M5 16V12H8V16ZM11 16V9H14V16ZM17 16V6H20V16ZM3 9L11 5L14 6L20 2M16 2H20V5\"/></svg>", "<svg class=\"sign\" width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M2 21H22M4 21V13L12 7L20 13V21M12 7V1M9 3H15M10 21V16A2 2 0 0 1 14 16V21M1 14L12 6L23 14M4 12V7L6 5L8 7V9\"/></svg>"], "arrow": "<svg width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 9l6 6 6-6\"/></svg>", "clock": "<svg width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 7v5l3 2 M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0\"/></svg> ", "note": "<svg width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M11 4Q12 2 13 4L22 20H2ZM12 9v5m0 3h.01\"/></svg>"};
 const toggle=document.querySelector('.switch'),back=document.querySelector('.toTop');
 function applyMode(dark){
  document.body.classList.toggle('night',dark);
@@ -460,7 +461,7 @@ let refreshNavigation;
  refreshNavigation=remap;
 })();
 
-    const {icons,clock,note,photo,arrow}=printAssets;
+    const {icons,clock,note,arrow}=printAssets;
     const tones=['#a32b18','#305575','#356052','#8b5417','#754063'];
     const light=['#ff997e','#a7cbec','#99d9bc','#f1be74','#e0a7d6'];
     const esc=s=>asText(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -476,6 +477,14 @@ let refreshNavigation;
       const title=s.title.toLowerCase();
       const match=[/politi|élec|présid|institut|assemblée/,/justic|droit|libert/,/sécur|monde|internat|guerre|défense|europe/,/économ|budget|territ|finance/,/culture|noël|foi|patrimoine|tradition/].findIndex(r=>r.test(title));
       return match<0?i%icons.length:match;
+    }
+
+    function leadPhoto(view, topic) {
+      const edition=view.update||view.base;
+      const image=illustration?.image;
+      const src=safeUrl(image?.src), source=safeUrl(image?.sourceUrl);
+      if(!src||!source||illustration.topicId!==topic.id||illustration.date!==edition.date||illustration.edition!==view.editionNumber)return '';
+      return '<figure class="news-photo"><div class="photo-print"><img src="'+esc(src)+'" alt="'+esc(image.alt||topic.title)+'" decoding="async" fetchpriority="high"></div><figcaption>Source de l’image · <a href="'+esc(source)+'" target="_blank" rel="noopener noreferrer">'+esc(image.source)+outward+'</a></figcaption></figure>';
     }
     function article(t){
       const id=topicDomId(t.id);
@@ -533,10 +542,9 @@ let refreshNavigation;
       navItems.push('<a href="#essentiel">✦ &nbsp; L’essentiel</a>');
       const anchor=item=>topics.has(item.ref)?'#'+topicDomId(item.ref):'#essentiel';
       const feature=view.watch.find(item=>topics.has(item.ref));
-      const showPhoto=lead.id==='scrutin' && /présidentielle/i.test(lead.title);
-      document.getElementById('photo-credit').hidden=!showPhoto;
+      const photo=leadPhoto(view,lead);
       const leadHtml='<div class="grid"><div class="lead"><div class="row"><div class="category">'+icons[mainSection.mark]+esc(mainSection.title)+'</div><span class="sub">À la une</span></div>'+
-        (showPhoto?photo:'')+article(lead)+(feature?'<a class="focus" href="'+anchor(feature)+'"><b>À surveiller</b>'+esc(feature.text)+'</a>':'')+
+        photo+article(lead)+(feature?'<a class="focus" href="'+anchor(feature)+'"><b>À surveiller</b>'+esc(feature.text)+'</a>':'')+
         '</div><aside id="essentiel">'+essentials(view.essentialUpdate,'Ce matin')+essentials(view.essentialBase,morning?'Hier soir':'L’essentiel')+'</aside></div>';
       view.sections.forEach((s,i)=>{
         const rest=s.topics.filter(t=>t!==lead);
@@ -557,6 +565,12 @@ let refreshNavigation;
       navItems.push('<a href="#sources">Sources</a>');
       document.querySelector('nav div').innerHTML=navItems.join('');
       app.innerHTML=leadHtml+groups.join('');
+      const leadImage=app.querySelector('.news-photo img');
+      if(leadImage){
+        const hidePhoto=()=>leadImage.closest('figure').remove();
+        leadImage.onerror=hidePhoto;
+        if(leadImage.complete&&!leadImage.naturalWidth)hidePhoto();
+      }
       // Chaque feuille recouvre la suivante, quel que soit le nombre de rubriques.
       Array.from(app.children).forEach((sheet,i,sheets)=>{sheet.style.zIndex=String(sheets.length-i)});
       const all=document.getElementById('expand-all');
@@ -657,12 +671,14 @@ let refreshNavigation;
       var baseRequest = fetchDocument(BASE_PATH, controller.signal);
       var updateRequest = fetchDocument(UPDATE_PATH, controller.signal);
 
-      Promise.all([baseRequest, updateRequest])
+      var imageRequest=fetchDocument("une.json", controller.signal).catch(function(){return {data:null}});
+      Promise.all([baseRequest, updateRequest, imageRequest])
         .then(function (results) {
           clearTimeout(timer);
           isLoading = false;
           lastLoadedAt = Date.now();
           staleNote.hidden = true;
+          illustration = results[2].data;
           handleDocuments(results[0], results[1]);
         })
         .catch(function () {
