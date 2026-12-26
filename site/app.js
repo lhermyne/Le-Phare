@@ -487,12 +487,12 @@ let refreshNavigation;
       return '<figure class="news-photo"><div class="photo-print"><img src="'+esc(src)+'" alt="'+esc(image.alt||topic.title)+'" decoding="async" fetchpriority="high"></div><figcaption>Source de l’image · <a href="'+esc(source)+'" target="_blank" rel="noopener noreferrer">'+esc(image.source)+outward+'</a></figcaption></figure>';
     }
 
-    function selectEssentials(view, topics) {
+    function selectEssentials(view, topics, leadId) {
       const candidates=new Map();
       for(const [period,items] of [['morning',view.essentialUpdate],['evening',view.essentialBase]]){
         for(const item of items){
           const found=topics.get(item.ref);
-          if(!found||candidates.has(item.ref))continue;
+          if(!found||item.ref===leadId||candidates.has(item.ref))continue;
           const updated=found.t.additions.length>0;
           const political=/politi|président|élect|élec|institut|assemblée|sénat|gouvernement|parlement/i.test(found.s.title+' '+found.s.id);
           candidates.set(item.ref,{item,period,priority:updated?0:political?1:2});
@@ -520,10 +520,10 @@ let refreshNavigation;
         s.mark=rub(s,i);
         s.topics.forEach(t=>topics.set(t.id,{s,t}));
       });
-      const selectedEssentials=selectEssentials(view,topics);
       const news=view.sections.flatMap(s=>s.topics).filter(t=>t.isNew);
       const lead=news.find(t=>t.id===view.essentialUpdate[0]?.ref)||news[0]||view.sections[0]?.topics[0];
       if(!lead)return showEmpty();
+      const selectedEssentials=selectEssentials(view,topics,lead.id);
       const mainSection=topics.get(lead.id).s;
       const date=view.generated;
       const day=(date?dateFormatter.format(date):view.dateLabel||view.base.date||'Le Brief');
@@ -558,13 +558,14 @@ let refreshNavigation;
         const mark=found?.s.mark??0;
         return '<a class="list" style="'+tone(mark)+'" href="#'+(found?topicDomId(item.ref):'essentiel')+'"><strong>'+String(i+1).padStart(2,'0')+'</strong><em>'+icons[mark]+esc(found?.s.title||'Actualité')+'</em>'+esc(item.text)+'</a>';
       }).join(''):'';
-      navItems.push('<a href="#essentiel">✦ &nbsp; L’essentiel</a>');
+      const essentialHtml=essentials(selectedEssentials.morning,'Ce matin')+essentials(selectedEssentials.evening,morning?'Hier soir':'L’essentiel');
+      navItems.push(essentialHtml?'<a href="#essentiel">✦ &nbsp; L’essentiel</a>':'<a href="#'+topicDomId(lead.id)+'">✦ &nbsp; La une</a>');
       const anchor=item=>topics.has(item.ref)?'#'+topicDomId(item.ref):'#essentiel';
-      const feature=view.watch.find(item=>topics.has(item.ref));
+      const feature=view.watch.find(item=>item.ref===lead.id);
       const photo=leadPhoto(view,lead);
       const leadHtml='<div class="grid"><div class="lead"><div class="row"><div class="category">'+icons[mainSection.mark]+esc(mainSection.title)+'</div><span class="sub">À la une</span></div>'+
         article(lead,photo)+(feature?'<a class="focus" href="'+anchor(feature)+'"><b>À surveiller</b>'+esc(feature.text)+'</a>':'')+
-        '</div><aside id="essentiel">'+essentials(selectedEssentials.morning,'Ce matin')+essentials(selectedEssentials.evening,morning?'Hier soir':'L’essentiel')+'</aside></div>';
+        '</div>'+(essentialHtml?'<aside id="essentiel">'+essentialHtml+'</aside>':'')+'</div>';
       view.sections.forEach((s,i)=>{
         const rest=s.topics.filter(t=>t!==lead);
         const id='rub-'+slugify(s.id)+'-'+i;
@@ -572,8 +573,8 @@ let refreshNavigation;
         if(!rest.length)return;
         groups.push('<section id="'+id+'"><div class="row"><h2 style="'+tone(s.mark)+'">'+icons[s.mark]+esc(s.title)+'</h2><span class="sub">'+(s===mainSection?'À lire aussi':rest.length+' sujet'+(rest.length>1?'s':''))+'</span></div><div class="columns">'+rest.map(t=>article(t)).join('')+'</div></section>');
       });
-      for(const [title,items] of [['Ce qui a changé',view.changed],['En bref',view.brief],['À surveiller',view.watch.filter(i=>i!==feature)]]){
-        if(items.length)groups.push('<section><h2>'+title+'</h2>'+items.map(i=>'<p class="short"><a href="'+anchor(i)+'">↗ &nbsp;'+esc(i.text)+'</a></p>').join('')+'</section>');
+      for(const [title,items] of [['Ce qui a changé',view.changed],['En bref',view.brief.filter(item=>!topics.has(item.ref))],['À surveiller',view.watch.filter(i=>i!==feature)]]){
+        if(items.length)groups.push('<section><h2>'+title+'</h2>'+items.map(i=>'<p class="short"><a href="'+anchor(i)+'">'+esc(i.text)+'</a></p>').join('')+'</section>');
       }
       const refs=new Map();
       for(const a of view.sourcesArticles.concat(view.sourcesAccounts)){

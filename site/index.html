@@ -37,16 +37,16 @@
 <path id="arch" d="M19 70a51 51 0 1 1 102 0"/>
 <path id="under" d="M12 70a58 58 0 0 0 116 0"/>
 <filter id="stamp-grain" x="0" y="0" width="100%" height="100%">
-<feTurbulence type="fractalNoise" baseFrequency=".72" numOctaves="3" seed="11"/>
+<feTurbulence type="fractalNoise" baseFrequency=".12 .24" numOctaves="2" seed="11"/>
 <feColorMatrix type="saturate" values="0"/>
-<feComponentTransfer><feFuncR type="linear" slope="1.2" intercept=".2"/><feFuncG type="linear" slope="1.2" intercept=".2"/><feFuncB type="linear" slope="1.2" intercept=".2"/><feFuncA type="table" tableValues="1 1"/></feComponentTransfer>
+<feComponentTransfer><feFuncR type="discrete" tableValues=".04 .35 .9 1"/><feFuncG type="discrete" tableValues=".04 .35 .9 1"/><feFuncB type="discrete" tableValues=".04 .35 .9 1"/><feFuncA type="table" tableValues="1 1"/></feComponentTransfer>
 </filter>
 <mask id="stamp-ink" maskUnits="userSpaceOnUse" x="0" y="0" width="140" height="140"><rect width="140" height="140" fill="white" filter="url(#stamp-grain)"/></mask>
 </defs>
 <g mask="url(#stamp-ink)">
 <g stroke="currentColor" fill="none"><circle cx="70" cy="70" r="68" stroke-width="2.6"/><circle cx="70" cy="70" r="64"/><circle cx="70" cy="70" r="46" stroke-width="1.6"/></g>
-<text font-size="11.2" letter-spacing="1.7"><textPath href="#arch" startOffset="50%" text-anchor="middle">ÉDITION DU SOIR</textPath></text>
-<text font-size="10.5" letter-spacing="1.9"><textPath href="#under" startOffset="50%" text-anchor="middle">HEURE DE PARIS</textPath></text>
+<text font-size="12.2" letter-spacing="1.15"><textPath href="#arch" startOffset="50%" text-anchor="middle">ÉDITION DU SOIR</textPath></text>
+<text font-size="11.4" letter-spacing="1.4"><textPath href="#under" startOffset="50%" text-anchor="middle">HEURE DE PARIS</textPath></text>
 <text x="14" y="73.5" font-size="9.5" text-anchor="middle">★</text><text x="126" y="73.5" font-size="9.5" text-anchor="middle">★</text>
 <g class="stamp-evening"><path d="M74 32a12 12 0 1 0 8 17A14 14 0 0 1 74 32"/><path d="M81 33l1 5 5 1-5 1-1 5-1-5-5-1 5-1z"/></g>
 <g class="stamp-morning" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="70" cy="44" r="7"/><path d="M70 31v-3m0 32v-3M57 44h-3m32 0h-3M61 35l-2-2m22 22-2-2M61 53l-2 2m22-22-2 2"/></g>
