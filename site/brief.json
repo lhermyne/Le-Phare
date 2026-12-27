@@ -1,383 +1,282 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "edition": 20,
-  "generatedAt": "2026-12-26T19:00:00.000Z",
+  "generatedAt": "2026-12-27T19:00:00.000Z",
   "windowHours": 24,
-  "postsAnalysed": 849,
+  "postsAnalysed": 858,
   "period": "Les dernières 24 heures",
-  "alert": "",
-  "lastCollection": "2026-12-26 22:17",
+  "alert": "Couverture déclarée incomplète.\nDonnées du fil arrêtées à 19 h 27. Les publications du 27/12 de 19 h 27 à 20 h 00 ne sont pas couvertes.\nPublications potentiellement manquantes du 27/12 de 09 h 19 à 09 h 36, du 27/12 de 12 h 24 à 12 h 58, du 27/12 de 16 h 25 à 16 h 33, du 27/12 de 17 h 55 à 18 h 10.",
+  "lastCollection": "2026-12-27 19:27",
   "essential": [
     {
-      "ref": "blocage-ou-va-ma-france",
-      "text": "La justice ordonne le blocage de tout le site « Où va ma France ? », consacré à l’immigration et à la délinquance."
+      "ref": "grande-motte-manege",
+      "text": "Une fillette de six ans est morte après un accident de manège à La Grande-Motte."
     },
     {
-      "ref": "finlande-russie",
-      "text": "La Finlande enquête sur une intrusion présumée d’un avion russe, deux jours après avoir abattu un missile."
+      "ref": "liban-hezbollah",
+      "text": "Le Hezbollah confirme la mort de son chef militaire dans une frappe israélienne et suspend temporairement le blocage de l’aéroport de Beyrouth."
     },
     {
-      "ref": "ukraine-kiev",
-      "text": "À Kiev, 3 000 immeubles sont sans chauffage après la reprise des frappes russes."
+      "ref": "cameroun-bousculade",
+      "text": "Le gouvernement camerounais annonce 21 morts et 31 blessés après une bousculade avant un concert à Yaoundé."
     },
     {
-      "ref": "houthis-riyad",
-      "text": "Un missile houthi intercepté au-dessus de Riyad fait deux morts et 24 blessés."
+      "ref": "joy-vidange",
+      "text": "La gendarmerie concentre ses recherches de Joy Valentin sur un canal progressivement vidé à Bauzemont."
     },
     {
-      "ref": "tchad-boko-haram",
-      "text": "Au Tchad, Boko Haram tue au moins 56 soldats."
+      "ref": "villepin-tribune",
+      "text": "Une tribune de 120 personnalités soutient la candidature de Dominique de Villepin."
     },
     {
-      "ref": "cuba-navire-americain",
-      "text": "Cuba renforce sa défense alors qu’un navire de guerre américain croise au large."
+      "ref": "moldavie-drones",
+      "text": "La Moldavie signale trois drones et une fermeture temporaire d’une partie de son espace aérien."
     },
     {
-      "ref": "pantin-mise-en-examen",
-      "text": "À Pantin, le suspect de la défenestration des jumelles est mis en examen et écroué."
+      "ref": "finistere-bidons",
+      "text": "Des bidons de solution corrosive ont échoué sur le littoral nord du Finistère."
     },
     {
-      "ref": "garantie-emeutes",
-      "text": "La garantie émeutes, financée par les assurances, entre en vigueur au 1er janvier."
-    },
-    {
-      "ref": "dette-mission-bercy",
-      "text": "Avec une dette à 119,6 % du PIB, Bercy missionne quatre économistes."
-    },
-    {
-      "ref": "ebola-rdc",
-      "text": "En RDC, Ebola a fait plus de 7 000 morts."
+      "ref": "urgences-epidemies",
+      "text": "Samu-Urgences de France alerte sur les capacités d’hospitalisation face aux épidémies hivernales."
     }
   ],
   "sections": [
-    {
-      "id": "libertes",
-      "title": "Libertés",
-      "topics": [
-        {
-          "id": "blocage-ou-va-ma-france",
-          "title": "La justice ordonne le blocage du site « Où va ma France ? »",
-          "summary": "Le tribunal judiciaire de Paris a ordonné aux principaux opérateurs de bloquer l’ensemble du site, qui cartographiait des données sur l’immigration et la délinquance. Le jugement, daté du 9 décembre et rendu public le 22, retient des contenus « susceptibles de constituer » une provocation à la discrimination, à la haine et à la violence.",
-          "detail": [
-            "La demande émanait du parquet de Paris. Le juge civil reproche notamment au site de présenter les étrangers comme une menace criminelle et démographique, de corréler des données sans méthode et de justifier la « remigration ».",
-            "Il ne s’agit pas d’une condamnation pénale et le créateur du site n’était pas partie à la procédure. Des opposants à la décision y voient une censure ; des élus et des associations à l’origine de signalements réclamaient une intervention."
-          ],
-          "sources": [
-            {
-              "kind": "article",
-              "label": "Le Rempart",
-              "url": "https://www.le-rempart.org/articles/671"
-            },
-            {
-              "kind": "article",
-              "label": "TSA",
-              "url": "https://www.tsa-algerie.com/france-la-plateforme-dextreme-droite-qui-cartographiait-les-musulmans-bloquee/"
-            },
-            {
-              "kind": "post",
-              "label": "Psyhodelik · 13:54"
-            },
-            {
-              "kind": "post",
-              "label": "Jean-Yves Le Gallou · 23:57"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "securite",
-      "title": "Sécurité et justice",
-      "topics": [
-        {
-          "id": "pantin-mise-en-examen",
-          "title": "Jumelles défenestrées à Pantin : le suspect mis en examen et écroué",
-          "summary": "L’homme de 48 ans soupçonné d’avoir défenestré mercredi les jumelles de trois mois de son ancienne compagne a été mis en examen pour meurtre et tentatives de meurtre, puis placé en détention provisoire.",
-          "detail": [
-            "Une enfant est morte et sa sœur restait en réanimation, avec un pronostic vital engagé. La mise en examen vise aussi une tentative de meurtre sur la mère.",
-            "Le suspect, qui n’est pas le père des enfants, conteste les faits malgré des témoignages concordants. Il reste présumé innocent."
-          ],
-          "sources": [
-            {
-              "kind": "article",
-              "label": "Crimesite",
-              "url": "https://crimesite.com/fr/bebes-defenestres-a-pantin-le-suspect-mis-en-examen-pour-meurtre-65942183"
-            },
-            {
-              "kind": "post",
-              "label": "Europe 1 · 15:08"
-            },
-            {
-              "kind": "post",
-              "label": "Le Parisien · 15:08"
-            }
-          ]
-        },
-        {
-          "id": "villejuif-fusillade",
-          "title": "Villejuif : un mort et un blessé grave par balles le jour de Noël",
-          "summary": "Des tirs rue Youri-Gagarine ont fait un mort et un blessé grave vendredi en fin de matinée. Plusieurs suspects ont pris la fuite.",
-          "detail": [
-            "Le parquet de Créteil a ouvert une enquête. La piste d’un règlement de comptes était examinée."
-          ],
-          "sources": [
-            {
-              "kind": "article",
-              "label": "Actu17",
-              "url": "https://actu17.fr/faits-divers/villejuif-un-mort-et-un-blesse-grave-apres-des-coups-de-feu-en-pleine-rue.html"
-            },
-            {
-              "kind": "post",
-              "label": "Le Parisien · 22:49"
-            }
-          ]
-        },
-        {
-          "id": "saint-savournin-agression",
-          "title": "Bouches-du-Rhône : une femme meurt un mois après une attaque au marteau",
-          "summary": "Véronique Bruno, agressée devant son domicile à Saint-Savournin le 26 novembre, est morte à l’hôpital le 23 décembre.",
-          "detail": [
-            "Trois personnes avaient été attaquées, dont son mari. Un passant avait maîtrisé l’agresseur présumé, un habitant du village placé ensuite en garde à vue."
-          ],
-          "sources": [
-            {
-              "kind": "article",
-              "label": "Actu17",
-              "url": "https://actu17.fr/faits-divers/saint-savournin-agressee-a-coups-de-marteau-devant-chez-elle-une-femme-decede.html"
-            },
-            {
-              "kind": "post",
-              "label": "Le Parisien · 18:16"
-            }
-          ]
-        },
-        {
-          "id": "kessaci-menaces",
-          "title": "Amine Kessaci de nouveau menacé après son soutien à Raphaël Glucksmann",
-          "summary": "Un message adressé sur X à la DZ Mafia a visé le militant marseillais contre le narcotrafic, dont deux frères ont été tués.",
-          "detail": [
-            "Raphaël Glucksmann a dénoncé un appel au meurtre et demandé des sanctions contre les auteurs ainsi que la suppression des comptes de groupes mafieux."
-          ],
-          "sources": [
-            {
-              "kind": "article",
-              "label": "Entrevue",
-              "url": "https://entrevue.fr/politique/il-reste-encore-un-frere-amine-kessaci-vise-par-un-message-adresse-a-la-dz/"
-            },
-            {
-              "kind": "post",
-              "label": "Le Parisien | politique · 03:42"
-            }
-          ]
-        },
-        {
-          "id": "suez-cyberattaque",
-          "title": "Cyberattaque : les portails d’abonnés de Suez suspendus",
-          "summary": "Suez a confirmé un incident de sécurité sur son portail « Tout sur mon eau » et suspendu l’accès par précaution. Un relevé spécialisé recense 27 portails de services d’eau hors service.",
-          "detail": [
-            "Aucune interruption de la distribution d’eau potable n’a été établie et aucune fuite de données personnelles n’était publiquement confirmée."
-          ],
-          "sources": [
-            {
-              "kind": "article",
-              "label": "FrenchBreaches",
-              "url": "https://frenchbreaches.com/blog/cyberattaque-suez-liste-villes-sites-eau-concernes"
-            },
-            {
-              "kind": "post",
-              "label": "Tribune Populaire🌐 · 13:28"
-            }
-          ]
-        },
-        {
-          "id": "la-ciotat-piratage",
-          "title": "La Ciotat : le site de la ville piraté le jour de Noël",
-          "summary": "Le site communal affichait encore samedi un message de l’auteur présumé, qui revendique le vol de plus de 11 Go de données, dont des pièces d’identité.",
-          "detail": [
-            "La mairie n’avait pas confirmé le vol de données et les volumes annoncés restent invérifiés. La prudence s’impose face aux messages se présentant comme venant des services municipaux."
-          ],
-          "sources": [
-            {
-              "kind": "article",
-              "label": "MCE TV",
-              "url": "https://mcetv.ouest-france.fr/2026/la-ciotat-piratage-donnees-pieces-identite/"
-            },
-            {
-              "kind": "post",
-              "label": "Le Parisien · 13:34"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "economie",
-      "title": "Économie et territoires",
-      "topics": [
-        {
-          "id": "garantie-emeutes",
-          "title": "Émeutes : la nouvelle garantie d’assurance s’appliquera au 1er janvier",
-          "summary": "Le décret publié le 23 décembre crée un mécanisme d’indemnisation géré par la Caisse centrale de réassurance et financé par une contribution prélevée sur les assurances de dommages.",
-          "detail": [
-            "La qualification d’émeute suppose plus de 150 participants et un préjudice dépassant un seuil fixé par arrêté. La surprime est plafonnée par la loi à 1,5 %.",
-            "Le dispositif fait débat : ses critiques y voient un transfert du coût des violences vers les assurés."
-          ],
-          "sources": [
-            {
-              "kind": "article",
-              "label": "LCP",
-              "url": "https://lcp.fr/actualites/pillages-et-degradations-du-17-octobre-la-garantie-emeutes-entrera-en-vigueur-le-1er"
-            },
-            {
-              "kind": "post",
-              "label": "Le Point · 23:13"
-            },
-            {
-              "kind": "post",
-              "label": "CNEWS · 07:00"
-            }
-          ]
-        },
-        {
-          "id": "dette-mission-bercy",
-          "title": "Dette publique : Bercy confie une nouvelle mission à quatre économistes",
-          "summary": "Xavier Jaravel, Xavier Ragot, Jean-Luc Tavernier et Natacha Valla doivent proposer des pistes de redressement d’ici au 15 février.",
-          "detail": [
-            "Selon l’Insee, la dette atteignait 3 631,2 milliards d’euros, soit 119,6 % du PIB, à la fin du troisième trimestre."
-          ],
-          "sources": [
-            {
-              "kind": "article",
-              "label": "Économie Matin",
-              "url": "https://www.economiematin.fr/dette-publique-bercy-economistes-grece-italie-reformes-2027"
-            },
-            {
-              "kind": "post",
-              "label": "Le JDD · 10:44"
-            }
-          ]
-        },
-        {
-          "id": "stellantis-arrets",
-          "title": "Stellantis suspendra des lignes à Sochaux et à Rennes en février",
-          "summary": "Annoncée le 24 décembre, la mesure vise à réduire les stocks face à une demande ralentie.",
-          "detail": [
-            "Rennes-La Janais sera à l’arrêt du 1er au 28 février 2027. Sochaux connaîtra sept jours et demi supplémentaires de chômage technique."
-          ],
-          "sources": [
-            {
-              "kind": "article",
-              "label": "Anadolu",
-              "url": "https://www.aa.com.tr/fr/france/france-stellantis-suspendra-sa-production-%C3%A0-rennes-et-%C3%A0-sochaux-en-f%C3%A9vrier/4169964"
-            },
-            {
-              "kind": "post",
-              "label": "François Asselineau 🇫🇷 · 09:28"
-            }
-          ]
-        },
-        {
-          "id": "alpine-a390",
-          "title": "Risque d’incendie : 1 152 Alpine A390 en circulation à immobiliser",
-          "summary": "Renault demande aux propriétaires de ne plus conduire ces véhicules en raison d’un défaut de l’onduleur du moteur arrière.",
-          "detail": [
-            "Ce défaut peut provoquer une surchauffe et un risque d’incendie. Le chiffre de 1 800 véhicules, également diffusé, inclut des voitures qui ne circulent pas."
-          ],
-          "sources": [
-            {
-              "kind": "article",
-              "label": "Boursorama avec AFP",
-              "url": "https://www.boursorama.com/bourse/actualites/renault-immobilise-plus-de-1-100-voitures-alpine-pour-risque-d-incendie-1bfac8767cecb58e21d1c15524a2260e"
-            },
-            {
-              "kind": "post",
-              "label": "Agence France-Presse · 13:00"
-            }
-          ]
-        },
-        {
-          "id": "rer-b-interruption",
-          "title": "RER B : plusieurs semaines de réparations entre Antony et Le Guichet",
-          "summary": "Aucune date de reprise n’est fixée après l’incendie survenu le 19 décembre dans un local de signalisation à Massy-Palaiseau.",
-          "detail": [
-            "De nombreux câbles ont brûlé. La RATP devait faire un nouveau point en début de semaine prochaine."
-          ],
-          "sources": [
-            {
-              "kind": "article",
-              "label": "Sortiraparis",
-              "url": "https://www.sortiraparis.com/actualites/a-paris/articles/361976-rer-b-le-point-sur-la-coupure-entre-antony-et-le-guichet-avant-le-nouvel-an"
-            },
-            {
-              "kind": "post",
-              "label": "Le Parisien · 19:17"
-            }
-          ]
-        },
-        {
-          "id": "sainte-soline-derogation",
-          "title": "Sainte-Soline : l’État ouvre la voie au remplissage de la réserve d’eau",
-          "summary": "Les préfectures concernées ont accordé une dérogation à la protection d’espèces d’oiseaux, assortie de mesures d’évitement et de compensation.",
-          "detail": [
-            "Une autorisation de prélèvement reste attendue. Les partisans des réserves y voient une assurance contre la sécheresse ; les opposants dénoncent un accaparement de l’eau et des recours sont envisagés."
-          ],
-          "sources": [
-            {
-              "kind": "article",
-              "label": "Ouest-France",
-              "url": "https://www.ouest-france.fr/environnement/eau/mega-bassine/bassines-feu-vert-au-remplissage-a-sainte-soline-passage-en-force-selon-les-opposants-007ce254-ff95-11f1-941a-fad2d65d6924"
-            },
-            {
-              "kind": "post",
-              "label": "Le JDD · 12:13"
-            }
-          ]
-        },
-        {
-          "id": "bhv-fermeture",
-          "title": "Le BHV Marais et le BHV Parly 2 ferment dimanche soir",
-          "summary": "Les deux magasins baisseront définitivement le rideau le 27 décembre, deux semaines plus tôt que prévu.",
-          "detail": [
-            "La société exploitante est en redressement judiciaire. Environ 650 salariés sont concernés et le tribunal doit statuer le 11 janvier."
-          ],
-          "sources": [
-            {
-              "kind": "article",
-              "label": "Sortiraparis",
-              "url": "https://www.sortiraparis.com/actualites/a-paris/articles/361936-bhv-marais-a-paris-vers-une-fermeture-definitive-en-janvier-2027-apres-170-ans-d-histoire"
-            },
-            {
-              "kind": "post",
-              "label": "Boulevard Voltaire · 10:47"
-            }
-          ]
-        }
-      ]
-    },
     {
       "id": "politique",
       "title": "Politique",
       "topics": [
         {
-          "id": "lisnard-audiovisuel",
-          "title": "Présidentielle : David Lisnard renonce à privatiser France 2",
-          "summary": "Le candidat de Nouvelle Énergie abandonne cette proposition et mise désormais sur la fermeture de chaînes publiques.",
+          "id": "villepin-tribune",
+          "title": "120 personnalités soutiennent la candidature de Dominique de Villepin",
+          "summary": "Une tribune publiée dans La Tribune Dimanche appelle à la victoire de Dominique de Villepin à la présidentielle de 2027. Ses 120 signataires présentent l’ancien Premier ministre comme une alternative aux candidats qui, selon eux, opposent les Français entre eux. Le texte réunit des élus, des responsables politiques et des personnalités de la société civile. Le texte fixe cinq exigences pour le prochain mandat présidentiel.",
           "detail": [
-            "Il juge que le marché publicitaire ne permet pas cette privatisation et vise plus d’un milliard d’euros d’économies après audit. Sarah Knafo défend au contraire la privatisation de l’audiovisuel public."
+            "Les signataires défendent notamment la justice sociale, la solidarité nationale et la capacité d’action de l’État. Parmi eux figurent Laurent de Gaulle, petit-neveu du général, le sportif Pascal Gentil et l’historien Michel Fourcade, selon La Dépêche. La candidature de Villepin a été annoncée en novembre. Il doit encore réunir les parrainages nécessaires à sa présence au premier tour."
           ],
           "sources": [
             {
               "kind": "article",
-              "label": "Beloud, d’après Capital",
-              "url": "https://www.beloud.com/news/154182384"
+              "label": "La Tribune Dimanche",
+              "url": "https://www.latribune.fr/article/la-tribune-dimanche/opinions/49271353137571/opinion-nous-souhaitons-la-victoire-de-dominique-de-villepin-par-120-personnalites-politiques-et-de-la-societe-civile"
+            },
+            {
+              "kind": "article",
+              "label": "La Dépêche",
+              "url": "https://www.ladepeche.fr/2026/12/27/presidentielle-2027-un-double-medaille-olympique-un-petit-neveu-de-charles-de-gaulle-120-personnalites-publient-une-tribune-en-soutien-a-dominique-de-13721596.php"
             },
             {
               "kind": "post",
-              "label": "Jon De Lorraine · 14:59"
+              "label": "Le Parisien · 13:28"
+            }
+          ]
+        },
+        {
+          "id": "glucksmann-russie",
+          "title": "Glucksmann met en garde contre des candidats qui soumettraient la France à Moscou",
+          "summary": "Raphaël Glucksmann a mis en garde dimanche contre des candidats à la présidentielle qui, selon lui, soumettraient la France à Vladimir Poutine. Dans un message publié sur X après les soupçons de violations de l’espace aérien finlandais, le candidat social-démocrate a estimé que la liberté de la France dépendait de celle de l’Europe. Il a également appelé à une Europe libre.",
+          "detail": [
+            "Les propos du député européen visent des adversaires régulièrement critiqués sur leur position à l’égard de la Russie, dont Marine Le Pen et Jean-Luc Mélenchon, selon l’AFP. La Finlande soupçonne un avion militaire russe d’avoir pénétré son espace aérien vendredi. Les autorités finlandaises examinent les circonstances de cet incident."
+          ],
+          "sources": [
+            {
+              "kind": "article",
+              "label": "AFP / France 24",
+              "url": "https://www.france24.com/fr/info-en-continu/20261227-menaces-russes-en-finlande-glucksmann-met-en-garde-contre-les-candidats-qui-veulent-soumettre-la-france-%C3%A0-poutine"
+            },
+            {
+              "kind": "article",
+              "label": "Franceinfo",
+              "url": "https://www.franceinfo.fr/elections/raphael-glucksmann-met-en-garde-contre-les-candidats-qui-veulent-soumettre-la-france-a-poutine-apres-les-violations-presumees-de-l-espace-aerien-finlandais_8346086.html"
             },
             {
               "kind": "post",
-              "label": "Sarah Knafo · 18:15"
+              "label": "Le Parisien | politique · 15:57"
+            }
+          ]
+        },
+        {
+          "id": "lecornu-animaux",
+          "title": "Lecornu veut accélérer l’application de son plan contre la maltraitance animale",
+          "summary": "Sébastien Lecornu souhaite accélérer le déploiement du plan de protection animale présenté fin juillet, rapporte Le Parisien dimanche. Plusieurs mesures restent à l’étude, notamment le renforcement des sanctions visant les personnes condamnées pour mauvais traitements. Le Premier ministre suit personnellement ce dossier, indique le quotidien, alors que des refuges décrivent des difficultés liées aux abandons. Le quotidien évoque la situation de refuges confrontés aux abandons.",
+          "detail": [
+            "Le gouvernement avait présenté un plan d’action destiné à mieux protéger les animaux. Des responsables de refuges constatent aussi des demandes d’abandon motivées par les difficultés financières des propriétaires, notamment le coût des soins vétérinaires. Le calendrier précis des mesures encore examinées reste à préciser."
+          ],
+          "sources": [
+            {
+              "kind": "article",
+              "label": "Le Parisien",
+              "url": "https://www.leparisien.fr/politique/maltraitance-animale-sebastien-lecornu-veut-accelerer-la-mise-en-place-de-son-plan-un-sujet-quil-suit-personnellement-27-12-2026-4CBOVWL3RVDPFA3HVYLKLJEUZA.php"
+            },
+            {
+              "kind": "article",
+              "label": "Gouvernement",
+              "url": "https://www.info.gouv.fr/actualite/protection-animale-le-gouvernement-presente-un-plan-d-action"
+            },
+            {
+              "kind": "post",
+              "label": "Le Parisien · 17:26"
+            }
+          ]
+        },
+        {
+          "id": "lecornu-guyane",
+          "title": "Lecornu se rendra en Guyane auprès des militaires engagés contre l’orpaillage illégal",
+          "summary": "Sébastien Lecornu doit se rendre en Guyane le 31 décembre auprès des militaires engagés dans la lutte contre l’orpaillage illégal, rapporte Le Monde dimanche. Ce déplacement doit mettre en lumière leur mission sur le territoire guyanais. Le Premier ministre prévoit de passer le dernier jour de l’année auprès de ces forces.",
+          "detail": [],
+          "sources": [
+            {
+              "kind": "article",
+              "label": "Le Monde",
+              "url": "https://www.lemonde.fr/politique/article/2026/12/27/sebastien-lecornu-se-rendra-en-guyane-le-31-decembre-aupres-des-militaires-qui-luttent-contre-l-orpaillage-illegal_6825875_823448.html"
+            },
+            {
+              "kind": "post",
+              "label": "Europe 1 · 15:40"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "france",
+      "title": "France et territoires",
+      "topics": [
+        {
+          "id": "grande-motte-manege",
+          "title": "Une fillette de six ans meurt après un accident de manège à La Grande-Motte",
+          "summary": "Une fillette de six ans est morte dimanche après un accident de manège à La Grande-Motte, dans l’Hérault. Transportée au CHU de Montpellier dans un état grave, elle a succombé à ses blessures. Le parquet de Montpellier a ouvert une enquête, notamment pour homicide involontaire. Des personnes ont été placées en garde à vue pour être entendues sur les circonstances des faits.",
+          "detail": [
+            "Le maire, Stéphan Rossignol, a indiqué que l’enfant se trouvait avec ses grands-parents et avait chuté d’une nacelle. Des constatations techniques ont été réalisées sur l’attraction. Les premières informations divergent sur le déroulement exact de la chute. La municipalité a annoncé l’annulation de la manifestation Game of Drones prévue à la station."
+          ],
+          "sources": [
+            {
+              "kind": "article",
+              "label": "TF1 Info",
+              "url": "https://www.tf1info.fr/justice-faits-divers/info-tf1-lci-deces-d-une-fillette-apres-une-chute-dans-un-manege-a-la-grande-motte-2485071.html"
+            },
+            {
+              "kind": "post",
+              "label": "Le Parisien · 18:45"
+            }
+          ]
+        },
+        {
+          "id": "finistere-bidons",
+          "title": "Des bidons de produit corrosif échouent sur les plages du Nord-Finistère",
+          "summary": "Une dizaine de bidons contenant une solution caustique avaient été récupérés samedi sur le littoral du Nord-Finistère, selon la préfecture maritime de l’Atlantique citée par France 3. Des échouages ont été signalés notamment à Plouguerneau, Porspoder et au Conquet. Les maires appellent les promeneurs à ne pas toucher les récipients, dont le contenu peut provoquer des brûlures. Les derniers bidons mentionnés se seraient échoués dans la nuit de vendredi à samedi.",
+          "detail": [
+            "Les bidons sont verts, fermés par un bouchon bleu et contiennent une solution alcaline corrosive, selon Vigipol. Leur provenance n’est pas établie. Les élus locaux appellent à la prudence face à ces récipients retrouvés sur le littoral breton."
+          ],
+          "sources": [
+            {
+              "kind": "article",
+              "label": "France 3 Bretagne",
+              "url": "https://france3-regions.franceinfo.fr/bretagne/finistere/il-ne-faut-pas-les-toucher-alerte-aux-bidons-toxiques-echoues-sur-les-plages-du-finistere-les-maires-appellent-a-la-grande-prudence-3472154.html"
+            },
+            {
+              "kind": "article",
+              "label": "Le Parisien",
+              "url": "https://www.leparisien.fr/finistere-29/des-bidons-de-soude-hautement-corrosive-echoues-sur-le-littoral-finisterien-27-12-2026-K2FNR2OCBJBVTPSGLR4Y5BZ55A.php"
+            },
+            {
+              "kind": "post",
+              "label": "Le Parisien · 10:21"
+            }
+          ]
+        },
+        {
+          "id": "joy-vidange",
+          "title": "Les recherches de Joy Valentin se concentrent sur un canal de Bauzemont",
+          "summary": "Les recherches de Joy Valentin, 15 ans, se poursuivent autour d’un canal à Bauzemont, en Meurthe-et-Moselle. La gendarmerie privilégie à ce stade la thèse accidentelle, après la découverte de plusieurs effets personnels de l’adolescente. Des opérations de pompage ont commencé dimanche pour abaisser progressivement le niveau de l’eau et permettre aux enquêteurs d’examiner les lieux. La baisse du niveau de l’eau doit faciliter les recherches.",
+          "detail": [
+            "Le lieutenant-colonel Pascal Kleck a expliqué sur franceinfo que la vidange pourrait durer au moins une semaine. Le téléphone et la trottinette de l’adolescente ont notamment été retrouvés. L’accès au secteur est restreint pendant les opérations. Aucun dénouement n’était annoncé au bouclage."
+          ],
+          "sources": [
+            {
+              "kind": "article",
+              "label": "Franceinfo",
+              "url": "https://www.franceinfo.fr/faits-divers/disparition-de-joy-la-these-accidentelle-est-privilegiee-et-les-recherches-se-poursuivent-autour-du-canal-qui-va-etre-vide-lentement-explique-la-gendarmerie_8345894.html"
+            },
+            {
+              "kind": "article",
+              "label": "France 24",
+              "url": "https://www.france24.com/fr/info-en-continu/20261227-vaste-op%C3%A9ration-de-vidange-d-un-canal-pour-retrouver-une-adolescente-disparue-en-meurthe-et-moselle"
+            },
+            {
+              "kind": "post",
+              "label": "Europe 1 · 14:35"
+            }
+          ]
+        },
+        {
+          "id": "chasse-somme",
+          "title": "Un adolescent de 17 ans meurt lors d’une chasse dans la Somme",
+          "summary": "Une enquête a été ouverte après la mort d’un adolescent de 17 ans lors d’une partie de chasse samedi à Cannessières, dans la Somme. Le parquet d’Amiens privilégie la thèse accidentelle à la lumière des premières constatations. Les investigations ont été confiées à la brigade de recherches de la gendarmerie d’Abbeville, a indiqué dimanche la préfecture. Le décès est survenu samedi matin.",
+          "detail": [
+            "Le parquet a précisé que les premières constatations paraissaient corroborer les déclarations du cousin de la victime, présent sur les lieux. Celui-ci a porté les premiers secours et alerté le Samu. L’enquête doit établir les circonstances précises du décès."
+          ],
+          "sources": [
+            {
+              "kind": "article",
+              "label": "Le Parisien / AFP",
+              "url": "https://www.leparisien.fr/faits-divers/jeune-de-17-ans-tue-lors-dune-partie-de-chasse-dans-la-somme-une-enquete-ouverte-la-these-accidentelle-privilegiee-27-12-2026-HOYA4MWGYBGQ3OC7WROMCZLB2I.php"
+            },
+            {
+              "kind": "article",
+              "label": "Courrier picard",
+              "url": "https://www.courrier-picard.fr/id769104/article/2026-12-27/il-chassait-pigeon-cannessieres-et-les-chasseurs-sous-le-choc-apres-le-deces-dun"
+            },
+            {
+              "kind": "post",
+              "label": "Le Parisien · 19:23"
+            }
+          ]
+        },
+        {
+          "id": "urgences-epidemies",
+          "title": "Grippe et bronchiolite maintiennent une forte pression sur les urgences",
+          "summary": "Les épidémies de grippe, de bronchiolite et de Covid mettent sous pression les services d’urgence, a alerté dimanche Agnès Ricard-Hibon, porte-parole de Samu-Urgences de France. Elle souligne surtout le manque de capacités d’hospitalisation pour les patients qui doivent être admis après leur passage aux urgences. L’organisation demande au gouvernement des mesures pour répondre à ces tensions. Elle décrit notamment des patients en détresse respiratoire.",
+          "detail": [
+            "La médecin décrit une augmentation des appels au Samu et des difficultés de régulation liées au manque de personnel. Les infections peuvent aussi aggraver des maladies chroniques et entraîner des détresses respiratoires. Ses observations portent sur les conditions d’accueil et d’hospitalisation pendant la période de fin d’année."
+          ],
+          "sources": [
+            {
+              "kind": "article",
+              "label": "Franceinfo",
+              "url": "https://www.franceinfo.fr/sante/hopital/ca-reste-tres-tendu-dans-les-hopitaux-constate-samu-urgences-de-france-qui-attend-toujours-des-mesures-de-la-part-du-gouvernement_8345873.html"
+            },
+            {
+              "kind": "article",
+              "label": "Le Parisien",
+              "url": "https://www.leparisien.fr/societe/sante/tres-tendu-dans-les-structures-durgence-grippe-bronchiolite-et-covid-mettent-sous-pression-les-hopitaux-alerte-la-porte-parole-du-samu-27-12-2026-QV5OVUFYEFAQVLAGFMWJ34TNXE.php"
+            },
+            {
+              "kind": "post",
+              "label": "Le Parisien · 16:00"
+            }
+          ]
+        },
+        {
+          "id": "boisserie-classement",
+          "title": "La Boisserie, ancienne demeure de De Gaulle, est classée monument historique",
+          "summary": "La maison du général de Gaulle à Colombey-les-Deux-Églises, en Haute-Marne, a été classée au titre des monuments historiques avec l’accord de ses héritiers, a annoncé dimanche la ministre de la Culture Catherine Pégard. Le classement concerne également le parc, la prairie et les murs de la propriété. Le domaine reste la propriété de la famille.",
+          "detail": [
+            "La procédure avait été engagée fin 2025. Les trois propriétaires s’y étaient d’abord opposés et le ministère avait préparé une procédure de classement d’office. Le département assure la gestion du domaine depuis cette année, selon Le Monde. La ministre a salué la protection de ce lieu lié à l’histoire de la France libre et de la Ve République."
+          ],
+          "sources": [
+            {
+              "kind": "article",
+              "label": "Le Monde / AFP",
+              "url": "https://www.lemonde.fr/culture/article/2026/12/27/la-maison-du-general-de-gaulle-a-colombey-les-deux-eglises-classee-monument-historique_6825876_3246.html"
+            },
+            {
+              "kind": "article",
+              "label": "Franceinfo",
+              "url": "https://www.franceinfo.fr/culture/patrimoine/l-ancienne-maison-du-general-de-gaulle-classee-monument-historique_8345969.html"
+            },
+            {
+              "kind": "post",
+              "label": "Le Parisien · 13:24"
             }
           ]
         }
@@ -388,225 +287,122 @@
       "title": "International",
       "topics": [
         {
-          "id": "finlande-russie",
-          "title": "Finlande : après un missile abattu, un avion russe soupçonné d’intrusion",
-          "summary": "Helsinki enquête sur une violation présumée de son espace aérien vendredi soir, deux jours après avoir abattu un missile de croisière venu de Russie.",
+          "id": "liban-hezbollah",
+          "title": "Le Hezbollah confirme la mort de son chef militaire et suspend le blocage de l’aéroport",
+          "summary": "Le Hezbollah a confirmé dimanche la mort de son chef militaire Bilal Abou Issa dans une frappe israélienne au sud de Beyrouth. Le mouvement a suspendu pendant dix-huit heures le blocage des accès à l’aéroport pour permettre les funérailles. Les autorités aéroportuaires ont annoncé la reprise du trafic. Le président libanais Joseph Aoun a condamné une nouvelle série de frappes dans l’est du pays.",
           "detail": [
-            "Le président Alexander Stubb juge que l’engin était très probablement un Kh-101 chargé d’explosifs, sans indice d’une attaque délibérée contre la Finlande.",
-            "L’ambassadeur russe a été convoqué. L’armée de l’air finlandaise indique avoir été avertie par le contrôle aérien de Saint-Pétersbourg avant l’entrée du missile."
+            "Le ministère libanais de la Santé a annoncé trois morts et deux blessés dans la frappe près de la capitale. L’armée israélienne dit avoir également visé des installations du Hezbollah dans la région de la Bekaa. Joseph Aoun a dénoncé une dangereuse escalade. Le mouvement a indiqué qu’il entendait poursuivre ses protestations ultérieurement."
           ],
           "sources": [
             {
               "kind": "article",
-              "label": "Ouest-France",
-              "url": "https://www.ouest-france.fr/europe/russie/missile-russe-nouvel-incident-aerien-ce-que-lon-sait-des-violations-presumees-de-lespace-aerien-finlandais-ca3e7a20-00fe-11f2-8655-5e6c9321deed"
+              "label": "France 24",
+              "url": "https://www.france24.com/fr/moyen-orient/20261227-en-direct-un-haut-responsable-du-hezbollah-tu%C3%A9-par-une-frappe-isra%C3%A9lienne-au-sud-de-beyrouth"
+            },
+            {
+              "kind": "article",
+              "label": "Le Monde / AFP",
+              "url": "https://www.lemonde.fr/international/article/2026/12/27/liban-le-hezbollah-confirme-la-mort-de-son-chef-militaire-dans-une-frappe-d-israel-au-sud-de-beyrouth_6825664_3210.html"
             },
             {
               "kind": "post",
-              "label": "Le Parisien | politique · 22:46"
+              "label": "Le Parisien · 10:00"
             }
           ]
         },
         {
-          "id": "ukraine-kiev",
-          "title": "Kiev privée de chauffage dès la fin de la trêve de Noël",
-          "summary": "La Russie a repris ses frappes balistiques dans la nuit. Volodymyr Zelensky fait état de 3 000 immeubles sans chauffage.",
+          "id": "cameroun-bousculade",
+          "title": "Au Cameroun, une bousculade avant un concert de Tiakola fait 21 morts",
+          "summary": "Le gouvernement camerounais a annoncé dimanche un bilan de 21 morts et 31 blessés après une bousculade survenue avant un concert du rappeur français Tiakola à Yaoundé. Le mouvement de foule s’est produit aux abords du stade militaire de Ngoa-Ekellé. Les premiers bilans diffusés dans la matinée faisaient état d’un nombre de victimes inférieur.",
           "detail": [
-            "Il affirme que des centaines de milliers d’habitants manquent d’électricité ou d’eau et réclame une désescalade. Moscou et Kiev s’accusent d’avoir violé la trêve."
+            "Le bilan a été communiqué par le cabinet du Premier ministre, rapportent les médias camerounais. Des milliers de personnes étaient attendues pour le concert. Les circonstances précises du mouvement de foule doivent encore être établies."
           ],
           "sources": [
             {
               "kind": "article",
-              "label": "Libnanews",
-              "url": "https://libnanews.com/kyiv-3-000-immeubles-prives-de-chauffage-apres-la-treve-de-noel-selon-zelensky/"
+              "label": "Actu Cameroun",
+              "url": "https://actucameroun.com/2026/12/27/bousculade-au-concert-de-tiakola-le-gouvernement-annonce-21-morts-et-31-blesses/"
+            },
+            {
+              "kind": "article",
+              "label": "Associated Press",
+              "url": "https://apnews.com/article/cameroon-stampede-french-rapper-tiakola-concert-killed-2f01f474e6097b44f3e03a3930d94324"
             },
             {
               "kind": "post",
-              "label": "Agence France-Presse · 18:00"
-            },
-            {
-              "kind": "post",
-              "label": "Le Parisien · 00:32"
+              "label": "Le Parisien · 16:33"
             }
           ]
         },
         {
-          "id": "houthis-riyad",
-          "title": "Riyad : deux morts après l’interception d’un missile houthi",
-          "summary": "Des débris ont tué deux femmes et blessé 24 personnes dans la capitale saoudienne.",
+          "id": "moldavie-drones",
+          "title": "La Moldavie signale trois drones et ferme brièvement une partie de son espace aérien",
+          "summary": "Les autorités moldaves ont signalé dimanche la détection de trois drones venus de la direction de l’Ukraine. Une partie de l’espace aérien du nord du pays a été brièvement fermée. Un appareil s’est écrasé à Mihaileni, selon les autorités, qui indiquent que les fragments retrouvés ressemblent à ceux d’un drone russe. Le ministère des Affaires étrangères a dénoncé ces incidents.",
           "detail": [
-            "Les Houthis présentent leurs tirs comme des représailles aux bombardements de centrales au Yémen. Il s’agit de la première attaque meurtrière sur Riyad depuis octobre."
+            "L’armée moldave a également signalé un survol non autorisé et la réouverture de l’espace aérien après le départ de l’appareil concerné. Chisinau a rappelé les risques que la guerre menée par la Russie contre l’Ukraine fait peser sur la sécurité de ses habitants. L’identification des fragments reste présentée comme préliminaire."
           ],
           "sources": [
             {
               "kind": "article",
-              "label": "Ouest-France",
-              "url": "https://www.ouest-france.fr/monde/arabie-saoudite/larabie-saoudite-ciblee-par-de-nouvelles-attaques-houthies-deux-morts-et-plusieurs-blesses-apres-linterception-dun-missile-a-riyad-fd144bb8-014a-11f2-a58a-82dd8596aa49"
+              "label": "Moldpres / ministère des Affaires étrangères",
+              "url": "https://www.moldpres.md/rom/politica/mae-condamna-incalcarile-repetate-ale-spatiului-aerian-national-astfel-de-incidente-sunt-inadmisibile-si-constituie-incalcari-grave-ale-suveranitatii-r-moldova"
+            },
+            {
+              "kind": "article",
+              "label": "Franceinfo / AFP",
+              "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/trois-drones-detectes-en-moldavie-une-partie-de-l-espace-aerien-brievement-ferme_8345939.html"
             },
             {
               "kind": "post",
-              "label": "CNEWS · 18:34"
+              "label": "Le Parisien · 14:52"
             }
           ]
         },
         {
-          "id": "tchad-boko-haram",
-          "title": "Tchad : au moins 56 soldats tués par Boko Haram",
-          "summary": "L’armée tchadienne fait aussi état de 145 blessés après de violents combats dans la région du lac Tchad.",
+          "id": "serbie-presidentielle",
+          "title": "La présidentielle serbe se déroule avec une faible participation à 18 heures",
+          "summary": "Les électeurs serbes étaient appelés dimanche à élire leur président après la démission d’Aleksandar Vučić. À 18 heures, la participation atteignait 30,17 % des inscrits, hors Kosovo, selon le directeur de l’institut national de statistique. Les bureaux de vote devaient fermer à 20 heures. Le candidat soutenu par la Liste étudiante, Radomir Saicic, était présenté comme favori.",
           "detail": [
-            "Le commandant de la zone figure parmi les morts. L’armée affirme avoir tué plus de 200 combattants, un bilan non vérifié. Emmanuel Macron a condamné l’attaque."
+            "Environ 6,4 millions d’électeurs étaient inscrits. Le mouvement étudiant, devenu majoritaire au Parlement après les législatives d’octobre, passe son premier test présidentiel. Le parti de Vučić n’a pas présenté de candidat. Aucun résultat définitif n’était disponible à l’heure du bouclage."
           ],
           "sources": [
             {
               "kind": "article",
-              "label": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack"
+              "label": "Tanjug",
+              "url": "https://www.tanjug.rs/srbija/politika/309801/josipovic-do-18-sati-na-izbore-izaslo-3017-odsto-upisanih-biraca/vest"
+            },
+            {
+              "kind": "article",
+              "label": "Le Soir / AFP",
+              "url": "https://www.lesoir.be/790525/article/2026-12-27/serbie-premier-test-electoral-pour-le-mouvement-etudiant-marque-par-une-faible"
             },
             {
               "kind": "post",
-              "label": "Europe 1 · 07:40"
+              "label": "Europe 1 · 14:50"
             }
           ]
         },
         {
-          "id": "cuba-navire-americain",
-          "title": "Cuba se prépare, un navire de guerre américain repéré au large",
-          "summary": "L’USS Hershel « Woody » Williams a été filmé jeudi près des côtes cubaines, après des exercices américains dans la région et des menaces d’intervention de Donald Trump.",
+          "id": "ukraine-usine",
+          "title": "Kiev revendique une frappe contre une usine dans la région de Briansk",
+          "summary": "Volodymyr Zelensky a affirmé dimanche que l’Ukraine avait frappé une usine dans la région russe de Briansk. Le président ukrainien a présenté l’opération comme une première contre une cible en Russie réalisée avec des capacités de frappe ukrainiennes. Selon lui, l’établissement produit des composants destinés aux missiles russes. La revendication émane des autorités ukrainiennes. Kiev avait déjà annoncé un tir cette semaine dans un territoire ukrainien occupé.",
           "detail": [
-            "La Havane dit avoir renforcé ses préparatifs de défense. Le président américain a déclaré : « On verra ce qui se passe avec Cuba. » Aucun plan d’intervention n’est confirmé."
+            "Le président a fait cette annonce sur Facebook, rapporte franceinfo avec l’AFP. Kiev avait déjà revendiqué cette semaine un tir sur un territoire ukrainien occupé. Les informations disponibles au bouclage ne permettent pas d’établir indépendamment l’étendue des dégâts sur le site russe."
           ],
           "sources": [
             {
               "kind": "article",
-              "label": "Ouest-France",
-              "url": "https://www.ouest-france.fr/monde/cuba/un-navire-de-guerre-americain-repere-au-large-de-cuba-sur-fond-de-menaces-de-donald-trump-denvahir-lile-c0b86f2e-00d1-11f2-a58a-82dd8596aa49"
+              "label": "Franceinfo / AFP",
+              "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/volodymyr-zelensky-affirme-que-l-ukraine-a-frappe-une-usine-en-russie-pour-la-premiere-fois-avec-son-missile-balistique-fp-7_8346053.html"
             },
             {
               "kind": "article",
-              "label": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far"
+              "label": "Kyiv Independent",
+              "url": "https://kyivindependent.com/ukrainian-fp-7-missile-reportedly-strikes-russian-electronics-manufacturing-plant-in-bryansk-oblast/"
             },
             {
               "kind": "post",
-              "label": "Le Figaro · 14:58"
-            },
-            {
-              "kind": "post",
-              "label": "Le JDD · 17:18"
-            }
-          ]
-        },
-        {
-          "id": "liban-aeroport",
-          "title": "Le Hezbollah bloque de nouveau l’accès à l’aéroport de Beyrouth",
-          "summary": "Ses partisans ont coupé les routes avec des pneus enflammés et des gravats, au lendemain de la trêve de Noël.",
-          "detail": [
-            "La crise porte sur une saisie d’explosifs revendiqués par le mouvement et, plus largement, sur son désarmement. Des vols ont été annulés."
-          ],
-          "sources": [
-            {
-              "kind": "article",
-              "label": "AFP via Capitol",
-              "url": "https://www.capitol.fr/fr/actualites/categorie/a-la-une/au-liban-le-hezbollah-bloque-l-aeroport-de-beyrouth-apres-une-treve-a-noel-afp-9bc51f35c2dfee08232a32fe1deca75ce7ceb579"
-            },
-            {
-              "kind": "post",
-              "label": "Agence France-Presse · 17:00"
-            }
-          ]
-        },
-        {
-          "id": "irak-ambassade",
-          "title": "Bagdad : une milice pro-iranienne menace le secteur de l’ambassade américaine",
-          "summary": "Les brigades du Hezbollah irakien ont appelé les riverains à s’éloigner à partir de 18 heures, après des arrestations dans leurs rangs.",
-          "detail": [
-            "Le gouvernement irakien promet de frapper quiconque menace la sécurité du pays. Téhéran appelle toutes les parties à la retenue."
-          ],
-          "sources": [
-            {
-              "kind": "article",
-              "label": "La Libre avec AFP",
-              "url": "https://www.lalibre.be/dernieres-depeches/2026/12/26/lirak-met-en-garde-un-groupe-pro-iranien-apres-des-menaces-contre-les-interets-americains-JPLDQXJKDNFEVLWSMUJBRUCMMI/"
-            },
-            {
-              "kind": "post",
-              "label": "Le Parisien · 15:59"
-            }
-          ]
-        },
-        {
-          "id": "coree-sous-marins",
-          "title": "La Corée du Sud lance son programme de sous-marins nucléaires",
-          "summary": "Le président Lee Jae Myung affirme que le processus de construction a commencé, au nom d’une défense assurée par le pays lui-même.",
-          "detail": [
-            "L’uranium enrichi devra être acheté aux États-Unis, avec qui les modalités restent en discussion."
-          ],
-          "sources": [
-            {
-              "kind": "article",
-              "label": "Europe 1",
-              "url": "https://www.europe1.fr/international/coree-du-sud-le-president-lee-annonce-le-lancement-dun-programme-de-sous-marins-nucleaires-1264069"
-            },
-            {
-              "kind": "post",
-              "label": "Europe 1 · 15:28"
-            }
-          ]
-        },
-        {
-          "id": "gleizes-detention",
-          "title": "Algérie : Christophe Gleizes a passé un second Noël en prison",
-          "summary": "Le journaliste français, condamné à sept ans pour « apologie du terrorisme », est détenu depuis juin 2025.",
-          "detail": [
-            "Ses recours sont épuisés ; sa libération dépend d’une grâce du président Tebboune."
-          ],
-          "sources": [
-            {
-              "kind": "article",
-              "label": "Sud Radio",
-              "url": "https://www.sudradio.fr/sud-radio/noel-en-prison-christophe-gleizes-et-mourad-zeghidi-toujours-detenus-sans-perspective-de-liberation"
-            },
-            {
-              "kind": "post",
-              "label": "Alain Weber · 06:51"
-            }
-          ]
-        },
-        {
-          "id": "ebola-rdc",
-          "title": "Ebola en RDC : plus de 7 000 morts",
-          "summary": "Les autorités recensent 7 021 morts pour 13 946 cas confirmés au 24 décembre.",
-          "detail": [
-            "La flambée de souche Bundibugyo, déclarée à la mi-mai, est la plus meurtrière qu’ait connue le pays."
-          ],
-          "sources": [
-            {
-              "kind": "article",
-              "label": "Ministère de la Santé de la RDC",
-              "url": "https://www.sante.gouv.cd/epidemie/ebola-bundibugyo"
-            },
-            {
-              "kind": "post",
-              "label": "Agence France-Presse · 19:32"
-            }
-          ]
-        },
-        {
-          "id": "el-nino",
-          "title": "El Niño : intempéries meurtrières en Amérique du Sud",
-          "summary": "L’Équateur compte au moins 17 morts, le Pérou 73 dans une seule coulée de boue et le Paraguay 28 depuis le 8 décembre.",
-          "detail": [
-            "L’Équateur a décrété l’état d’urgence et suspendu sa principale raffinerie. Le Paraguay a ordonné des évacuations."
-          ],
-          "sources": [
-            {
-              "kind": "article",
-              "label": "Euronews",
-              "url": "https://fr.euronews.com/2026/12/26/equateur-au-moins-17-morts-dans-des-inondations-et-des-glissements-de-terrain"
-            },
-            {
-              "kind": "post",
-              "label": "Europe 1 · 18:53"
+              "label": "Europe 1 · 16:55"
             }
           ]
         }
@@ -619,146 +415,146 @@
   "changed": [],
   "sourcesArticles": [
     {
-      "media": "Le Rempart",
-      "title": "La justice fait bloquer MaFrance.app, le site d’« Où va ma France ? »",
-      "url": "https://www.le-rempart.org/articles/671"
+      "media": "La Tribune Dimanche",
+      "title": "OPINION. « Nous souhaitons la victoire de Dominique de Villepin », par 120 personnalités politiques et de la société civile",
+      "url": "https://www.latribune.fr/article/la-tribune-dimanche/opinions/49271353137571/opinion-nous-souhaitons-la-victoire-de-dominique-de-villepin-par-120-personnalites-politiques-et-de-la-societe-civile"
     },
     {
-      "media": "TSA",
-      "title": "France : un site qui cartographiait les musulmans bloqué",
-      "url": "https://www.tsa-algerie.com/france-la-plateforme-dextreme-droite-qui-cartographiait-les-musulmans-bloquee/"
+      "media": "La Dépêche",
+      "title": "Présidentielle 2027 : un double médaillé olympique, un petit-neveu de Charles de Gaulle... 120 personnalités publient une tribune en soutien à Dominique de Villepin - ladepeche.fr",
+      "url": "https://www.ladepeche.fr/2026/12/27/presidentielle-2027-un-double-medaille-olympique-un-petit-neveu-de-charles-de-gaulle-120-personnalites-publient-une-tribune-en-soutien-a-dominique-de-13721596.php"
     },
     {
-      "media": "Crimesite",
-      "title": "Bébés défenestrés à Pantin : le suspect mis en examen pour meurtre",
-      "url": "https://crimesite.com/fr/bebes-defenestres-a-pantin-le-suspect-mis-en-examen-pour-meurtre-65942183"
+      "media": "AFP / France 24",
+      "title": "Menaces russes en Finlande : Glucksmann met en garde contre les candidats qui veulent \"soumettre\" la France à Poutine",
+      "url": "https://www.france24.com/fr/info-en-continu/20261227-menaces-russes-en-finlande-glucksmann-met-en-garde-contre-les-candidats-qui-veulent-soumettre-la-france-%C3%A0-poutine"
     },
     {
-      "media": "Actu17",
-      "title": "Villejuif : un mort et un blessé grave après des coups de feu en pleine rue",
-      "url": "https://actu17.fr/faits-divers/villejuif-un-mort-et-un-blesse-grave-apres-des-coups-de-feu-en-pleine-rue.html"
+      "media": "Franceinfo",
+      "title": "Raphaël Glucksmann met en garde contre les candidats qui veulent \"soumettre\" la France à Poutine après les violations présumées de l'espace aérien finlandais – franceinfo",
+      "url": "https://www.franceinfo.fr/elections/raphael-glucksmann-met-en-garde-contre-les-candidats-qui-veulent-soumettre-la-france-a-poutine-apres-les-violations-presumees-de-l-espace-aerien-finlandais_8346086.html"
     },
     {
-      "media": "Actu17",
-      "title": "Saint-Savournin : agressée à coups de marteau devant chez elle, une femme décède",
-      "url": "https://actu17.fr/faits-divers/saint-savournin-agressee-a-coups-de-marteau-devant-chez-elle-une-femme-decede.html"
+      "media": "Le Parisien",
+      "title": "Maltraitance animale : Sébastien Lecornu veut accélérer la mise en place de son plan, « un sujet qu’il suit personnellement » - Le Parisien",
+      "url": "https://www.leparisien.fr/politique/maltraitance-animale-sebastien-lecornu-veut-accelerer-la-mise-en-place-de-son-plan-un-sujet-quil-suit-personnellement-27-12-2026-4CBOVWL3RVDPFA3HVYLKLJEUZA.php"
     },
     {
-      "media": "Entrevue",
-      "title": "« Il reste encore un frère » : Amine Kessaci visé par un message adressé à la DZ Mafia",
-      "url": "https://entrevue.fr/politique/il-reste-encore-un-frere-amine-kessaci-vise-par-un-message-adresse-a-la-dz/"
+      "media": "Gouvernement",
+      "title": "Protection animale : le Gouvernement présente un plan d’action | info.gouv.fr",
+      "url": "https://www.info.gouv.fr/actualite/protection-animale-le-gouvernement-presente-un-plan-d-action"
     },
     {
-      "media": "FrenchBreaches",
-      "title": "Cyberattaque chez SUEZ : 27 sites d’eau hors service",
-      "url": "https://frenchbreaches.com/blog/cyberattaque-suez-liste-villes-sites-eau-concernes"
+      "media": "Le Monde",
+      "title": "Sébastien Lecornu se rendra en Guyane le 31 décembre, auprès des militaires qui luttent contre l’orpaillage illégal",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/27/sebastien-lecornu-se-rendra-en-guyane-le-31-decembre-aupres-des-militaires-qui-luttent-contre-l-orpaillage-illegal_6825875_823448.html"
     },
     {
-      "media": "MCE TV",
-      "title": "La Ciotat visée par un piratage revendiquant 11 Go de données",
-      "url": "https://mcetv.ouest-france.fr/2026/la-ciotat-piratage-donnees-pieces-identite/"
+      "media": "TF1 Info",
+      "title": "La Grande-Motte : une fillette décède après une chute dans un manège",
+      "url": "https://www.tf1info.fr/justice-faits-divers/info-tf1-lci-deces-d-une-fillette-apres-une-chute-dans-un-manege-a-la-grande-motte-2485071.html"
     },
     {
-      "media": "LCP",
-      "title": "Pillages et dégradations du 17 octobre : la garantie émeutes entrera en vigueur le 1er janvier",
-      "url": "https://lcp.fr/actualites/pillages-et-degradations-du-17-octobre-la-garantie-emeutes-entrera-en-vigueur-le-1er"
+      "media": "France 3 Bretagne",
+      "title": "\"Il ne faut pas les toucher\" : alerte aux bidons toxiques échoués sur les plages du Finistère, les maires appellent à la grande prudence",
+      "url": "https://france3-regions.franceinfo.fr/bretagne/finistere/il-ne-faut-pas-les-toucher-alerte-aux-bidons-toxiques-echoues-sur-les-plages-du-finistere-les-maires-appellent-a-la-grande-prudence-3472154.html"
     },
     {
-      "media": "Économie Matin",
-      "title": "Dette publique : pourquoi Bercy charge quatre économistes d’étudier la Grèce et l’Italie",
-      "url": "https://www.economiematin.fr/dette-publique-bercy-economistes-grece-italie-reformes-2027"
+      "media": "Le Parisien",
+      "title": "Des bidons de soude hautement corrosive échoués sur le littoral finistérien - Le Parisien",
+      "url": "https://www.leparisien.fr/finistere-29/des-bidons-de-soude-hautement-corrosive-echoues-sur-le-littoral-finisterien-27-12-2026-K2FNR2OCBJBVTPSGLR4Y5BZ55A.php"
     },
     {
-      "media": "Anadolu",
-      "title": "France : Stellantis suspendra sa production à Rennes et à Sochaux en février",
-      "url": "https://www.aa.com.tr/fr/france/france-stellantis-suspendra-sa-production-%C3%A0-rennes-et-%C3%A0-sochaux-en-f%C3%A9vrier/4169964"
+      "media": "Franceinfo",
+      "title": "Disparition de Joy : la thèse accidentelle est \"privilégiée\" et les recherches se poursuivent autour du canal qui va être vidé \"lentement\", explique la gendarmerie – franceinfo",
+      "url": "https://www.franceinfo.fr/faits-divers/disparition-de-joy-la-these-accidentelle-est-privilegiee-et-les-recherches-se-poursuivent-autour-du-canal-qui-va-etre-vide-lentement-explique-la-gendarmerie_8345894.html"
     },
     {
-      "media": "Boursorama avec AFP",
-      "title": "Renault immobilise plus de 1 100 voitures Alpine pour risque d’incendie",
-      "url": "https://www.boursorama.com/bourse/actualites/renault-immobilise-plus-de-1-100-voitures-alpine-pour-risque-d-incendie-1bfac8767cecb58e21d1c15524a2260e"
+      "media": "France 24",
+      "title": "Vaste opération de vidange d'un canal pour retrouver une adolescente disparue en Meurthe-et-Moselle",
+      "url": "https://www.france24.com/fr/info-en-continu/20261227-vaste-op%C3%A9ration-de-vidange-d-un-canal-pour-retrouver-une-adolescente-disparue-en-meurthe-et-moselle"
     },
     {
-      "media": "Sortiraparis",
-      "title": "RER B : le point sur la coupure entre Antony et Le Guichet avant le Nouvel An",
-      "url": "https://www.sortiraparis.com/actualites/a-paris/articles/361976-rer-b-le-point-sur-la-coupure-entre-antony-et-le-guichet-avant-le-nouvel-an"
+      "media": "Le Parisien / AFP",
+      "title": "Jeune de 17 ans tué lors d’une partie de chasse dans la Somme : une enquête ouverte, la thèse « accidentelle » privilégiée - Le Parisien",
+      "url": "https://www.leparisien.fr/faits-divers/jeune-de-17-ans-tue-lors-dune-partie-de-chasse-dans-la-somme-une-enquete-ouverte-la-these-accidentelle-privilegiee-27-12-2026-HOYA4MWGYBGQ3OC7WROMCZLB2I.php"
     },
     {
-      "media": "Ouest-France",
-      "title": "« Bassines » : feu vert au remplissage à Sainte-Soline, « passage en force » selon les opposants",
-      "url": "https://www.ouest-france.fr/environnement/eau/mega-bassine/bassines-feu-vert-au-remplissage-a-sainte-soline-passage-en-force-selon-les-opposants-007ce254-ff95-11f1-941a-fad2d65d6924"
+      "media": "Courrier picard",
+      "title": "Il chassait à pigeon : Cannessières et les chasseurs « sous le choc » après le décès d’un jeune de 17 ans - Courrier picard",
+      "url": "https://www.courrier-picard.fr/id769104/article/2026-12-27/il-chassait-pigeon-cannessieres-et-les-chasseurs-sous-le-choc-apres-le-deces-dun"
     },
     {
-      "media": "Sortiraparis",
-      "title": "BHV Marais : le grand magasin ferme définitivement le 27 décembre",
-      "url": "https://www.sortiraparis.com/actualites/a-paris/articles/361936-bhv-marais-a-paris-vers-une-fermeture-definitive-en-janvier-2027-apres-170-ans-d-histoire"
+      "media": "Franceinfo",
+      "title": "\"Ça reste très tendu\" dans les hôpitaux, constate Samu-Urgences de France qui \"attend toujours\" des mesures de la part du gouvernement – franceinfo",
+      "url": "https://www.franceinfo.fr/sante/hopital/ca-reste-tres-tendu-dans-les-hopitaux-constate-samu-urgences-de-france-qui-attend-toujours-des-mesures-de-la-part-du-gouvernement_8345873.html"
     },
     {
-      "media": "Beloud, d’après Capital",
-      "title": "David Lisnard renonce à privatiser France 2 et vise un milliard d’euros d’économies",
-      "url": "https://www.beloud.com/news/154182384"
+      "media": "Le Parisien",
+      "title": "« Très tendu dans les structures d’urgence » : grippe, bronchiolite et Covid mettent sous pression les hôpitaux, alerte la porte-parole du Samu - Le Parisien",
+      "url": "https://www.leparisien.fr/societe/sante/tres-tendu-dans-les-structures-durgence-grippe-bronchiolite-et-covid-mettent-sous-pression-les-hopitaux-alerte-la-porte-parole-du-samu-27-12-2026-QV5OVUFYEFAQVLAGFMWJ34TNXE.php"
     },
     {
-      "media": "Ouest-France",
-      "title": "Missile russe, nouvel incident aérien : ce que l’on sait",
-      "url": "https://www.ouest-france.fr/europe/russie/missile-russe-nouvel-incident-aerien-ce-que-lon-sait-des-violations-presumees-de-lespace-aerien-finlandais-ca3e7a20-00fe-11f2-8655-5e6c9321deed"
+      "media": "Le Monde / AFP",
+      "title": "La maison du général de Gaulle à Colombey-les-Deux-Eglises, classée monument historique",
+      "url": "https://www.lemonde.fr/culture/article/2026/12/27/la-maison-du-general-de-gaulle-a-colombey-les-deux-eglises-classee-monument-historique_6825876_3246.html"
     },
     {
-      "media": "Libnanews",
-      "title": "Kyiv : 3 000 immeubles privés de chauffage après la trêve de Noël, selon Zelensky",
-      "url": "https://libnanews.com/kyiv-3-000-immeubles-prives-de-chauffage-apres-la-treve-de-noel-selon-zelensky/"
+      "media": "Franceinfo",
+      "title": "L'ancienne maison du général de Gaulle classée monument historique – franceinfo",
+      "url": "https://www.franceinfo.fr/culture/patrimoine/l-ancienne-maison-du-general-de-gaulle-classee-monument-historique_8345969.html"
     },
     {
-      "media": "Ouest-France",
-      "title": "L’Arabie saoudite ciblée par de nouvelles attaques houthies",
-      "url": "https://www.ouest-france.fr/monde/arabie-saoudite/larabie-saoudite-ciblee-par-de-nouvelles-attaques-houthies-deux-morts-et-plusieurs-blesses-apres-linterception-dun-missile-a-riyad-fd144bb8-014a-11f2-a58a-82dd8596aa49"
+      "media": "France 24",
+      "title": "Un haut responsable du Hezbollah tué par une frappe israélienne au sud de Beyrouth",
+      "url": "https://www.france24.com/fr/moyen-orient/20261227-en-direct-un-haut-responsable-du-hezbollah-tu%C3%A9-par-une-frappe-isra%C3%A9lienne-au-sud-de-beyrouth"
     },
     {
-      "media": "Al Jazeera",
-      "title": "Chad says 56 soldiers killed in Boko Haram attack",
-      "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack"
+      "media": "Le Monde / AFP",
+      "title": "Liban : le Hezbollah annonce la mort de son chef militaire",
+      "url": "https://www.lemonde.fr/international/article/2026/12/27/liban-le-hezbollah-confirme-la-mort-de-son-chef-militaire-dans-une-frappe-d-israel-au-sud-de-beyrouth_6825664_3210.html"
     },
     {
-      "media": "Ouest-France",
-      "title": "Un navire de guerre américain repéré au large de Cuba",
-      "url": "https://www.ouest-france.fr/monde/cuba/un-navire-de-guerre-americain-repere-au-large-de-cuba-sur-fond-de-menaces-de-donald-trump-denvahir-lile-c0b86f2e-00d1-11f2-a58a-82dd8596aa49"
+      "media": "Actu Cameroun",
+      "title": "Bousculade au concert de Tiakola : le gouvernement annonce 21 morts et 31 blessés",
+      "url": "https://actucameroun.com/2026/12/27/bousculade-au-concert-de-tiakola-le-gouvernement-annonce-21-morts-et-31-blesses/"
     },
     {
-      "media": "Al Jazeera",
-      "title": "US warship seen near Cuba after Trump’s latest threat",
-      "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far"
+      "media": "Associated Press",
+      "title": "At least 21 killed in stampede ahead of French rapper Tiakola’s concert in Cameroon",
+      "url": "https://apnews.com/article/cameroon-stampede-french-rapper-tiakola-concert-killed-2f01f474e6097b44f3e03a3930d94324"
     },
     {
-      "media": "AFP via Capitol",
-      "title": "Au Liban, le Hezbollah bloque l’aéroport de Beyrouth après une trêve à Noël",
-      "url": "https://www.capitol.fr/fr/actualites/categorie/a-la-une/au-liban-le-hezbollah-bloque-l-aeroport-de-beyrouth-apres-une-treve-a-noel-afp-9bc51f35c2dfee08232a32fe1deca75ce7ceb579"
+      "media": "Moldpres / ministère des Affaires étrangères",
+      "title": "MAE condamnă încălcările repetate ale spațiului aerian național: „Astfel de incidente sunt inadmisibile și constituie încălcări grave ale suveranității R. Moldova”",
+      "url": "https://www.moldpres.md/rom/politica/mae-condamna-incalcarile-repetate-ale-spatiului-aerian-national-astfel-de-incidente-sunt-inadmisibile-si-constituie-incalcari-grave-ale-suveranitatii-r-moldova"
     },
     {
-      "media": "La Libre avec AFP",
-      "title": "L’Irak met en garde un groupe pro-iranien après des menaces contre les intérêts américains",
-      "url": "https://www.lalibre.be/dernieres-depeches/2026/12/26/lirak-met-en-garde-un-groupe-pro-iranien-apres-des-menaces-contre-les-interets-americains-JPLDQXJKDNFEVLWSMUJBRUCMMI/"
+      "media": "Franceinfo / AFP",
+      "title": "Trois drones détectés en Moldavie, une partie de l'espace aérien brièvement fermé – franceinfo",
+      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/trois-drones-detectes-en-moldavie-une-partie-de-l-espace-aerien-brievement-ferme_8345939.html"
     },
     {
-      "media": "Europe 1",
-      "title": "Corée du Sud : le président Lee annonce le lancement d’un programme de sous-marins nucléaires",
-      "url": "https://www.europe1.fr/international/coree-du-sud-le-president-lee-annonce-le-lancement-dun-programme-de-sous-marins-nucleaires-1264069"
+      "media": "Tanjug",
+      "title": "Josipović: Do 18 sati na izbore izašlo 30,17 odsto upisanih birača",
+      "url": "https://www.tanjug.rs/srbija/politika/309801/josipovic-do-18-sati-na-izbore-izaslo-3017-odsto-upisanih-biraca/vest"
     },
     {
-      "media": "Sud Radio",
-      "title": "Christophe Gleizes et Mourad Zeghidi passeront Noël en prison",
-      "url": "https://www.sudradio.fr/sud-radio/noel-en-prison-christophe-gleizes-et-mourad-zeghidi-toujours-detenus-sans-perspective-de-liberation"
+      "media": "Le Soir / AFP",
+      "title": "Serbie : premier test électoral pour le mouvement étudiant marqué par une faible participation après les explosions - Le Soir",
+      "url": "https://www.lesoir.be/790525/article/2026-12-27/serbie-premier-test-electoral-pour-le-mouvement-etudiant-marque-par-une-faible"
     },
     {
-      "media": "Ministère de la Santé de la RDC",
-      "title": "Ebola Bundibugyo en RDC — SitRep n°224",
-      "url": "https://www.sante.gouv.cd/epidemie/ebola-bundibugyo"
+      "media": "Franceinfo / AFP",
+      "title": "Volodymyr Zelensky affirme que l'Ukraine a frappé une usine en Russie pour la première fois avec son missile balistique FP-7 – franceinfo",
+      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/volodymyr-zelensky-affirme-que-l-ukraine-a-frappe-une-usine-en-russie-pour-la-premiere-fois-avec-son-missile-balistique-fp-7_8346053.html"
     },
     {
-      "media": "Euronews",
-      "title": "Équateur : au moins 17 morts dans des inondations et des glissements de terrain",
-      "url": "https://fr.euronews.com/2026/12/26/equateur-au-moins-17-morts-dans-des-inondations-et-des-glissements-de-terrain"
+      "media": "Kyiv Independent",
+      "title": "Ukraine strikes Russian plant with exclusively domestically produced missiles for first time, Zelensky says",
+      "url": "https://kyivindependent.com/ukrainian-fp-7-missile-reportedly-strikes-russian-electronics-manufacturing-plant-in-bryansk-oblast/"
     }
   ],
   "sourcesAccounts": [],
-  "compactRevision": "43d67941187a0ce72348378e903d8fe61793244a"
+  "compactRevision": "4ec9a81e77406df167f9ec045e6cbc125c6e53d4"
 }
