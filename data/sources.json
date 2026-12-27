@@ -3,9 +3,9 @@
   "edition": 8,
   "period_start": "2026-12-27T19:00:00.000Z",
   "period_end": "2026-12-28T07:00:00.000Z",
-  "generated_at": "2026-12-27T22:22:53.063Z",
-  "coverage": "Collecte arrêtée le 2026-12-27 23:22, avant le bouclage. Trous possibles : 2026-12-27 19:24 → 20:28.",
-  "post_count": 120,
+  "generated_at": "2026-12-27T22:32:28.654Z",
+  "coverage": "Collecte arrêtée le 2026-12-27 23:32, avant le bouclage. Trous possibles : 2026-12-27 19:24 → 20:28.",
+  "post_count": 124,
   "entries": [
     {
       "number": 875,
@@ -2368,6 +2368,72 @@
           "published_at": "2026-12-22T10:25:37+00:00"
         }
       ]
+    },
+    {
+      "number": 1,
+      "aliases": [
+        1
+      ],
+      "source_count": 1,
+      "story": 1,
+      "posts": [
+        {
+          "account": "Fdesouche.com est une revue de presse",
+          "published_at": "2026-12-27 23:23",
+          "url": "https://x.com/F_Desouche/status/2137313475881779344",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.fdesouche.com/2026/12/27/ploumilliau-22-ankou-dernier-mort-annee-paroisse-bretonne/",
+          "media": "Fdesouche",
+          "title": "Ploumilliau (22) – Selon une croyance bretonne, le dernier mort de l’année devenait l’Ankou de sa paroisse",
+          "description": "Dans l’église de Ploumilliau, un petit squelette de bois tient une faux dont le tranchant est tourné vers l’extérieur. Enfant, Anatole Le Braz en avait peur. Devenu écrivain, il a…",
+          "published_at": "2026-12-27T22:22:18+00:00"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "aliases": [
+        2,
+        3
+      ],
+      "source_count": 1,
+      "story": 2,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-27 23:25",
+          "url": "https://x.com/le_Parisien/status/2137313904912908361",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2026-12-27 23:31",
+          "url": "https://x.com/leparisien_pol/status/2137315536283603335",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 4,
+      "aliases": [
+        4
+      ],
+      "source_count": 1,
+      "story": 4,
+      "posts": [
+        {
+          "account": "Daniel Conversano ⏩ e/acc 🚀",
+          "published_at": "2026-12-27 23:35",
+          "url": "https://x.com/dannyconversano/status/2137316574428352965",
+          "role": "publication"
+        }
+      ],
+      "articles": []
     }
   ]
 }
