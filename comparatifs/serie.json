@@ -1,7 +1,7 @@
 {
   "version": 1,
   "id": "2026-12-27-comparatif-01",
-  "status": "awaiting_first_approval_and_usage",
+  "status": "astra_complete_sol_approved_preparing",
   "source": {
     "repository": "lhermyne/Le-Phare",
     "revision": "b93f7e11a9e5035395c026c375d5a69e67b5f95a",
@@ -33,18 +33,29 @@
       "model": "gpt-6.3-astra",
       "label": "Astra 6.3",
       "effort": "medium",
-      "status": "prepared_paused_awaiting_approval_and_baseline",
+      "status": "completed_waiting_next",
       "resultPath": "comparatifs/resultats/astra.json",
       "pagePath": "comparatif-astra.html",
       "automationId": "Automation_c3b5b490a7ac8191bc54855da8690aea",
-      "runId": null,
-      "startedAt": null,
-      "completedAt": null,
+      "runId": "8727df92-0458-8320-9efe-e6d1e3df28fd",
+      "startedAt": "2026-12-27T02:17:54.758336Z",
+      "completedAt": "2026-12-27T02:23:32.727061Z",
       "measurement": {
         "delta5h": null,
         "deltaWeekly": null,
-        "status": "not_measured"
-      }
+        "status": "recorded_privately_publication_not_authorized"
+      },
+      "quality": {
+        "validation": "passed",
+        "topics": 25,
+        "sections": 5,
+        "summaryWords": 1378,
+        "detailWords": 2043,
+        "totalWords": 3421,
+        "posts": 38,
+        "articleReferences": 63
+      },
+      "durationSeconds": 337.969
     },
     {
       "order": 2,
@@ -52,10 +63,10 @@
       "model": "gpt-6.2-sol",
       "label": "Sol 6.2",
       "effort": "medium",
-      "status": "awaiting_previous_result_and_approval",
+      "status": "approved_preparing",
       "resultPath": "comparatifs/resultats/sol.json",
       "pagePath": "comparatif-sol.html",
-      "automationId": null,
+      "automationId": "Automation_42f7f684b9b081919d42a498e901efe6",
       "runId": null,
       "startedAt": null,
       "completedAt": null,
