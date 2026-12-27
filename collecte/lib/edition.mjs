@@ -64,6 +64,28 @@ export function selectTweets(store, edition) {
 }
 
 /**
+ * Période lisible, au format que le site reconnaît : « du 27/12 de 19 h 24 à 20 h 28 ».
+ * @param {string} from   Date ISO
+ * @param {string} to     Date ISO
+ */
+function describePeriod(from, to) {
+    const start = formatParis(from);
+    const end = formatParis(to);
+    const endDay = start.slice(0, 10) === end.slice(0, 10) ? "" : `${describeDay(end)} à `;
+    return `du ${describeDay(start)} de ${describeTime(start)} à ${endDay}${describeTime(end)}`;
+}
+
+/** @param {string} parisDate */
+function describeDay(parisDate) {
+    return `${parisDate.slice(8, 10)}/${parisDate.slice(5, 7)}`;
+}
+
+/** @param {string} parisDate */
+function describeTime(parisDate) {
+    return parisDate.slice(11).replace(":", " h ");
+}
+
+/**
  * Explique ce que la collecte n'a pas pu couvrir, ou renvoie une chaîne vide.
  * @param {TweetStore} store
  * @param {Edition} edition
@@ -73,15 +95,15 @@ export function describeCoverage(store, edition) {
     const notices = [];
 
     if (store.covered_since && store.covered_since > edition.start) {
-        notices.push(`Collecte commencée seulement le ${formatParis(store.covered_since)}.`);
+        notices.push(`Début absent ${describePeriod(edition.start, store.covered_since)}.`);
     }
     if (store.updated_at < edition.end) {
-        notices.push(`Collecte arrêtée le ${formatParis(store.updated_at)}, avant le bouclage.`);
+        notices.push(`Publications non couvertes ${describePeriod(store.updated_at, edition.end)}.`);
     }
 
     const gaps = store.possible_gaps.filter((gap) => gap.to > edition.start && gap.from < edition.end);
     if (gaps.length > 0) {
-        const periods = gaps.map((gap) => `${formatParis(gap.from)} → ${formatParis(gap.to).slice(11)}`);
+        const periods = gaps.map((gap) => describePeriod(gap.from, gap.to));
         notices.push(`Trous possibles : ${periods.join(", ")}.`);
     }
 

@@ -5,7 +5,7 @@ import { join } from "node:path";
 import { test } from "node:test";
 
 import { enrichLinks, fetchArticle, parseArticle } from "./articles.mjs";
-import { findEdition, selectTweets } from "./edition.mjs";
+import { describeCoverage, findEdition, selectTweets } from "./edition.mjs";
 import { assignNumbers } from "./numbers.mjs";
 import { isPreferredSite, parsePreferredSources, readPreferredSources } from "./preferred-sources.mjs";
 import { buildReading, buildSources, collectInformation, prepareEdition } from "./reading.mjs";
@@ -57,6 +57,17 @@ test("l'édition reste celle du bouclage pendant deux heures", () => {
     assert.deepEqual([night.date, night.hour], ["2026-12-28", 8]);
     assert.equal(Date.parse(evening.end) - Date.parse(evening.start), 24 * 3_600_000);
     assert.equal(Date.parse(night.end) - Date.parse(night.start), 12 * 3_600_000);
+});
+
+test("les trous sont écrits au format reconnu par le site", () => {
+    const store = createStore([]);
+    store.covered_since = "2026-12-01T00:00:00.000Z";
+    store.updated_at = "2026-12-27T18:27:00.000Z";
+    store.possible_gaps = [{ from: "2026-12-26T22:50:00.000Z", to: "2026-12-26T23:30:00.000Z", minutes: 40 }];
+
+    const coverage = describeCoverage(store, findEdition(EVENING));
+    const sitePattern = /\d\d h \d\d à (?:\d\d\/\d\d à )?\d\d h \d\d/g;
+    assert.deepEqual(coverage.match(sitePattern), ["19 h 27 à 20 h 00", "23 h 50 à 27/12 à 00 h 30"]);
 });
 
 test("les bouclages suivent les changements d'heure", () => {
