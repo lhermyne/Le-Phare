@@ -3,9 +3,9 @@
   "edition": 8,
   "period_start": "2026-12-27T19:00:00.000Z",
   "period_end": "2026-12-28T07:00:00.000Z",
-  "generated_at": "2026-12-27T22:43:33.317Z",
-  "coverage": "Collecte arrêtée le 2026-12-27 23:43, avant le bouclage. Trous possibles : 2026-12-27 19:24 → 20:28.",
-  "post_count": 125,
+  "generated_at": "2026-12-27T22:45:36.819Z",
+  "coverage": "Publications non couvertes du 27/12 de 23 h 45 à 28/12 à 08 h 00. Trous possibles : du 27/12 de 19 h 24 à 20 h 28.",
+  "post_count": 126,
   "entries": [
     {
       "number": 875,
@@ -2459,6 +2459,23 @@
           "published_at": "2026-12-27T22:32:57+00:00"
         }
       ]
+    },
+    {
+      "number": 6,
+      "aliases": [
+        6
+      ],
+      "source_count": 1,
+      "story": 6,
+      "posts": [
+        {
+          "account": "Damien Rieu",
+          "published_at": "2026-12-27 23:43",
+          "url": "https://x.com/DamienRieu/status/2137318594681950345",
+          "role": "publication"
+        }
+      ],
+      "articles": []
     }
   ]
 }

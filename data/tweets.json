@@ -1,9 +1,9 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2026-12-27T22:43:33.317Z",
+  "updated_at": "2026-12-27T22:45:36.819Z",
   "window_hours": 24,
-  "window_start": "2026-12-26T22:43:33.317Z",
+  "window_start": "2026-12-26T22:45:36.819Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": false,
   "possible_gaps": [
@@ -18,8 +18,22 @@
       "minutes": 64
     }
   ],
-  "count": 894,
+  "count": 895,
   "tweets": [
+    {
+      "number": 6,
+      "id": "2137318594681950345",
+      "created_at": "2026-12-27T22:43:57.000Z",
+      "author": "DamienRieu",
+      "author_name": "Damien Rieu",
+      "type": "retweet",
+      "text": "Bonjour @ArthurDelaporte @JeromeGuedj @libe @Ccesoir @blast_france : là c’est pas du séparatisme, on est bien, les cultures ont le droit d’exister et d’avoir leurs propres événements, tant qu’elles ne sont pas françaises, sur le sol français, c’est bien ça ? \n\nUne diaspora",
+      "retweeted_author": "labar0nn3_",
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/DamienRieu/status/2137318594681950345"
+    },
     {
       "number": 5,
       "id": "2137317618012868680",
@@ -12550,13 +12564,13 @@
       }
     },
     "https://l.leparisien.fr/YiUR": {
-      "attempts": 2,
-      "done": false,
+      "attempts": 3,
+      "done": true,
       "article": null
     },
     "https://l.leparisien.fr/h1zZ": {
-      "attempts": 2,
-      "done": false,
+      "attempts": 3,
+      "done": true,
       "article": null
     },
     "https://www.fdesouche.com/2026/12/27/ploumilliau-22-ankou-dernier-mort-annee-paroisse-bretonne/": {
@@ -15493,8 +15507,8 @@
       }
     },
     "https://u.afp.com/Stwk": {
-      "attempts": 2,
-      "done": false,
+      "attempts": 3,
+      "done": true,
       "article": null
     },
     "https://l.lepoint.fr/BPj": {
@@ -15575,8 +15589,8 @@
       }
     },
     "https://www.cocardeetudiante.com/faireundon": {
-      "attempts": 2,
-      "done": false,
+      "attempts": 3,
+      "done": true,
       "article": null
     },
     "https://l.lexpress.fr/IA1": {
@@ -15853,13 +15867,13 @@
       }
     },
     "https://l.lefigaro.fr/vBW7": {
-      "attempts": 2,
-      "done": false,
+      "attempts": 3,
+      "done": true,
       "article": null
     },
     "https://u.afp.com/StUy": {
-      "attempts": 2,
-      "done": false,
+      "attempts": 3,
+      "done": true,
       "article": null
     },
     "https://l.leparisien.fr/bOr4": {
@@ -15951,8 +15965,8 @@
       }
     },
     "https://go.rfi.fr/MWS": {
-      "attempts": 2,
-      "done": false,
+      "attempts": 3,
+      "done": true,
       "article": null
     },
     "https://ow.ly/hFwj106LWnw": {
@@ -16005,8 +16019,8 @@
       "article": null
     },
     "https://u.afp.com/StUC": {
-      "attempts": 2,
-      "done": false,
+      "attempts": 3,
+      "done": true,
       "article": null
     },
     "https://l.lepoint.fr/jXE": {
@@ -16256,8 +16270,8 @@
       }
     },
     "https://l.lexpress.fr/U2h": {
-      "attempts": 2,
-      "done": false,
+      "attempts": 3,
+      "done": true,
       "article": null
     },
     "https://ow.ly/uBne106LWjw": {
@@ -16754,8 +16768,8 @@
       }
     },
     "https://l.lexpress.fr/9ea": {
-      "attempts": 2,
-      "done": false,
+      "attempts": 3,
+      "done": true,
       "article": null
     },
     "https://l.lefigaro.fr/GhGm": {
@@ -16775,8 +16789,8 @@
       "article": null
     },
     "https://l.latribune.fr/UtD": {
-      "attempts": 2,
-      "done": false,
+      "attempts": 3,
+      "done": true,
       "article": null
     },
     "https://mrf.lu/GtpBy": {
@@ -17147,9 +17161,15 @@
       "article": null
     },
     "https://l.leparisien.fr/fq7D": {
-      "attempts": 1,
-      "done": false,
-      "article": null
+      "attempts": 2,
+      "done": true,
+      "article": {
+        "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-pourquoi-bruno-retailleau-na-pas-rejoint-david-lisnard-27-12-2026-PYKEHXFJ65CQNCLOATLSSFDDIY.php",
+        "media": "leparisien.fr",
+        "title": "Présidentielle 2027 : pourquoi Bruno Retailleau n’a pas rejoint David Lisnard",
+        "description": "Le candidat LR, qui espère encore peser en misant sur son programme, se donne du temps avant de trancher son avenir dans la course à la prés",
+        "published_at": "2026-12-27T05:30:00+01:00"
+      }
     },
     "https://l.leparisien.fr/BN9p": {
       "attempts": 1,
@@ -17196,7 +17216,7 @@
       }
     },
     "https://l.lepoint.fr/eil": {
-      "attempts": 1,
+      "attempts": 2,
       "done": false,
       "article": null
     },
@@ -17288,7 +17308,7 @@
       "article": null
     },
     "https://l.bfmtv.com/lihC": {
-      "attempts": 1,
+      "attempts": 2,
       "done": false,
       "article": null
     },
@@ -17372,28 +17392,6 @@
       "attempts": 1,
       "done": true,
       "article": null
-    },
-    "https://mrf.lu/GtbM8": {
-      "attempts": 1,
-      "done": true,
-      "article": {
-        "url": "https://www.cnews.fr/monde/2026-12-26/guerre-en-ukraine-un-drone-tres-probablement-russe-secrase-en-pologne-1979266",
-        "media": "cnews.fr",
-        "title": "",
-        "description": "",
-        "published_at": null
-      }
-    },
-    "https://ow.ly/Neuw106LVTs": {
-      "attempts": 1,
-      "done": true,
-      "article": {
-        "url": "https://www.lejdd.fr/sommaire/exclusif-les-50-personnalites-preferees-des-francais-192330",
-        "media": "lejdd.fr",
-        "title": "",
-        "description": "",
-        "published_at": null
-      }
     }
   }
 }
