@@ -1,7 +1,7 @@
 {
   "version": 1,
   "id": "2026-12-27-comparatif-01",
-  "status": "astra_complete_sol_approved_preparing",
+  "status": "astra_sol_complete_luna_prepared_paused",
   "source": {
     "repository": "lhermyne/Le-Phare",
     "revision": "b93f7e11a9e5035395c026c375d5a69e67b5f95a",
@@ -65,17 +65,30 @@
       "model": "gpt-6.2-sol",
       "label": "Sol 6.2",
       "effort": "medium",
-      "status": "approved_preparing",
+      "status": "completed_waiting_next",
       "resultPath": "comparatifs/resultats/sol.json",
       "pagePath": "comparatif-sol.html",
       "automationId": "Automation_42f7f684b9b081919d42a498e901efe6",
-      "runId": null,
-      "startedAt": null,
-      "completedAt": null,
+      "runId": "051d9074-e0e4-8330-80e9-2c59b80ddddf",
+      "startedAt": "2026-12-27T02:33:01.918345Z",
+      "completedAt": "2026-12-27T02:41:44.382943Z",
       "measurement": {
-        "delta5h": null,
-        "deltaWeekly": null,
-        "status": "not_measured"
+        "delta5h": 16,
+        "deltaWeekly": 2,
+        "status": "observed_manual_no_reset",
+        "publicationAuthorized": true,
+        "note": "Variation globale du compte ; précision limitée par les compteurs."
+      },
+      "durationSeconds": 522.464598,
+      "quality": {
+        "validation": "passed",
+        "topics": 24,
+        "sections": 4,
+        "summaryWords": 1665,
+        "detailWords": 2230,
+        "totalWords": 3895,
+        "posts": 40,
+        "articleReferences": 58
       }
     },
     {
@@ -84,10 +97,10 @@
       "model": "gpt-6-luna",
       "label": "Luna 6",
       "effort": "medium",
-      "status": "awaiting_previous_result_and_approval",
+      "status": "prepared_paused_awaiting_approval_and_baseline",
       "resultPath": "comparatifs/resultats/luna.json",
       "pagePath": "comparatif-luna.html",
-      "automationId": null,
+      "automationId": "Automation_3c8a74b1194c81918e234ede2e05d989",
       "runId": null,
       "startedAt": null,
       "completedAt": null,
