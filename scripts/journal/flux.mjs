@@ -49,7 +49,7 @@ export function select(window,files,runs) {
   }
   const gaps=[];
   for(const r of runs) {
-    if(!r.gap_detected || r.run_at>latest.generated_at)continue;
+    if(!r.gap_detected || r.gap_minutes<30 || r.run_at>latest.generated_at)continue;
     const pair=r.message.match(/entre (\d{4}-\d\d-\d\d \d\d:\d\d) et (\d{4}-\d\d-\d\d \d\d:\d\d)/);
     if(pair)gaps.push({from:pair[1],to:pair[2]});
   }

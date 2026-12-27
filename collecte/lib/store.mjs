@@ -86,7 +86,7 @@ export function mergeTimeline(store, timeline, window) {
     if (gap) {
         store.possible_gaps.push(gap);
     }
-    store.possible_gaps = store.possible_gaps.filter((known) => known.to >= windowStart);
+    store.possible_gaps = store.possible_gaps.filter((known) => known.to >= windowStart && Date.parse(known.to)-Date.parse(known.from)>=30*MINUTE_MS);
 
     if (!store.covered_since && oldestFetched) {
         store.covered_since = oldestFetched;
@@ -117,6 +117,7 @@ function detectGap(newestKnownBefore, oldestFetched) {
     }
 
     const minutes = (Date.parse(oldestFetched) - Date.parse(newestKnownBefore)) / MINUTE_MS;
+    if (minutes < 30) return null;
     return { from: newestKnownBefore, to: oldestFetched, minutes: Math.round(minutes) };
 }
 

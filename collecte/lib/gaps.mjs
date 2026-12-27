@@ -100,7 +100,7 @@ function buildReport(merge, fetched, now) {
 function summarize(runs, now) {
     const dayStart = now.getTime() - DAY_MS;
     const recent = runs.filter((run) => Date.parse(run.run_at_utc) >= dayStart);
-    const withGap = recent.filter((run) => run.gap_detected);
+    const withGap = recent.filter((run) => run.gap_detected && run.gap_minutes >= 30);
 
     let totalNew = 0;
     let maxNew = 0;
