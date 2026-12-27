@@ -46,8 +46,9 @@ rédiger et de publier. L'édition suivante les écrase ensuite.
 - **Reprises (`xN`)** : nombre de sources distinctes sur le sujet, qui donne l'ordre de la liste, même avec des formulations
   différentes (`↳`). Deux comptes d'une même rédaction comptent pour une source.
 - **Bilans** : deux textes proches dont les chiffres diffèrent restent séparés, avec leur heure.
-- **`+`** : un article est lié. **`★`** : il vient d'un site préféré. La liste se modifie dans
-  [redaction/sites-preferes.txt](../redaction/sites-preferes.txt), sans toucher au crawler.
+- **`+`** : un article est lié. **`★`** : l'info vient d'une source préférée, site ou
+  compte X. À nombre de reprises égal, elle passe devant. La liste se modifie dans
+  [redaction/sources-preferees.txt](../redaction/sources-preferees.txt), sans toucher au crawler.
 - **Numéro** : le plus petit libre, rendu à la purge du tweet, après 24 h.
 - **Écartés** : textes de moins de 40 caractères sans article, appels aux dons, rediffusions.
 - **Longueur** : 500 caractères par texte, 300 par résumé d'article.

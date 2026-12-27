@@ -190,7 +190,7 @@ export async function fetchArticle(url) {
  * @returns {Article}
  */
 function describeRefusedPage(status, url) {
-    const isRefusal = [401, 402, 403].includes(status);
+    const isRefusal = [401, 402, 403, 429].includes(status);
     if (!isRefusal || url.pathname.length < MIN_ARTICLE_PATH_LENGTH) {
         throw new Error(`HTTP ${status}`);
     }

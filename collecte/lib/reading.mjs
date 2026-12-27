@@ -13,7 +13,7 @@ import { groupTweets } from "./grouping.mjs";
 import { readJson, writeJson } from "./json-file.mjs";
 import { countSources, findSpeaker } from "./media-accounts.mjs";
 import { formatParis } from "./paris-time.mjs";
-import { findPreferenceRank, readPreferredSites } from "./preferred-sites.mjs";
+import { isPreferredSite, isPreferredTweet, readPreferredSources } from "./preferred-sources.mjs";
 import { shorten } from "./shorten.mjs";
 import { buildStories } from "./stories.mjs";
 
@@ -42,6 +42,7 @@ const PROMOTION_PATTERN = new RegExp([
 
 /** @typedef {import("./edition.mjs").Edition} Edition */
 /** @typedef {import("./grouping.mjs").TweetGroup} TweetGroup */
+/** @typedef {import("./preferred-sources.mjs").PreferredSources} PreferredSources */
 /** @typedef {import("./store.mjs").TweetStore} TweetStore */
 
 /**
@@ -50,7 +51,7 @@ const PROMOTION_PATTERN = new RegExp([
  * @property {number} sourceCount                Sources distinctes de tout le sujet
  * @property {number} storyNumber                Numéro de la première information du sujet
  * @property {import("./articles.mjs").Article[]} articles   Sources préférées en premier
- * @property {boolean} hasPreferredArticle       Le premier article vient d'un site préféré
+ * @property {boolean} isPreferred               Publiée ou relayée par une source préférée
  * @property {string} latestAt                   Dernière publication (ISO)
  */
 
@@ -104,7 +105,7 @@ const PROMOTION_PATTERN = new RegExp([
  * l'IA et la publication travaillent ainsi sur le même contenu.
  * @param {TweetStore} store
  * @param {Date} now
- * @param {{reading: string, sources: string, published: string, sites: string}} paths
+ * @param {{reading: string, sources: string, published: string, preferred: string}} paths
  */
 export async function prepareEdition(store, now, paths) {
     const edition = findEdition(now);
@@ -114,11 +115,11 @@ export async function prepareEdition(store, now, paths) {
 
     const published = await readJson(paths.published, null);
     const tweets = selectTweets(store, edition);
-    const sites = await readPreferredSites(paths.sites);
-    const infos = collectInformation(store, tweets, sites);
+    const preferred = await readPreferredSources(paths.preferred);
+    const infos = collectInformation(store, tweets, preferred);
 
     await writeJson(paths.sources, buildSources(store, edition, tweets.length, infos));
-    await writeFile(paths.reading, buildReading(store, edition, tweets.length, infos, sites, published), "utf8");
+    await writeFile(paths.reading, buildReading(store, edition, tweets.length, infos, preferred.sites, published), "utf8");
 }
 
 /**
@@ -135,14 +136,16 @@ function isFrozen(sources, edition) {
  * Informations utiles, des plus relayées aux moins relayées.
  * @param {TweetStore} store
  * @param {import("./syndication.mjs").Tweet[]} tweets
- * @param {string[]} sites   Sites préférés
+ * @param {PreferredSources} preferred
  * @returns {Information[]}
  */
-export function collectInformation(store, tweets, sites) {
+export function collectInformation(store, tweets, preferred) {
     const groups = groupTweets(tweets, (tweet) => findArticles(store, tweet));
     const stories = buildStories(groups)
-        .map((story) => describeStory(story, sites))
-        .sort((a, b) => b.sourceCount - a.sourceCount || a.infos[0].latestAt.localeCompare(b.infos[0].latestAt));
+        .map((story) => describeStory(story, preferred))
+        .sort((a, b) => b.sourceCount - a.sourceCount
+            || b.isPreferred - a.isPreferred
+            || a.infos[0].latestAt.localeCompare(b.infos[0].latestAt));
 
     return stories.flatMap((story) => story.infos).filter(isUseful);
 }
@@ -150,16 +153,18 @@ export function collectInformation(store, tweets, sites) {
 /**
  * Compte les sources du sujet entier : reprises, relais et formulations différentes.
  * @param {TweetGroup[]} groups
- * @param {string[]} sites
- * @returns {{sourceCount: number, infos: Information[]}}
+ * @param {PreferredSources} preferred
+ * @returns {{sourceCount: number, isPreferred: boolean, infos: Information[]}}
  */
-function describeStory(groups, sites) {
+function describeStory(groups, preferred) {
     const tweets = groups.flatMap((group) => [...group.tweets, ...group.relays]);
     const sourceCount = countSources(tweets);
     const storyNumber = groups[0].lead.number;
+    const infos = groups.map((group) => createInformation(group, sourceCount, storyNumber, preferred));
     return {
         sourceCount,
-        infos: groups.map((group) => createInformation(group, sourceCount, storyNumber, sites)),
+        isPreferred: infos.some((info) => info.isPreferred),
+        infos,
     };
 }
 
@@ -167,20 +172,19 @@ function describeStory(groups, sites) {
  * @param {TweetGroup} group
  * @param {number} sourceCount
  * @param {number} storyNumber
- * @param {string[]} sites
+ * @param {PreferredSources} preferred
  * @returns {Information}
  */
-function createInformation(group, sourceCount, storyNumber, sites) {
-    const ranked = group.articles
-        .map((article) => ({ article, rank: findPreferenceRank(article.url, sites) }))
-        .sort((a, b) => (a.rank === b.rank ? 0 : a.rank - b.rank));
+function createInformation(group, sourceCount, storyNumber, preferred) {
+    const preferredArticles = group.articles.filter((article) => isPreferredSite(article.url, preferred));
+    const otherArticles = group.articles.filter((article) => !preferredArticles.includes(article));
 
     return {
         group,
         sourceCount,
         storyNumber,
-        articles: ranked.map(({ article }) => article),
-        hasPreferredArticle: ranked.length > 0 && ranked[0].rank !== Infinity,
+        articles: [...preferredArticles, ...otherArticles],
+        isPreferred: preferredArticles.length > 0 || group.tweets.some((tweet) => isPreferredTweet(tweet, preferred)),
         latestAt: group.tweets.at(-1).created_at,
     };
 }
@@ -290,9 +294,9 @@ function buildHeader(store, edition, postCount, infoCount, sites) {
         `# Le Phare, édition ${edition.date} ${edition.hour} h`,
         `Période : ${formatParis(edition.start)} → ${formatParis(edition.end)} (Paris). Dernier relevé : ${formatParis(store.updated_at)}.`,
         `${postCount} posts, ${infoCount} infos, des plus reprises aux moins reprises.`,
-        "Format : numéro, « + » si un article est lié, « ★ » s'il vient d'un site préféré, « xN » pour N sources distinctes sur le sujet, heure, « @compte : » si c'est le propos d'une personne, texte, « // » résumé de l'article, « <adresse> » de l'article à lire. « ↳ » : même sujet que la ligne du dessus.",
+        "Format : numéro, « + » si un article est lié, « ★ » si l'info vient d'une source préférée, « xN » pour N sources distinctes sur le sujet, heure, « @compte : » si c'est le propos d'une personne, texte, « // » résumé de l'article, « <adresse> » de l'article à lire. « ↳ » : même sujet que la ligne du dessus.",
         "Si deux bilans diffèrent, l'heure la plus tardive fait foi.",
-        `Sites préférés, dans l'ordre : ${sites.join(", ")}.`,
+        `Sites préférés : ${sites.join(", ")}.`,
     ];
 
     const coverage = describeCoverage(store, edition);
@@ -342,10 +346,10 @@ function firstSentence(text) {
  * @param {Information} info
  * @param {boolean} isContinuation   La ligne précédente donne déjà le nombre de sources
  */
-function describeInformation({ group, sourceCount, articles, hasPreferredArticle, latestAt }, isContinuation) {
+function describeInformation({ group, sourceCount, articles, isPreferred, latestAt }, isContinuation) {
     const [article] = articles;
 
-    const marks = [`${group.lead.number}${article ? "+" : ""}${hasPreferredArticle ? "★" : ""}`];
+    const marks = [`${group.lead.number}${article ? "+" : ""}${isPreferred ? "★" : ""}`];
     if (sourceCount > 1 && !isContinuation) {
         marks.push(`x${sourceCount}`);
     }

@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { mkdtemp, readFile, rm, writeFile } from "node:fs/promises";
+import { mkdtemp, readFile, rm } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { test } from "node:test";
@@ -7,12 +7,12 @@ import { test } from "node:test";
 import { enrichLinks, fetchArticle, parseArticle } from "./articles.mjs";
 import { findEdition, selectTweets } from "./edition.mjs";
 import { assignNumbers } from "./numbers.mjs";
-import { findPreferenceRank, readPreferredSites } from "./preferred-sites.mjs";
+import { isPreferredSite, parsePreferredSources, readPreferredSources } from "./preferred-sources.mjs";
 import { buildReading, buildSources, collectInformation, prepareEdition } from "./reading.mjs";
 import { createEmptyStore, mergeTimeline, purgeTweets } from "./store.mjs";
 
 const EVENING = new Date("2026-12-27T19:01:00Z");
-const SITES = ["bvoltaire.fr", "europe1.fr"];
+const PREFERRED = parsePreferredSources("bvoltaire.fr\neurope1.fr\n@Frontieresmedia");
 
 function createTweet(id, time, text, overrides = {}) {
     return {
@@ -40,8 +40,8 @@ function createStore(tweets) {
 function prepare(store) {
     const edition = findEdition(EVENING);
     const tweets = selectTweets(store, edition);
-    const infos = collectInformation(store, tweets, SITES);
-    const lines = buildReading(store, edition, tweets.length, infos, SITES, null).trim().split("\n");
+    const infos = collectInformation(store, tweets, PREFERRED);
+    const lines = buildReading(store, edition, tweets.length, infos, PREFERRED.sites, null).trim().split("\n");
 
     return {
         lines: lines.slice(lines.findIndex((line) => line.startsWith("## "))),
@@ -168,7 +168,7 @@ test("un texte court est complété par le résumé de son article", async () =>
 
 test("l'édition est figée après son bouclage puis remplacée par la suivante", async () => {
     const dir = await mkdtemp(join(tmpdir(), "phare-"));
-    const paths = { reading: join(dir, "a-lire.txt"), sources: join(dir, "sources.json"), published: join(dir, "brief.json"), sites: join(dir, "sites.txt") };
+    const paths = { reading: join(dir, "a-lire.txt"), sources: join(dir, "sources.json"), published: join(dir, "brief.json"), preferred: join(dir, "sources.txt") };
     const store = createStore([createTweet("a", "10:00", "Le Sénat adopte le budget après une nuit entière de débats")]);
     const readEdition = async () => (await readFile(paths.reading, "utf8")).split("\n")[0];
 
@@ -184,16 +184,24 @@ test("l'édition est figée après son bouclage puis remplacée par la suivante"
     await rm(dir, { recursive: true });
 });
 
-test("les sites préférés se lisent dans un fichier et ordonnent les articles", async () => {
-    const dir = await mkdtemp(join(tmpdir(), "phare-"));
-    const path = join(dir, "sites.txt");
-    await writeFile(path, "# Mes sites\n\nbvoltaire.fr\r\nhttps://www.Europe1.fr/politique/\n", "utf8");
+test("les sources préférées se lisent dans un fichier", async () => {
+    const sources = parsePreferredSources("# Mes sources\n\nbvoltaire.fr\r\nhttps://www.Europe1.fr/politique/ # radio\n@Frontieresmedia\n");
 
-    assert.deepEqual(await readPreferredSites(path), SITES);
-    assert.deepEqual(await readPreferredSites(join(dir, "absent.txt")), []);
-    assert.equal(findPreferenceRank("https://www.europe1.fr/a", SITES), 1);
-    assert.equal(findPreferenceRank("https://faux-europe1.fr/a", SITES), Infinity);
-    await rm(dir, { recursive: true });
+    assert.deepEqual(sources, { sites: ["bvoltaire.fr", "europe1.fr"], accounts: new Set(["frontieresmedia"]) });
+    assert.ok(isPreferredSite("https://www.europe1.fr/a", sources));
+    assert.ok(!isPreferredSite("https://faux-europe1.fr/a", sources));
+    assert.deepEqual((await readPreferredSources("/absent.txt")).sites, []);
+});
+
+test("à reprises égales, une source préférée passe devant", () => {
+    const store = createStore([
+        createTweet("a", "09:00", "Le Sénat examine un projet de loi sur les chambres d'agriculture"),
+        createTweet("b", "10:00", "Une enquête révèle les subventions versées à une association lyonnaise", { author: "Frontieresmedia", author_name: "Frontières" }),
+    ]);
+    const { lines } = prepare(store);
+
+    assert.match(lines[1], /^2★ 11h00 Une enquête/);
+    assert.match(lines[2], /^1 10h00 Le Sénat/);
 });
 
 test("la purge garde 24 heures et libère les numéros", () => {
