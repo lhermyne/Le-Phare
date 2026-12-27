@@ -3,6 +3,10 @@
  * Lanceur local : récupère les tweets à intervalle régulier et publie le résultat
  * sur GitHub, en complément de l'action GitHub dont le cron est peu ponctuel.
  *
+ * Les cycles sont calés sur l'horloge, une minute après chaque quart d'heure : un relevé
+ * a donc lieu à 8 h 01 et à 20 h 01, juste après chaque bouclage. Un cycle qui échoue est
+ * retenté sans attendre le suivant, et sa cause est notée dans un journal local.
+ *
  * Chaque cycle travaille dans un clone réservé à cet usage :
  *   1. aligne le clone sur la version en ligne ;
  *   2. lance fetch-list-tweets.mjs, qui fusionne sans doublon ;
@@ -10,11 +14,12 @@
  * Repartir de la version en ligne évite tout conflit Git sur les fichiers JSON.
  *
  * Usage :
- *   node watch-and-push.mjs [--interval 30] [--once] [--remote <url>] [--clone-dir <dossier>]
+ *   node watch-and-push.mjs [--interval 15] [--once] [--remote <url>] [--clone-dir <dossier>]
  */
 
 import { execFile } from "node:child_process";
 import { existsSync } from "node:fs";
+import { appendFile, stat, truncate } from "node:fs/promises";
 import { homedir } from "node:os";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -25,11 +30,18 @@ import { formatParis } from "./lib/paris-time.mjs";
 // Le nom d'utilisateur dans l'URL fait utiliser le compte lhermyne pour ce dépôt seulement.
 const DEFAULT_REMOTE = "https://lhermyne@github.com/lhermyne/Le-Phare.git";
 const DEFAULT_CLONE_DIR = join(homedir(), ".l-hermyne-actu");
-const DEFAULT_INTERVAL_MINUTES = "30";
+const DEFAULT_INTERVAL_MINUTES = "15";
 const BRANCH = "main";
 const MAX_PUSH_ATTEMPTS = 3;
 const PUSH_RETRY_DELAY_MS = 5_000;
 const MINUTE_MS = 60_000;
+/** Décalage après l'heure ronde, pour que le relevé contienne tout ce qui précède le bouclage. */
+const CYCLE_OFFSET_MS = MINUTE_MS;
+const RETRY_DELAY_MS = 4 * MINUTE_MS;
+/** Sans limite de durée, une commande réseau bloquée arrêterait la collecte. */
+const GIT_TIMEOUT_MS = 5 * MINUTE_MS;
+const COLLECTOR_TIMEOUT_MS = 12 * MINUTE_MS;
+const MAX_LOG_BYTES = 1_000_000;
 const COLLECTOR_PATH = join(dirname(fileURLToPath(import.meta.url)), "fetch-list-tweets.mjs");
 
 const run = promisify(execFile);
@@ -54,8 +66,8 @@ function readOptions() {
     });
 
     const intervalMinutes = Number(values.interval);
-    if (!Number.isFinite(intervalMinutes) || intervalMinutes < 1) {
-        throw new Error(`--interval invalide (minimum 1 minute) : ${values.interval}`);
+    if (!Number.isInteger(intervalMinutes) || intervalMinutes < 5 || 60 % intervalMinutes !== 0) {
+        throw new Error(`--interval invalide (5, 6, 10, 12, 15, 20, 30 ou 60 minutes) : ${values.interval}`);
     }
 
     return {
@@ -76,7 +88,7 @@ function readOptions() {
  * @returns {Promise<string>} Sortie standard, sans espaces de fin
  */
 async function git(cwd, args) {
-    const { stdout } = await run("git", args, { cwd });
+    const { stdout } = await run("git", args, { cwd, timeout: GIT_TIMEOUT_MS });
     return stdout.trim();
 }
 
@@ -94,7 +106,7 @@ async function ensureClone(options) {
             "--config", "core.autocrlf=false",
             options.remote,
             options.cloneDir,
-        ]);
+        ], { timeout: GIT_TIMEOUT_MS });
     }
 
     const origin = await git(options.cloneDir, ["remote", "get-url", "origin"]);
@@ -141,7 +153,9 @@ async function commitData(cloneDir) {
  * @param {string} cloneDir
  */
 async function collectTweets(cloneDir) {
-    const { stdout } = await run(process.execPath, [COLLECTOR_PATH, "--data-dir", join(cloneDir, "data")]);
+    const { stdout } = await run(process.execPath, [COLLECTOR_PATH, "--data-dir", join(cloneDir, "data")], {
+        timeout: COLLECTOR_TIMEOUT_MS,
+    });
     return stdout.trim().replaceAll("\n", " ");
 }
 
@@ -193,18 +207,64 @@ function sleep(ms) {
     return new Promise((done) => setTimeout(done, ms));
 }
 
+/**
+ * Attente jusqu'au prochain cycle calé sur l'horloge.
+ * @param {number} now
+ * @param {number} intervalMinutes
+ */
+function delayUntilNextCycle(now, intervalMinutes) {
+    const interval = intervalMinutes * MINUTE_MS;
+    return interval - ((now - CYCLE_OFFSET_MS) % interval);
+}
+
+/**
+ * Note le résultat d'un cycle à côté du clone, hors du dépôt. Le journal est vidé
+ * quand il devient trop gros. Une erreur d'écriture n'arrête pas la collecte.
+ * @param {Options} options
+ * @param {string} message
+ */
+async function record(options, message) {
+    log(message);
+
+    const path = `${options.cloneDir}.log`;
+    try {
+        if (existsSync(path) && (await stat(path)).size > MAX_LOG_BYTES) {
+            await truncate(path);
+        }
+        await appendFile(path, `[${formatParis(new Date().toISOString())}] ${message}\n`, "utf8");
+    } catch (error) {
+        log(`Journal local indisponible : ${error.message}`);
+    }
+}
+
 /** Boucle sans fin : l'échec d'un cycle n'arrête pas les suivants. */
 async function watch(options) {
     log(`Démarrage : un cycle toutes les ${options.intervalMinutes} min. Ctrl+C pour arrêter.`);
+    log(`Journal des cycles : ${options.cloneDir}.log`);
 
     while (true) {
+        let failed = false;
         try {
-            log(await runCycle(options));
+            await record(options, await runCycle(options));
         } catch (error) {
-            log(`Échec du cycle : ${error.message}`);
+            failed = true;
+            await record(options, `Échec du cycle : ${describeError(error)}`);
         }
-        await sleep(options.intervalMinutes * MINUTE_MS);
+
+        const delay = delayUntilNextCycle(Date.now(), options.intervalMinutes);
+        await sleep(failed ? Math.min(RETRY_DELAY_MS, delay) : delay);
     }
+}
+
+/**
+ * Cause utile d'un échec : sortie d'erreur de la commande, ou dépassement de durée.
+ * @param {Error & {stderr?: string, killed?: boolean}} error
+ */
+function describeError(error) {
+    if (error.killed) {
+        return "commande interrompue, durée maximale dépassée.";
+    }
+    return (error.stderr?.trim() || error.message).replaceAll("\n", " ");
 }
 
 async function main() {

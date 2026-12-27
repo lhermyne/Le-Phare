@@ -3,6 +3,8 @@
  * enrichi à chaque lancement (dédoublonnage par id, purge des tweets trop anciens).
  */
 
+import { assignNumbers } from "./numbers.mjs";
+
 const MINUTE_MS = 60_000;
 
 /** @typedef {import("./syndication.mjs").Tweet} Tweet */
@@ -25,6 +27,7 @@ const MINUTE_MS = 60_000;
  * @property {boolean} coverage_complete   Fenêtre entièrement couverte et sans trou
  * @property {Gap[]} possible_gaps         Trous possibles encore dans la fenêtre
  * @property {number} count
+ * @property {Object<string, import("./articles.mjs").LinkRecord>} links   Articles liés, par adresse
  * @property {Tweet[]} tweets              Du plus récent au plus ancien
  */
 
@@ -51,6 +54,7 @@ export function createEmptyStore(listId) {
         coverage_complete: false,
         possible_gaps: [],
         count: 0,
+        links: {},
         tweets: [],
     };
 }
@@ -73,15 +77,17 @@ export function mergeTimeline(store, timeline, window) {
 
     let newTweets = 0;
     for (const tweet of timeline.tweets) {
-        if (!byId.has(tweet.id)) {
+        const known = byId.get(tweet.id);
+        if (!known) {
             newTweets++;
         }
-        byId.set(tweet.id, tweet);
+        byId.set(tweet.id, { number: known?.number, ...tweet });
     }
 
     store.tweets = [...byId.values()]
         .filter((tweet) => tweet.created_at >= windowStart)
         .sort((a, b) => b.created_at.localeCompare(a.created_at));
+    assignNumbers(store.tweets);
 
     if (gap) {
         store.possible_gaps.push(gap);

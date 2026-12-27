@@ -11,6 +11,7 @@ const MAX_RATE_LIMIT_WAIT_MS = 5 * 60_000;
 
 /**
  * @typedef {Object} Tweet
+ * @property {number} [number]        Numéro court, attribué par numbers.mjs
  * @property {string} id
  * @property {string} created_at       Date ISO 8601 (UTC)
  * @property {string} author           Pseudo (@) du compte qui a publié ou retweeté
