@@ -1,7 +1,7 @@
 {
   "version": 1,
   "id": "2026-12-27-comparatif-01",
-  "status": "all_runs_completed",
+  "status": "completed_astra_excluded",
   "source": {
     "repository": "lhermyne/Le-Phare",
     "revision": "b93f7e11a9e5035395c026c375d5a69e67b5f95a",
@@ -27,38 +27,6 @@
     "zeroDeltaMeaning": "below_display_resolution_or_zero_not_distinguishable"
   },
   "runs": [
-    {
-      "order": 1,
-      "id": "astra",
-      "model": "gpt-6.3-astra",
-      "label": "Astra 6.3",
-      "effort": "medium",
-      "status": "completed",
-      "resultPath": "comparatifs/resultats/astra.json",
-      "pagePath": "comparatif-astra.html",
-      "automationId": "Automation_c3b5b490a7ac8191bc54855da8690aea",
-      "runId": "8727df92-0458-8320-9efe-e6d1e3df28fd",
-      "startedAt": "2026-12-27T02:17:54.758336Z",
-      "completedAt": "2026-12-27T02:23:32.727061Z",
-      "measurement": {
-        "delta5h": 19,
-        "deltaWeekly": 3,
-        "status": "observed_manual_no_reset",
-        "publicationAuthorized": true,
-        "note": "Variation globale du compte ; précision limitée par les compteurs."
-      },
-      "quality": {
-        "validation": "passed",
-        "topics": 25,
-        "sections": 5,
-        "summaryWords": 1378,
-        "detailWords": 2043,
-        "totalWords": 3421,
-        "posts": 38,
-        "articleReferences": 63
-      },
-      "durationSeconds": 337.969
-    },
     {
       "order": 2,
       "id": "sol",
@@ -128,6 +96,17 @@
         "posts": 25,
         "articleReferences": 33
       }
+    }
+  ],
+  "excludedModels": [
+    {
+      "model": "gpt-6.3-astra",
+      "effort": "medium",
+      "status": "excluded_by_user",
+      "reason": "Consommation jugée trop élevée par l’utilisateur.",
+      "observedDelta5h": 19,
+      "observedDeltaWeekly": 3,
+      "trialFilesRemoved": true
     }
   ]
 }
