@@ -117,9 +117,3 @@ novembre 2026) : seul, il laisse de grands trous.
 ## Limites
 
 - L'endpoint n'est pas documenté : si X le modifie, le script s'arrête avec un message explicite.
-
-## Lecture par Le Phare
-
-Lancer une seule instance de lancer.cmd sur le PC. Le programme prépare data/ia/8 (depuis 20 h Paris) et data/ia/20 (24 heures glissantes avant le bouclage), en conservant les bornes de collecte et les alertes. Les lots sont calculés avant la purge à partir des deux instantanés successifs. La première collecte après le bouclage fige le créneau. Une relance tardive peut laisser des lacunes signalées. Les fichiers tweets.json et tweets-compact.json restent disponibles pour les anciens lecteurs. La collecte de secours Actions ne prépare pas les lots.
-
-Chaque ligne indique numéro, heure de Paris (J-1 pour hier), compte, texte ou numéro du texte identique dans le lot, puis éventuellement auteur original du retweet. Un préfixe commun ne suffit jamais à effacer une différence. Le matin, les résumés de la veille et les détails par rubrique viennent du journal publié.

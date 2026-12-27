@@ -28,5 +28,5 @@ export async function readJson(path, fallback) {
  */
 export async function writeJson(path, data) {
     await mkdir(dirname(path), { recursive: true });
-    await writeFile(path, `${JSON.stringify(data, null, path.endsWith('tweets-compact.json') ? 0 : 2)}\n`, "utf8");
+    await writeFile(path, `${JSON.stringify(data, null, 2)}\n`, "utf8");
 }
