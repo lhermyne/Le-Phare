@@ -17,17 +17,24 @@ export function assemble(input, draft, base) {
   const refs = new Set();
 
   const articles = new Map();
+  const byId = new Map(tweets.map((t,i)=>[i+1,t]));
 
   function sources(item) {
     assert(item.posts?.length && item.articles?.length, 'Un post et un article requis par sujet');
     const result = item.articles.map(a=>{
       const url = new URL(valid(a.url));
       assert(!['x.com','twitter.com','t.co'].includes(url.hostname.replace(/^www\./,'')) && url.protocol === 'https:' && url.pathname !== '/' && !url.username && !url.password, 'Lien direct HTTPS requis');
-      const media = valid(a.media), title = valid(a.title);
+      const media = valid(a.media), title = valid(a.title ?? item.title ?? media);
       articles.set(url.href,{media,title,url:url.href});
       return {kind:'article',label:media,url:url.href};
     });
     for (const post of item.posts) {
+      if(Number.isInteger(post)){
+        assert(input.shortRefs && byId.has(post),'Référence de publication invalide');
+        const row=byId.get(post);
+        result.push({kind:'post',label:row.author_name+' · '+row.published_at.slice(11)});
+        continue;
+      }
       const snippet=valid(post.extrait);
       const row=tweets.find(t=>t.published_at===post.heure && t.author_name===post.compte && t.text.includes(snippet));
       assert(row && snippet.length>=Math.min(row.text.length,16),'Extrait absent de la sélection compacte');
@@ -37,14 +44,16 @@ export function assemble(input, draft, base) {
     return result;
   }
 
+  // Les brèves sans détail restent invalides. Une chaîne suffit pour un paragraphe.
   const sections = (draft.sections ?? []).map(s=>({
     id:valid(s.id), title:valid(s.title),
     topics:s.topics.map(t=>{
       const id = valid(t.id);
       assert(/^[a-z][a-z0-9-]*$/.test(id) && !previous.has(id) && !refs.has(id), 'Identifiant invalide ou en double');
       refs.add(id);
-      assert(Array.isArray(t.detail) && t.detail.length, 'Développement manquant');
-      return {id, title:valid(t.title), summary:valid(t.summary), detail:t.detail.map(valid),
+      const detail=typeof t.detail==='string'?[t.detail]:t.detail;
+      assert(Array.isArray(detail) && detail.length, 'Développement manquant');
+      return {id, title:valid(t.title), summary:valid(t.summary), detail:detail.map(valid),
         sources:sources(t)};
     })
   }));

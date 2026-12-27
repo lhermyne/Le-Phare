@@ -21,6 +21,9 @@ import { parseArgs } from "node:util";
 
 import { fetchListTimeline, extractListId } from "./lib/syndication.mjs";
 import { createEmptyStore, mergeTimeline } from "./lib/store.mjs";
+import {existsSync} from 'node:fs';
+import {prepare} from './lib/lecture.mjs';
+
 import { buildCompact } from "./lib/compact.mjs";
 import { createEmptyGaps, recordRun } from "./lib/gaps.mjs";
 import { readJson, writeJson } from "./lib/json-file.mjs";
@@ -69,10 +72,15 @@ async function main() {
     const store = await readJson(options.paths.tweets, createEmptyStore(options.listId));
     const gaps = await readJson(options.paths.gaps, createEmptyGaps());
 
+    const prior={updated_at:store.updated_at,window_start:store.window_start,tweets:[...store.tweets]};
     const timeline = await fetchListTimeline(options.listId);
     const merge = mergeTimeline(store, timeline, { now, windowHours: options.hours });
     const report = recordRun(gaps, merge, timeline.tweets.length, now);
 
+    const dataDir=dirname(options.paths.tweets);
+    if (process.env.GITHUB_ACTIONS !== 'true' && dirname(dataDir)!==dataDir && existsSync(resolve(dataDir,'../site/brief.json'))) {
+        prepare(resolve(dataDir,'..'),store,prior,gaps.runs);
+    }
     await writeJson(options.paths.tweets, store);
     await writeJson(options.paths.compact, buildCompact(store));
     await writeJson(options.paths.gaps, gaps);

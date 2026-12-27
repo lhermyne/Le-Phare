@@ -46,3 +46,7 @@ Une remise à zéro ou une activité concurrente importante rend la mesure non c
 Comparer la couverture des faits majeurs, la politique française, les doublons, la hiérarchie, les dates et chiffres, les sources et le développement utile, en plus de la consommation. Les liens et les caches de recherche peuvent varier ; un seul passage par modèle ne suffit pas à établir un classement stable.
 
 [Ouvrir la page de suivi](https://lhermyne.github.io/Le-Phare/comparatifs.html).
+
+## Sol 6.2 Moyen optimisé
+
+Essai distinct sur les 884 lignes historiques dans le même ordre chronologique. [Index](optimise/index.json). Même fenêtre, nouvelles consignes et références numériques. Comparer la chaîne complète à Sol Moyen initial. Sortie réservée à comparatifs/resultats/sol-optimise.json. Lancement manuel après accord.
