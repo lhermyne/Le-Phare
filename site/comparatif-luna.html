@@ -1,0 +1,932 @@
+<!doctype html>
+<html lang="fr"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Luna 6 · Comparatif du Phare</title>
+<meta name="robots" content="noindex,nofollow"><meta name="description" content="Le bilan des dernières 24 heures à 20 h et les nouvelles de la nuit à 8 h, heure de Paris.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png" sizes="180x180">
+<link rel="canonical" href="https://lhermyne.github.io/Le-Phare/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="Le Phare">
+<meta property="og:title" content="Le Phare · L’actualité en deux éditions">
+<meta property="og:description" content="Le bilan à 20 h, les nouvelles de la nuit à 8 h. Une revue de presse sourcée, chaque jour.">
+<meta property="og:url" content="https://lhermyne.github.io/Le-Phare/">
+<meta property="og:image" content="https://lhermyne.github.io/Le-Phare/partage.png?v=phare">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:alt" content="Le Phare, l’actualité en deux éditions, sur papier journal ivoire.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Le Phare · L’actualité en deux éditions">
+<meta name="twitter:description" content="Le bilan à 20 h, les nouvelles de la nuit à 8 h. Une revue de presse sourcée, chaque jour.">
+<meta name="twitter:image" content="https://lhermyne.github.io/Le-Phare/partage.png?v=phare">
+<meta name="twitter:image:alt" content="Le Phare, l’actualité en deux éditions, sur papier journal ivoire.">
+<link rel="preload" href="papier/interface.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="app.css?v=typo-2">
+</head><body id="haut">
+<svg class="print-filters" xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true"><defs><filter id="photo-newsprint" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+<feColorMatrix in="SourceGraphic" type="saturate" values="0" result="photo-light"/>
+<feImage href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%224%22%20height%3D%224%22%20viewBox%3D%220%200%204%204%22%3E%3Cdefs%3E%3Cfilter%20id%3D%22b%22%3E%3CfeGaussianBlur%20stdDeviation%3D%22.3%22%2F%3E%3C%2Ffilter%3E%3C%2Fdefs%3E%3Crect%20width%3D%224%22%20height%3D%224%22%20fill%3D%22black%22%2F%3E%3Cpath%20d%3D%22M-1-1L5%205M-1%205L5-1%22%20stroke%3D%22white%22%20stroke-width%3D%221.4%22%20filter%3D%22url(%23b)%22%2F%3E%3C%2Fsvg%3E" x="0" y="0" width="3.2" height="3.2" preserveAspectRatio="none" result="print-cell"/>
+<feTile in="print-cell" x="0" y="0" width="100%" height="100%" result="print-screen"/>
+<feComposite in="photo-light" in2="print-screen" operator="arithmetic" k1="0" k2="1" k3="-1" k4=".5" result="print-levels"/>
+<feComponentTransfer in="print-levels" result="print-ink"><feFuncR type="discrete" tableValues="0 1"/><feFuncG type="discrete" tableValues="0 1"/><feFuncB type="discrete" tableValues="0 1"/><feFuncA type="table" tableValues="1 1"/></feComponentTransfer>
+<feComposite in="SourceGraphic" in2="print-ink" operator="arithmetic" k1="0" k2=".75" k3=".25" k4="0" result="print-photo"/>
+<feComposite in="print-photo" in2="SourceGraphic" operator="in"/>
+</filter></defs></svg>
+
+<aside style="padding:12px 5%;font:14px/1.5 Georgia,serif;border-bottom:1px solid currentColor"><strong>COMPARATIF 01 · Luna 6 · Moyen</strong> · 4–5 points sur 5 h · 0–1 point sur la semaine (relevés arrondis)<br>Corpus figé au 27 décembre à 02 h 18 · <a href="comparatifs.html" style="text-decoration:underline">Retour au suivi</a></aside><header><div class="top"><span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h17v15H4a2 2 0 0 1-2-2V8h2m2-3v13M9 9h4v4H9zM16 9h2m-2 4h2m-9 3h9"/></svg> &nbsp; Revue de presse</span><b id="date-label"></b><span>Liste X · Presse française <button class="switch" aria-pressed="false" aria-label="Mode sombre"><svg class="moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 13A9 9 0 0 1 11 3A9 9 0 1 0 21 13Z"/></svg><svg class="sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 12a5 5 0 1 1-10 0 5 5 0 1 1 10 0M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></svg><span>Sombre</span></button></span></div>
+<div class="brand"><svg viewBox="0 0 220 148" class="logo" fill="currentColor" aria-hidden="true"><defs><pattern id="engrave" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 1H4" stroke="currentColor" stroke-width="1.25"/></pattern><path id="bird" d="M0 3 Q2 -1 8 1 Q11 -4 18 -4 Q11 -2 8 4 Q4 1 0 3"/></defs>
+<g class="sunset"><circle cx="101" cy="76" r="37" fill="#984d38"/><g class="light-beam"><path class="beam-body" d="M73 17 213 35 213 57 73 26Z"/><path class="beam-edge" d="M73 17 213 35M73 26 213 57"/><path class="beam-center" d="M74 22 209 46"/></g></g><g class="sunrise"><path class="sun-disc" d="M125 94a24 24 0 0 1 48 0Z"/><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M149 62v-7m-20 13-5-5m45 5 5-5m-55 23h-6m65 0h6M136 99h25m-19 5h14"/></g></g>
+<path d="M7 104L18 101 26 95 33 97 43 86 53 85 61 76 77 79 80 86 93 89 104 100 114 100 131 112 155 115 119 118 98 115 66 119 40 113 13 115Z"/>
+<g stroke="currentColor" stroke-width="1.7"><path d="M54 83L60 31H71L77 84Z" fill="#fcf2df"/><path d="M65 32H71L77 84H66Z" fill="url(#engrave)"/><path d="M69 32L74 84H78L71 32Z"/><path d="M54 29H76L72 33H58Z"/><path d="M57 26V17H73V26Z" fill="#fff3dd"/><path d="M65 17V26M69 17V26M54 17L65 9L76 17ZM65 9V4M52 29V24H78V29" fill="none"/><path d="M56 15L65 9L74 15Z"/><path d="M60 79V70H63V79M62 57V54M63 40V37"/><path d="M43 87V74L50 68L57 74V85Z" fill="#fff4de"/><path d="M40 75L49 66H59L65 75H57L50 69L43 75Z"/></g>
+<use href="#bird" x="144" y="48"/><use href="#bird" transform="translate(117 27) scale(.72)"/><use href="#bird" transform="translate(166 32) scale(.53)"/>
+<path d="M19 102L42 94L53 92L31 101L42 99L22 106ZM55 91L66 82L58 95L51 98ZM68 98L77 88L97 101L81 94L74 99Z" fill="#f6e9d1"/>
+<g stroke="currentColor" fill="none" stroke-linecap="round"><path d="M112 93h96m-71 3h60m-75 4h25m9-1h21m6 2h28m-80 4h33m12-1h22m-53 4h27m8 1h22M15 122q22-5 45-1t41 0 43 1 47-2m-152 7 40-1m8 2 30-2 40 1 28-4m-125 9 43-1m5 1 45-1m-69 5h51" stroke-width="1.65"/><path d="M15 86h21m-13-4h21m53-29h24m-30 4h34m-46 4h27m-19 4h44M9 118h23m133-5h30m-38 3h44m-61 3h35M29 118l17-1m6-3 21-1m4 5h12m34 7h18m-24-15h16"/></g></svg>
+<div><h1>Le Phare</h1><div class="tag">L’actualité en deux éditions</div></div><svg class="stamp" viewBox="0 0 140 140" fill="currentColor" aria-label="Édition du soir, 20 h">
+<defs>
+<path id="arch" d="M19 70a51 51 0 1 1 102 0"/>
+<path id="under" d="M12 70a58 58 0 0 0 116 0"/>
+<filter id="stamp-grain" x="0" y="0" width="100%" height="100%">
+<feTurbulence type="fractalNoise" baseFrequency=".46 .6" numOctaves="2" seed="11"/>
+<feColorMatrix type="saturate" values="0"/>
+<feComponentTransfer><feFuncR type="discrete" tableValues="0 0 1 1 1"/><feFuncG type="discrete" tableValues="0 0 1 1 1"/><feFuncB type="discrete" tableValues="0 0 1 1 1"/><feFuncA type="table" tableValues="1 1"/></feComponentTransfer>
+</filter>
+<mask id="stamp-ink" maskUnits="userSpaceOnUse" x="0" y="0" width="140" height="140"><rect width="140" height="140" fill="white" filter="url(#stamp-grain)"/></mask>
+</defs>
+<g mask="url(#stamp-ink)">
+<g stroke="currentColor" fill="none"><circle cx="70" cy="70" r="68" stroke-width="2.6"/><circle cx="70" cy="70" r="64"/><circle cx="70" cy="70" r="46" stroke-width="1.6"/></g>
+<text font-size="12.2" letter-spacing="1.15"><textPath href="#arch" startOffset="50%" text-anchor="middle">ÉDITION DU SOIR</textPath></text>
+<text font-size="11.4" letter-spacing="1.4"><textPath href="#under" startOffset="50%" text-anchor="middle">HEURE DE PARIS</textPath></text>
+<text x="14" y="73.5" font-size="9.5" text-anchor="middle">★</text><text x="126" y="73.5" font-size="9.5" text-anchor="middle">★</text>
+<g class="stamp-evening"><path d="M74 32a12 12 0 1 0 8 17A14 14 0 0 1 74 32"/><path d="M81 33l1 5 5 1-5 1-1 5-1-5-5-1 5-1z"/></g>
+<g class="stamp-morning" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="70" cy="44" r="7"/><path d="M70 31v-3m0 32v-3M57 44h-3m32 0h-3M61 35l-2-2m22 22-2-2M61 53l-2 2m22-22-2 2"/></g>
+<text x="70" y="92" text-anchor="middle" style="font:bold 46px Georgia;letter-spacing:-3px">20<tspan font-size="32">h</tspan></text><path d="M51 100h38l-19 3z"/>
+</g></svg>
+</div></header>
+<div class="sticky-host"><div class="sticky-shell"><div class="compact-brand" inert aria-hidden="true"><a class="compact-home" href="#haut" aria-label="Le Phare, revenir en haut"></a><div class="compact-meta"><time class="compact-date"></time><span class="compact-edition-label"></span></div><div class="compact-stamp"></div><button class="switch compact-switch" type="button" aria-pressed="false" aria-label="Passer au papier sombre"><svg class="moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 13A9 9 0 0 1 11 3A9 9 0 1 0 21 13Z"/></svg><svg class="sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 12a5 5 0 1 1-10 0 5 5 0 1 1 10 0M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></svg><span>Sombre</span></button></div><nav aria-label="Rubriques du Phare"><div></div></nav></div></div><div class="reading-line" aria-hidden="true"></div>
+<div class="info"><p class="note" id="stale-note" role="status" hidden></p><div id="edition-info"></div></div>
+<main id="app"><p class="status">Chargement de la revue de presse…</p></main>
+<footer><a href="#haut">Retour en haut ↑</a></footer><a href="#haut" class="toTop" aria-label="Remonter en haut"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l7-7 7 7M12 5v15"/></svg></a><script>const fixtures={"brief.json":{"date":"2026-12-27","edition":20,"generatedAt":"2026-12-27T01:18:00.000Z","windowHours":24,"postsAnalysed":884,"period":"Les dernières 24 heures","alert":"","lastCollection":"2026-12-27 02:18","essential":[{"ref":"constitution","text":"La révision constitutionnelle envisagée par l’Élysée se heurte aux réserves du Sénat."},{"ref":"calendrier","text":"La présidentielle de 2027 aura lieu les 11 et 25 avril, selon l’annonce de l’Élysée."},{"ref":"lisnard","text":"Un rapprochement Knafo-Lisnard est évoqué, sans ralliement annoncé."},{"ref":"kessaci","text":"Amine Kessaci a été de nouveau menacé après son soutien à Raphaël Glucksmann."},{"ref":"site","text":"Le tribunal a ordonné le blocage de « Où va ma France ? », encore accessible samedi matin selon franceinfo."},{"ref":"budget","text":"Le budget 2027 accroît les prélèvements sur les entreprises selon les chiffres rapportés de Bercy."},{"ref":"ukraine","text":"La Russie a repris ses frappes sur Kiev après la trêve de Noël."},{"ref":"drone","text":"La Pologne signale l’incursion d’un drone probablement russe."}],"sections":[{"id":"politique","title":"France et institutions","topics":[{"id":"constitution","title":"Révision constitutionnelle : le Sénat reste un obstacle","summary":"Emmanuel Macron envisagerait un ensemble de révisions portant sur l’autonomie de la Corse, l’indépendance du parquet et une règle d’or budgétaire. Selon Le Parisien, les relations entre le gouvernement et la majorité sénatoriale se sont dégradées pendant l’examen du budget. Aucun accord sur l’ensemble de ces réformes n’est annoncé. La perspective d’un vote avant la fin du quinquennat demeure donc incertaine.","detail":["La présidente de l’Assemblée nationale, Yaël Braun-Pivet, avait évoqué début décembre un possible paquet constitutionnel après des échanges à l’Élysée. Le projet associerait des sujets dont les soutiens parlementaires peuvent différer. La question corse concerne notamment la place de la collectivité dans la Constitution.","La procédure impose un vote du même texte par les deux assemblées. Si le président choisissait ensuite le Congrès plutôt qu’un référendum pour un projet de révision, une majorité des trois cinquièmes des suffrages exprimés serait nécessaire. Le Sénat dispose ainsi d’un levier décisif."],"sources":[{"kind":"article","label":"Le Parisien","url":"https://www.leparisien.fr/politique/corse-regle-dor-independance-du-parquet-le-senat-a-t-il-deja-enterre-la-reforme-constitutionnelle-de-macron-26-12-2026-BRJDH3LQVRG5FKTYRBEEAVFC5U.php"},{"kind":"article","label":"franceinfo","url":"https://www.franceinfo.fr/politique/selon-yael-braun-pivet-emmanuel-macron-reflechirait-a-une-reforme-constitutionnelle-incluant-la-regle-d-or-le-statut-de-l-autonomie-de-la-corse-et-la-nomination-des-procureurs_8328672.html"},{"kind":"post","label":"Le Parisien | politique · 12:21"}]},{"id":"calendrier","title":"Présidentielle : les deux tours avancés aux 11 et 25 avril","summary":"L’Élysée a annoncé que les deux tours de la présidentielle de 2027 se tiendraient les 11 et 25 avril. Le calendrier initial prévoyait les 18 avril et 2 mai. La majorité des candidats souhaitait éviter un second tour immédiatement après les manifestations du 1er Mai. Jean-Luc Mélenchon s’était opposé au changement, selon les comptes rendus de l’annonce.","detail":["Le changement déplace les échéances de campagne. Franceinfo indique que la date limite annoncée pour les parrainages est avancée au 5 mars. Les équipes doivent adapter leurs calendriers de déplacement et de mobilisation à un scrutin organisé une semaine plus tôt.","Les 500 présentations requises pour être candidat restent soumises aux règles applicables à leur répartition territoriale. Les dates d’inscription sur les listes électorales dépendent aussi du mode d’inscription. Les électeurs sont invités à consulter les échéances administratives correspondant à leur situation."],"sources":[{"kind":"article","label":"franceinfo","url":"https://www.franceinfo.fr/elections/les-dates-de-l-election-presidentielle-avancees-d-une-semaine-le-scrutin-aura-lieu-les-11-et-25-avril-annonce-l-elysee_8341496.html"},{"kind":"post","label":"Boulevard Voltaire · 17:02"}]},{"id":"lisnard","title":"Knafo et Lisnard : une alliance évoquée, aucun ralliement annoncé","summary":"Des responsables de droite envisagent un rapprochement entre Sarah Knafo et David Lisnard pour la présidentielle, rapporte Le Parisien. L’eurodéputée Reconquête affirme cependant qu’elle fera campagne avec enthousiasme pour Éric Zemmour. Marine Le Pen a jugé crédible l’hypothèse d’un rapprochement lors d’une interview le 16 décembre. Aucun accord entre les intéressés n’est établi par les éléments publiés.","detail":["Le quotidien rappelle que Sarah Knafo a rencontré David Lisnard à Cannes en septembre. Le maire de Cannes dirige Nouvelle Énergie et a connu une progression dans les enquêtes d’opinion. Des articles consacrés à sa campagne décrivent aussi un recul récent de son influence en ligne.","Les scénarios évoqués concernent aussi bien un rapprochement personnel qu’une convergence plus large avec Reconquête. Les déclarations de soutien à Éric Zemmour et les commentaires de responsables concurrents doivent être distingués. Une hypothèse rapportée dans la presse ne constitue pas une décision de candidature."],"sources":[{"kind":"article","label":"Le Parisien","url":"https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-vers-un-rapprochement-knafo-lisnard-lhypothese-est-credible-26-12-2026-UQKLQSQ5PNEVRCMZ46GRC3LHFU.php"},{"kind":"post","label":"Le Parisien | politique · 21:51"}]},{"id":"classement","title":"Le classement du JDD place Le Pen et Bardella en tête des politiques","summary":"Jean-Jacques Goldman reste premier du classement des personnalités préférées publié par le JDD, devant Zinédine Zidane, Léon Marchand et Kylian Mbappé. Marine Le Pen arrive cinquième. Le journal présente Jordan Bardella parmi les responsables politiques les mieux placés et relève une progression de Jean-Luc Mélenchon. Ce classement mesure la popularité des personnalités, sans constituer une intention de vote.","detail":["Le podium souligne la place du sport dans cette édition du palmarès. Selon le JDD, Marchand était douzième l’année précédente et Mbappé gagne neuf places. Omar Sy figure septième et Sophie Marceau neuvième. Les comparaisons annuelles dépendent de la composition du classement et de sa méthode.","À quelques mois de la présidentielle, les équipes de campagne peuvent être tentées d’y voir un indicateur politique. Une bonne place ne renseigne toutefois pas directement sur le choix entre candidats au premier tour ou sur la participation. Les résultats doivent être lus dans le cadre précis de l’enquête publiée."],"sources":[{"kind":"article","label":"Le JDD","url":"https://www.lejdd.fr/Societe/exclusif-decouvrez-le-top-50-2026-des-personnalites-preferees-des-francais-192225"},{"kind":"post","label":"Le JDD · 23:30"}]},{"id":"glucksmann","title":"À gauche, une tribune conteste la comparaison entre LFI et le RN","summary":"Quelque 140 militants socialistes ont signé une tribune publiée dans Libération pour critiquer le rapprochement opéré par Raphaël Glucksmann entre La France insoumise et l’extrême droite, rapporte Le Parisien. Les signataires qualifient cette assimilation de faute morale. La controverse porte sur la manière de définir les frontières politiques de la gauche avant la présidentielle.","detail":["Lors d’un meeting parisien au début de décembre, le candidat soutenu par les socialistes avait mis en parallèle LFI et le Rassemblement national. Les auteurs de la tribune contestent cette lecture et défendent une distinction entre la gauche radicale et l’extrême droite.","Raphaël Glucksmann appartient à Place publique. La contestation rapportée concerne des militants socialistes et ne permet pas de conclure à une rupture officielle du soutien du parti. Elle illustre néanmoins les divergences de stratégie qui traversent la gauche à l’approche du scrutin."],"sources":[{"kind":"article","label":"Le Parisien","url":"https://www.leparisien.fr/elections/presidentielle/une-faute-morale-raphael-glucksmann-critique-par-des-militants-socialistes-apres-avoir-mis-un-signe-egal-entre-lfi-et-lextreme-droite-26-12-2026-EPD6UFZDRFGBRMTQA2LEFJFPLY.php"},{"kind":"post","label":"Le Parisien | politique · 23:52"}]},{"id":"kessaci","title":"Amine Kessaci de nouveau visé par une menace après son ralliement","summary":"Amine Kessaci, militant marseillais engagé contre le narcotrafic, a été visé par une nouvelle menace de mort en ligne après son soutien à Raphaël Glucksmann. Le message faisait référence à ses frères assassinés. Glucksmann et Marine Tondelier ont dénoncé ces propos et demandé qu’ils soient sanctionnés. L’identité de l’auteur du message n’est pas établie dans les sources consultées.","detail":["Le militant a perdu deux frères dans des homicides liés au narcotrafic à Marseille, selon Le Parisien. Son engagement public l’a conduit à prendre position dans la campagne présidentielle. Le message a été relayé par plusieurs responsables politiques, ce qui a accru sa visibilité.","Cette circulation ne permet pas d’attribuer le message à une organisation criminelle déterminée. La référence à un compte associé à la DZ Mafia dans la publication signalée ne suffit pas à identifier son auteur. Les suites judiciaires éventuelles restent à confirmer."],"sources":[{"kind":"article","label":"Le Parisien","url":"https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-il-reste-encore-un-frere-amine-kessaci-vise-par-de-nouvelles-menaces-de-mort-apres-son-soutien-a-raphael-glucksmann-25-12-2026-QYGGHKFZ3BDKRJYK52BXDGPXFM.php"},{"kind":"article","label":"HuffPost","url":"https://www.huffingtonpost.fr/politique/article/amine-kessaci-vise-par-des-menaces-sur-x-recoit-le-soutien-de-glucksmann_377885.html"},{"kind":"post","label":"Le Parisien | politique · 03:42"}]},{"id":"maires","title":"Élus européens : le ministère rappelle les limites du mandat municipal","summary":"Dans une réponse publiée le 24 décembre, le ministère de l’Intérieur rappelle que les conseillers municipaux citoyens d’un autre État de l’Union européenne ne peuvent exercer les fonctions de maire ou d’adjoint en France. La sénatrice Sabine Drexler avait interrogé le gouvernement sur cette différence de statut. Ces élus ne participent pas non plus à l’élection des sénateurs.","detail":["La question écrite de la sénatrice du Haut-Rhin, déposée en juillet, invoquait la proximité transfrontalière et la citoyenneté européenne. Les ressortissants de l’Union résidant en France peuvent participer aux élections municipales dans les conditions prévues par le droit applicable.","La Constitution encadre cette ouverture du suffrage local. Les fonctions de maire et d’adjoint comportent notamment des responsabilités exercées au nom de l’État. La réponse ministérielle maintient le cadre existant et ne fait pas état d’une réforme adoptée sur ce point."],"sources":[{"kind":"article","label":"Sénat","url":"https://www.senat.fr/questions/base/2026/qSEQ260709353.html"},{"kind":"post","label":"Fdesouche.com est une revue de presse · 17:52"}]},{"id":"site","title":"Blocage demandé pour « Où va ma France ? » : le site encore accessible","summary":"Le tribunal judiciaire de Paris a ordonné le blocage de l’accès au site « Où va ma France ? » dans un jugement du 9 décembre, rapporte franceinfo. Le délai donné aux fournisseurs d’accès expirait le 24 décembre. Le site restait accessible samedi matin selon le média. Son administrateur dénonce une mesure de censure, tandis que le tribunal relève des contenus susceptibles de provoquer la discrimination et la haine.","detail":["Le site présente des cartes et graphiques consacrés notamment à l’immigration, à la religion et à l’insécurité. Le tribunal critique l’association de données sans méthode suffisante, des indicateurs subjectifs et une présentation très négative des étrangers. Plusieurs associations avaient saisi la justice ou signalé le site.","La décision porte sur l’accès au site et sur les contenus examinés par les juges. Les appréciations du tribunal sont distinctes des commentaires de ses soutiens et opposants. L’accessibilité constatée samedi ne permet pas de conclure à l’exécution uniforme de la décision par tous les opérateurs."],"sources":[{"kind":"article","label":"franceinfo","url":"https://www.franceinfo.fr/societe/racisme/la-justice-demande-le-blocage-du-site-ou-va-ma-france-en-raison-de-son-contenu-provoquant-a-la-haine-et-a-la-discrimination-raciale_8345162.html"},{"kind":"article","label":"Le Figaro","url":"https://www.lefigaro.fr/actualite-france/ou-va-ma-france-la-justice-bloque-l-acces-a-un-site-qui-cartographie-l-islam-et-l-immigration-20261224"},{"kind":"post","label":"Jean-Yves Le Gallou · 20:00"}]}]},{"id":"justice","title":"Justice et libertés","topics":[{"id":"budget","title":"Budget 2027 : la contribution accrue des entreprises en débat","summary":"Le budget pour 2027 accroît l’effort fiscal demandé aux entreprises, selon les chiffres de Bercy rapportés par Le Parisien. Le quotidien évoque 13,2 milliards d’euros de prélèvements supplémentaires par rapport à 2026. La reconduction de dispositifs initialement temporaires alourdit encore la comparaison avec leur extinction prévue. Les représentants patronaux alertent sur les conséquences possibles pour l’investissement et l’emploi.","detail":["Le texte adopté à l’Assemblée en nouvelle lecture par le recours à l’article 49.3 prolonge notamment la contribution exceptionnelle sur les bénéfices des grandes entreprises. Le Parisien chiffre à 6,25 milliards d’euros la surtaxe d’impôt sur les sociétés et à 1,1 milliard la contribution des complémentaires santé.","Le gouvernement vise un déficit public de 5 % du PIB. Les différents montants cités ne se cumulent pas tous sur la même base de comparaison. Les effets sur les embauches et les prix restent des anticipations exprimées par les acteurs économiques."],"sources":[{"kind":"article","label":"Le Parisien","url":"https://www.leparisien.fr/economie/surtaxe-charges-sociales-comment-les-entreprises-vont-massivement-contribuer-au-budget-2027-26-12-2026-KZ2MRSWC6FF3VALPJJ4W5COVZM.php"},{"kind":"article","label":"Assemblée nationale","url":"https://www.assemblee-nationale.fr/dyn/17/textes/l17t0410_texte-adopte-provisoire.pdf"},{"kind":"post","label":"Le Parisien · 20:24"}]},{"id":"assurance","title":"La garantie contre les dommages d’émeutes se précise","summary":"Le régime d’assurance des dommages résultant d’émeutes doit entrer en application au début de 2027, selon les interventions relayées par CNEWS. Bernard Cohen-Hadad, président de la CPME Paris Île-de-France, s’inquiète de la répercussion du coût sur les assurés. La loi de finances pour 2026 a créé une garantie pour certains contrats couvrant les biens et véhicules.","detail":["Le dispositif définit l’émeute comme une action collective violente dirigée contre l’autorité publique ou visant des revendications politiques ou sociales, avec un préjudice économique important. La garantie porte sur les dommages matériels directs dans les conditions prévues par la loi.","Le texte prévoit aussi une extension aux pertes d’exploitation lorsque le contrat correspondant les couvre. Un décret du 21 décembre précise les modalités d’application. Les conséquences tarifaires pour chaque assuré dépendent des contrats et des décisions des assureurs."],"sources":[{"kind":"article","label":"Légifrance","url":"https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053511276"},{"kind":"post","label":"CNEWS · 07:00"}]}]},{"id":"economie","title":"Économie et territoires","topics":[{"id":"bhv","title":"Le BHV Marais doit fermer définitivement dimanche soir","summary":"La direction du BHV a annoncé la fermeture définitive dimanche 27 décembre au soir du grand magasin parisien et de son site de Parly 2. L’annonce intervient après des mois de difficultés et l’échec de plusieurs offres de reprise. Franceinfo indique qu’au moins 650 salariés doivent perdre leur emploi. Des clients interrogés par la presse expriment leur attachement au magasin.","detail":["Ouvert en 1856 près de l’hôtel de ville de Paris, le Bazar de l’Hôtel de Ville s’est développé comme grand magasin du centre de la capitale. L’enseigne avait été reprise aux Galeries Lafayette en 2023. Elle avait ensuite connu des tensions avec des fournisseurs et des départs de marques.","La fermeture annoncée concerne deux implantations. Les difficultés de l’enseigne ont notamment été marquées par une controverse autour de son partenariat avec Shein. Le devenir des locaux et les modalités individuelles d’accompagnement des salariés restent des questions distinctes."],"sources":[{"kind":"article","label":"franceinfo","url":"https://www.franceinfo.fr/economie/commerce/le-bhv-emblematique-grand-magasin-de-paris-fermera-definitivement-ses-portes-le-27-decembre-au-soir_8343392.html"},{"kind":"post","label":"Le Parisien · 20:32"}]},{"id":"secheresse","title":"Sécheresse : 2 141 communes supplémentaires reconnues en catastrophe naturelle","summary":"Un arrêté publié au Journal officiel le 24 décembre reconnaît l’état de catastrophe naturelle dans 2 141 communes de 62 départements pour des mouvements de terrain liés à la sécheresse et à la réhydratation des sols. Selon l’Observatoire sécheresse et habitat cité par Le Parisien, 960 communes avaient déjà été reconnues lors d’un précédent arrêté.","detail":["Les variations d’humidité des sols argileux peuvent provoquer des fissures dans les bâtiments. La reconnaissance administrative est une étape pour les démarches d’indemnisation des propriétaires assurés concernés. Le nouvel arrêté précise les communes et les périodes retenues.","Le total de 3 101 communes résulte du décompte de l’observatoire cité par le quotidien. La reconnaissance d’une commune ne garantit pas automatiquement l’indemnisation de chaque habitation. Les dommages, les dates et les conditions du contrat doivent être examinés par l’assureur."],"sources":[{"kind":"article","label":"Le Parisien","url":"https://www.leparisien.fr/environnement/climat/fissures-sur-votre-maison-plus-de-2-000-nouvelles-communes-reconnues-en-catastrophe-naturelle-a-cause-de-la-secheresse-2026-etes-vous-concerne-26-12-2026-7DR24M3XABAGJIU5BCLKMTSM5M.php"},{"kind":"post","label":"Le Parisien · 20:01"}]},{"id":"alpine","title":"Alpine demande l’arrêt de conduite de certaines A390","summary":"Renault a demandé aux propriétaires de certaines Alpine A390 électriques de cesser de conduire leur véhicule en raison d’un risque d’incendie. La marque a évoqué environ 1 800 véhicules auprès de franceinfo. Les messages d’alerte ont été envoyés dans l’application Alpine le 25 décembre. Le constructeur doit organiser les contrôles des véhicules concernés.","detail":["Le défaut potentiel porte sur l’onduleur du moteur arrière, chargé de convertir le courant électrique. Selon les explications fournies par le constructeur, il peut entraîner de la fumée, une odeur de brûlé ou un départ de feu. Les modèles GT et GTS sont concernés par la campagne décrite.","Les clients doivent attendre les instructions d’Alpine pour organiser le remorquage et les vérifications. Le nombre de véhicules rapporté varie selon les publications, certains médias évoquant plus de 1 100 unités. Le périmètre exact doit être confirmé auprès du constructeur pour chaque voiture."],"sources":[{"kind":"article","label":"franceinfo","url":"https://www.franceinfo.fr/economie/automobile/alpine-lance-un-rappel-des-modeles-a390-a-cause-d-un-risque-incendie_8344988.html"},{"kind":"post","label":"Agence France-Presse · 13:00"}]},{"id":"rer","title":"RER B : pas de reprise imminente entre Antony et Le Guichet","summary":"La RATP a annoncé samedi que la circulation interrompue entre Antony et Le Guichet sur le RER B ne reprendrait pas en début de semaine prochaine. Un nouveau point doit être communiqué en début de semaine. L’incendie d’un local technique à Massy-Palaiseau le 19 décembre a fortement perturbé cette partie de la ligne.","detail":["Sept gares des Hauts-de-Seine et de l’Essonne sont concernées par l’interruption de la desserte ferroviaire. Une reprise au plus tôt le 28 décembre avait été évoquée. La durée des réparations conduit désormais l’exploitant à laisser la date de retour à la normale ouverte.","Le Parisien rapporte que plus d’une centaine d’agents travaillent à la remise en état. Les voyageurs doivent tenir compte des informations actualisées de la RATP pour leurs déplacements. La réouverture partielle et le retour à une exploitation normale peuvent intervenir à des dates différentes."],"sources":[{"kind":"article","label":"Le Monde","url":"https://www.lemonde.fr/economie/article/2026/12/26/la-reprise-du-trafic-du-rer-b-interrompu-au-sud-de-paris-apres-un-incendie-repoussee-a-une-date-indeterminee_6825521_3234.html"},{"kind":"post","label":"Europe 1 · 21:25"}]},{"id":"cyber","title":"Un cabinet d’avocats parisien confirme une cyberattaque","summary":"Le cabinet Darrois Villey Maillot Brochier a confirmé samedi avoir subi un incident de cybersécurité. Spécialisé en droit des affaires, il indique avoir pris les mesures nécessaires pour y répondre. Selon franceinfo, le cabinet a déposé plainte et informé ses clients. Des personnalités comme Nicolas Sarkozy, François Bayrou et Pavel Durov figurent parmi ses clients.","detail":["Des cybercriminels ont revendiqué le vol d’un volume important de données, selon les articles consacrés à l’affaire. Cette revendication ne permet pas de déterminer à elle seule la quantité de données effectivement dérobées ni leur contenu. Le cabinet n’a pas confirmé publiquement l’ensemble de ces éléments.","La confidentialité constitue un enjeu particulier pour une structure intervenant dans des opérations juridiques sensibles. Les conséquences concrètes pour les dossiers et les personnes restent à établir. Les informations disponibles ne permettent pas d’identifier avec certitude les auteurs de l’attaque."],"sources":[{"kind":"article","label":"franceinfo","url":"https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-cabinet-d-avocat-de-nicolas-sarkozy-francois-bayrou-ou-pavel-durov-victime-d-une-cyberattaque_8345423.html"},{"kind":"post","label":"Le Parisien · 22:19"}]},{"id":"gleizes","title":"Christophe Gleizes toujours détenu en Algérie, ses proches mobilisés","summary":"Les proches du journaliste sportif français Christophe Gleizes ont organisé un rassemblement à Agen le 24 décembre pour demander sa libération. Condamné à sept ans de prison en Algérie, il a passé un second Noël en détention. La mobilisation de sa famille et de soutiens du monde du football se poursuit, selon les reportages consacrés à son dossier.","detail":["Le journaliste a été condamné pour apologie du terrorisme. Ses avocats ont annoncé en juin la clôture du volet juridictionnel après une décision de la Cour suprême algérienne. Ils avaient alors évoqué la possibilité d’une grâce présidentielle, qui relève des autorités algériennes.","Les proches espèrent une évolution permettant son retour en France. Aucun élément consulté ne confirme une grâce ou une date de libération au moment du bouclage. Le rassemblement de la veille de Noël s’inscrit dans une série d’appels publics en faveur du reporter."],"sources":[{"kind":"article","label":"France 3","url":"https://france3-regions.franceinfo.fr/nouvelle-aquitaine/lot-et-garonne/agen/ce-que-je-veux-c-est-voir-mon-petit-fils-avant-de-mourir-les-proches-du-journaliste-christophe-gleizes-detenu-en-algerie-attendent-toujours-sa-liberation-3471197.html"},{"kind":"article","label":"Le Figaro","url":"https://www.rfi.fr/fr/moyen-orient/20261226-liban-le-hezbollah-bloque-%C3%A0-nouveau-les-acc%C3%A8s-menant-%C3%A0-l-a%C3%A9roport-de-beyrouth-apr%C3%A8s-une-tr%C3%AAve-%C3%A0-no%C3%ABl"},{"kind":"post","label":"Alain Weber · 06:51"}]},{"id":"mine","title":"Mort de Cédric Gouagout, ancien salarié de la mine de Glomel","summary":"Cédric Gouagout, ancien intérimaire de la mine de Glomel dans les Côtes-d’Armor, est mort à 44 ans dans la nuit de Noël. Il avait témoigné publiquement sur l’exposition des salariés aux poussières de silice. Sa famille demande une autopsie, rapporte Le Télégramme. Les circonstances médicales précises du décès ne sont pas établies dans les éléments consultés.","detail":["L’ancien salarié était atteint d’une maladie respiratoire invalidante, selon le quotidien régional. Son témoignage avait contribué à rendre visible le débat sur les conditions de travail dans la mine exploitée par Imerys. La silice cristalline peut présenter un risque pour la santé lorsqu’elle est inhalée.","La demande d’autopsie souligne la nécessité de distinguer la maladie rapportée de la cause immédiate du décès. Le dossier concerne aussi la prévention des expositions professionnelles et le suivi des salariés. Aucune conclusion médicale ou judiciaire nouvelle n’est annoncée dans l’article consulté."],"sources":[{"kind":"article","label":"Le Télégramme","url":"https://www.letelegramme.fr/cotes-d-armor/loudeac-22600/il-naura-pas-pu-aller-au-bout-de-son-combat-cedric-gouagout-ancien-interimaire-de-la-mine-de-glomel-et-lanceur-dalerte-est-mort-a-44-ans-7186185.php"},{"kind":"post","label":"Le Parisien · 21:51"}]}]},{"id":"monde","title":"International","topics":[{"id":"ukraine","title":"Frappes russes sur Kiev après la trêve de Noël","summary":"La Russie a repris ses frappes sur l’Ukraine peu après la fin de la trêve de Noël, selon les autorités ukrainiennes. Au moins trois personnes ont été tuées dans le pays, dont une à Kiev, d’après le bilan rapporté par l’AFP. Volodymyr Zelensky a fait état de onze missiles balistiques et de dizaines de drones. Des immeubles résidentiels ont perdu le chauffage.","detail":["Le président ukrainien a indiqué que des installations électriques et une station de pompage avaient été touchées. Il estimait qu’au moins 3 000 immeubles de Kiev étaient privés de chauffage à la suite de cette attaque et de la précédente. Reuters rapporte également des interruptions d’eau et d’électricité.","La trêve de quarante-huit heures avait réduit les hostilités pendant Noël. Moscou avait rejeté les appels à sa prolongation. Les bilans humains et les chiffres sur les infrastructures proviennent des autorités ukrainiennes et peuvent évoluer à mesure des évaluations."],"sources":[{"kind":"article","label":"AFP","url":"https://www.afp.com/en/thousands-without-heating-kyiv-russia-resumes-strikes"},{"kind":"article","label":"Reuters","url":"https://www.investing.com/news/world-news/mayor-says-missiles-struck-kyiv-after-christmas-ceasefire-5104124"},{"kind":"post","label":"Sud Radio · 07:51"}]},{"id":"drone","title":"La Pologne signale une incursion de drone probablement russe","summary":"L’armée polonaise a annoncé samedi qu’un drone avait pénétré dans l’espace aérien du pays avant de s’écraser près de la frontière ukrainienne. Le ministre de la Défense a décrit l’appareil comme probablement russe. Il a été retrouvé loin des habitations, selon les autorités polonaises. L’origine exacte reste soumise aux vérifications annoncées.","detail":["Le commandement opérationnel polonais situe l’incursion à 19 h 24. Les premières observations de l’armée évoquent une possible déviation liée aux dispositifs ukrainiens de guerre électronique. Le premier ministre Donald Tusk a confirmé l’incident sur les réseaux sociaux.","Reuters rappelle que plusieurs incidents à proximité des frontières orientales de l’OTAN ont suscité des inquiétudes ces derniers jours. Les autorités finlandaises avaient notamment évoqué un objet probablement russe. Les circonstances de chaque incursion doivent être examinées séparément."],"sources":[{"kind":"article","label":"Le Figaro","url":"https://www.lefigaro.fr/international/un-drone-tres-probablement-russe-a-viole-l-espace-aerien-polonais-avant-de-s-ecraser-pres-de-la-frontiere-ukrainienne-20261226"},{"kind":"article","label":"Reuters","url":"https://www.theglobeandmail.com/world/article-polish-airspace-breached-by-russian-drone-army-says/"},{"kind":"post","label":"Le Figaro · 22:15"}]},{"id":"conscription","title":"Russie : un décret prévoit 286 000 appelés en 2027","summary":"Vladimir Poutine a signé le 25 décembre un décret prévoyant l’appel de 286 000 citoyens russes âgés de 18 à 30 ans au service militaire en 2027, selon le texte rapporté par Le Parisien. Le chiffre dépasse de 25 000 celui annoncé pour 2026. Il s’agit du contingent du service obligatoire prévu par le décret.","detail":["La période d’appel indiquée s’étend du 1er janvier au 31 décembre 2027. Le quotidien compare ce contingent aux 261 000 personnes convoquées en 2026 et aux 295 000 de 2025. Cette évolution intervient alors que la guerre en Ukraine se poursuit.","Le service militaire obligatoire et la mobilisation de réservistes relèvent de procédures distinctes. Le chiffre annoncé ne mesure donc pas directement le nombre de soldats envoyés combattre en Ukraine. Le décret fixe un objectif d’appel pour l’année à venir."],"sources":[{"kind":"article","label":"Le Parisien","url":"https://www.leparisien.fr/international/ukraine/guerre-en-ukraine-vladimir-poutine-signe-un-decret-pour-appeler-25-000-jeunes-russes-supplementaires-dans-les-rangs-de-larmee-en-2027-26-12-2026-ALZ7T7AFOFBVZGU2BBYNLAR24E.php"},{"kind":"post","label":"Le Parisien | politique · 00:09"}]},{"id":"liban","title":"Liban : les accès à l’aéroport de Beyrouth de nouveau bloqués","summary":"Des partisans du Hezbollah ont bloqué samedi les routes conduisant à l’aéroport de Beyrouth après une courte interruption de leur mobilisation pour Noël. Ils protestent contre la décision du gouvernement de porter devant la plus haute juridiction du pays une affaire de saisie d’explosifs. Les barrages ont perturbé l’accès des voyageurs et des personnels à l’aéroport.","detail":["La direction de l’aéroport a annoncé une suspension des liaisons dimanche de 6 heures à midi, expliquant que les équipages et les employés ne pouvaient rejoindre leur lieu de travail. RFI rapporte que Middle East Airlines a annoncé l’annulation de 36 vols.","Les manifestants ont notamment utilisé des pneus enflammés et des débris pour bloquer les axes. La contestation dure depuis le début du mois. Les conséquences sur les vols dépendent de l’évolution des barrages et des décisions prises par chaque compagnie."],"sources":[{"kind":"article","label":"RFI","url":"https://www.rfi.fr/fr/moyen-orient/20261226-liban-le-hezbollah-bloque-%C3%A0-nouveau-les-acc%C3%A8s-menant-%C3%A0-l-a%C3%A9roport-de-beyrouth-apr%C3%A8s-une-tr%C3%AAve-%C3%A0-no%C3%ABl"},{"kind":"post","label":"Agence France-Presse · 17:00"}]},{"id":"israel","title":"Israël : nouveaux heurts à Tel-Aviv lors d’une manifestation","summary":"Des milliers de personnes ont manifesté samedi à Tel-Aviv à l’appel de Benyamin Netanyahou contre le gouvernement de Gadi Eisenkot. Des heurts ont éclaté avec la police et un grand axe routier a été bloqué. RFI rapporte, d’après la police, un bilan de 31 agents blessés et 29 interpellations. Les chiffres restent ceux communiqués par les forces de l’ordre.","detail":["Les autorités avaient annoncé le déploiement de plus de 2 000 policiers. Selon la police, des manifestants ont franchi des barrières et utilisé des engins pyrotechniques. Netanyahou s’est adressé aux participants par une retransmission en direct.","Cette mobilisation intervient une semaine après d’autres violences dans le pays. Les comptes rendus publiés dans la soirée donnent des bilans différents selon leur heure de mise à jour. Les interpellations ne préjugent pas des suites judiciaires."],"sources":[{"kind":"article","label":"Le Parisien","url":"https://www.leparisien.fr/international/israel/israel-nouvelles-scenes-de-violence-a-tel-aviv-lors-dune-manifestation-a-lappel-de-benyamin-netanyahou-26-12-2026-VFNLJKT2SFCIZB6LT4VE7RZ3ZY.php"},{"kind":"article","label":"RFI","url":"https://www.rfi.fr/fr/moyen-orient/20261226-isra%C3%ABl-des-milliers-de-manifestants-%C3%A0-tel-aviv-lors-d-une-nouvelle-mobilisation-antigouvernementale"},{"kind":"post","label":"Le Parisien · 00:46"}]},{"id":"tchad","title":"Tchad : l’armée annonce 56 militaires tués près du lac Tchad","summary":"L’armée tchadienne a annoncé samedi que 56 de ses militaires avaient été tués et 145 blessés lors d’une attaque de Boko Haram contre une patrouille et des combats qui ont suivi. L’attaque s’est produite jeudi dans la région du lac Tchad. Ces chiffres proviennent du bilan communiqué par les forces armées.","detail":["Le porte-parole de l’armée affirme également que plus de 200 combattants du groupe ont été tués et 79 blessés. Ce second bilan n’a pas été confirmé indépendamment dans les sources consultées. Le lac se trouve au voisinage du Tchad, du Nigeria, du Cameroun et du Niger.","La région connaît régulièrement des attaques de groupes djihadistes. L’étendue des zones marécageuses complique la surveillance et les opérations militaires. Les informations disponibles ne permettent pas encore de dresser un bilan indépendant complet des affrontements."],"sources":[{"kind":"article","label":"Le Figaro","url":"https://www.lefigaro.fr/flash-actu/au-tchad-56-militaires-ont-ete-tues-et-145-blesses-dans-des-combats-avec-boko-haram-20261226"},{"kind":"post","label":"Le Figaro · 08:30"}]},{"id":"cuba","title":"Cuba : des mouvements d’avions américains alimentent les spéculations","summary":"Plus de vingt avions ravitailleurs américains ont rejoint des bases de Floride en vingt-quatre heures, selon une analyse des données de vol réalisée par l’AFP. Un navire de guerre a également été aperçu près de Cuba, rapporte Le Parisien. Ces mouvements interviennent alors que Donald Trump a évoqué une possible décision concernant une intervention dans les prochaines semaines.","detail":["Les appareils proviendraient de plusieurs bases américaines d’après les données examinées par l’agence. Leur présence en Floride ne permet pas, à elle seule, d’établir la nature d’une opération future. Les déclarations du président américain ne constituent pas une annonce d’intervention décidée.","Les autorités cubaines affirment être prêtes à défendre l’île en cas d’action militaire américaine, selon une autre déclaration relayée dans la presse. Le rapprochement entre mouvements d’appareils et scénario d’intervention reste une hypothèse à distinguer des déplacements observés."],"sources":[{"kind":"article","label":"Le Parisien","url":"https://www.leparisien.fr/international/etats-unis/cuba-plus-de-20-avions-ravitailleurs-americains-deployes-en-floride-en-24-heures-un-navire-de-guerre-apercu-pres-de-lile-26-12-2026-X2AZ5NCBQZG4TF6UEBVWEKBQMY.php"},{"kind":"post","label":"Le Parisien | politique · 23:01"}]},{"id":"farm","title":"Fromages européens : la loi agricole américaine inquiète les producteurs","summary":"La nouvelle loi agricole américaine promulguée par Donald Trump suscite des inquiétudes chez des producteurs européens de fromages. Le texte comporte une disposition concernant l’usage de noms protégés en Europe, rapporte Le Parisien. Les filières du brie, du camembert et du parmesan craignent une concurrence accrue de produits commercialisés sous des dénominations similaires.","detail":["La Farm Bill organise une part importante de la politique agricole américaine et prévoit des dépenses sur plusieurs années. Les producteurs européens cités par la presse contestent les conséquences possibles de la disposition sur la protection des indications géographiques.","Les appellations européennes sont liées à des cahiers des charges et à des territoires de production. La portée commerciale d’une loi américaine dépend aussi des règles applicables aux échanges et aux dénominations sur chaque marché. Les effets concrets ne sont pas encore établis."],"sources":[{"kind":"article","label":"Le Parisien","url":"https://www.leparisien.fr/international/etats-unis/camembert-brie-coulommiers-parmesan-une-loi-americaine-promulguee-par-trump-vise-les-appellations-europeennes-protegees-24-12-2026-OTCFIB3APRCJVHB5SWLPCDXLPY.php"},{"kind":"post","label":"Europe 1 · 19:33"}]}]}],"updates":[],"watch":[],"brief":[],"changed":[],"sourcesArticles":[{"media":"Le Parisien","title":"Corse, règle d’or, indépendance du parquet : le Sénat a-t-il déjà enterré la réforme constitutionnelle de Macron ?","url":"https://www.leparisien.fr/politique/corse-regle-dor-independance-du-parquet-le-senat-a-t-il-deja-enterre-la-reforme-constitutionnelle-de-macron-26-12-2026-BRJDH3LQVRG5FKTYRBEEAVFC5U.php"},{"media":"franceinfo","title":"Selon Yaël Braun-Pivet, Emmanuel Macron réfléchirait à une réforme constitutionnelle incluant la règle d'or, le statut de l'autonomie de la Corse et la nomination des procureurs – franceinfo","url":"https://www.franceinfo.fr/politique/selon-yael-braun-pivet-emmanuel-macron-reflechirait-a-une-reforme-constitutionnelle-incluant-la-regle-d-or-le-statut-de-l-autonomie-de-la-corse-et-la-nomination-des-procureurs_8328672.html"},{"media":"franceinfo","title":"Les dates de l'élection présidentielle avancées d'une semaine, le scrutin aura lieu les 11 et 25 avril, annonce l'Elysée","url":"https://www.franceinfo.fr/elections/les-dates-de-l-election-presidentielle-avancees-d-une-semaine-le-scrutin-aura-lieu-les-11-et-25-avril-annonce-l-elysee_8341496.html"},{"media":"Le Parisien","title":"Présidentielle 2027 : vers un rapprochement Knafo-Lisnard ? « L’hypothèse est crédible »","url":"https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-vers-un-rapprochement-knafo-lisnard-lhypothese-est-credible-26-12-2026-UQKLQSQ5PNEVRCMZ46GRC3LHFU.php"},{"media":"Le JDD","title":"EXCLUSIF. Découvrez le Top 50 2026 des personnalités préférées des Français","url":"https://www.lejdd.fr/Societe/exclusif-decouvrez-le-top-50-2026-des-personnalites-preferees-des-francais-192225"},{"media":"Le Parisien","title":"« Une faute morale » : Raphaël Glucksmann critiqué par des militants socialistes après avoir mis « un signe égal entre LFI et l’extrême droite »","url":"https://www.leparisien.fr/elections/presidentielle/une-faute-morale-raphael-glucksmann-critique-par-des-militants-socialistes-apres-avoir-mis-un-signe-egal-entre-lfi-et-lextreme-droite-26-12-2026-EPD6UFZDRFGBRMTQA2LEFJFPLY.php"},{"media":"Le Parisien","title":"Présidentielle 2027 : « Il reste encore un frère », Amine Kessaci visé par de nouvelles menaces de mort après son soutien à Raphaël Glucksmann","url":"https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-il-reste-encore-un-frere-amine-kessaci-vise-par-de-nouvelles-menaces-de-mort-apres-son-soutien-a-raphael-glucksmann-25-12-2026-QYGGHKFZ3BDKRJYK52BXDGPXFM.php"},{"media":"HuffPost","title":"Amine Kessaci, visé par des menaces sur X, reçoit le soutien de Glucksmann","url":"https://www.huffingtonpost.fr/politique/article/amine-kessaci-vise-par-des-menaces-sur-x-recoit-le-soutien-de-glucksmann_377885.html"},{"media":"Sénat","title":"Conditions d'éligibilité des conseillers municipaux ressortissants d'un État membre de l'Union européenne","url":"https://www.senat.fr/questions/base/2026/qSEQ260709353.html"},{"media":"franceinfo","title":"La justice demande le blocage du site \"Où va ma France ?\" en raison de son contenu provoquant \"à la haine et à la discrimination raciale\"","url":"https://www.franceinfo.fr/societe/racisme/la-justice-demande-le-blocage-du-site-ou-va-ma-france-en-raison-de-son-contenu-provoquant-a-la-haine-et-a-la-discrimination-raciale_8345162.html"},{"media":"Le Figaro","title":"«Où va ma France ?» : la justice bloque l’accès à un site qui cartographie l’islam et l’immigration","url":"https://www.lefigaro.fr/actualite-france/ou-va-ma-france-la-justice-bloque-l-acces-a-un-site-qui-cartographie-l-islam-et-l-immigration-20261224"},{"media":"Le Parisien","title":"Surtaxe, charges sociales… Comment les entreprises vont massivement contribuer au budget 2027","url":"https://www.leparisien.fr/economie/surtaxe-charges-sociales-comment-les-entreprises-vont-massivement-contribuer-au-budget-2027-26-12-2026-KZ2MRSWC6FF3VALPJJ4W5COVZM.php"},{"media":"Assemblée nationale","title":"ASSEMBLÉE NATIONALE","url":"https://www.assemblee-nationale.fr/dyn/17/textes/l17t0410_texte-adopte-provisoire.pdf"},{"media":"Légifrance","title":"Article 171 - LOI n° 2026-103 du 19 février 2026 de finances pour 2026 (1) - Légifrance","url":"https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053511276"},{"media":"franceinfo","title":"Le BHV, emblématique grand magasin de Paris, fermera définitivement ses portes le 27 décembre au soir","url":"https://www.franceinfo.fr/economie/commerce/le-bhv-emblematique-grand-magasin-de-paris-fermera-definitivement-ses-portes-le-27-decembre-au-soir_8343392.html"},{"media":"Le Parisien","title":"Fissures sur votre maison : plus de 2 000 nouvelles communes reconnues en catastrophe naturelle à cause de la sécheresse 2026, êtes-vous concerné ?","url":"https://www.leparisien.fr/environnement/climat/fissures-sur-votre-maison-plus-de-2-000-nouvelles-communes-reconnues-en-catastrophe-naturelle-a-cause-de-la-secheresse-2026-etes-vous-concerne-26-12-2026-7DR24M3XABAGJIU5BCLKMTSM5M.php"},{"media":"franceinfo","title":"Alpine lance un rappel des modèles A390 à cause d'un risque incendie","url":"https://www.franceinfo.fr/economie/automobile/alpine-lance-un-rappel-des-modeles-a390-a-cause-d-un-risque-incendie_8344988.html"},{"media":"Le Monde","title":"La reprise du trafic du RER B, interrompu au sud de Paris après un incendie, repoussée à une date indéterminée","url":"https://www.lemonde.fr/economie/article/2026/12/26/la-reprise-du-trafic-du-rer-b-interrompu-au-sud-de-paris-apres-un-incendie-repoussee-a-une-date-indeterminee_6825521_3234.html"},{"media":"franceinfo","title":"Le cabinet d'avocat de Nicolas Sarkozy, François Bayrou ou Pavel Durov, victime d'une cyberattaque","url":"https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-cabinet-d-avocat-de-nicolas-sarkozy-francois-bayrou-ou-pavel-durov-victime-d-une-cyberattaque_8345423.html"},{"media":"France 3","title":"\"Ce que je veux, c'est voir mon petit-fils avant de mourir\" : les proches du journaliste Christophe Gleizes, détenu en Algérie attendent toujours sa libération","url":"https://france3-regions.franceinfo.fr/nouvelle-aquitaine/lot-et-garonne/agen/ce-que-je-veux-c-est-voir-mon-petit-fils-avant-de-mourir-les-proches-du-journaliste-christophe-gleizes-detenu-en-algerie-attendent-toujours-sa-liberation-3471197.html"},{"media":"RFI","title":"Liban: le Hezbollah bloque à nouveau les accès menant à l'aéroport de Beyrouth après une trêve à Noël","url":"https://www.rfi.fr/fr/moyen-orient/20261226-liban-le-hezbollah-bloque-%C3%A0-nouveau-les-acc%C3%A8s-menant-%C3%A0-l-a%C3%A9roport-de-beyrouth-apr%C3%A8s-une-tr%C3%AAve-%C3%A0-no%C3%ABl"},{"media":"Le Télégramme","title":"« Il n’aura pas pu aller au bout de son combat » : Cédric Gouagout, ancien intérimaire de la mine de Glomel et lanceur d’alerte, est mort à 44 ans | Le Télégramme","url":"https://www.letelegramme.fr/cotes-d-armor/loudeac-22600/il-naura-pas-pu-aller-au-bout-de-son-combat-cedric-gouagout-ancien-interimaire-de-la-mine-de-glomel-et-lanceur-dalerte-est-mort-a-44-ans-7186185.php"},{"media":"AFP","title":"Thousands without heating in Kyiv as Russia resumes strikes","url":"https://www.afp.com/en/thousands-without-heating-kyiv-russia-resumes-strikes"},{"media":"Reuters","title":"Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends","url":"https://www.investing.com/news/world-news/mayor-says-missiles-struck-kyiv-after-christmas-ceasefire-5104124"},{"media":"Le Figaro","title":"Un drone «probablement russe» a violé l’espace aérien polonais avant de s’écraser près de la frontière ukrainienne","url":"https://www.lefigaro.fr/international/un-drone-tres-probablement-russe-a-viole-l-espace-aerien-polonais-avant-de-s-ecraser-pres-de-la-frontiere-ukrainienne-20261226"},{"media":"Reuters","title":"Polish airspace breached by Russian drone, army says   - The Globe and Mail","url":"https://www.theglobeandmail.com/world/article-polish-airspace-breached-by-russian-drone-army-says/"},{"media":"Le Parisien","title":"Guerre en Ukraine : Vladimir Poutine signe un décret pour appeler 25 000 jeunes Russes supplémentaires dans les rangs de l’armée en 2027","url":"https://www.leparisien.fr/international/ukraine/guerre-en-ukraine-vladimir-poutine-signe-un-decret-pour-appeler-25-000-jeunes-russes-supplementaires-dans-les-rangs-de-larmee-en-2027-26-12-2026-ALZ7T7AFOFBVZGU2BBYNLAR24E.php"},{"media":"Le Parisien","title":"Israël : nouvelles scènes de violence à Tel Aviv lors d’une manifestation à l’appel de Benyamin Netanyahou","url":"https://www.leparisien.fr/international/israel/israel-nouvelles-scenes-de-violence-a-tel-aviv-lors-dune-manifestation-a-lappel-de-benyamin-netanyahou-26-12-2026-VFNLJKT2SFCIZB6LT4VE7RZ3ZY.php"},{"media":"RFI","title":"Israël: des milliers de manifestants à Tel-Aviv lors d'une nouvelle mobilisation antigouvernementale","url":"https://www.rfi.fr/fr/moyen-orient/20261226-isra%C3%ABl-des-milliers-de-manifestants-%C3%A0-tel-aviv-lors-d-une-nouvelle-mobilisation-antigouvernementale"},{"media":"Le Figaro","title":"Au Tchad, 56 militaires ont été tués et 145 blessés dans des combats avec Boko Haram, annonce l’armée","url":"https://www.lefigaro.fr/flash-actu/au-tchad-56-militaires-ont-ete-tues-et-145-blesses-dans-des-combats-avec-boko-haram-20261226"},{"media":"Le Parisien","title":"Cuba : plus de 20 avions ravitailleurs américains déployés en Floride en 24 heures, un navire de guerre aperçu près de l’île","url":"https://www.leparisien.fr/international/etats-unis/cuba-plus-de-20-avions-ravitailleurs-americains-deployes-en-floride-en-24-heures-un-navire-de-guerre-apercu-pres-de-lile-26-12-2026-X2AZ5NCBQZG4TF6UEBVWEKBQMY.php"},{"media":"Le Parisien","title":"Camembert, brie, coulommiers, parmesan… Une loi américaine promulguée par Trump vise les appellations européennes protégées","url":"https://www.leparisien.fr/international/etats-unis/camembert-brie-coulommiers-parmesan-une-loi-americaine-promulguee-par-trump-vise-les-appellations-europeennes-protegees-24-12-2026-OTCFIB3APRCJVHB5SWLPCDXLPY.php"}],"sourcesAccounts":[]},"update.json":{},"une.json":{}};window.fetch=async function(url){const k=String(url).split("?")[0].split("/").pop();return new Response(JSON.stringify(fixtures[k]??{}),{status:200,headers:{"Content-Type":"application/json"}})};</script><script>(function () {
+    "use strict";
+
+    var BASE_PATH = "brief.json";
+    var UPDATE_PATH = "update.json";
+    var LOAD_TIMEOUT_MS = 10000;
+    var REFRESH_AFTER_MS = 15 * 60 * 1000;
+    var DEFAULT_WINDOW_HOURS = 24;
+    var MAX_UPDATE_DELAY_HOURS = 20;
+    var HOUR_IN_MS = 3600 * 1000;
+    var WORDS_PER_MINUTE = 220;
+    var NOON_HOUR = 14;
+    var DEFAULT_MORNING_EDITION = 8;
+    var DEFAULT_EVENING_EDITION = 20;
+
+    var app = document.getElementById("app");
+    var staleNote = document.getElementById("stale-note");
+
+    var hasRendered = false;
+    var illustration = null;
+    var isLoading = false;
+    var lastLoadedAt = 0;
+    
+
+    var clockFormatter = new Intl.DateTimeFormat("fr-FR", {
+      hour: "2-digit",
+      minute: "2-digit",
+      hourCycle: "h23",
+      timeZone: "Europe/Paris"
+    });
+
+    var hourFormatter = new Intl.DateTimeFormat("fr-FR", {
+      hour: "numeric",
+      hourCycle: "h23",
+      timeZone: "Europe/Paris"
+    });
+
+    var dateFormatter = new Intl.DateTimeFormat("fr-FR", {
+      weekday: "long",
+      day: "numeric",
+      month: "long",
+      year: "numeric",
+      timeZone: "Europe/Paris"
+    });
+
+    document.documentElement.lang = "fr";
+
+    /* ---------- Utilitaires ---------- */
+
+    function createElement(tag, className, text) {
+      var node = document.createElement(tag);
+      if (className) {
+        node.className = className;
+      }
+      if (text) {
+        node.textContent = text;
+      }
+      return node;
+    }
+
+    function appendAll(parent, children) {
+      children.forEach(function (child) {
+        if (child) {
+          parent.appendChild(child);
+        }
+      });
+      return parent;
+    }
+
+    function asText(value) {
+      if (value === null || value === undefined) {
+        return "";
+      }
+      return String(value).trim();
+    }
+
+    function asList(value) {
+      return Array.isArray(value) ? value : [];
+    }
+
+    function asObject(value) {
+      return value && typeof value === "object" && !Array.isArray(value) ? value : {};
+    }
+
+    function slugify(value) {
+      return String(value).toLowerCase().replace(/[^a-z0-9_-]+/g, "-");
+    }
+
+    function topicDomId(topicId) {
+      return "topic-" + slugify(topicId);
+    }
+
+    function safeUrl(value) {
+      try {
+        var parsed = new URL(asText(value));
+        if (parsed.protocol === "https:" || parsed.protocol === "http:") {
+          return parsed.href;
+        }
+      } catch (error) {
+        // Une adresse illisible est simplement ignorée.
+      }
+      return "";
+    }
+
+    function parseDate(value) {
+      var parsed = new Date(value);
+      return isNaN(parsed.getTime()) ? null : parsed;
+    }
+
+    function formatClock(date) {
+      return clockFormatter.format(date).replace(":", "h");
+    }
+
+    function describeAge(date) {
+      var minutes = Math.round((Date.now() - date.getTime()) / 60000);
+      if (minutes < 2) {
+        return "à l'instant";
+      }
+      if (minutes < 60) {
+        return "il y a " + minutes + " min";
+      }
+      var hours = Math.round(minutes / 60);
+      if (hours < 36) {
+        return "il y a " + hours + " h";
+      }
+      return "il y a " + Math.round(hours / 24) + " j";
+    }
+
+    function normalizeSource(raw) {
+      var label = asText(raw && raw.label);
+      if (!label) {
+        return null;
+      }
+      return {
+        kind: raw.kind === "post" ? "post" : "article",
+        label: label,
+        url: safeUrl(raw.url)
+      };
+    }
+
+    function normalizeSourceList(value) {
+      return asList(value).map(normalizeSource).filter(Boolean);
+    }
+
+    function normalizeTopic(raw, sectionIndex, topicIndex, isNew) {
+      return {
+        id: asText(raw.id) || "s" + sectionIndex + "t" + topicIndex,
+        title: asText(raw.title),
+        summary: asText(raw.summary),
+        detail: asList(raw.detail).map(asText).filter(Boolean),
+        sources: normalizeSourceList(raw.sources),
+        isNew: isNew,
+        additions: []
+      };
+    }
+
+    function normalizeSections(data, isNew) {
+      return asList(data.sections)
+        .map(function (rawSection, sectionIndex) {
+          var section = asObject(rawSection);
+          var topics = asList(section.topics)
+            .map(function (rawTopic, topicIndex) {
+              return normalizeTopic(asObject(rawTopic), sectionIndex, topicIndex, isNew);
+            })
+            .filter(function (topic) {
+              return topic.title;
+            });
+
+          return {
+            id: asText(section.id) || "s" + sectionIndex,
+            title: asText(section.title),
+            raw: section,
+            topics: topics
+          };
+        })
+        .filter(function (section) {
+          return section.title && section.topics.length > 0;
+        });
+    }
+
+    function normalizeItems(value, isNew) {
+      return asList(value)
+        .map(function (raw) {
+          if (typeof raw === "string") {
+            return { text: asText(raw), ref: "", emoji: "", isNew: isNew };
+          }
+          return {
+            text: asText(raw && raw.text),
+            ref: asText(raw && raw.ref),
+            emoji: asText(raw && raw.emoji),
+            isNew: isNew
+          };
+        })
+        .filter(function (item) {
+          return item.text;
+        });
+    }
+
+    function normalizeAdditions(value) {
+      return asList(value)
+        .map(function (raw) {
+          var item = asObject(raw);
+          return {
+            ref: asText(item.ref),
+            kind: item.kind === "correction" ? "correction" : "ajout",
+            text: asText(item.text),
+            sources: normalizeSourceList(item.sources)
+          };
+        })
+        .filter(function (addition) {
+          return addition.ref && addition.text;
+        });
+    }
+
+    function parseEditionNumber(value, generated, fallback) {
+      var parsed = parseInt(asText(value), 10);
+      if (!isNaN(parsed)) {
+        return parsed;
+      }
+      if (generated) {
+        var hour = Number(hourFormatter.format(generated));
+        return hour < NOON_HOUR ? DEFAULT_MORNING_EDITION : DEFAULT_EVENING_EDITION;
+      }
+      return fallback;
+    }
+
+    /* ---------- Fusion du brief du soir et des ajouts du matin ---------- */
+
+    function isUpdateForBase(base, update) {
+      var baseDate = asText(base.date);
+      var updateDate = asText(update.baseDate);
+      if (baseDate && updateDate) {
+        return baseDate === updateDate;
+      }
+      var baseGenerated = parseDate(base.generatedAt);
+      var updateGenerated = parseDate(update.generatedAt);
+      if (!baseGenerated || !updateGenerated) {
+        return false;
+      }
+      var delay = updateGenerated.getTime() - baseGenerated.getTime();
+      return delay > 0 && delay < MAX_UPDATE_DELAY_HOURS * HOUR_IN_MS;
+    }
+
+    function sectionMatches(first, second) {
+      return slugify(first.id) === slugify(second.id) ||
+        first.title.toLowerCase() === second.title.toLowerCase();
+    }
+
+    function mergeSections(baseSections, addedSections) {
+      var merged = baseSections.map(function (section) {
+        return { id: section.id, title: section.title, raw: section.raw, topics: section.topics.slice() };
+      });
+
+      addedSections.forEach(function (added) {
+        var target = null;
+        merged.forEach(function (section) {
+          if (!target && sectionMatches(section, added)) {
+            target = section;
+          }
+        });
+        if (target) {
+          target.topics = target.topics.concat(added.topics);
+        } else {
+          merged.push(added);
+        }
+      });
+      return merged;
+    }
+
+    function sourceKey(source) {
+      return source.url || source.label;
+    }
+
+    function mergeSources(baseSources, additions) {
+      var merged = baseSources.slice();
+      var seen = {};
+      merged.forEach(function (source) {
+        seen[sourceKey(source)] = true;
+      });
+      additions.forEach(function (addition) {
+        addition.sources.forEach(function (source) {
+          var key = sourceKey(source);
+          if (!seen[key]) {
+            seen[key] = true;
+            merged.push(source);
+          }
+        });
+      });
+      return merged;
+    }
+
+    function attachAdditions(sections, additions) {
+      var byTopic = {};
+      additions.forEach(function (addition) {
+        byTopic[addition.ref] = (byTopic[addition.ref] || []).concat([addition]);
+      });
+      sections.forEach(function (section) {
+        section.topics.forEach(function (topic) {
+          topic.additions = byTopic[topic.id] || [];
+          topic.sources = mergeSources(topic.sources, topic.additions);
+        });
+      });
+    }
+
+    function buildView(baseData, updateData) {
+      var base = asObject(baseData);
+      var update = updateData && isUpdateForBase(base, asObject(updateData))
+        ? asObject(updateData)
+        : null;
+
+      var baseGenerated = parseDate(base.generatedAt);
+      var updateGenerated = update ? parseDate(update.generatedAt) : null;
+
+      var sections = normalizeSections(base, false);
+      if (update) {
+        sections = mergeSections(sections, normalizeSections(update, true));
+        attachAdditions(sections, normalizeAdditions(update.updates));
+      }
+
+
+      var updateEdition = update
+        ? parseEditionNumber(update.edition, updateGenerated, DEFAULT_MORNING_EDITION)
+        : 0;
+
+      return {
+        hasUpdate: Boolean(update),
+        base: base,
+        update: update,
+        baseGenerated: baseGenerated,
+        generated: updateGenerated || baseGenerated,
+        editionNumber: update
+          ? updateEdition
+          : parseEditionNumber(base.edition, baseGenerated, DEFAULT_EVENING_EDITION),
+        updateEdition: updateEdition,
+        dateLabel: asText(update && update.dateLabel) || asText(base.dateLabel),
+        period: update
+          ? asText(update.period) || "nouveautés depuis le brief d'hier soir"
+          : asText(base.period),
+        postsAnalysed: Number(base.postsAnalysed || 0) + Number(update ? update.postsAnalysed || 0 : 0),
+        isSample: Boolean(base.sample) || Boolean(update && update.sample),
+        notice: asText(update && update.notice),
+        alert: update ? [base.alert && "Soir · " + base.alert, update.alert && "Matin · " + update.alert].filter(Boolean).join("\n") : asText(base.alert),
+        sections: sections,
+        essentialBase: normalizeItems(base.essential, false),
+        essentialUpdate: update ? normalizeItems(update.essential, true) : [],
+        changed: normalizeItems(base.changed, false),
+        brief: normalizeItems(base.brief, false).concat(update ? normalizeItems(update.brief, true) : []),
+        watch: normalizeItems(base.watch, false).concat(update ? normalizeItems(update.watch, true) : []),
+        sourcesArticles: asList(base.sourcesArticles).concat(update ? asList(update.sourcesArticles) : []),
+        sourcesAccounts: asList(base.sourcesAccounts).concat(update ? asList(update.sourcesAccounts) : [])
+      };
+    }
+
+    /* ---------- Temps de lecture ---------- */
+
+    function countWords(text) {
+      return asText(text).split(/\s+/).filter(Boolean).length;
+    }
+
+    function toMinutes(words) {
+      return Math.max(1, Math.round(words / WORDS_PER_MINUTE));
+    }
+
+    function measureReading(view, items) {
+      var totals = { core: 0, detail: 0, fresh: 0 };
+
+      function addCore(words, isNew) {
+        totals.core += words;
+        if (isNew) {
+          totals.fresh += words;
+        }
+      }
+
+      items.forEach(function (item) {
+        addCore(countWords(item.text), item.isNew);
+      });
+
+      view.sections.forEach(function (section) {
+        section.topics.forEach(function (topic) {
+          addCore(countWords(topic.title) + countWords(topic.summary), topic.isNew);
+          topic.detail.forEach(function (paragraph) {
+            totals.detail += countWords(paragraph);
+            if (topic.isNew) {
+              totals.fresh += countWords(paragraph);
+            }
+          });
+          topic.additions.forEach(function (addition) {
+            addCore(countWords(addition.text), true);
+          });
+        });
+      });
+
+      return {
+        core: toMinutes(totals.core),
+        full: toMinutes(totals.core + totals.detail),
+        fresh: totals.fresh > 0 ? toMinutes(totals.fresh) : 0,
+        hasDetail: totals.detail > 0
+      };
+    }
+
+    function describeReading(reading, hasUpdate) {
+      var text = "⏱ " + reading.core + " min de lecture";
+      if (reading.hasDetail && reading.full > reading.core) {
+        text += " · " + reading.full + " min avec les détails";
+      }
+      if (hasUpdate && reading.fresh > 0) {
+        text += " · dont " + reading.fresh + " min de nouveautés";
+      }
+      return text;
+    }
+
+    /* ---------- Ouverture et fermeture des sujets ---------- */
+
+
+    const printAssets = {
+  "icons": [
+    "<svg class=\"sign\" width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 11L12 5L21 11ZM4 19H20M2 22H22M6 13V17M10 13V17M14 13V17M18 13V17M12 2V4H17V2Z\"/></svg>",
+    "<svg class=\"sign\" width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3V20M6 21H18M3 7L21 5M5 7L1 14H9L5 7M19 6L15 13H23L19 6M1 14Q5 20 9 14M15 13Q19 19 23 13\"/></svg>",
+    "<svg class=\"sign\" width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 2L21 5V11Q20 18 12 22Q4 18 3 11V5ZM12 5V19M6 10H18\"/></svg>",
+    "<svg class=\"sign\" width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 19H22M5 16V12H8V16ZM11 16V9H14V16ZM17 16V6H20V16ZM3 9L11 5L14 6L20 2M16 2H20V5\"/></svg>",
+    "<svg class=\"sign\" width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M2 21H22M4 21V13L12 7L20 13V21M12 7V1M9 3H15M10 21V16A2 2 0 0 1 14 16V21M1 14L12 6L23 14M4 12V7L6 5L8 7V9\"/></svg>",
+    "<svg class=\"sign\" width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M20.8 4.6a5.2 5.2 0 0 0-7.4 0L12 6l-1.4-1.4a5.2 5.2 0 0 0-7.4 7.4L12 21l8.8-9a5.2 5.2 0 0 0 0-7.4ZM12 9v6m-3-3h6\"/></svg>",
+    "<svg class=\"sign\" width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M3 12h18M12 3c5 5 5 13 0 18-5-5-5-13 0-18Z\"/></svg>",
+    "<svg class=\"sign\" width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 6v15M3 4c4-1 6-1 9 2 3-3 5-3 9-2v15c-4-1-6-1-9 2-3-3-5-3-9-2Z\"/></svg>",
+    "<svg class=\"sign\" width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"6\" y=\"6\" width=\"12\" height=\"12\" rx=\"1\"/><path d=\"M9 2v4m6-4v4M9 18v4m6-4v4M2 9h4m-4 6h4m12-6h4m-4 6h4M9 9h6v6H9Z\"/></svg>",
+    "<svg class=\"sign\" width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M21 3C9 1 2 8 5 15c3 7 15 5 16-12ZM3 22 16 9M9 16l-1-5m4 1 5 1\"/></svg>",
+    "<svg class=\"sign\" width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3a9 9 0 1 0 0 18h1a2 2 0 0 0 1-4c-1-1 0-3 2-3h2a3 3 0 0 0 3-3 9 9 0 0 0-9-8Z\"/><circle cx=\"8\" cy=\"8\" r=\"1\"/><circle cx=\"13\" cy=\"7\" r=\"1\"/><circle cx=\"17\" cy=\"10\" r=\"1\"/><circle cx=\"6\" cy=\"12\" r=\"1\"/></svg>",
+    "<svg class=\"sign\" width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"9\" cy=\"7\" r=\"3\"/><path d=\"M3 21v-3a6 6 0 0 1 12 0v3M17 4a3 3 0 0 1 0 6m1 4a5 5 0 0 1 3 5v2\"/></svg>",
+    "<svg class=\"sign\" width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M8 3h8v5a4 4 0 0 1-8 0ZM8 5H4v2c0 3 2 4 5 4m7-6h4v2c0 3-2 4-5 4M12 12v6m-5 3h10m-8-3h6v3\"/></svg>",
+    "<svg class=\"sign\" width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m2 6 6-3 8 3 6-3v15l-6 3-8-3-6 3ZM8 3v15m8-12v15\"/></svg>",
+    "<svg class=\"sign\" width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 4h17v17H4a2 2 0 0 1-2-2V8h2m2-4v15M9 8h4v4H9Zm7 0h2m-2 4h2m-9 4h9\"/></svg>",
+    "<svg class=\"sign\" width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"m16 8-2 6-6 2 2-6Z\"/></svg>"
+  ],
+  "arrow": "<svg width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 9l6 6 6-6\"/></svg>",
+  "clock": "<svg width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 7v5l3 2 M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0\"/></svg> ",
+  "note": "<svg width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M11 4Q12 2 13 4L22 20H2ZM12 9v5m0 3h.01\"/></svg>"
+};
+const toggle=document.querySelector('.switch'),back=document.querySelector('.toTop');
+function applyMode(dark){
+ document.body.classList.toggle('night',dark);
+ document.querySelectorAll('.switch').forEach(button=>{
+  button.querySelector('span').textContent=dark?'Clair':'Sombre';
+  button.setAttribute('aria-pressed',String(dark));
+  button.title=dark?'Passer au papier clair':'Passer au papier sombre';
+  button.setAttribute('aria-label',button.title);
+ });
+}
+try{applyMode(localStorage.getItem('brief-papier')==='nuit')}catch{applyMode(false)}
+toggle.onclick=()=>{applyMode(!document.body.classList.contains('night'));try{localStorage.setItem('brief-papier',document.body.classList.contains('night')?'nuit':'jour')}catch{}};
+function scrollButton(){back.classList.toggle('show',scrollY>320)}
+window.addEventListener('scroll',scrollButton,{passive:true});scrollButton();
+
+
+const masthead=document.querySelector('header');
+const stickyShell=document.querySelector('.sticky-shell');
+const compactBrand=stickyShell.querySelector('.compact-brand');
+stickyShell.querySelector('.compact-switch').onclick=()=>toggle.click();
+
+function duplicateHeaderSvg(svg,prefix){
+ const copy=svg.cloneNode(true),ids=new Map();
+ for(const node of copy.querySelectorAll('[id]')){
+  ids.set(node.id,prefix+node.id);
+  node.id=prefix+node.id;
+ }
+ for(const node of [copy,...copy.querySelectorAll('*')]){
+  for(const attribute of [...node.attributes]){
+   let value=attribute.value;
+   for(const [before,after] of ids)value=value.replaceAll('#'+before,'#'+after);
+   if(value!==attribute.value)node.setAttribute(attribute.name,value);
+  }
+ }
+ return copy;
+}
+function syncCompactHeader(view){
+ const morning=view.hasUpdate;
+ document.body.classList.toggle('edition-matin',morning);
+ const logo=duplicateHeaderSvg(masthead.querySelector('.logo'),'compact-logo-');
+ const title=document.createElement('span');
+ title.className='compact-title';
+ title.textContent='Le Phare';
+ compactBrand.querySelector('.compact-home').replaceChildren(logo,title);
+ compactBrand.querySelector('.compact-stamp').replaceChildren(duplicateHeaderSvg(masthead.querySelector('.stamp'),'compact-stamp-'));
+ const date=compactBrand.querySelector('.compact-date');
+ date.textContent=document.getElementById('date-label').textContent;
+ date.dateTime=(view.update||view.base).date||'';
+ compactBrand.querySelector('.compact-edition-label').textContent='Édition du '+(morning?'matin':'soir')+' · heure de Paris';
+}
+function updateCompactHeader(){
+ const compact=scrollY>=masthead.offsetTop+masthead.offsetHeight;
+ if(stickyShell.classList.contains('is-compact')===compact)return;
+ stickyShell.classList.toggle('is-compact',compact);
+ document.body.classList.toggle('compact-header',compact);
+ compactBrand.inert=!compact;
+ compactBrand.setAttribute('aria-hidden',String(!compact));
+}
+
+let refreshNavigation;
+(()=>{
+ const nav=document.querySelector('nav'),tray=nav.querySelector('div'),line=document.querySelector('.reading-line');
+ function getLinks(){return Array.from(nav.querySelectorAll('a'),link=>({link,target:document.getElementById(link.hash.slice(1))}));}
+ let sections=[];
+ const reduced=matchMedia('(prefers-reduced-motion: reduce)');
+ const root=document.documentElement;
+ let pending=false,active=null;
+ function update(){
+   pending=false;
+   updateCompactHeader();
+   const available=root.scrollHeight-innerHeight;
+   const progress=available>0?Math.max(0,Math.min(1,scrollY/available)):0;
+   nav.classList.toggle('pinned',stickyShell.classList.contains('is-compact'));
+   line.style.transform='scaleX('+progress+')';
+   const marker=stickyShell.offsetHeight+Math.min(125,innerHeight*.18);
+   if(!sections.length)return;
+   let next=sections[0];
+   for(const s of sections)if(s.target && s.target.getBoundingClientRect().top<=marker)next=s;
+   if(available>0&&scrollY>=available-2)next=sections.at(-1);
+   if(active===next.link)return;
+   active?.removeAttribute('aria-current');
+   active=next.link;
+   active.setAttribute('aria-current','location');
+   const center=active.getBoundingClientRect().left+active.offsetWidth/2-innerWidth/2;
+   if(tray.scrollWidth>tray.clientWidth)tray.scrollBy({left:center,behavior:reduced.matches?'instant':'smooth'});
+ }
+ function schedule(){if(!pending){pending=true;requestAnimationFrame(update)}}
+ addEventListener('scroll',schedule,{passive:true});
+ addEventListener('resize',()=>{active?.removeAttribute('aria-current');active=null;schedule()});
+ const observer=new ResizeObserver(schedule);
+ observer.observe(document.body);
+ observer.observe(masthead);
+ document.addEventListener('toggle',schedule,true);
+ function remap(){sections=getLinks();active=null;update()}
+ refreshNavigation=remap;
+})();
+
+    const {icons,clock,note,arrow}=printAssets;
+    const tones=["#984d38","#3f6268","#53634b","#9b7435","#79617d","#975e70","#466c79","#6e6b8a","#4c7476","#64794e","#8a637c","#8d6470","#7a7445","#8b685f","#647178","#716b60"];
+    const light=["#dda58e","#a7c5cb","#b4c2a7","#d8bd8b","#c9b4d1","#d8afc0","#a9c8d2","#c0bbd9","#afd1cd","#b9cc9f","#d2b0c9","#d7b7c3","#d1ca99","#d7b8a8","#bdcbd0","#d0c5b0"];
+    const esc=s=>asText(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+    const tone=i=>'--tone:'+tones[i]+';--pale:'+light[i];
+    const paragraphs=list=>list.map(p=>'<p>'+esc(p)+'</p>').join('');
+    const outward='&nbsp;<span class="ext" aria-hidden="true">&#8594;</span>';
+    function link(href,label){
+      const url=safeUrl(href);
+      const name=asText(label).replace(/\s*·\s*\d{1,2}:\d{2}(?::\d{2})?$/, '');
+      return url?'<a class="source-ref" href="'+esc(url)+'" rel="noopener noreferrer" target="_blank">'+esc(name)+outward+'</a>':'<span class="source-ref">'+esc(name)+'</span>';
+    }
+    function rub(section) {
+      const title=section.title.toLowerCase();
+      const rules=[
+        [5,/santé|médec|hôpit|soin|sanitaire/],
+        [7,/éduc|enseign|école|universit/],
+        [8,/scien|techno|numérique|recherche|intelligence artificielle/],
+        [9,/environ|écolog|climat|agricult|énergie/],
+        [12,/sport|compétit|olympi/],
+        [1,/justic|droit|libert/],
+        [0,/politi|élec|présid|institut|assemblée|parlement/],
+        [2,/sécur|guerre|défense|terror/],
+        [6,/monde|internat|europe|diplomat/],
+        [3,/économ|budget|finance|emploi|industr/],
+        [4,/noël|foi|tradition|religio|spirit/],
+        [10,/culture|art|patrimoine|histoire|cinéma|musique|livre/],
+        [11,/sociét|famille|démograph|immigr|solidarit/],
+        [13,/territ|france|région|local|bretagne/],
+        [14,/média|presse|journalis|information/]
+      ];
+      return rules.find(([,pattern])=>pattern.test(title))?.[0]??15;
+    }
+
+    function leadPhoto(view, topic) {
+      const edition=view.update||view.base;
+      const image=illustration?.image;
+      const src=safeUrl(image?.src), source=safeUrl(image?.sourceUrl);
+      if(!src||!source||illustration.topicId!==topic.id||illustration.date!==edition.date||illustration.edition!==view.editionNumber)return '';
+      return '<figure class="news-photo"><div class="photo-print"><img src="'+esc(src)+'" alt="'+esc(image.alt||topic.title)+'" width="1200" height="632" decoding="async" fetchpriority="high"></div><figcaption>Source de l’image · <a href="'+esc(source)+'" target="_blank" rel="noopener noreferrer">'+esc(image.source)+outward+'</a></figcaption></figure>';
+    }
+
+    function selectEssentials(view, topics, leadId) {
+      const candidates=new Map();
+      for(const [period,items] of [['morning',view.essentialUpdate],['evening',view.essentialBase]]){
+        for(const item of items){
+          const found=topics.get(item.ref);
+          if(!found||item.ref===leadId||candidates.has(item.ref))continue;
+          const updated=found.t.additions.length>0;
+          const political=/politi|président|élect|élec|institut|assemblée|sénat|gouvernement|parlement/i.test(found.s.title+' '+found.s.id);
+          candidates.set(item.ref,{item,period,priority:updated?0:political?1:2});
+        }
+      }
+      const selected=[...candidates.values()].sort((a,b)=>a.priority-b.priority).slice(0,10);
+      return {
+        morning:selected.filter(entry=>entry.period==='morning').map(entry=>entry.item),
+        evening:selected.filter(entry=>entry.period==='evening').map(entry=>entry.item)
+      };
+    }
+
+    function relatedTopic(topics, lead) {
+      const ignored=new Set('avec apres avant dans pour sans cette celui celle comme depuis deux trois quatre entre fait faits france francais paris pays jour jours mois annee vendredi samedi dimanche lundi mardi mercredi jeudi matin soir premier derniere nouveau nouvelle selon annonce toujours encore deja'.split(' '));
+      const words=text=>new Set((text.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().match(/[a-z]{4,}/g)||[])
+        .filter(word=>!ignored.has(word)).map(word=>word.length>4&&word.endsWith('s')?word.slice(0,-1):word));
+      const leadWords=words(lead.title+' '+lead.summary), leadTitle=words(lead.title);
+      const section=topics.get(lead.id).s;
+      let best=null, bestScore=2;
+      for(const {s,t} of topics.values()){
+        if(t.id===lead.id)continue;
+        const title=words(t.title), vocabulary=words(t.title+' '+t.summary);
+        let score=0;
+        for(const word of leadWords){
+          if(vocabulary.has(word))score+=1+(leadTitle.has(word)||title.has(word)?2:0);
+        }
+        if(s.id===section.id&&!/^(france|international|actualités?)$/i.test(s.title))score+=2;
+        if(score>bestScore){bestScore=score;best={ref:t.id,text:t.title}}
+      }
+      return best;
+    }
+    function article(t, picture=''){
+      const id=topicDomId(t.id);
+      const sources=t.sources.map(s=>link(s.url,s.label));
+      const details=t.detail.length?'<div id="d-'+id+'" class="expanded" hidden>'+paragraphs(t.detail)+'</div><button type="button" class="read-toggle" aria-expanded="false" aria-controls="d-'+id+'"><span>Lire les détails</span>'+arrow+'</button>':'';
+      const references=sources.length?'<details><summary>Sources ('+sources.length+') '+arrow+'</summary><div class="links">'+sources.join('')+'</div></details>':'';
+      const additions=t.additions.map(a=>'<div class="focus"><b>'+(a.kind==='correction'?'Correction':'Complément')+' du matin</b>'+esc(a.text)+'</div>').join('');
+      return '<article id="'+id+'">'+(t.isNew?'<div class="category">Nouveau ce matin</div>':'')+'<h3>'+esc(t.title)+'</h3>'+picture+'<p class="summary">'+esc(t.summary)+'</p>'+additions+'<div class="actions">'+details+references+'</div></article>';
+    }
+
+    const phoneLayout=matchMedia('(max-width:740px)');
+    let mobileEssentialsOpen=false;
+    let essentialsObserver=null;
+    phoneLayout.addEventListener('change',()=>{
+      const panel=app.querySelector('.essentials-panel');
+      if(panel)panel.open=!phoneLayout.matches||mobileEssentialsOpen;
+    });
+
+    function render(view){
+      const oldEssentials=app.querySelector('.essentials-panel');
+      if(phoneLayout.matches&&oldEssentials)mobileEssentialsOpen=oldEssentials.open;
+      const essentialsScroll=app.querySelector('.essentials-content')?.scrollTop||0;
+      essentialsObserver?.disconnect();
+      const open=new Set([...document.querySelectorAll('article details[open]')].map(n=>n.closest('article').id));
+      const expanded=new Set([...app.querySelectorAll('.expanded:not([hidden])')].map(n=>n.id));
+      const topics=new Map(), navItems=[], groups=[];
+      view.sections.forEach((s,i)=>{
+        s.mark=rub(s,i);
+        s.topics.forEach(t=>topics.set(t.id,{s,t}));
+      });
+      const news=view.sections.flatMap(s=>s.topics).filter(t=>t.isNew);
+      const lead=news.find(t=>t.id===view.essentialUpdate[0]?.ref)||news[0]||view.sections[0]?.topics[0];
+      if(!lead)return showEmpty();
+      const selectedEssentials=selectEssentials(view,topics,lead.id);
+      const mainSection=topics.get(lead.id).s;
+      const date=view.generated;
+      const day=(date?dateFormatter.format(date):view.dateLabel||view.base.date||'Le Phare');
+      document.querySelector('.top b').textContent=day[0].toUpperCase()+day.slice(1);
+      const stamp=document.querySelector('.stamp');
+      const morning=view.hasUpdate;
+      stamp.classList.toggle('is-morning',morning);
+      stamp.querySelector('textPath').textContent=morning?'ÉDITION DU MATIN':'ÉDITION DU SOIR';
+      stamp.querySelector('text:last-of-type').firstChild.nodeValue=String(view.editionNumber);
+      stamp.setAttribute('aria-label',(morning?'Édition du matin, ':'Édition du soir, ')+view.editionNumber+' h');
+      syncCompactHeader(view);
+      document.title='Le Phare · '+day+' · '+view.editionNumber+' h';
+      const times=measureReading(view,selectedEssentials.morning.concat(selectedEssentials.evening,view.changed));
+      let reading=describeReading(times,morning).replace(/^⏱ /,'').replaceAll(' · ',' <i>·</i> ');
+      const notice=[view.notice,view.isSample?'Édition de démonstration':''].filter(Boolean).join(' ');
+      const last=asText((view.update||view.base).lastCollection);
+      const gaps=view.alert.match(/\d\d h \d\d à \d\d h \d\d/g)||[];
+      const label=gaps.length?' · '+gaps.length+' créneau'+(gaps.length>1?'x':'')+' à vérifier':'';
+      const coverage=view.alert
+        .replace(/Publications potentiellement manquantes /g,'')
+        .replace(/Couverture déclarée incomplète\.\s*/g,'')
+        .replace(/Couverture déclarée incomplète sur 24 h\. Aucun créneau manquant localisé dans cette fenêtre\./g,'Signal incomplet sur 24 h, sans trou localisé.')
+        .replace(/du (\d\d\/\d\d) de (\d\d) h (\d\d) à (\d\d) h (\d\d)/g,'$1 $2:$3–$4:$5')
+        .replace(/, /g,' · ');
+      const lastLabel=last?'Relevé · '+last.slice(8,10)+'/'+last.slice(5,7)+' '+last.slice(-5):'';
+      const alerts=[coverage.trim(),lastLabel].filter(Boolean).join('\n');
+      const compactReading=times.core+' min'+(times.hasDetail&&times.full>times.core?' · '+times.full+' avec détails':'');
+      document.querySelector('#edition-info').innerHTML='<div class="meta"><span class="reading-times">'+clock+'<span class="reading-full">'+reading+'</span><span class="reading-compact" aria-hidden="true">'+esc(compactReading)+'</span></span><span class="stats">'+esc(view.period)+' · '+view.postsAnalysed+' publications · '+topics.size+' sujets</span><button id="expand-all"><span>Tout déplier</span>'+arrow+'</button></div>'+
+        (notice?'<p class="note">'+esc(notice)+'</p>':'')+
+        (view.alert?'<details class="note coverage-note"><summary>'+note+'<b>Couverture partielle'+label+'</b>'+arrow+'</summary><p>'+esc(alerts)+'</p></details>':'');
+      const essentials=(items,title)=>items.length?'<div class="row"><h2>'+title+'</h2><span class="sub" style="color:var(--red)">'+items.length+' point'+(items.length>1?'s clés':' clé')+'</span></div>'+items.map((item,i)=>{
+        const found=topics.get(item.ref);
+        const mark=found?.s.mark??0;
+        return '<a class="list" style="'+tone(mark)+'" href="#'+(found?topicDomId(item.ref):'essentiel')+'"><strong>'+String(i+1).padStart(2,'0')+'</strong><em>'+icons[mark]+esc(found?.s.title||'Actualité')+'</em>'+esc(item.text)+'</a>';
+      }).join(''):'';
+      const essentialHtml=essentials(selectedEssentials.morning,'Ce matin')+essentials(selectedEssentials.evening,morning?'Hier soir':'L’essentiel');
+      navItems.push(essentialHtml?'<a href="#essentiel">✦ &nbsp; L’essentiel</a>':'<a href="#'+topicDomId(lead.id)+'">✦ &nbsp; La une</a>');
+      const anchor=item=>topics.has(item.ref)?'#'+topicDomId(item.ref):'#essentiel';
+      const feature=relatedTopic(topics,lead);
+      const photo=leadPhoto(view,lead);
+      const leadHtml='<div class="grid"><div class="lead"><div class="row"><div class="category" style="'+tone(mainSection.mark)+'">'+icons[mainSection.mark]+esc(mainSection.title)+'</div><span class="sub">À la une</span></div>'+
+        article(lead,photo)+(feature?'<a class="focus" href="'+anchor(feature)+'"><b>À voir aussi</b>'+esc(feature.text)+'</a>':'')+
+        '</div>'+(essentialHtml?'<aside id="essentiel"><details class="essentials-panel"'+(!phoneLayout.matches||mobileEssentialsOpen?' open':'')+'><summary class="essentials-toggle"><b>L’essentiel</b><span>'+String(selectedEssentials.morning.length+selectedEssentials.evening.length)+' sujets</span>'+arrow+'</summary><div class="essentials-content" role="region" aria-label="Sommaire des essentiels" tabindex="0">'+essentialHtml+'</div></details></aside>':'')+'</div>';
+      view.sections.forEach((s,i)=>{
+        const rest=s.topics.filter(t=>t!==lead);
+        const id='rub-'+slugify(s.id)+'-'+i;
+        if(rest.length)navItems.push('<a href="#'+id+'">'+icons[s.mark]+esc(s.title)+'</a>');
+        if(!rest.length)return;
+        groups.push('<section id="'+id+'"><div class="row"><h2 style="'+tone(s.mark)+'">'+icons[s.mark]+esc(s.title)+'</h2><span class="sub">'+(s===mainSection?'À lire aussi':rest.length+' sujet'+(rest.length>1?'s':''))+'</span></div><div class="columns">'+rest.map(t=>article(t)).join('')+'</div></section>');
+      });
+      for(const [title,items] of [['Ce qui a changé',view.changed],['En bref',view.brief.filter(item=>!topics.has(item.ref))]]){
+        if(items.length)groups.push('<section><h2>'+title+'</h2>'+items.map(i=>'<p class="short"><a href="'+anchor(i)+'">'+esc(i.text)+'</a></p>').join('')+'</section>');
+      }
+      const refs=new Map();
+      for(const a of view.sourcesArticles.concat(view.sourcesAccounts)){
+        const title=[a.media||a.name,a.title||a.handle].filter(Boolean).join(' · ');
+        if(title)refs.set(a.url||title,'<p class="short">'+link(a.url,title)+'</p>');
+      }
+      groups.push('<section id="sources"><details><summary class="row"><h2>Sources</h2>'+arrow+'</summary>'+[...refs.values()].join('')+'</details></section>');
+      navItems.push('<a href="#sources">Sources</a>');
+      document.querySelector('nav div').innerHTML=navItems.join('');
+      app.innerHTML=leadHtml+groups.join('');
+      const essentialsPanel=app.querySelector('.essentials-panel');
+      if(essentialsPanel){
+        const content=essentialsPanel.querySelector('.essentials-content');
+        const leadElement=app.querySelector('.lead');
+        const matchHeight=()=>leadElement.parentElement.style.setProperty('--lead-height',leadElement.getBoundingClientRect().height+'px');
+        matchHeight();
+        essentialsObserver=new ResizeObserver(matchHeight);
+        essentialsObserver.observe(leadElement);
+        content.scrollTop=essentialsScroll;
+        essentialsPanel.addEventListener('toggle',()=>{
+          if(phoneLayout.matches)mobileEssentialsOpen=essentialsPanel.open;
+        });
+        document.querySelector('nav a[href="#essentiel"]').onclick=()=>{if(phoneLayout.matches)essentialsPanel.open=true};
+      }
+      const leadImage=app.querySelector('.news-photo img');
+      if(leadImage){
+        const hidePhoto=()=>leadImage.closest('figure').remove();
+        leadImage.onerror=hidePhoto;
+        if(leadImage.complete&&!leadImage.naturalWidth)hidePhoto();
+      }
+      // Chaque feuille recouvre la suivante, quel que soit le nombre de rubriques.
+      Array.from(app.children).forEach((sheet,i,sheets)=>{sheet.style.zIndex=String(sheets.length-i)});
+      const all=document.getElementById('expand-all');
+      const buttons=[...app.querySelectorAll('.read-toggle')];
+      function set(button,on){
+        document.getElementById(button.getAttribute('aria-controls')).hidden=!on;
+        button.setAttribute('aria-expanded',String(on));
+        button.querySelector('span').textContent=on?'Moins de détails':'Lire les détails';
+      }
+      function adjust(){all.querySelector('span').textContent=buttons.every(b=>b.getAttribute('aria-expanded')==='true')?'Tout replier':'Tout déplier'}
+      for(const btn of buttons){
+        const panel=document.getElementById(btn.getAttribute('aria-controls'));
+        set(btn,expanded.has(panel.id));
+        btn.onclick=()=>{
+          const before=btn.getBoundingClientRect().top;
+          set(btn,panel.hidden);
+          const after=btn.getBoundingClientRect().top;
+          if(panel.hidden&&after<65)scrollBy({top:after-before,behavior:'instant'});
+          adjust();
+        };
+      }
+      all.hidden=!buttons.length;
+      all.onclick=()=>{const on=buttons.some(b=>b.getAttribute('aria-expanded')==='false');buttons.forEach(b=>set(b,on));adjust()};
+      adjust();
+      app.querySelectorAll('article details').forEach(d=>d.open=open.has(d.closest('article').id));
+      document.querySelector('nav a[href="#sources"]').onclick=()=>app.querySelector('#sources details').open=true;
+      refreshNavigation();
+      if(!hasRendered&&location.hash)document.getElementById(location.hash.slice(1))?.scrollIntoView();
+      hasRendered=true;
+    }
+
+    function showStatus(title, message) {
+      app.textContent = "";
+      var status = createElement("div", "status");
+      status.appendChild(createElement("p", "status-title", title));
+      status.appendChild(createElement("p", "", message));
+      app.appendChild(status);
+    }
+
+    function showEmpty() {
+      hasRendered = false;
+      showStatus(
+        "Aucune édition publiée pour l'instant",
+        "La prochaine édition arrive à 20h. Rouvre cette page à ce moment-là."
+      );
+    }
+
+    var lastDocumentsKey = null;
+    function fetchDocument(path, signal) {
+      return fetch(path, { cache: "no-cache", signal: signal }).then(function (response) {
+        if (response.status === 404) {
+          return { missing: true, data: null };
+        }
+        if (!response.ok) {
+          throw new Error("HTTP " + response.status);
+        }
+        return response.json().then(function (data) {
+          return { missing: false, data: data };
+        });
+      });
+    }
+
+    function handleDocuments(baseResult, updateResult) {
+      if (baseResult.missing || !baseResult.data) {
+        showEmpty();
+        return;
+      }
+      var updateData = updateResult.missing ? null : updateResult.data;
+      var view = buildView(baseResult.data, updateData);
+      var documentsKey = JSON.stringify([baseResult.data, updateData, illustration]);
+      if (!hasRendered || documentsKey !== lastDocumentsKey) {
+        render(view);
+        lastDocumentsKey = documentsKey;
+      }
+      var overdue = view.generated && Date.now() - view.generated.getTime() > 14 * HOUR_IN_MS;
+      staleNote.hidden = !overdue;
+      staleNote.textContent = "Cette édition date de plus de 14 h. La prochaine parution est en retard.";
+    }
+
+    function handleLoadFailure() {
+      if (hasRendered) {
+        staleNote.textContent = "Actualisation impossible. La dernière édition chargée reste affichée.";
+        staleNote.hidden = false;
+        return;
+      }
+      showStatus(
+        "Le Phare ne se charge pas",
+        "Les fichiers n'ont pas pu être récupérés. Vérifie ta connexion et recharge la page."
+      );
+    }
+
+    function load() {
+      if (isLoading) {
+        return;
+      }
+      isLoading = true;
+
+      var controller = new AbortController();
+      var timer = setTimeout(function () {
+        controller.abort();
+      }, LOAD_TIMEOUT_MS);
+
+      var baseRequest = fetchDocument(BASE_PATH, controller.signal);
+      var updateRequest = fetchDocument(UPDATE_PATH, controller.signal);
+
+      var imageRequest=fetchDocument("une.json", controller.signal).catch(function(){return {data:illustration}});
+      Promise.all([baseRequest, updateRequest, imageRequest])
+        .then(function (results) {
+          clearTimeout(timer);
+          isLoading = false;
+          lastLoadedAt = Date.now();
+          staleNote.hidden = true;
+          illustration = results[2].data;
+          handleDocuments(results[0], results[1]);
+        })
+        .catch(function () {
+          clearTimeout(timer);
+          isLoading = false;
+          handleLoadFailure();
+        });
+    }
+
+    function refreshWhenVisible() {
+      var isVisible = document.visibilityState === "visible";
+      if (isVisible && Date.now() - lastLoadedAt >= REFRESH_AFTER_MS - 5000) {
+        load();
+      }
+    }
+
+    setInterval(refreshWhenVisible, REFRESH_AFTER_MS);
+    document.addEventListener("visibilitychange", refreshWhenVisible);
+    load();
+  })();
+</script></body></html>

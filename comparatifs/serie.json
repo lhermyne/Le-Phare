@@ -1,7 +1,7 @@
 {
   "version": 1,
   "id": "2026-12-27-comparatif-01",
-  "status": "astra_sol_complete_luna_prepared_paused",
+  "status": "all_runs_completed",
   "source": {
     "repository": "lhermyne/Le-Phare",
     "revision": "b93f7e11a9e5035395c026c375d5a69e67b5f95a",
@@ -33,7 +33,7 @@
       "model": "gpt-6.3-astra",
       "label": "Astra 6.3",
       "effort": "medium",
-      "status": "completed_waiting_next",
+      "status": "completed",
       "resultPath": "comparatifs/resultats/astra.json",
       "pagePath": "comparatif-astra.html",
       "automationId": "Automation_c3b5b490a7ac8191bc54855da8690aea",
@@ -65,7 +65,7 @@
       "model": "gpt-6.2-sol",
       "label": "Sol 6.2",
       "effort": "medium",
-      "status": "completed_waiting_next",
+      "status": "completed",
       "resultPath": "comparatifs/resultats/sol.json",
       "pagePath": "comparatif-sol.html",
       "automationId": "Automation_42f7f684b9b081919d42a498e901efe6",
@@ -97,17 +97,36 @@
       "model": "gpt-6-luna",
       "label": "Luna 6",
       "effort": "medium",
-      "status": "prepared_paused_awaiting_approval_and_baseline",
+      "status": "completed",
       "resultPath": "comparatifs/resultats/luna.json",
       "pagePath": "comparatif-luna.html",
       "automationId": "Automation_3c8a74b1194c81918e234ede2e05d989",
-      "runId": null,
-      "startedAt": null,
-      "completedAt": null,
+      "runId": "05566291-18bc-8331-bfa9-a07df286ee69",
+      "startedAt": "2026-12-27T02:49:26.451878Z",
+      "completedAt": "2026-12-27T02:56:45.543066Z",
       "measurement": {
-        "delta5h": null,
-        "deltaWeekly": null,
-        "status": "not_measured"
+        "delta5h": 4,
+        "deltaWeekly": 1,
+        "delta5hTool": 5,
+        "deltaWeeklyTool": 0,
+        "weeklyRange": [
+          0,
+          1
+        ],
+        "status": "observed_manual_no_reset",
+        "publicationAuthorized": true,
+        "note": "Relevés manuels : 4 points sur 5 h, 1 sur la semaine. Contre-vérification : 5 et 0. Compteurs arrondis et relevés non simultanés ; aucune mesure exacte propre au modèle."
+      },
+      "durationSeconds": 439.091188,
+      "quality": {
+        "validation": "passed",
+        "topics": 25,
+        "sections": 4,
+        "summaryWords": 1421,
+        "detailWords": 2105,
+        "totalWords": 3526,
+        "posts": 25,
+        "articleReferences": 33
       }
     }
   ]
