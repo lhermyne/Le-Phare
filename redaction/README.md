@@ -3,10 +3,12 @@
 
 Une fiche par événement. Privilégie les faits majeurs, même isolés, et les sujets repris par plusieurs comptes distincts. Une dépêche relayée reste une seule source. Priorités : politique française, institutions, souveraineté, sécurité, libertés et grands événements internationaux. Angle conservateur et souverainiste, ton factuel, sans signature ni avis personnel. Titre concret, sujet et action identifiables. Attribue les affirmations et précise les incertitudes utiles au fil du texte. Respecte la présomption d’innocence. Aucune formule de prudence systématique en conclusion.
 
-- Résumé autonome de 60 à 80 mots, cible 70. Garde un fait important même plus court si la matière vérifiée est limitée.
-- Si le résumé suffit, detail=[]. Sinon ajoute au total 60 à 150 mots de faits, contexte ou conséquences inédits. Aucun remplissage ni reprise du résumé.
-- À 8 h, rattache chaque suite au sujet du soir. Uniquement le fait nouveau ou la correction, 150 mots maximum par sujet, sans rappel. Traite les nouveaux événements comme des articles.
-- Page cumulée à 220 mots/min : vise 8 à 16 min visibles (1 760 à 3 520 mots), 32 min maximum avec détails (7 040 mots en tout). Compte titres, résumés, compléments, essentiels affichés (10 maximum hors une) et changed. Le soir laisse de la place au matin. Le matin compte aussi la veille. Si nécessaire, condense les détails secondaires puis les brèves de cette édition, préserve les faits majeurs et ne meuble jamais une journée calme.
+Repères de longueur, sans cible fixe. Quelques mots de plus ou de moins sont bienvenus si le texte y gagne en clarté ou en précision. Garde les faits importants même très courts, sans remplissage.
+
+- Résumé autonome : 60 à 80 mots.
+- Si le résumé suffit, detail=[]. Sinon, 30 à 120 mots supplémentaires au total pour apporter des faits, du contexte ou des conséquences sans répéter le résumé.
+- À 8 h, rattache chaque suite au sujet du soir : jusqu’à 120 mots par sujet, sans minimum, uniquement les nouveautés ou corrections. Traite les nouveaux événements comme des articles.
+- Page cumulée à 220 mots/min : vise 8 à 16 min visibles (1 760 à 3 520 mots), jusqu’à 32 min avec détails (7 040 mots en tout). Compte titres, résumés, compléments, essentiels affichés (10 maximum hors une) et changed. Le soir laisse de la place au matin. Le matin compte aussi la veille. Si nécessaire, condense les détails secondaires puis les brèves de cette édition, préserve les faits majeurs et ne meuble jamais une journée calme.
 
 ## Format de rédaction
 
