@@ -44,3 +44,11 @@ Exemple de structure, avec valeurs à remplacer par des informations vérifiées
 Chaque post reprend published_at, author_name et au moins 16 caractères contigus de text. Chaque sujet comporte des liens HTTPS d’articles consultés. Le compact ne fournit pas les identifiants X. Le site affiche donc le nom du compte et l’heure de la publication, avec des liens cliquables vers les articles. Les contrôles techniques vérifient la présence des extraits et le format des liens. La vérification du contenu revient à la rédaction en amont.
 
 Chaque élément de essential, brief, changed ou watch indique ref et text. Les sujets ont des identifiants uniques en minuscules ASCII et tirets, commençant par une lettre. Le matin, utiliser edition 8 et la date du matin. Les suites vont dans updates avec ref de la veille, kind égal à ajout ou correction, text, posts et articles. Seuls les nouveaux sujets vont dans sections. En l’absence de nouveauté vérifiée avec un flux présent, ajouter rienDeNouveau à true avec des listes vides. Un flux totalement absent bloque le remplacement de la page.
+
+## Regroupement et importance des sujets
+
+Regrouper les publications par événement et fusionner les compléments des différentes sources. La récurrence auprès de comptes et de médias distincts augmente la priorité ; les retweets et reprises d’une dépêche indiquent la diffusion, pas des confirmations indépendantes. Un événement grave ou nouveau peut rester prioritaire avec une seule mention.
+
+## Longueur des articles
+
+Pour un sujet substantiel, viser généralement 80 à 130 mots de résumé et deux ou trois paragraphes apportant 120 à 220 mots de précisions supplémentaires. Adapter à la matière vérifiée ; les brèves peuvent être plus courtes. Les détails ajoutent faits, contexte et conséquences sans répéter le résumé. Ces fourchettes sont des repères, pas des quotas à remplir.
