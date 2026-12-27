@@ -254,19 +254,18 @@ section .columns article:first-child:nth-last-child(odd) p{max-width:none}
 .print-filters{position:absolute;width:0;height:0;overflow:hidden;pointer-events:none}
 
 /* Typographie et encres du Phare. */
-@font-face{font-family:'Source Serif 4';src:url(papier/texte.woff2) format('woff2');font-weight:200 900;font-display:swap}
 @font-face{font-family:'Libre Franklin';src:url(papier/interface.woff2) format('woff2');font-weight:100 900;font-display:swap}
-body{color:#29251f;--ink:#29251f;--red:#984d38;font-family:'Source Serif 4',Georgia,serif;font-size:19px;line-height:1.55}
+body{color:#29251f;--ink:#29251f;--red:#984d38;font-family:Georgia,serif;font-size:19px;line-height:1.55}
 body.night{color:#f1e5cf;--ink:#f1e5cf;--red:#dda58e}
 .tag:before,.tag:after{background:var(--red)}
-.list strong{font-family:'Source Serif 4',Georgia,serif}
+.list strong{font-family:Georgia,serif}
 .category,.list em{color:var(--tone,var(--red));color:color-mix(in srgb,var(--tone,var(--red)) 86%,var(--ink) 14%)}
 body.night .category{color:var(--pale,var(--red))!important}
 .night .list strong{color:var(--red)}
 .night .logo circle{fill:#225a71}
 .columns p{font-size:18px;line-height:1.55}
 .lead .summary,.lead .expanded p{font-size:21px;line-height:1.55}
-.lead .focus{font-family:'Source Serif 4',Georgia,serif}
+.lead .focus{font-family:Georgia,serif}
 .meta,.stamp,.sub{font-variant-numeric:tabular-nums}
 .sign{stroke-width:1.5}
 section h2 .sign{stroke-width:1.4}
