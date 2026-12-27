@@ -17,4 +17,4 @@ Le fichier courant conserve 24 heures de messages. Les anciennes versions resten
 
 Le crawler local publie le fil. À 8 h et 20 h, Luna lit le compact unique, vérifie les faits et écrit le brouillon dans le cloud. GitHub contrôle et déploie le journal.
 
-Pour régler l’IA : [ChatGPT web → Planifié → Le Phare](https://chatgpt.com/scheduled?automationId=Automation_b5b611d57ef88191a9f8da2e7736b493&automationSource=cloud) → Modifier la tâche → Avancé. Modèle enregistré : GPT-6 Luna ; effort : Moyen. Une seule tâche couvre 8 h et 20 h à Paris, dans le cloud.
+Pour régler l’IA : [ChatGPT web → Planifié → Le Phare](https://chatgpt.com/scheduled?automationId=Automation_b5b611d57ef88191a9f8da2e7736b493&automationSource=cloud) → Modifier la tâche → Avancé. Modèle enregistré : GPT-6 Luna ; effort : Élevé. Une seule tâche couvre 8 h et 20 h à Paris, dans le cloud.
