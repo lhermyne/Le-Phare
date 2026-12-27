@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "id": "2026-12-27-comparatif-01",
+  "status": "awaiting_first_approval_and_usage",
+  "source": {
+    "repository": "lhermyne/Le-Phare",
+    "revision": "b93f7e11a9e5035395c026c375d5a69e67b5f95a",
+    "path": "data/tweets-compact.json",
+    "rawPosts": 884,
+    "windowStart": "2026-12-26T01:18:00Z",
+    "windowEnd": "2026-12-27T01:18:00Z",
+    "timezone": "Europe/Paris"
+  },
+  "instructions": {
+    "path": "comparatifs/INSTRUCTIONS.md",
+    "sha256": "ec51147b3f39d309b1c1d5a25ec4f14487c3259a4cfef2348c91d17eb4cd5146"
+  },
+  "measurement": {
+    "kind": "manual_account_percentage_change",
+    "exactModelCost": false,
+    "units": "percentage_points",
+    "windows": [
+      "5h",
+      "weekly"
+    ],
+    "rawReadingsPublic": false,
+    "zeroDeltaMeaning": "below_display_resolution_or_zero_not_distinguishable"
+  },
+  "runs": [
+    {
+      "order": 1,
+      "id": "astra",
+      "model": "gpt-6.3-astra",
+      "label": "Astra 6.3",
+      "effort": "medium",
+      "status": "prepared_paused_awaiting_approval_and_baseline",
+      "resultPath": "comparatifs/resultats/astra.json",
+      "pagePath": "comparatif-astra.html",
+      "automationId": "Automation_c3b5b490a7ac8191bc54855da8690aea",
+      "runId": null,
+      "startedAt": null,
+      "completedAt": null,
+      "measurement": {
+        "delta5h": null,
+        "deltaWeekly": null,
+        "status": "not_measured"
+      }
+    },
+    {
+      "order": 2,
+      "id": "sol",
+      "model": "gpt-6.2-sol",
+      "label": "Sol 6.2",
+      "effort": "medium",
+      "status": "awaiting_previous_result_and_approval",
+      "resultPath": "comparatifs/resultats/sol.json",
+      "pagePath": "comparatif-sol.html",
+      "automationId": null,
+      "runId": null,
+      "startedAt": null,
+      "completedAt": null,
+      "measurement": {
+        "delta5h": null,
+        "deltaWeekly": null,
+        "status": "not_measured"
+      }
+    },
+    {
+      "order": 3,
+      "id": "luna",
+      "model": "gpt-6-luna",
+      "label": "Luna 6",
+      "effort": "medium",
+      "status": "awaiting_previous_result_and_approval",
+      "resultPath": "comparatifs/resultats/luna.json",
+      "pagePath": "comparatif-luna.html",
+      "automationId": null,
+      "runId": null,
+      "startedAt": null,
+      "completedAt": null,
+      "measurement": {
+        "delta5h": null,
+        "deltaWeekly": null,
+        "status": "not_measured"
+      }
+    }
+  ]
+}

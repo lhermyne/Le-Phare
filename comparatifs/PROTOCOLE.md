@@ -1,50 +1,55 @@
-# Comparer les modèles pour Le Phare
+# Comparatif manuel des modèles — Le Phare
 
-**Statut : protocole uniquement. Aucun nouvel essai autorisé tant que la consommation exacte sur le cycle de cinq heures ne peut pas être vérifiée.**
+**Statut : prêt, en attente de validation et des relevés avant Astra. Aucun test de cette série n’a démarré.**
 
-## Condition préalable : mesurer réellement le quota
+## Ordre validé
 
-L’outil disponible fournit le pourcentage global consommé du compte sur la fenêtre de cinq heures et son heure de réinitialisation. La valeur observée est un pourcentage entier. Il ne fournit pas de consommation exacte attribuée à une exécution ou à un modèle.
+1. Astra 6.3 — Moyen.
+2. Sol 6.2 — Moyen.
+3. Luna 6 — Moyen.
 
-La soustraction de deux pourcentages arrondis serait une estimation, influencée aussi par les autres chats, tâches et opérations de pilotage. Une durée d’exécution, un nombre de mots ou un nombre de requêtes ne mesure pas le quota consommé. Un total de crédits par conversation ne doit pas être converti arbitrairement en pourcentage du cycle de cinq heures.
+Un seul essai à la fois, dans un chat cloud neuf. Aucun enchaînement ni nouvelle tentative automatique : chaque modèle attend une validation explicite de l’utilisateur.
 
-**Le lancement reste bloqué.** Il faudra d’abord disposer d’un relevé suffisamment précis, relié à l’exécution et à la même fenêtre de cinq heures. Il faudra vérifier les unités, la granularité, les délais de remontée et ce que ce relevé inclut. Une interface qui ne donne qu’un compteur global arrondi ne remplit pas cette condition.
+## Données et paramètres figés
 
-Documentation de référence : [utilisation de Codex avec un abonnement ChatGPT](https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan) et [disponibilité des statistiques détaillées](https://help.openai.com/en/articles/20001478-reviewing-work-and-codex-usage-and-using-personal-analytics-in-chatgpt-desktop). Les possibilités varient selon le compte et l’espace de travail ; aucun menu ni compteur détaillé n’est présumé disponible.
+- Compact : [révision b93f7e11a9e5035395c026c375d5a69e67b5f95a](https://raw.githubusercontent.com/lhermyne/Le-Phare/b93f7e11a9e5035395c026c375d5a69e67b5f95a/data/tweets-compact.json), 884 publications avant filtrage.
+- Fenêtre : du 26/12/2026 à 02:18 au 27/12/2026 à 02:18, heure de Paris ; début inclus, fin exclue.
+- [Instructions communes](INSTRUCTIONS.md), dont l’empreinte est conservée dans [serie.json](serie.json). Seul le chemin de sortie est remplacé pour chaque modèle.
+- Même effort Moyen, mêmes outils cloud GitHub lhermyne et Exa, mêmes règles de vérification et de sélection. Les autres réglages non exposés sont marqués comme tels.
+- Au maximum 25 sujets, sans minimum, longueur des articles calée sur l’essai Astra apprécié et même présentation Georgia avec les tailles de texte approuvées.
 
-## Ce qui doit rester identique
+Le corpus, le bouclage et les instructions ne changent pas entre les trois passages. Si une modification est nécessaire, terminer cette série comme non comparable et convenir d’une nouvelle série, sans relance automatique.
 
-- Un compact complet figé à un SHA Git et un bouclage précis, identiques pour tous les modèles.
-- Les mêmes consignes éditoriales et le même format JSON, avec une empreinte des instructions.
-- Le même effort de raisonnement : Moyen. Enregistrer l’identifiant exact du modèle et les autres réglages visibles ; marquer ceux qui ne sont pas exposés.
-- Les mêmes outils cloud : GitHub lhermyne et Exa ; trois résultats par recherche et lecture complémentaire limitée initialement à 3 000 caractères par page.
-- Les mêmes critères de sélection : événements regroupés, récurrence entre sources distinctes, priorité aux faits majeurs et à la politique française, recoupement indépendant des faits sensibles.
-- La longueur de l’essai Astra validée comme référence, une police Georgia identique et la même présentation pour tous.
+## Mesure acceptée : variation des pourcentages affichés
 
-Pour réduire la densité, le point de départ proposé est **20 à 25 sujets au maximum, y compris la une**, sans minimum ni remplissage. Les sujets secondaires sont écartés ou regroupés quand ils concernent le même événement. Ce réglage reste une proposition du protocole, pas une nouvelle série déjà lancée.
+L’utilisateur fournit les pourcentages du cycle de cinq heures et de la semaine avant et après chaque essai. Il précise pour chaque compteur s’il s’agit du pourcentage **utilisé** ou **restant**, ainsi que l’heure de relevé et l’heure ou le délai de réinitialisation affiché.
 
-## Première série, après levée du blocage et accord
+- Compteur utilisé : variation = après − avant.
+- Compteur restant : variation = avant − après.
+- Les variations sont exprimées en **points de pourcentage**, séparément pour les cinq heures et la semaine. Ne pas additionner les deux fenêtres.
+- Une variation de zéro signifie qu’aucune différence n’est visible à la précision du compteur ; elle ne prouve pas une consommation nulle.
 
-Un essai par modèle, dans des conversations cloud neuves et séparées, exécutés successivement. Liste des modèles à valider : Luna, Sol et Astra, tous en Moyen. Tirer et conserver l’ordre de passage. Aucun essai supplémentaire ni relance automatique. La première série reste exploratoire ; elle ne démontre pas à elle seule un classement stable.
+Ces mesures restent des variations globales du compte, avec l’arrondi et le délai de remontée de l’interface. Elles ne constituent pas un débit exact de tokens, de crédits ou une facture propre au modèle. Le pilotage, les autres chats et les tâches automatiques peuvent contribuer à la variation observée. Ne pas convertir ces points en euros ou en crédits.
 
-Éviter toute autre activité sur le compte pendant la mesure et tout chevauchement avec les éditions quotidiennes. Ne pas commencer à proximité d’une remise à zéro. Si un compteur change de fenêtre ou si une activité concurrente rend l’attribution impossible, marquer la mesure invalide. Ne pas relancer automatiquement.
+## Déroulement d’un passage
 
-Les recherches en ligne restent une partie de l’exercice réel. Leurs résultats et le cache peuvent varier : conserver les liens consultés et documenter cette variabilité. On compare alors le travail complet de rédaction et de recherche, pas uniquement un prix théorique de tokens.
+1. Préparer le test et confirmer le modèle/effort enregistrés. Toutes les modifications de page ou de protocole précèdent le relevé initial.
+2. L’utilisateur fournit les deux relevés AVANT, leur sens et la réinitialisation, puis valide explicitement le lancement du seul modèle prévu.
+3. Lancer une fois dans le cloud. Éviter les autres activités IA sur le compte. Ne pas chevaucher une édition quotidienne ni une remise à zéro ; si la fenêtre restante est insuffisante, reporter le lancement avec un nouveau relevé et une nouvelle validation.
+4. Dès que le résultat est disponible, demander les deux relevés APRÈS. Attendre la mise à jour du compteur si nécessaire, puis noter l’heure. Faire cela avant la préparation des pages et l’analyse détaillée afin de réduire la consommation de pilotage incluse dans la mesure.
+5. Enregistrer les relevés bruts localement, calculer les deux variations, puis contrôler le JSON et produire la page indépendante. Afficher seulement les variations sur le tableau public, sans identifiant de compte ni état brut du quota.
+6. Présenter le résultat et attendre l’accord de l’utilisateur pour préparer le modèle suivant. Recueillir ensuite des relevés AVANT frais. Ne jamais utiliser le relevé APRÈS du précédent comme relevé AVANT du suivant sans nouvelle confirmation.
 
-## Pages et résultats indépendants
+Si une fenêtre est réinitialisée, si une valeur devient négative après normalisation ou si une activité concurrente importante intervient, marquer la mesure comme non comparable. Conserver le résultat de qualité mais ne pas fabriquer une consommation. Une éventuelle répétition nécessite un nouvel accord.
 
-Chaque modèle produira un brouillon et une page d’aperçu distincts. La page d’accueil du journal et l’édition en ligne restent séparées de ces essais. La page de comparaison indiquera le modèle, ses réglages, le corpus, les heures, la consommation vérifiée, la durée et le lien du résultat.
+## Pages et tableau de suivi
 
-Ne publier aucun identifiant de compte ni relevé brut de quota. Conserver les justificatifs de mesure localement ; afficher seulement la consommation attribuée au test et la précision de la mesure si elle est réellement disponible.
+Après réalisation : [page Astra](https://lhermyne.github.io/Le-Phare/comparatif-astra.html), [page Sol](https://lhermyne.github.io/Le-Phare/comparatif-sol.html), [page Luna](https://lhermyne.github.io/Le-Phare/comparatif-luna.html). Ces pages ne sont créées et leurs liens activés qu’une fois les fichiers réels contrôlés.
 
-## Évaluer la qualité et le coût ensemble
+La [page de suivi](https://lhermyne.github.io/Le-Phare/comparatifs.html) présente l’état du passage, la durée, le nombre de sujets, la longueur, les limites de validation, les variations 5 h et hebdomadaire et le lien du résultat. Le journal quotidien reste indépendant.
 
-Contrôler : couverture des sujets importants, politique française, absence de doublons, qualité de la hiérarchie, profondeur utile des articles, exactitude des citations et des dates, sources réellement consultées, distinction entre faits et déclarations, et conformité du JSON.
+## Lecture des résultats
 
-Mesurer : nombre de sujets, mots des résumés et des détails, durée d’exécution, résultat de validation, consommation exacte vérifiable sur la fenêtre de cinq heures. Si cette dernière est indisponible, écrire « indisponible » ; ne pas lui substituer une estimation présentée comme exacte.
+Comparer aussi la couverture politique et des faits majeurs, les doublons, la hiérarchie, la précision des chiffres et dates, les sources consultées, le développement utile et la conformité du JSON. Les recherches web et les caches peuvent varier malgré un compact figé : conserver les liens et l’ordre d’exécution. Un seul passage par modèle reste exploratoire, surtout si les variations sont proches de l’arrondi des compteurs.
 
-Comparer le coût d’une édition qui atteint le niveau de qualité demandé. Une réponse incomplète, courte ou erronée ne devient pas un bon résultat du seul fait qu’elle consomme moins. Un seul passage par modèle ne suffit pas pour conclure en cas de résultats proches.
-
-## Essai Astra déjà réalisé
-
-L’[essai exploratoire Astra](https://lhermyne.github.io/Le-Phare/essai-astra.html) contient 46 sujets. Sa consommation exacte sur la fenêtre de cinq heures n’a pas été mesurée. Les consignes de nombre d’articles diffèrent du futur protocole. Il sert de référence visuelle et rédactionnelle ; il n’entre pas dans un classement de consommation.
+L’[ancien essai Astra de 46 sujets](https://lhermyne.github.io/Le-Phare/essai-astra.html) reste une référence de style. Ses consignes et sa mesure ne suivent pas cette série ; il est exclu du classement de consommation.

@@ -19,4 +19,4 @@ La tâche cloud lit directement le compact, vérifie les sujets et écrit le bro
 
 Pour régler l’IA : [ChatGPT web → Planifié → Le Phare](https://chatgpt.com/scheduled?automationId=Automation_b5b611d57ef88191a9f8da2e7736b493&automationSource=cloud) → Modifier la tâche → Avancé. Modèle enregistré : GPT-6 Luna ; effort : Moyen. Une seule tâche couvre 8 h et 20 h à Paris, dans le cloud.
 
-[Comparatifs des modèles](https://lhermyne.github.io/Le-Phare/comparatifs.html) · [Protocole et condition de mesure](comparatifs/PROTOCOLE.md). Aucun nouvel essai lancé : une mesure exacte de consommation sur cinq heures est requise.
+[Comparatifs des modèles](https://lhermyne.github.io/Le-Phare/comparatifs.html) · [Protocole et condition de mesure](comparatifs/PROTOCOLE.md). Aucun test de la série lancé : validation manuelle et relevés des compteurs 5 h et hebdomadaire avant/après chaque modèle.
