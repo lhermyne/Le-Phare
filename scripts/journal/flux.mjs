@@ -37,11 +37,11 @@ export function select(window,files,runs) {
 
 // Le compact glisse après chaque collecte. Prendre aussi la dernière version
 // antérieure au début de la purge pour compléter les premières minutes du soir.
-export function fromHistory(window,head='HEAD') {
+export function fromHistory(window,head='HEAD',useLots=true) {
   assert(head==='HEAD'||/^[a-f0-9]{40}$/.test(head));
   git('merge-base','--is-ancestor',head,'HEAD');
   const dir='data/ia/'+window.edition+'/';
-  if(git('ls-tree','--name-only',head,'--',dir+'index.json')){
+  if(useLots && git('ls-tree','--name-only',head,'--',dir+'index.json')){
     const index=JSON.parse(git('show',head+':'+dir+'index.json'));
     if(index.date===window.date && index.edition===window.edition && index.fin===new Date(window.end).toISOString()){
 

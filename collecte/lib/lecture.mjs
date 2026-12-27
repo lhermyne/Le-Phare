@@ -119,6 +119,7 @@ export function prepare(root,store,prior,runs){
       const pair=r.gap_detected&&r.message.match(/entre (\d{4}-\d\d-\d\d \d\d:\d\d) et (\d{4}-\d\d-\d\d \d\d:\d\d)/);
       return pair?[{from:pair[1],to:pair[2]}]:[];
     });
+    for(const gap of store.possible_gaps??[])gaps.push({from:formatParis(gap.from),to:formatParis(gap.to)});
     if(prior?.updated_at && prior.updated_at<store.window_start)gaps.push({from:formatParis(prior.updated_at),to:formatParis(store.window_start)});
     const files=pack(rows,{...w,generatedAt:new Date(w.end).toISOString(),lastCollection:last,
       alert:coverage(w,last,gaps,store.coverage_complete,first)},base);
