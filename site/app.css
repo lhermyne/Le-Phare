@@ -258,7 +258,7 @@ body.night .category{color:var(--pale,var(--red))!important}
 .night .list strong{color:var(--red)}
 .night .logo circle{fill:#225a71}
 /* Même corps pour la une, les articles et les compléments du matin. */
-article .summary,article .expanded p,article .focus{font:400 16px/1.55 Georgia,serif}
+article .summary,article .expanded p,article .focus,.lead a.focus{font:400 16px/1.55 Georgia,serif}
 .meta,.stamp,.sub{font-variant-numeric:tabular-nums}
 .sign{stroke-width:1.5}
 section h2 .sign{stroke-width:1.4}
