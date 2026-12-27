@@ -1,10 +1,10 @@
-# Comparatif du Phare — Sol et Luna
+# Comparatif du Phare — modèles et efforts
 
-**Statut : série terminée. Sol 6.2/Moyen et Luna 6/Moyen sont les seuls candidats conservés.**
+**Statut : première série terminée. Deuxième série au niveau Faible : Sol terminé, Astra en pause avant validation. Le journal officiel reste sur Luna 6/Moyen.**
 
 ## Décision sur Astra
 
-Astra 6.3/Moyen a été exclu à la demande de l’utilisateur, qui juge sa consommation trop élevée. La variation observée était de 19 points sur le compteur cinq heures et de 3 points sur le compteur hebdomadaire. Les deux essais Astra ont été supprimés des fichiers courants et du site. Le modèle est retiré des candidats.
+Astra 6.3/Moyen a été exclu à la demande de l’utilisateur, qui juge sa consommation trop élevée. La variation observée était de 19 points sur le compteur cinq heures et de 3 points sur le compteur hebdomadaire. Les deux essais Astra ont été supprimés des fichiers courants et du site. Le modèle au niveau Moyen est retiré des candidats ; un essai distinct au niveau Faible a ensuite été autorisé à préparer.
 
 ## Résultats conservés
 
@@ -23,6 +23,19 @@ Les relevés manuels et la contre-vérification Luna diffèrent d’un point. Le
 - Au maximum 25 sujets, développement comparable et même présentation Georgia.
 
 Les instructions et leur empreinte dans [serie.json](serie.json) restent archivées telles qu’elles ont été appliquées pour préserver la comparaison des résultats. Les positions de passage de Sol et Luna dans les métadonnées sont celles de la série initiale.
+
+## Deuxième série — effort Faible
+
+Même compact, bouclage et instructions que la première série ; seul l’effort change. Les optimisations du format et du contexte ne sont pas appliquées dans cette série.
+
+| Modèle | État | Sujets | Mots | Variation 5 h | Variation semaine |
+| --- | --- | ---: | ---: | ---: | ---: |
+| [Sol 6.2/Faible](https://lhermyne.github.io/Le-Phare/comparatif-sol-faible.html) | Terminé | 25 | 3 745 | 13 points | 2 points |
+| Astra 6.3/Faible | En pause, nouvelle validation requise | — | — | — | — |
+
+Sol Faible a pris 6 min 37 s. Les relevés manuels et la contre-vérification concordent ; les dates de remise à zéro sont inchangées. Le gain observé face à Sol Moyen est de 3 points sur cinq heures, soit environ 19 %, et de zéro point sur le compteur hebdomadaire. Aucun coût exact propre au modèle n’est déduit de cette mesure globale. Métadonnées : [serie-faible.json](serie-faible.json).
+
+Sol Faible contient trois sujets sans détails : glucksmann, alpine et rer. La validation du journal échoue pour ce motif ; les autres contrôles de structure et des extraits passent. La page de comparaison est un aperçu du résultat brut, sans ajout rédactionnel ni modification du JSON source.
 
 ## Toute comparaison ultérieure
 
