@@ -41,9 +41,11 @@
       "startedAt": "2026-12-27T02:17:54.758336Z",
       "completedAt": "2026-12-27T02:23:32.727061Z",
       "measurement": {
-        "delta5h": null,
-        "deltaWeekly": null,
-        "status": "recorded_privately_publication_not_authorized"
+        "delta5h": 19,
+        "deltaWeekly": 3,
+        "status": "observed_manual_no_reset",
+        "publicationAuthorized": true,
+        "note": "Variation globale du compte ; précision limitée par les compteurs."
       },
       "quality": {
         "validation": "passed",
