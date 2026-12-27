@@ -1,6 +1,6 @@
 # Comparatif manuel des modèles — Le Phare
 
-**Statut : prêt, en attente de validation et des relevés avant Astra. Aucun test de cette série n’a démarré.**
+**Statut : première série terminée. Les résultats Astra, Sol et Luna sont accessibles depuis la page de suivi. Toute nouvelle exécution nécessitera un nouvel accord et des relevés frais.**
 
 ## Ordre validé
 
