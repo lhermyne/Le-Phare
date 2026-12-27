@@ -10,7 +10,6 @@
 import { findLastParisHour, formatParis } from "./paris-time.mjs";
 
 const SUMMARY_PARIS_HOURS = [8, 20];
-const COMPACT_WINDOW_MS = 24 * 3_600_000;
 /** Un résumé lancé jusqu'à 2 h après son horaire voit encore la période qui vient de se finir. */
 const SUMMARY_GRACE_MS = 2 * 3_600_000;
 /** En dessous, deux textes identiques (« LOL ») ne sont pas considérés comme un doublon. */
@@ -53,9 +52,7 @@ export function buildCompact(store) {
     const generatedAt = new Date(store.updated_at);
     const cutoff = findSummaryCutoff(generatedAt).toISOString();
 
-    const windowStart = new Date(generatedAt.getTime() - COMPACT_WINDOW_MS).toISOString();
-
-    const chronological = store.tweets.filter((tweet) => tweet.created_at >= windowStart).reverse();
+    const chronological = [...store.tweets].reverse();
     const published = chronological.filter(hasContent);
 
     const newTweets = mergeDuplicates(published.filter((tweet) => tweet.created_at >= cutoff));
@@ -66,9 +63,9 @@ export function buildCompact(store) {
         list_name: store.list_name,
         timezone: "Europe/Paris",
         generated_at: formatParis(store.updated_at),
-        period: `du ${formatParis(windowStart)} au ${formatParis(store.updated_at)}`,
+        period: `du ${formatParis(store.window_start)} au ${formatParis(store.updated_at)}`,
         new_period: `du ${formatParis(cutoff)} au ${formatParis(store.updated_at)}`,
-        context_period: `du ${formatParis(windowStart)} au ${formatParis(cutoff)}`,
+        context_period: `du ${formatParis(store.window_start)} au ${formatParis(cutoff)}`,
         coverage_complete: store.coverage_complete,
         new_count: newTweets.length,
         context_count: contextTweets.length,

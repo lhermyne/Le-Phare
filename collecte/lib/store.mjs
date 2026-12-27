@@ -60,8 +60,9 @@ export function createEmptyStore(listId) {
 }
 
 /**
- * Fusionne les tweets récupérés dans le stock, purge ce qui sort de la fenêtre
- * et met à jour les métadonnées.
+ * Fusionne les tweets récupérés dans le stock et met à jour les métadonnées.
+ * Les tweets sortis de la fenêtre restent jusqu'à `purgeTweets`, pour que l'édition
+ * qui vient de se terminer soit préparée sans perdre ses premières minutes.
  * @param {TweetStore} store
  * @param {{listName: string|null, tweets: Tweet[]}} timeline
  * @param {{now: Date, windowHours: number}} window
@@ -85,7 +86,6 @@ export function mergeTimeline(store, timeline, window) {
     }
 
     store.tweets = [...byId.values()]
-        .filter((tweet) => tweet.created_at >= windowStart)
         .sort((a, b) => b.created_at.localeCompare(a.created_at));
     assignNumbers(store.tweets);
 
@@ -108,6 +108,15 @@ export function mergeTimeline(store, timeline, window) {
     store.count = store.tweets.length;
 
     return { newTweets, newestKnownBefore, oldestFetched, gap };
+}
+
+/**
+ * Retire les tweets sortis de la fenêtre, ce qui libère leurs numéros.
+ * @param {TweetStore} store
+ */
+export function purgeTweets(store) {
+    store.tweets = store.tweets.filter((tweet) => tweet.created_at >= store.window_start);
+    store.count = store.tweets.length;
 }
 
 /**

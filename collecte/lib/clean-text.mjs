@@ -3,10 +3,6 @@
  * renvois vers une chaîne ou une émission.
  */
 
-import { shorten } from "./shorten.mjs";
-
-/** Une citation sert à comprendre le propos : inutile de la reprendre en entier. */
-const MAX_QUOTE_LENGTH = 200;
 const URL_PATTERN = /https?:\/\/\S+/g;
 const EMOJI_PATTERN = /[\p{Extended_Pictographic}\p{Regional_Indicator}\u{FE0F}\u{200D}\u{20E3}\u{1F3FB}-\u{1F3FF}\u{E0000}-\u{E007F}]/gu;
 const BOILERPLATE_PATTERNS = [
@@ -17,17 +13,21 @@ const BOILERPLATE_PATTERNS = [
 /** @typedef {import("./syndication.mjs").Tweet} Tweet */
 
 /**
+ * Texte propre au compte, sans le tweet qu'il cite.
  * @param {Tweet} tweet
  * @returns {string}
  */
 export function cleanText(tweet) {
-    const text = clean(tweet.text);
-    const quoted = tweet.quoted_text ? clean(tweet.quoted_text) : "";
+    return clean(tweet.text);
+}
 
-    if (quoted === "") {
-        return text;
-    }
-    return `${text} [cite @${tweet.quoted_author} : ${shorten(quoted, MAX_QUOTE_LENGTH)}]`.trim();
+/**
+ * Texte du tweet cité, ou chaîne vide.
+ * @param {Tweet} tweet
+ * @returns {string}
+ */
+export function cleanQuote(tweet) {
+    return tweet.quoted_text ? clean(tweet.quoted_text) : "";
 }
 
 /** @param {string} raw */

@@ -1,11 +1,14 @@
 import assert from "node:assert/strict";
+import { mkdtemp, readFile, rm } from "node:fs/promises";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
 import { test } from "node:test";
 
 import { enrichLinks, fetchArticle, parseArticle } from "./articles.mjs";
-import { findEdition } from "./edition.mjs";
+import { findEdition, selectTweets } from "./edition.mjs";
 import { assignNumbers } from "./numbers.mjs";
-import { buildReading, resolveNumber } from "./reading.mjs";
-import { createEmptyStore, mergeTimeline } from "./store.mjs";
+import { buildReading, buildSources, collectInformation, prepareEdition } from "./reading.mjs";
+import { createEmptyStore, mergeTimeline, purgeTweets } from "./store.mjs";
 
 const EVENING = new Date("2026-12-27T19:01:00Z");
 
@@ -28,12 +31,20 @@ function createTweet(id, time, text, overrides = {}) {
 
 function createStore(tweets) {
     const store = createEmptyStore("1");
-    mergeTimeline(store, { listName: "Test", tweets }, { now: EVENING, windowHours: 26 });
+    mergeTimeline(store, { listName: "Test", tweets }, { now: EVENING, windowHours: 24 });
     return store;
 }
 
-function readLines(store) {
-    return buildReading(store, findEdition(EVENING), null).split("## INFOS\n")[1].trim().split("\n");
+function prepare(store) {
+    const edition = findEdition(EVENING);
+    const tweets = selectTweets(store, edition);
+    const infos = collectInformation(store, tweets);
+    const lines = buildReading(store, edition, tweets.length, infos, null).trim().split("\n");
+
+    return {
+        lines: lines.slice(lines.findIndex((line) => line.startsWith("## "))),
+        sources: buildSources(store, edition, tweets.length, infos),
+    };
 }
 
 test("l'édition reste celle du bouclage pendant deux heures", () => {
@@ -73,55 +84,114 @@ test("un relevé suivant conserve les numéros", () => {
     const store = createStore([first]);
     mergeTimeline(store, { listName: "Test", tweets: [first, createTweet("b", "09:00", "Un autre sujet du jour")] }, {
         now: EVENING,
-        windowHours: 26,
+        windowHours: 24,
     });
 
     assert.equal(store.tweets.find((tweet) => tweet.id === "a").number, 1);
     assert.equal(store.tweets.find((tweet) => tweet.id === "b").number, 2);
 });
 
-test("les reprises d'une info sont réunies, pas les bilans différents", () => {
-    const store = createStore([
-        createTweet("a", "10:00", "Cameroun : neuf morts dans une bousculade avant un concert à Yaoundé"),
-        createTweet("b", "10:05", "🔴 Cameroun : neuf morts dans une bousculade avant un concert à Yaoundé samedi", { author: "Europe1", author_name: "Europe 1" }),
-        createTweet("c", "18:00", "Cameroun : 21 morts dans une bousculade avant un concert à Yaoundé"),
-    ]);
-    const lines = readLines(store);
-
-    assert.equal(lines.length, 2);
-    assert.match(lines[0], /^2 x2 Cameroun : neuf morts/);
-    assert.match(lines[1], /^3 Cameroun : 21 morts/);
-    assert.equal(resolveNumber(store, findEdition(EVENING), 1).posts.length, 2);
-    assert.equal(resolveNumber(store, findEdition(EVENING), 99), null);
-});
-
-test("un avis n'est pas fondu avec l'info commentée, et les tweets vides restent séparés", () => {
-    const text = "Le gouvernement annonce une réforme des retraites pour les fonctionnaires";
+test("une info reprise n'a qu'un texte et crédite tous les comptes", () => {
+    const text = "Cameroun : neuf morts dans une bousculade avant un concert à Yaoundé";
     const store = createStore([
         createTweet("a", "10:00", text),
-        createTweet("b", "10:05", "C'est une honte", { author: "f_philippot", type: "quote", quoted_author: "le_Parisien", quoted_text: text }),
-        createTweet("c", "11:00", "https://youtu.be/abc"),
-        createTweet("d", "12:00", ""),
+        createTweet("b", "10:05", `🔴 ${text} samedi`, { author: "Europe1", author_name: "Europe 1" }),
+        createTweet("c", "10:10", text, { author: "DamienRieu", author_name: "Damien Rieu", type: "retweet", retweeted_author: "le_Parisien" }),
+        createTweet("d", "10:15", text, { author: "leparisien_pol", author_name: "Le Parisien | politique" }),
+        createTweet("e", "09:00", "Le Sénat examine un projet de loi sur les chambres d'agriculture"),
     ]);
-    const lines = readLines(store);
+    const { lines, sources } = prepare(store);
 
-    assert.equal(lines.length, 2);
-    assert.match(lines[1], /^2 @f_philippot : C'est une honte \[cite @le_Parisien/);
-    assert.equal(resolveNumber(store, findEdition(EVENING), 3).posts.length, 1);
+    assert.deepEqual(lines, [
+        "## PRIORITAIRES (3 sources ou plus)",
+        `3 x3 11h15 ${text} samedi`,
+        "## UNE SEULE SOURCE",
+        "1 10h00 Le Sénat examine un projet de loi sur les chambres d'agriculture",
+    ]);
+    assert.deepEqual(sources.entries[0].aliases, [2, 3, 4, 5]);
+    assert.equal(sources.entries[0].source_count, 3);
+    assert.deepEqual(
+        sources.entries[0].posts.map((post) => post.account),
+        ["Le Parisien", "Europe 1", "Damien Rieu", "Le Parisien | politique"],
+    );
+});
+
+test("deux bilans d'un même événement gardent leur texte et partagent leurs sources", () => {
+    const store = createStore([
+        createTweet("a", "10:00", "Cameroun : neuf morts dans une bousculade avant un concert à Yaoundé"),
+        createTweet("b", "18:00", "Cameroun : 21 morts dans une bousculade avant un concert à Yaoundé", { author: "Europe1", author_name: "Europe 1" }),
+        createTweet("c", "12:00", "Le Sénat examine un projet de loi sur les chambres d'agriculture"),
+    ]);
+    const { lines, sources } = prepare(store);
+
+    assert.match(lines[1], /^1 x2 11h00 Cameroun : neuf morts/);
+    assert.match(lines[2], /^ {2}↳ 3 19h00 Cameroun : 21 morts/);
+    assert.equal(sources.entries[0].story, sources.entries[1].story);
+});
+
+test("un commentaire crédite l'info citée et garde sa ligne", () => {
+    const text = "Le gouvernement annonce une réforme des retraites pour les fonctionnaires";
+    const quote = { type: "quote", quoted_author: "le_Parisien", quoted_text: text };
+    const store = createStore([
+        createTweet("a", "10:00", text),
+        createTweet("b", "10:05", "Cette réforme est une honte pour tous ceux qui travaillent", { ...quote, author: "f_philippot" }),
+        createTweet("c", "10:10", "Honteux", { ...quote, author: "DamienRieu" }),
+        createTweet("d", "11:00", "https://youtu.be/abc"),
+        createTweet("e", "12:00", ""),
+    ]);
+    const { lines, sources } = prepare(store);
+
+    assert.deepEqual(lines, [
+        "## PRIORITAIRES (3 sources ou plus)",
+        `1 x3 11h00 ${text}`,
+        "## UNE SEULE SOURCE",
+        "2 11h05 @f_philippot : Cette réforme est une honte pour tous ceux qui travaillent [à propos du 1]",
+    ]);
+    assert.deepEqual(sources.entries[0].posts.map((post) => post.role), ["publication", "relais", "relais"]);
 });
 
 test("un texte court est complété par le résumé de son article", async () => {
     const store = createStore([createTweet("a", "10:00", "Budget : le Sénat adopte le texte après une nuit de débats https://exemple.fr/a.")]);
     const article = {
-        url: "https://exemple.fr/politique/budget", media: "Exemple", title: "Budget adopté",
+        url: "https://www.europe1.fr/politique/budget-adopte", media: "Europe 1", title: "Budget adopté",
         description: "Le texte a été adopté par 180 voix contre 120.", published_at: null,
     };
     await enrichLinks(store, async () => article);
+    const { lines, sources } = prepare(store);
 
-    assert.deepEqual(readLines(store), [
-        "1+ Budget : le Sénat adopte le texte après une nuit de débats // Le texte a été adopté par 180 voix contre 120.",
+    assert.equal(
+        lines[1],
+        "1+★ 11h00 Budget : le Sénat adopte le texte après une nuit de débats // Le texte a été adopté par 180 voix contre 120.",
+    );
+    assert.deepEqual(sources.entries[0].articles, [article]);
+});
+
+test("l'édition est figée après son bouclage puis remplacée par la suivante", async () => {
+    const dir = await mkdtemp(join(tmpdir(), "phare-"));
+    const paths = { reading: join(dir, "a-lire.txt"), sources: join(dir, "sources.json"), published: join(dir, "brief.json") };
+    const store = createStore([createTweet("a", "10:00", "Le Sénat adopte le budget après une nuit entière de débats")]);
+    const readEdition = async () => (await readFile(paths.reading, "utf8")).split("\n")[0];
+
+    await prepareEdition(store, EVENING, paths);
+    const frozen = await readFile(paths.sources, "utf8");
+    store.tweets = [];
+    await prepareEdition(store, new Date("2026-12-27T19:16:00Z"), paths);
+    assert.equal(await readFile(paths.sources, "utf8"), frozen);
+    assert.equal(await readEdition(), "# Le Phare, édition 2026-12-27 20 h");
+
+    await prepareEdition(store, new Date("2026-12-27T21:01:00Z"), paths);
+    assert.equal(await readEdition(), "# Le Phare, édition 2026-12-28 8 h");
+    await rm(dir, { recursive: true });
+});
+
+test("la purge garde 24 heures et libère les numéros", () => {
+    const store = createStore([
+        createTweet("a", "10:00", "Récent"),
+        createTweet("b", "19:00", "Trop ancien", { created_at: "2026-12-26T19:00:30.000Z" }),
     ]);
-    assert.deepEqual(resolveNumber(store, findEdition(EVENING), 1).articles, [article]);
+    assert.equal(store.tweets.length, 2);
+    purgeTweets(store);
+    assert.deepEqual(store.tweets.map((tweet) => tweet.id), ["a"]);
 });
 
 test("un lien en échec est abandonné après trois essais", async () => {

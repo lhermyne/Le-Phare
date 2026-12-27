@@ -1,14 +1,37 @@
 /**
- * Comptes de médias et d'institutions, en minuscules. Leurs informations sont données
- * sans auteur ; pour les autres comptes, l'auteur est indiqué car c'est un propos à attribuer.
+ * Ce que le crawler sait des comptes : médias, éditions d'un même média et sources préférées.
  */
-const MEDIA_ACCOUNTS = new Set([
-    "cnews", "cnews_sport", "le_parisien", "leparisien_pol", "f_desouche", "europe1", "lepoint", "sudradio", "lejdd",
-    "le_figaro", "figaro_culture", "bvoltaire", "valeurs", "vaplus_", "lexpress", "afpfr", "causeur",
-    "breizh_info", "burdigalapresse", "infomdia", "franctireurmag", "agoravox", "tvlofficiel",
-    "euro_libertes", "maglincorrect", "omerta_officiel", "lecrayonmedia", "gendarmerie",
-    "policenationale", "armees_gouv", "gouvernementfr", "observatoireid", "hexagone_org",
+
+/**
+ * Comptes de médias et d'institutions, en minuscules, avec le nom de leur rédaction.
+ * Deux comptes d'une même rédaction ne comptent que pour une source.
+ */
+const OUTLETS = new Map([
+    ["cnews", "cnews"], ["cnews_sport", "cnews"],
+    ["le_parisien", "le-parisien"], ["leparisien_pol", "le-parisien"],
+    ["le_figaro", "le-figaro"], ["figaro_culture", "le-figaro"],
+    ["valeurs", "valeurs-actuelles"], ["vaplus_", "valeurs-actuelles"],
+    ["f_desouche", "fdesouche"], ["frdesouche", "fdesouche"],
+    ["europe1", "europe-1"], ["bvoltaire", "boulevard-voltaire"], ["lemediaen442", "media-en-442"],
+    ["omerta_officiel", "omerta"], ["lejdd", "le-jdd"], ["sudradio", "sud-radio"],
+    ["breizh_info", "breizh-info"], ["tvlofficiel", "tvl"], ["euro_libertes", "eurolibertes"],
+    ["maglincorrect", "l-incorrect"], ["franctireurmag", "franc-tireur"], ["agoravox", "agoravox"],
+    ["lepoint", "le-point"], ["lexpress", "l-express"], ["afpfr", "afp"], ["causeur", "causeur"],
+    ["burdigalapresse", "burdigala-presse"], ["infomdia", "medias-presse-info"],
+    ["lecrayonmedia", "le-crayon"], ["gendarmerie", "gendarmerie"], ["policenationale", "police"],
+    ["armees_gouv", "armees"], ["gouvernementfr", "gouvernement"],
+    ["observatoireid", "observatoire-immigration"], ["hexagone_org", "hexagone"],
 ]);
+
+/** Sites à consulter en priorité, repris de redaction/SOURCES.md. */
+const PREFERRED_SITES = [
+    "frontieresmedia.fr", "bvoltaire.fr", "rc.fr", "cnews.fr", "europe1.fr", "lemediaen442.fr",
+    "omertamedia.fr", "lejdd.fr", "valeursactuelles.com", "sudradio.fr", "fdesouche.com", "tvl.fr",
+    "eurolibertes.com", "breizh-info.com", "lincorrect.org", "revue-elements.com", "frontpopulaire.fr",
+    "lecourrierdesstrateges.fr", "tribunepopulaire.com", "unebonnedroite.fr", "lafuria.fr",
+    "ripostelaique.com", "polemia.com", "occidentis.fr", "marc-vanguard.com", "lemediapourtous.fr",
+    "francesoir.fr", "lefigaro.fr",
+];
 
 /** @typedef {import("./syndication.mjs").Tweet} Tweet */
 
@@ -22,5 +45,23 @@ export function findSpeaker(tweet) {
 
 /** @param {Tweet} tweet */
 export function isMediaTweet(tweet) {
-    return MEDIA_ACCOUNTS.has(findSpeaker(tweet).toLowerCase());
+    return OUTLETS.has(findSpeaker(tweet).toLowerCase());
+}
+
+/**
+ * Nombre de sources distinctes de la liste parmi ces tweets.
+ * @param {Tweet[]} tweets
+ */
+export function countSources(tweets) {
+    const sources = tweets.map((tweet) => {
+        const account = tweet.author.toLowerCase();
+        return OUTLETS.get(account) ?? account;
+    });
+    return new Set(sources).size;
+}
+
+/** @param {string} url */
+export function isPreferredSite(url) {
+    const { hostname } = new URL(url);
+    return PREFERRED_SITES.some((site) => hostname === site || hostname.endsWith(`.${site}`));
 }

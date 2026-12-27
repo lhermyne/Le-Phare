@@ -323,7 +323,7 @@ function chooseUrl(html, pageUrl) {
     if (canonical && URL.canParse(canonical, pageUrl)) {
         const candidate = new URL(canonical, pageUrl);
         if (candidate.hostname === pageUrl.hostname && candidate.protocol === "https:" && candidate.pathname !== "/") {
-            return candidate;
+            return withoutTracking(candidate);
         }
     }
     return withoutTracking(pageUrl);
@@ -334,7 +334,7 @@ function withoutTracking(pageUrl) {
     const url = new URL(pageUrl);
     url.hash = "";
     for (const name of [...url.searchParams.keys()]) {
-        if (/^(utm_|at_|xtor|fbclid|gclid)/i.test(name)) {
+        if (/^(amp;)*(utm_|at_|ns_|wt\.|xtor|fbclid|gclid|mrfcid|ito$|syn-)/i.test(name)) {
             url.searchParams.delete(name);
         }
     }
