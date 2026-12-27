@@ -1,0 +1,266 @@
+{
+  "date": "2026-12-27",
+  "edition": 20,
+  "testOnly": true,
+  "testCutoff": "2026-12-27T01:18:00Z",
+  "revision": "b93f7e11a9e5035395c026c375d5a69e67b5f95a",
+  "essential": [
+    {"ref":"revision-constitutionnelle","text":"Corse, parquet et règle d’or budgétaire : le Sénat reste incontournable pour toute révision de la Constitution."},
+    {"ref":"calendrier-presidentielle","text":"L’Élysée a avancé la présidentielle aux 11 et 25 avril 2027 en métropole."},
+    {"ref":"knafo-lisnard","text":"Sarah Knafo maintient son soutien à Éric Zemmour alors que l’hypothèse d’un rapprochement avec David Lisnard circule à droite."},
+    {"ref":"blocage-mafrance","text":"Le tribunal judiciaire de Paris a ordonné aux opérateurs de bloquer Où va ma France ? au terme d’une procédure civile."},
+    {"ref":"budget-entreprises","text":"Le budget 2027 alourdit les prélèvements sur les entreprises, tandis que Bercy commande un rapport sur la trajectoire des comptes publics."},
+    {"ref":"pantin-jumelles","text":"Le suspect dans l’affaire des jumelles de Pantin est mis en examen et placé en détention provisoire."},
+    {"ref":"secheresse-communes","text":"Un arrêté reconnaît l’état de catastrophe naturelle pour des mouvements de terrain liés à la sécheresse dans 2 141 communes supplémentaires."},
+    {"ref":"kiev-reprise-frappes","text":"À Kiev, la reprise des frappes russes après la trêve de Noël a fait au moins un mort et privé des milliers d’immeubles de chauffage."},
+    {"ref":"drone-pologne","text":"Varsovie juge très probablement russe le drone tombé dans le sud-est de la Pologne et évoque une déviation après brouillage."},
+    {"ref":"tchad-boko-haram","text":"L’armée tchadienne annonce 56 morts dans ses rangs après des combats contre Boko Haram près du lac Tchad."}
+  ],
+  "sections": [
+    {"id":"institutions","title":"Institutions et présidentielle","topics":[
+      {
+        "id":"revision-constitutionnelle","title":"Corse, parquet et règle d’or : les révisions de Macron butent sur le Sénat",
+        "summary":"À quelques mois de la fin du quinquennat, Emmanuel Macron étudie, selon Le Parisien, la possibilité de réunir trois sujets dans une même séquence constitutionnelle : l’autonomie de la Corse, l’indépendance du parquet et une règle d’or pour encadrer la trajectoire des finances publiques. Le conflit budgétaire avec le gouvernement a refroidi les rapports avec la majorité sénatoriale. La perspective d’un accord varie d’un volet à l’autre, et le paquet évoqué reste à l’état de projet.",
+        "detail":[
+          "Sur la Corse, l’Assemblée nationale a adopté un texte amendé en juin, puis le Sénat a rejeté en octobre la version issue de ses propres travaux. Gérard Larcher estime encore possible d’élargir les habilitations données à la Corse, en maintenant l’unicité du peuple français et du Parlement national. Sur la règle d’or, il demande au moins un nouveau débat, le texte commun aux deux chambres remontant à 2011.",
+          "Le dossier du parquet, qui vise à rapprocher les règles de nomination des procureurs de celles applicables aux magistrats du siège, avait franchi les deux chambres en 2016. L’article 89 exige dans tous les cas un vote des deux assemblées en termes identiques. Si le président soumet un projet au Congrès, l’approbation requiert ensuite les trois cinquièmes des suffrages exprimés."
+        ],
+        "posts":[{"heure":"2026-12-26 12:21","compte":"Le Parisien | politique","extrait":"le Sénat a-t-il déjà enterré la réforme constitutionnelle de Macron"}],
+        "articles":[{"media":"Le Parisien","title":"Corse, règle d’or, indépendance du parquet : le Sénat a-t-il déjà enterré la réforme constitutionnelle de Macron ?","url":"https://www.leparisien.fr/politique/corse-regle-dor-independance-du-parquet-le-senat-a-t-il-deja-enterre-la-reforme-constitutionnelle-de-macron-26-12-2026-BRJDH3LQVRG5FKTYRBEEAVFC5U.php"},{"media":"Le Figaro avec AFP","title":"Constitution : Gérard Larcher voit « un chemin » sur la Corse, mais se montre plus sceptique sur la règle d’or","url":"https://www.lefigaro.fr/politique/constitution-gerard-larcher-voit-un-chemin-sur-la-corse-mais-se-montre-plus-sceptique-sur-la-regle-d-or-20261216"},{"media":"Légifrance","title":"Article 89 de la Constitution du 4 octobre 1958","url":"https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000019240655"}]
+      },
+      {
+        "id":"calendrier-presidentielle","title":"Présidentielle : l’Élysée retient les 11 et 25 avril 2027",
+        "summary":"Après une nouvelle consultation des forces politiques, l’Élysée a fixé le premier tour de la présidentielle au dimanche 11 avril et le second au dimanche 25 avril en métropole. Les dates annoncées précédemment, les 18 avril et 2 mai, sont ainsi avancées d’une semaine. Le changement, annoncé le 23 décembre et encore discuté ce samedi, modifie le calendrier de campagne. La publication du décret de convocation des électeurs est annoncée pour la fin janvier.",
+        "detail":[
+          "Les électeurs voteront les samedis 10 et 24 avril en Guadeloupe, en Martinique, en Guyane, à Saint-Pierre-et-Miquelon, à Saint-Barthélemy, à Saint-Martin et en Polynésie française. L’exécutif justifie cette différence par le décalage horaire. La période officielle des parrainages débutera le lendemain de la publication du décret.",
+          "Le calendrier initial plaçait le second tour au lendemain du 1er mai. Bruno Retailleau avait contesté ces dates devant le Conseil constitutionnel en invoquant un risque pour la sincérité du scrutin. Jean-Luc Mélenchon a de son côté dénoncé les difficultés d’organisation qu’entraînerait l’avancement du vote."
+        ],
+        "posts":[{"heure":"2026-12-26 17:02","compte":"Boulevard Voltaire","extrait":"l'élection présidentielle de 2027 est finalement avancée aux dimanches 11 et 25 avril"}],
+        "articles":[{"media":"Élysée","title":"Communiqué de presse du 23 décembre 2026","url":"https://www.elysee.fr/emmanuel-macron/2026/12/23/communique-de-presse-1"},{"media":"Gouvernement","title":"Présidentielle 2027 : les dates officielles","url":"https://www.info.gouv.fr/actualite/presidentielle-2027-les-dates-officielles"},{"media":"Boulevard Voltaire","title":"Approuvez-vous le changement des dates de la présidentielle ?","url":"https://www.bvoltaire.fr/votre-avis-approuvez-vous-le-changement-des-dates-de-la-presidentielle/"}]
+      },
+      {
+        "id":"knafo-lisnard","title":"Knafo réaffirme son soutien à Zemmour, malgré les spéculations autour de Lisnard",
+        "summary":"Sarah Knafo assure qu’elle fera campagne pour Éric Zemmour, rapporte Le Parisien le 26 décembre, alors que l’hypothèse d’un rapprochement avec David Lisnard continue de circuler. Marine Le Pen avait présenté ce scénario comme crédible le 16 décembre, en le reliant à un éventuel retrait du candidat de Reconquête. L’hypothèse reste une spéculation de campagne. Les déclarations publiques de l’eurodéputée maintiennent son soutien au candidat de son parti.",
+        "detail":[
+          "Le maire de Cannes et Sarah Knafo se sont rencontrés à Cannes le 20 septembre. Lisnard a ensuite mis en avant leur proximité sur certains sujets économiques, tout en distinguant sa ligne libérale de celle de Zemmour. CNEWS rapportait le 20 décembre le démenti de Knafo et des estimations de presse sur les signatures de Zemmour. Ces estimations précèdent la collecte officielle des parrainages.",
+          "L’audiovisuel public illustre une divergence. Dans un direct du 22 décembre, Lisnard a écarté son ancienne proposition de privatiser France 2, en invoquant le marché publicitaire. Il propose un audit et la fermeture de certaines chaînes. Samedi soir, Knafo a au contraire défendu la privatisation de l’audiovisuel public dans une publication sur X."
+        ],
+        "posts":[{"heure":"2026-12-26 21:51","compte":"Le Parisien | politique","extrait":"vers un rapprochement Knafo-Lisnard ?"},{"heure":"2026-12-26 18:15","compte":"Sarah Knafo","extrait":"Il ne faut pas réformer l'audiovisuel public mais le PRIVATISER."},{"heure":"2026-12-26 14:59","compte":"Jon De Lorraine","extrait":"le président de Nouvelle Énergie explique renoncer à la privatisation de France 2"}],
+        "articles":[{"media":"Le Parisien","title":"Présidentielle 2027 : vers un rapprochement Knafo-Lisnard ? « L’hypothèse est crédible »","url":"https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-vers-un-rapprochement-knafo-lisnard-lhypothese-est-credible-26-12-2026-UQKLQSQ5PNEVRCMZ46GRC3LHFU.php"},{"media":"CNEWS","title":"Sarah Knafo dément un rapprochement avec David Lisnard","url":"https://www.cnews.fr/france/2026-12-20/je-serai-toujours-loyale-eric-zemmour-sarah-knafo-dement-un-rapprochement-avec"},{"media":"Capital","title":"David Lisnard renonce à privatiser France 2 et vise un milliard d’euros d’économies","url":"https://www.capital.fr/economie-politique/fermer-des-chaines-david-lisnard-renonce-a-privatiser-france-2-et-vise-un-milliard-d-euros-d-economies-1532897"}]
+      },
+      {
+        "id":"tribune-glucksmann","title":"Cent quarante militants socialistes contestent la ligne de Glucksmann face à LFI",
+        "summary":"Une tribune de 140 militants socialistes parue dans Libération reproche à Raphaël Glucksmann d’avoir renvoyé dos à dos Jean-Luc Mélenchon et Marine Le Pen lors de son meeting de lancement de campagne. Les signataires dénoncent une faute morale et une erreur stratégique. Leur texte, relayé samedi, expose une divergence au sein du camp socialiste sur la place de LFI et sur la stratégie de rassemblement à gauche.",
+        "detail":[
+          "La formule remonte au meeting du 6 décembre à Paris. Glucksmann y avait décrit en termes sévères un éventuel second tour entre les candidats de LFI et du RN. Mathilde Panot, présidente du groupe insoumis à l’Assemblée, avait condamné le parallèle dès le lendemain. Glucksmann avait ensuite précisé qu’à ses yeux la principale menace demeurait l’arrivée de l’extrême droite au pouvoir.",
+          "Les auteurs de la tribune, parmi lesquels figurent des élus locaux et d’anciens maires, jugent que cette stratégie risque d’éloigner des électeurs insoumis et de fragiliser l’union avec les écologistes. Leur prise de position est celle des signataires. Elle intervient alors que le candidat de Place publique et du PS cherche à défendre une candidature distincte de celle de Mélenchon."
+        ],
+        "posts":[{"heure":"2026-12-26 23:52","compte":"Le Parisien | politique","extrait":"Raphaël Glucksmann critiqué par des militants socialistes"}],
+        "articles":[{"media":"Le Parisien","title":"« Une faute morale » : Raphaël Glucksmann critiqué par des militants socialistes","url":"https://www.leparisien.fr/elections/presidentielle/une-faute-morale-raphael-glucksmann-critique-par-des-militants-socialistes-apres-avoir-mis-un-signe-egal-entre-lfi-et-lextreme-droite-26-12-2026-EPD6UFZDRFGBRMTQA2LEFJFPLY.php"},{"media":"Le HuffPost","title":"Dans une tribune parue dans « Libération », 140 militants socialistes dénoncent « la faute morale » de Raphaël Glucksmann","url":"https://www.huffingtonpost.fr/politique/article/dans-une-tribune-parue-dans-liberation-140-militants-socialistes-denoncent-la-faute-morale-de-raphael-glucksmann_378844.html"},{"media":"Libération","title":"« Fureur contre fureur » : LFI dénonce « une faute morale et politique » de Glucksmann","url":"https://www.liberation.fr/politique/fureur-contre-fureur-lfi-denonce-une-faute-morale-et-politique-de-glucksmann-20261207_NLNU6ZJTIVFO7AGYR3QSBM5UYE/"}]
+      },
+      {
+        "id":"menaces-kessaci","title":"Amine Kessaci de nouveau visé par une menace après son soutien à Glucksmann",
+        "summary":"L’élu marseillais Amine Kessaci, engagé contre le narcotrafic, a été visé par une menace sur X après avoir annoncé son soutien à Raphaël Glucksmann. Le message faisait référence à ses deux frères tués à Marseille. Le candidat socialiste et Marine Tondelier ont dénoncé ces menaces et demandé que la plateforme ou les autorités agissent. Le message est documenté par une capture relayée publiquement. Son auteur et ses éventuels liens avec un réseau criminel restent à établir.",
+        "detail":[
+          "Kessaci, adjoint au maire de Marseille, vit sous protection policière en raison de son engagement. Ses deux frères ont été tués en 2020 et en 2025, dans un contexte de narcotrafic. La menace a été publiée en réaction à un message d’un média en ligne qui annonçait son choix pour la présidentielle.",
+          "Le militant a expliqué rejoindre la campagne de Glucksmann pour porter la lutte contre le pouvoir des trafiquants. Marine Tondelier a rappelé les contraintes liées à sa protection et a appelé le gouvernement à faire appliquer la loi sur la plateforme. Les sources consultées rapportent ces réactions sans établir de suites judiciaires à ce stade."
+        ],
+        "posts":[{"heure":"2026-12-26 03:42","compte":"Le Parisien | politique","extrait":"Amine Kessaci visé par de nouvelles menaces de mort après son soutien à Raphaël Glucksmann"}],
+        "articles":[{"media":"Le Parisien","title":"Amine Kessaci visé par de nouvelles menaces de mort après son soutien à Raphaël Glucksmann","url":"https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-il-reste-encore-un-frere-amine-kessaci-vise-par-de-nouvelles-menaces-de-mort-apres-son-soutien-a-raphael-glucksmann-25-12-2026-QYGGHKFZ3BDKRJYK52BXDGPXFM.php"},{"media":"Le JDD","title":"Narcotrafic : Amine Kessaci visé par une nouvelle menace de mort après son ralliement à Glucksmann","url":"https://www.lejdd.fr/politique/narcotrafic-amine-kessaci-vise-par-une-nouvelle-menace-de-mort-apres-son-ralliement-a-glucksmann-192171"}]
+      }
+    ]},
+    {"id":"libertes-justice","title":"Libertés, justice et sécurité","topics":[
+      {
+        "id":"blocage-mafrance","title":"Le tribunal ordonne le blocage du site « Où va ma France ? »",
+        "summary":"Dans un jugement civil du 9 décembre, le tribunal judiciaire de Paris a ordonné à plusieurs fournisseurs d’accès de bloquer le site « Où va ma France ? » depuis le territoire français. Le juge considère que la manière dont le site agrège et rapproche ses données provoque un dommage lié à l’incitation à la discrimination. L’administrateur dénonce une censure. Samedi, franceinfo et Le HuffPost rapportaient que le site restait accessible par certains accès.",
+        "detail":[
+          "Saisi par le parquet, le tribunal s’est fondé sur l’article 6-3 de la loi pour la confiance dans l’économie numérique. Le jugement rendu en premier ressort vise le domaine et ses sous-domaines. Il donne aux opérateurs quinze jours à compter de la signification de la décision, à leurs frais, et prévoit le maintien de la mesure tant que le dommage perdure.",
+          "Le juge a motivé la saisine directe des intermédiaires par les difficultés à joindre le responsable de publication et par la localisation changeante de l’hébergeur à l’étranger. L’éditeur n’était pas partie à la procédure, rapporte Breizh-Info. Le dispositif prévoit aussi des demandes administratives concernant les sites qui reprendraient le contenu en totalité ou pour une part substantielle."
+        ],
+        "posts":[{"heure":"2026-12-26 15:22","compte":"Jean-Yves Le Gallou","extrait":"La justice demande le blocage du site"},{"heure":"2026-12-26 20:24","compte":"Jean-Yves Le Gallou","extrait":"Le jugement du 9 décembre prend la peine de décrire lui-même"}],
+        "articles":[{"media":"Tribunal judiciaire de Paris, copie publiée par Contrepoints","title":"Jugement du 9 décembre 2026, RG 26/57052","url":"https://contrepoints.org/wp-content/uploads/jugement-tj-paris-mafrance-9-decembre-2026.pdf"},{"media":"franceinfo","title":"La justice demande le blocage du site « Où va ma France ? »","url":"https://www.franceinfo.fr/societe/racisme/la-justice-demande-le-blocage-du-site-ou-va-ma-france-en-raison-de-son-contenu-provoquant-a-la-haine-et-a-la-discrimination-raciale_8345162.html"},{"media":"Breizh-Info","title":"MaFrance.app bloqué sans condamnation pénale, et sans que son auteur soit entendu","url":"https://www.breizh-info.com/2026/12/22/266497/mafrance-app-bloque-sans-condamnation-penale-et-sans-que-son-auteur-soit-entendu/"},{"media":"Le HuffPost","title":"La justice demande la fermeture du site « Où va ma France »","url":"https://www.huffingtonpost.fr/france/article/la-justice-demande-la-fermeture-du-site-ou-va-ma-france-car-incitant-a-la-haine-a-la-violence-et-a-la-discrimination-raciale_378875.html"}]
+      },
+      {
+        "id":"gleizes-algerie","title":"La famille de Christophe Gleizes relance l’appel à sa libération",
+        "summary":"Christophe Gleizes a passé un deuxième Noël en prison en Algérie. À Agen, ses proches se sont réunis le 24 décembre devant le stade Armandie pour demander sa libération, un appel relayé pendant la période de Noël. Le journaliste sportif, collaborateur de So Foot et Society, purge une peine de sept ans de prison ferme confirmée en appel en décembre 2025. Reporters sans frontières conteste le bien-fondé de la condamnation.",
+        "detail":[
+          "La justice algérienne l’a condamné pour apologie du terrorisme et possession de publications à des fins de propagande portant atteinte à l’intérêt national. RSF affirme que les démarches en cause relevaient de son travail de journaliste. Le syndicat national des journalistes et ses partenaires internationaux ont demandé sa libération immédiate en octobre.",
+          "À Agen, son frère a évoqué auprès de France 3 une demande de visa déposée en septembre et restée sans réponse. Selon la famille, les nouvelles les plus récentes sont venues du consul français en Algérie. Le rassemblement visait aussi à rendre publique cette difficulté à lui rendre visite."
+        ],
+        "posts":[{"heure":"2026-12-26 06:51","compte":"Alain Weber","extrait":"Christophe Gleizes vient de passer son second Noël en prison en Algérie."}],
+        "articles":[{"media":"France 3 Nouvelle-Aquitaine","title":"Les proches du journaliste Christophe Gleizes, détenu en Algérie, attendent toujours sa libération","url":"https://france3-regions.franceinfo.fr/nouvelle-aquitaine/lot-et-garonne/agen/ce-que-je-veux-c-est-voir-mon-petit-fils-avant-de-mourir-les-proches-du-journaliste-christophe-gleizes-detenu-en-algerie-attendent-toujours-sa-liberation-3471197.html"},{"media":"Reporters sans frontières","title":"Christophe Gleizes : peine de sept ans de prison confirmée contre le journaliste sportif","url":"https://rsf.org/fr/christophe-gleizes-peine-de-sept-ans-de-prison-confirm%C3%A9e-contre-le-journaliste-sportif-rsf"}]
+      },
+      {
+        "id":"pantin-jumelles","title":"Jumelles défenestrées à Pantin : mise en examen et détention provisoire",
+        "summary":"L’homme soupçonné d’avoir jeté deux jumelles de trois mois par une fenêtre à Pantin le 23 décembre a été mis en examen samedi et placé en détention provisoire. Une des enfants est morte et la seconde était toujours en réanimation, avec un pronostic vital engagé, selon Le Parisien. Le parquet de Bobigny indique que l’homme conteste les faits. Plusieurs témoignages le mettent en cause.",
+        "detail":[
+          "L’information judiciaire porte notamment sur un homicide volontaire et une tentative d’homicide volontaire sur mineures de moins de quinze ans. Elle vise également une tentative d’homicide visant l’ancienne compagne du suspect et des violences sur un autre enfant. Le parquet a précisé que l’homme avait deux enfants d’une précédente union avec la mère des jumelles.",
+          "Selon le récit des témoins rapporté par le parquet, le suspect aurait d’abord tenté de précipiter son ancienne compagne par la fenêtre. L’enquête doit établir le déroulement précis des faits. Une cellule d’urgence psychologique a été mise en place pour les personnes ayant assisté à la scène."
+        ],
+        "posts":[{"heure":"2026-12-26 15:30","compte":"Agence France-Presse","extrait":"a été mis en examen pour meurtre et tentatives de meurtre"},{"heure":"2026-12-26 15:08","compte":"Europe 1","extrait":"le suspect mis en examen pour meurtre et tentatives de meurtre"}],
+        "articles":[{"media":"AFP","title":"Judge formally charges man accused of throwing twin babies out of window in Paris suburb","url":"https://www.afp.com/fr/node/3859640"},{"media":"Le Parisien","title":"Bébés défenestrés à Pantin : le suspect mis en examen pour meurtre et tentatives de meurtre","url":"https://www.leparisien.fr/seine-saint-denis-93/bebes-defenestres-a-pantin-le-suspect-mis-en-examen-pour-meurtre-et-tentatives-de-meurtre-26-12-2026-TAORIAWCX5HZ7AFX6CKHL4TIZE.php"}]
+      },
+      {
+        "id":"maes-maroc","title":"Le rappeur Maes interpellé au Maroc sur un mandat français",
+        "summary":"Le rappeur franco-marocain Maes a été interpellé le 24 décembre à Marrakech sur le fondement d’un mandat émis par la justice française. Selon Le Monde, les enquêteurs le soupçonnent d’avoir commandité trois attaques ayant fait deux morts en France. L’information, rendue publique vendredi, a été largement reprise samedi. Le parquet de Paris n’avait pas répondu aux sollicitations du Monde et son avocat n’a pas souhaité commenter.",
+        "detail":[
+          "Une notice rouge d’Interpol avait été émise en décembre 2024 dans ce dossier, selon Le Monde. Elle vise à permettre la localisation puis l’arrestation provisoire d’une personne recherchée. Le rappeur avait quitté en novembre une prison au Maroc, où il purgeait une peine dans un autre dossier. Aucune décision de remise à la France n’était établie par les sources consultées."
+        ],
+        "posts":[{"heure":"2026-12-26 13:04","compte":"Le Parisien","extrait":"interpellé au Maroc sur la base d’un mandat d’arrêt émis par la justice française"},{"heure":"2026-12-26 14:43","compte":"Europe 1","extrait":"interpellé au Maroc en vertu d'un mandat d'arrêt de la justice française"}],
+        "articles":[{"media":"Le Monde","title":"Le rappeur Maes, soupçonné d’avoir commandité des assassinats, de nouveau interpellé au Maroc","url":"https://www.lemonde.fr/societe/article/2026/12/25/le-rappeur-maes-soupconne-d-avoir-commandite-des-assassinats-de-nouveau-interpelle-au-maroc-un-mois-apres-sa-sortie-de-prison_6825295_3224.html"},{"media":"Le Parisien avec AFP","title":"Le rappeur Maes interpellé au Maroc sur la base d’un mandat d’arrêt émis par la justice française","url":"https://l.leparisien.fr/Fnqg"}]
+      },
+      {
+        "id":"disparition-joy","title":"À Bauzemont, la battue n’a pas permis de retrouver Joy",
+        "summary":"La battue organisée samedi en Meurthe-et-Moselle n’a pas permis de retrouver Joy Valentin, 15 ans, disparue depuis la nuit du 23 au 24 décembre. Gendarmes et quelque 250 bénévoles ont participé aux recherches autour de Bauzemont. Une trottinette électrique et un téléphone associés à l’adolescente ont été retrouvés dans le canal, selon les autorités. Le parquet privilégie la piste accidentelle. L’enquête pour disparition inquiétante se poursuit.",
+        "detail":[
+          "Des images de vidéosurveillance indiquent, selon les gendarmes, qu’elle a quitté son domicile vers trois heures du matin. Une cigarette électronique a également été retrouvée. Le parquet de Nancy a annoncé des analyses sur les objets saisis. De nouvelles recherches dans le canal étaient prévues dimanche, selon Le Parisien. Les vérifications devaient encore préciser les circonstances de la disparition."
+        ],
+        "posts":[{"heure":"2026-12-26 22:04","compte":"Le Parisien","extrait":"La battue citoyenne conduite ce samedi par la gendarmerie n’a pas permis de retrouver Joy"},{"heure":"2026-12-26 16:00","compte":"Agence France-Presse","extrait":"quelque 250 bénévoles sont mobilisées samedi"}],
+        "articles":[{"media":"franceinfo","title":"Enquête ouverte, battue organisée, téléphone et trottinette retrouvés : ce que l’on sait de la disparition de Joy","url":"https://www.franceinfo.fr/faits-divers/enquete-ouverte-battue-organisee-trottinette-retrouvee-ce-que-l-on-sait-de-la-disparition-de-joy-une-adolescente-de-15-ans-en-meurthe-et-moselle_8345102.html"},{"media":"Le Parisien","title":"En Meurthe-et-Moselle, Joy, 15 ans, reste introuvable malgré les recherches intensives","url":"https://l.leparisien.fr/wZ2s"}]
+      }
+    ]},
+    {"id":"economie-territoires","title":"Économie et territoires","topics":[
+      {
+        "id":"budget-entreprises","title":"Le budget 2027 charge les entreprises, Bercy prépare l’après-présidentielle",
+        "summary":"Le projet de loi de finances pour 2027, considéré comme adopté le 18 décembre après recours au 49.3, prévoit un déficit public de 5 % du PIB et un taux de prélèvements obligatoires de 44,4 %. D’après le chiffrage de Bercy rapporté par Le Parisien, le surcroît de prélèvements pour les entreprises atteint 13,2 milliards d’euros par rapport à 2026. Bercy a aussi chargé quatre économistes d’étudier des mesures pour la prochaine législature.",
+        "detail":[
+          "Le texte parlementaire évalue à 6,25 milliards d’euros le produit de la contribution exceptionnelle sur les bénéfices des grandes entreprises. Le Parisien cite également la reconduction de la contribution sur les complémentaires santé. Ces prélèvements reconduits, qui devaient initialement disparaître, expliquent que l’effort par rapport à un scénario sans reconduction soit supérieur à l’augmentation mesurée d’une année sur l’autre.",
+          "Roland Lescure et David Amiel ont confié le rapport à Xavier Jaravel, Jean-Luc Tavernier, Natacha Valla et Xavier Ragot, selon la lettre de mission citée par la presse. Un avis est attendu d’ici au 15 février. Les économistes doivent examiner des réformes étrangères, chiffrer les mesures transposables et en estimer les effets sur les ménages, les entreprises et les administrations."
+        ],
+        "posts":[{"heure":"2026-12-26 20:24","compte":"Le Parisien","extrait":"Comment les entreprises vont massivement contribuer au budget 2027"},{"heure":"2026-12-26 10:44","compte":"Le JDD","extrait":"Bercy missionne quatre économistes pour sortir la France du piège budgétaire"}],
+        "articles":[{"media":"Assemblée nationale","title":"Projet de loi de finances pour 2027, texte sur lequel le gouvernement engage sa responsabilité en lecture définitive","url":"https://www.assemblee-nationale.fr/dyn/opendata/DECLANR5L17B3663-N0.html"},{"media":"Assemblée nationale","title":"Projet de loi de finances pour 2027 considéré comme adopté le 18 décembre 2026, T.A. n° 413","url":"https://www.assemblee-nationale.fr/dyn/17/textes/l17t0413_texte-adopte-seance"},{"media":"Le Parisien","title":"Surtaxe, charges sociales… Comment les entreprises vont massivement contribuer au budget 2027","url":"https://www.leparisien.fr/economie/surtaxe-charges-sociales-comment-les-entreprises-vont-massivement-contribuer-au-budget-2027-26-12-2026-KZ2MRSWC6FF3VALPJJ4W5COVZM.php"},{"media":"Le JDD","title":"Dette publique : Bercy missionne quatre économistes pour sortir la France du piège budgétaire","url":"https://ow.ly/AEZ3106LV9b"}]
+      },
+      {
+        "id":"assurance-emeutes","title":"Le fonds d’assurance contre les émeutes entre en vigueur le 1er janvier",
+        "summary":"Un décret publié le 23 décembre fixe au 1er janvier 2027 l’entrée en vigueur du dispositif de mutualisation des dommages causés par les émeutes. Il organise la participation des assureurs au fonds et la qualification des événements par une commission. Dans les débats du 26 décembre, des représentants d’entreprises et des éditorialistes ont interrogé le coût du dispositif et la couverture concrète des victimes, notamment les commerçants.",
+        "detail":[
+          "Les assureurs peuvent céder au fonds des risques prévus dans leurs contrats, sous conditions. Une convention type prévoit le remboursement à l’assureur de 90 % des dommages couverts au titre des garanties cédées, après application de la franchise et du plafond. Une contribution de solidarité est versée au service des impôts par les entreprises d’assurance.",
+          "Pour les contrats de masse cédés au fonds, le décret exclut une franchise ou un plafond propre aux seules émeutes. Les franchises et plafonds existants restent applicables. Pour le calcul de ces limites, des dommages couverts survenant pendant soixante-douze heures consécutives constituent un même sinistre."
+        ],
+        "posts":[{"heure":"2026-12-26 07:00","compte":"CNEWS","extrait":"la mise en vigueur dès le 1er janvier de la garantie émeutes par les assurances"},{"heure":"2026-12-26 14:08","compte":"Europe 1","extrait":"On oublie les victimes des émeutes"}],
+        "articles":[{"media":"Journal officiel, reproduction par Kohen Avocats","title":"Décret n° 2026-1224 du 21 décembre 2026 relatif à l’assurance des risques résultant d’émeutes","url":"https://kohenavocats.com/journal-officiel/textes/decret-n-2026-1224-du-21-decembre-2026-relatif-a-l-assurance-des-risques-resultant-d-emeutes-et-a-la-gestion/"},{"media":"Europe 1","title":"« On oublie les victimes des émeutes », déplore Alexandre Devecchio","url":"https://ow.ly/v7Il106LVfq"}]
+      },
+      {
+        "id":"secheresse-communes","title":"Sécheresse : 2 141 nouvelles communes reconnues en catastrophe naturelle",
+        "summary":"Un arrêté interministériel publié au Journal officiel le 24 décembre reconnaît l’état de catastrophe naturelle dans 2 141 communes pour des mouvements de terrain liés à la sécheresse et à la réhydratation des sols, selon le décompte rapporté samedi par Le Parisien. Le texte concerne 62 départements pour ce phénomène. Cette reconnaissance ouvre, sous certaines conditions, la possibilité pour les propriétaires assurés de faire indemniser des dommages matériels tels que des fissures.",
+        "detail":[
+          "Le sol argileux se rétracte en période sèche et gonfle quand il se réhydrate. Ces variations peuvent déplacer les fondations des maisons et fissurer les murs. Les communes reconnues, les périodes et les phénomènes couverts figurent en annexe de l’arrêté. Une autre annexe recense les demandes rejetées.",
+          "L’Observatoire sécheresse et habitat avait déjà compté 960 communes dans un arrêté publié début novembre. Pour les communes nouvellement reconnues, Le Parisien rapporte un délai de déclaration de trente jours à partir de la publication au Journal officiel, jusqu’au 23 janvier. L’indemnisation dépend notamment du contrat et de la cause déterminante du dommage."
+        ],
+        "posts":[{"heure":"2026-12-26 20:01","compte":"Le Parisien","extrait":"Plus de 2000 nouvelles communes sont désormais reconnues en état de catastrophe naturelle"}],
+        "articles":[{"media":"Le Parisien","title":"Fissures sur votre maison : plus de 2 000 nouvelles communes reconnues en catastrophe naturelle à cause de la sécheresse 2026","url":"https://l.leparisien.fr/EJwR"},{"media":"Journal officiel, reproduction par Jurisfac","title":"Arrêté du 18 décembre 2026 portant reconnaissance de l’état de catastrophe naturelle","url":"https://droit.jurisfac.org/sources/legi/LEGITEXT000055334569/arrete-du-18-decembre-2026-portant-reconnaissance-de-letat-de-catastrophe/"}]
+      },
+      {
+        "id":"sainte-soline","title":"À Sainte-Soline, une dérogation permet de nouveau le remplissage de la réserve",
+        "summary":"Un arrêté interdépartemental publié avant Noël accorde aux exploitants de la réserve d’irrigation de Sainte-Soline une dérogation à la protection de plusieurs espèces d’oiseaux. Cette décision lève l’obstacle qui empêchait le remplissage de la réserve. Les préfectures invoquent un intérêt public majeur et imposent des mesures compensatoires. La Ligue pour la protection des oiseaux a annoncé contester la décision, également dénoncée par le collectif Bassines Non Merci.",
+        "detail":[
+          "En décembre 2024, la cour administrative d’appel de Bordeaux avait suspendu les autorisations de quatre réserves faute de dérogation sur les espèces protégées. Le Conseil national de la protection de la nature a rendu un avis défavorable en juillet 2026. Le ministère a donné en octobre un avis favorable assorti de conditions.",
+          "Les mesures présentées portent notamment sur la préservation de 77 hectares pour les oiseaux de plaine, dont l’outarde canepetière, avec un suivi écologique. Le dispositif de stockage vise à alimenter l’irrigation estivale à partir de prélèvements hivernaux. Les opposants contestent la capacité des nouvelles zones à compenser la perte d’habitats existants."
+        ],
+        "posts":[{"heure":"2026-12-26 12:13","compte":"Le JDD","extrait":"l’État ouvre la voie au remplissage de la mégabassine"}],
+        "articles":[{"media":"France 3 Nouvelle-Aquitaine","title":"La réserve de Sainte-Soline peut de nouveau être remplie, Bassines non merci dénonce le risque pour l’outarde canepetière","url":"https://france3-regions.franceinfo.fr/nouvelle-aquitaine/deux-sevres/niort/la-reserve-de-sainte-soline-peut-de-nouveau-etre-remplie-bassines-non-merci-denonce-le-risque-de-disparition-de-l-outarde-canepetiere-espece-protegee-3471038.html"},{"media":"Préfecture des Deux-Sèvres","title":"Réserve de Sainte-Soline : l’instruction de la demande de dérogation « espèces protégées » se poursuit","url":"https://www.deux-sevres.gouv.fr/Publications/Salle-de-Presse/Communiques-de-presse/2026/Novembre/16-11-2026-Reserve-de-Sainte-Soline-l-instruction-de-la-demande-de-derogation-se-poursuit"},{"media":"Le JDD","title":"Sainte-Soline : l’État ouvre la voie au remplissage de la mégabassine, les opposants vent debout","url":"https://ow.ly/BnG2106LVbO"}]
+      },
+      {
+        "id":"bhv-fermeture","title":"Le BHV du Marais et celui de Parly 2 doivent fermer dimanche soir",
+        "summary":"La direction du BHV a annoncé la fermeture définitive, le 27 décembre au soir, du magasin historique du Marais à Paris et de son antenne de Parly 2 dans les Yvelines. D’après l’AFP, au moins 650 emplois sont concernés. Ce samedi, Europe 1 a recueilli les réactions des derniers clients du magasin parisien, ouvert en 1856. L’entreprise se dirige vers une liquidation judiciaire faute d’offre de reprise répondant aux conditions requises.",
+        "detail":[
+          "La Société des Grands Magasins avait racheté l’enseigne aux Galeries Lafayette en 2023, avant une revente à plusieurs dirigeants en juin 2026. Le plan de relance s’est heurté à un manque de trésorerie. La direction l’a attribué notamment à un différend avec le propriétaire des murs. Des fournisseurs ont par ailleurs dénoncé des impayés et le partenariat commercial avec Shein avait suscité une vive controverse."
+        ],
+        "posts":[{"heure":"2026-12-26 20:15","compte":"Europe 1","extrait":"avant la fermeture définitive du BHV ce dimanche"},{"heure":"2026-12-26 10:47","compte":"Boulevard Voltaire","extrait":"le BHV fermera ses portes au soir du 27 décembre"}],
+        "articles":[{"media":"franceinfo avec AFP","title":"Le BHV, emblématique grand magasin de Paris, fermera définitivement ses portes le 27 décembre au soir","url":"https://www.franceinfo.fr/economie/commerce/le-bhv-emblematique-grand-magasin-de-paris-fermera-definitivement-ses-portes-le-27-decembre-au-soir_8343392.html"},{"media":"Europe 1","title":"Avant la fermeture définitive du BHV, les clients font leurs adieux au célèbre magasin","url":"https://ow.ly/SSwu106LVEo"}]
+      },
+      {
+        "id":"rer-b-massy","title":"RER B : le trafic reste interrompu entre Antony et Le Guichet",
+        "summary":"La RATP a écarté samedi une reprise du trafic en début de semaine sur le tronçon du RER B interrompu entre Antony et Le Guichet. L’incendie d’un local technique à Massy-Palaiseau le 19 décembre a endommagé des équipements de signalisation. L’alimentation électrique a été rétablie, mais les contrôles de sécurité doivent se poursuivre. Le retour à une circulation normale devrait prendre plusieurs semaines, selon l’exploitant.",
+        "detail":[
+          "Plus d’une centaine d’agents travaillent à la remise en état. La RATP prévoit une reprise avec une offre réduite dès que les installations seront suffisamment fiables. Les bus de remplacement relient La Croix de Berny au Guichet avec un changement à Massy-Palaiseau. L’exploitant autorise aussi les titulaires d’un passe Navigo à emprunter l’Orlyval au départ d’Antony sans surcoût."
+        ],
+        "posts":[{"heure":"2026-12-26 19:17","compte":"Le Parisien","extrait":"pas de reprise du trafic en vue entre Antony et Le Guichet"},{"heure":"2026-12-26 21:25","compte":"Europe 1","extrait":"date incertaine pour la reprise du trafic au sud de Paris"}],
+        "articles":[{"media":"RATP","title":"Incident en cours RER B : anticipez vos déplacements, point du 26 décembre à 20 h","url":"https://www.bonjour-ratp.fr/actualites/articles/incident-rerb-dec2026/"},{"media":"Le Parisien","title":"RER B : pas de reprise du trafic en vue entre Antony et Le Guichet","url":"https://l.leparisien.fr/43Xy"}]
+      },
+      {
+        "id":"glomel-gouagout","title":"Mort de Cédric Gouagout, ancien intérimaire de la carrière de Glomel",
+        "summary":"Cédric Gouagout, ancien intérimaire d’Imerys dans les Côtes-d’Armor, est mort à 44 ans dans la nuit de Noël. Il avait témoigné publiquement de l’exposition aux poussières de silice cristalline à la carrière de Glomel et était atteint d’une maladie respiratoire. Sa famille a demandé une autopsie, acceptée par le parquet selon les informations recueillies par l’AFP. Le lien entre la maladie et le décès restait à établir au bouclage.",
+        "detail":[
+          "Gouagout avait travaillé quatre mois sur le site en 2021, notamment à des tâches de surveillance et de nettoyage, rapporte Le Télégramme. Une audience au pôle social du tribunal de Saint-Brieuc était attendue le 28 janvier dans sa démarche visant à faire reconnaître une faute inexcusable de l’employeur."
+        ],
+        "posts":[{"heure":"2026-12-26 21:51","compte":"Le Parisien","extrait":"qui dénonçait les poussières cancérogènes dans une carrière bretonne"}],
+        "articles":[{"media":"Le Télégramme","title":"Cédric Gouagout, ancien intérimaire de la mine de Glomel et lanceur d’alerte, est mort à 44 ans","url":"https://www.letelegramme.fr/cotes-d-armor/loudeac-22600/il-naura-pas-pu-aller-au-bout-de-son-combat-cedric-gouagout-ancien-interimaire-de-la-mine-de-glomel-et-lanceur-dalerte-est-mort-a-44-ans-7186185.php"},{"media":"Le Parisien avec AFP","title":"Le lanceur d’alerte Cédric Gouagout est mort à 44 ans le jour de Noël","url":"https://l.leparisien.fr/aCD6"}]
+      },
+      {
+        "id":"farm-bill-appellations","title":"Le Farm Bill américain relance le conflit sur les noms de fromages",
+        "summary":"Le texte final du Farm Bill américain inscrit notamment brie, camembert, feta et parmesan parmi les termes que Washington entend défendre pour ses produits agricoles sur les marchés étrangers. La disposition, signalée samedi par plusieurs médias français, inquiète des producteurs attachés à la protection européenne des indications géographiques. La loi fixe les priorités commerciales américaines. L’usage d’une appellation protégée dans l’Union européenne continue de relever du droit européen.",
+        "detail":[
+          "L’article 3202 enrichit la loi américaine sur le commerce agricole d’une liste indicative de dénominations considérées comme d’usage courant aux États-Unis. Le texte inclut également des termes relatifs aux vins et aux bières. Le producteur de brie interrogé par Europe 1 redoute les effets sur ses débouchés et demande une réponse commerciale de l’Union européenne."
+        ],
+        "posts":[{"heure":"2026-12-26 19:33","compte":"Europe 1","extrait":"«Farm Bill», signé par Donald Trump"},{"heure":"2026-12-26 13:39","compte":"Valeurs actuelles","extrait":"Une nouvelle loi américaine entend banaliser"}],
+        "articles":[{"media":"GovInfo, Congrès des États-Unis","title":"H.R. 11270, version finale transmise au président, section 3202","url":"https://www.govinfo.gov/content/pkg/BILLS-119hr11270enr/xhtml/BILLS-119hr11270enr.html"},{"media":"Europe 1","title":"Qu’est-ce que le « Farm Bill », signé par Donald Trump, qui met en danger les produits fabriqués en France et en Europe ?","url":"https://ow.ly/Lm13106LVzt"}]
+      }
+    ]},
+    {"id":"international","title":"Défense et international","topics":[
+      {
+        "id":"kiev-reprise-frappes","title":"Kiev de nouveau frappée après la trêve de Noël",
+        "summary":"La Russie a repris ses frappes de missiles et de drones contre Kiev dans la nuit du 25 au 26 décembre, environ une heure après la fin du cessez-le-feu de Noël de 48 heures. Le maire Vitali Klitschko a annoncé au moins un mort. Le président ukrainien Volodymyr Zelensky a fait état de plus de 3 000 immeubles résidentiels sans chauffage. Des coupures d’eau et d’électricité ont aussi été signalées dans la capitale.",
+        "detail":[
+          "Les premiers bilans de blessés ont varié au fil de la journée. Reuters faisait état de treize blessés, tandis que franceinfo avec l’AFP en rapportait quatorze, dont quatre dans un état grave, selon le maire. Des journalistes de l’AFP présents sur place ont entendu des déflagrations. Des frappes ont aussi été signalées dans d’autres régions.",
+          "Moscou a reconnu avoir attaqué la capitale, en affirmant avoir visé une centrale thermique qui, selon son ministère de la Défense, alimentait des installations de production militaire. Kiev décrit des atteintes aux réseaux civils. Zelensky a demandé à Washington de peser davantage en faveur de la désescalade et a averti du risque de nouvelles frappes avant le Nouvel An."
+        ],
+        "posts":[{"heure":"2026-12-26 12:00","compte":"Agence France-Presse","extrait":"La Russie a frappé Kiev avec des missiles balistiques dans la nuit de vendredi à samedi"},{"heure":"2026-12-26 17:48","compte":"Europe 1","extrait":"des milliers d'immeubles sans chauffage à Kiev"}],
+        "articles":[{"media":"Reuters, repris par CNBC","title":"Russia attacks Kyiv after Christmas ceasefire, one person killed","url":"https://www.cnbc.com/2026/12/26/russia-kyiv-ukraine-christmas-ceasefire-ends.html"},{"media":"franceinfo avec AFP","title":"Kiev frappée par des missiles russes dès la fin de la trêve de Noël","url":"https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/kiev-frappee-par-des-missiles-russes-des-la-fin-de-la-treve-de-noel_8344967.html"}]
+      },
+      {
+        "id":"drone-pologne","title":"Un drone jugé très probablement russe s’écrase en Pologne",
+        "summary":"Un drone s’est écrasé samedi soir dans un champ du sud-est de la Pologne, près de la frontière ukrainienne. Le ministre polonais de la Défense, Władysław Kosiniak-Kamysz, estime que l’engin était très probablement russe et que sa trajectoire a pu être perturbée par les forces ukrainiennes. Reuters et l’AFP rapportent les déclarations polonaises. L’identification de l’appareil et la cause de sa déviation restent des évaluations des autorités à ce stade.",
+        "detail":[
+          "Le commandement opérationnel polonais situe l’entrée de l’engin dans son espace aérien à 19 h 24. Selon le ministre, le drone y est resté environ deux minutes et demie et a parcouru une vingtaine de kilomètres avant de tomber près de Mietkie-Kolonia, à l’écart des habitations.",
+          "Les autorités polonaises ont signalé séparément l’interception, plus tôt samedi, d’un appareil de reconnaissance russe au-dessus des eaux internationales de la Baltique. La Finlande avait déclaré vendredi que l’objet abattu le 23 décembre dans son espace aérien était probablement un missile de croisière russe. Ces incidents distincts mobilisent les défenses aériennes sur le flanc oriental de l’OTAN."
+        ],
+        "posts":[{"heure":"2026-12-26 22:15","compte":"Le Figaro","extrait":"a violé l’espace aérien polonais"},{"heure":"2026-12-27 00:11","compte":"Le Point","extrait":"s’écrase en Pologne"}],
+        "articles":[{"media":"Le Parisien avec AFP","title":"Un drone « très probablement russe » s’écrase dans un champ polonais","url":"https://www.leparisien.fr/international/un-drone-tres-probablement-russe-secrase-dans-un-champ-polonais-a-20-km-de-la-frontiere-ukrainienne-26-12-2026-DZAMUWWVLZBYPER6AM4WK7ATMU.php"},{"media":"Reuters, repris par Boursorama","title":"Un drone russe s’est abattu sur le territoire polonais, selon Varsovie","url":"https://www.boursorama.com/actualite-economique/actualites/un-drone-russe-s-est-abattu-sur-le-territoire-polonais-selon-varsovie-e5454b7b9988f33257160d7817e3b4cd"}]
+      },
+      {
+        "id":"cuba-tensions","title":"Des mouvements militaires américains accentuent la tension autour de Cuba",
+        "summary":"Plus de vingt avions ravitailleurs américains ont rejoint la Floride en vingt-quatre heures, selon une analyse de données publiques réalisée samedi par l’AFP. Reuters a, de son côté, vérifié des images montrant un navire de l’US Navy près des côtes cubaines le 24 décembre. Ces mouvements interviennent alors que Donald Trump évoque une possible intervention. L’ambassadrice cubaine en France a assuré que son pays se défendrait si une opération était lancée.",
+        "detail":[
+          "Reuters a identifié l’USS Hershel « Woody » Williams en comparant les images prises depuis un paquebot avec des photographies d’archives, puis en vérifiant les données de navigation. L’armée américaine avait conduit des exercices maritimes et amphibies dans la région au cours des jours précédents.",
+          "Les trajectoires ouvertes exploitées par l’AFP rendent compte d’une partie des déplacements observables. Le commandement américain interrogé par l’agence n’a pas précisé le motif de ces transferts. À ce stade, les mouvements documentés montrent un renforcement de la présence militaire, tandis que la décision politique d’une intervention restait en suspens."
+        ],
+        "posts":[{"heure":"2026-12-26 23:01","compte":"Le Parisien | politique","extrait":"plus de 20 avions ravitailleurs américains déployés en Floride en 24 heures"},{"heure":"2026-12-26 14:58","compte":"Le Figaro","extrait":"a filmé un navire de guerre américain près des côtes cubaines jeudi 24 décembre"}],
+        "articles":[{"media":"Le Parisien avec AFP","title":"Cuba : plus de 20 avions ravitailleurs américains déployés en Floride en 24 heures","url":"https://l.leparisien.fr/AAbw"},{"media":"Reuters, repris par Investing.com","title":"US warship spotted off Cuba as fears of military strike mount","url":"https://www.investing.com/news/world-news/us-warship-spotted-off-cuba-as-fears-of-military-strike-mount-5104126"},{"media":"Le Parisien","title":"Cuba : l’île prête à « se défendre jusqu’au bout » en cas d’intervention militaire des États-Unis","url":"https://l.leparisien.fr/N0LT"}]
+      },
+      {
+        "id":"tchad-boko-haram","title":"Au Tchad, l’armée annonce 56 soldats tués après une attaque de Boko Haram",
+        "summary":"L’armée tchadienne a annoncé la mort de 56 militaires et fait état de 145 blessés lors d’une attaque de Boko Haram et des combats qui ont suivi, le 24 décembre dans la région du lac Tchad. Le bilan officiel, repris samedi, concerne une patrouille engagée près de la frontière avec le Niger. Emmanuel Macron a condamné l’attaque et exprimé la solidarité de la France avec le Tchad.",
+        "detail":[
+          "L’affrontement s’est déroulé à Ligui 3. L’état-major tchadien dit avoir tué plus de 200 combattants du groupe, dont quatre responsables. Ce bilan adverse repose sur l’annonce de l’armée. Le commandant d’un secteur de la Force multinationale mixte figure parmi les blessés, selon le porte-parole militaire.",
+          "L’Union africaine a condamné l’attaque et appelé à une réponse régionale renforcée. Le lac Tchad est une zone frontalière où opèrent Boko Haram et l’organisation État islamique en Afrique de l’Ouest. Paris et N’Djamena avaient conduit un exercice aéroterrestre conjoint à la mi-décembre, près de deux ans après le départ des forces françaises."
+        ],
+        "posts":[{"heure":"2026-12-26 07:40","compte":"Europe 1","extrait":"56 soldats tués et 145 blessés après une attaque du groupe jihadiste Boko Haram"},{"heure":"2026-12-26 08:08","compte":"Boulevard Voltaire","extrait":"Emmanuel Macron a dénoncé un nouvel acte"}],
+        "articles":[{"media":"Le Monde avec AFP","title":"Tchad : 56 militaires tués lors d’une attaque de Boko Haram","url":"https://www.lemonde.fr/afrique/article/2026/12/26/tchad-plusieurs-militaires-tues-lors-d-une-attaque-de-boko-haram-emmanuel-macron-denonce-un-nouvel-acte-de-terrorisme_6825361_3212.html"},{"media":"Agence de Presse Africaine","title":"Tchad, attaque de Ligui 3 : Emmanuel Macron rassure le Tchad du soutien de la France","url":"https://fr.apanews.net/security/tchad-attaque-de-ligui-3-emmanuel-macron-rassure-le-tchad-du-soutien-de-la-france/"}]
+      },
+      {
+        "id":"liban-aeroport","title":"À Beyrouth, des partisans du Hezbollah bloquent les accès à l’aéroport",
+        "summary":"Après une interruption de leur mobilisation pour Noël, des partisans du Hezbollah ont bloqué samedi les routes conduisant à l’aéroport international de Beyrouth. La direction a annoncé la suspension des vols pour le dimanche matin, faute de pouvoir faire venir équipages et personnels. La contestation vise la décision du gouvernement libanais de transmettre à sa plus haute juridiction pénale d’exception un dossier sur une saisie d’explosifs.",
+        "detail":[
+          "Le correspondant de RFI a constaté que des voyageurs devaient parcourir les derniers mètres à pied. Middle East Airlines a annoncé l’annulation de 36 vols. Le Hezbollah affirme que les explosifs saisis étaient destinés à sa lutte contre Israël, dont les forces occupent toujours une partie du sud du Liban. La mobilisation avait déjà entraîné des coupures de routes au cours du mois."
+        ],
+        "posts":[{"heure":"2026-12-26 17:00","compte":"Agence France-Presse","extrait":"le Hezbollah a bloqué samedi les axes routiers menant à l'aéroport de Beyrouth"},{"heure":"2026-12-26 14:58","compte":"Europe 1","extrait":"les accès à l'aéroport de Beyrouth bloqués"}],
+        "articles":[{"media":"RFI avec AFP","title":"Liban : le Hezbollah bloque à nouveau les accès menant à l’aéroport de Beyrouth après une trêve à Noël","url":"https://www.rfi.fr/fr/moyen-orient/20261226-liban-le-hezbollah-bloque-%C3%A0-nouveau-les-acc%C3%A8s-menant-%C3%A0-l-a%C3%A9roport-de-beyrouth-apr%C3%A8s-une-tr%C3%AAve-%C3%A0-no%C3%ABl"}]
+      },
+      {
+        "id":"ebola-rdc","title":"Ebola : le bilan officiel dépasse 7 000 morts en RDC",
+        "summary":"Le ministère congolais de la Santé a recensé 7 021 décès et 13 946 cas confirmés dans le bilan rendu public samedi. La vague d’Ebola déclarée à la mi-mai est devenue la plus meurtrière enregistrée en République démocratique du Congo. Les cas ont été signalés dans huit provinces. La majorité se concentre dans l’Ituri et le Nord-Kivu, deux provinces où l’insécurité complique les interventions sanitaires.",
+        "detail":[
+          "Associated Press et l’AFP rapportent les mêmes chiffres ministériels. L’écart entre les décès et les cas recensés décrit le bilan officiel cumulé. En parallèle, l’Organisation mondiale de la santé a signalé vendredi que quatre autres provinces avaient passé 42 jours sans nouveau cas, tout en appelant à maintenir la surveillance.",
+          "Selon les données du Centre africain de prévention et de contrôle des maladies rapportées par France 24, plus de 60 % des décès recensés se sont produits hors des centres de traitement. Les experts cités évoquent le manque de moyens, la défiance envers les structures de santé et l’insécurité parmi les difficultés de la riposte."
+        ],
+        "posts":[{"heure":"2026-12-26 19:32","compte":"Agence France-Presse","extrait":"plus de 7.000 morts sur près de 14.000 cas confirmés"}],
+        "articles":[{"media":"Associated Press","title":"Congo’s fastest-growing Ebola outbreak tops 7,000 deaths as violence hinders response","url":"https://apnews.com/article/congo-ebola-outbreak-d5c75fa14b524ec7af9db9d58806757c"},{"media":"franceinfo avec AFP","title":"L’épidémie d’Ebola a fait plus de 7 000 morts en République démocratique du Congo","url":"https://www.franceinfo.fr/sante/maladie/ebola/l-epidemie-d-ebola-a-fait-plus-de-7-000-morts-en-republique-democratique-du-congo_8345450.html"},{"media":"France 24 avec Reuters","title":"Épidémie d’Ebola : plus de 7 000 morts et 14 000 cas confirmés en République démocratique du Congo","url":"https://www.france24.com/fr/afrique/20261226-%C3%A9pid%C3%A9mie-ebola-plus-7-000-morts-14-000-cas-confirm%C3%A9s-r%C3%A9publique-d%C3%A9mocratique-du-congo"}]
+      }
+    ]}
+  ],
+  "updates": [],
+  "brief": [],
+  "changed": [],
+  "watch": []
+}
