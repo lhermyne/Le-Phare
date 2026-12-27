@@ -53,3 +53,21 @@ test('Les nuits des changements d’heure durent onze et treize heures',()=>{
 });
 
 test('Bouclage courant sans date imposée',()=>assert(Number.isFinite(slot().end)));
+
+test('Un article autonome accepte les détails absents ou vides et conserve les contrôles des sources',()=>{
+  const input=select(evening,[{...compact,new:[post]}],[]);
+  input.tweets=[post];
+  const topic={...entry,id:'nouvelle',title:'Titre',summary:'Fait vérifié'};
+  const draft={date:evening.date,edition:20,essential:[],sections:[{id:'fr',title:'France',topics:[topic]}]};
+  for(const detail of [undefined,[]]){
+    topic.detail=detail;
+    assert.deepEqual(assemble(input,draft).sections[0].topics[0].detail,[]);
+  }
+  for(const detail of [null,'texte',[' ']]){
+    topic.detail=detail;
+    assert.throws(()=>assemble(input,draft));
+  }
+  topic.detail=[];
+  topic.articles=[];
+  assert.throws(()=>assemble(input,draft));
+});

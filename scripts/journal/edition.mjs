@@ -43,8 +43,9 @@ export function assemble(input, draft, base) {
       const id = valid(t.id);
       assert(/^[a-z][a-z0-9-]*$/.test(id) && !previous.has(id) && !refs.has(id), 'Identifiant invalide ou en double');
       refs.add(id);
-      assert(Array.isArray(t.detail) && t.detail.length, 'Développement manquant');
-      return {id, title:valid(t.title), summary:valid(t.summary), detail:t.detail.map(valid),
+      const detail = t.detail === undefined ? [] : t.detail;
+      assert(Array.isArray(detail), 'Liste de détails attendue');
+      return {id, title:valid(t.title), summary:valid(t.summary), detail:detail.map(valid),
         sources:sources(t)};
     })
   }));
