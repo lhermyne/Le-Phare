@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { mkdtemp, readFile, rm } from "node:fs/promises";
+import { mkdtemp, readFile, rm, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { test } from "node:test";
@@ -7,10 +7,12 @@ import { test } from "node:test";
 import { enrichLinks, fetchArticle, parseArticle } from "./articles.mjs";
 import { findEdition, selectTweets } from "./edition.mjs";
 import { assignNumbers } from "./numbers.mjs";
+import { findPreferenceRank, readPreferredSites } from "./preferred-sites.mjs";
 import { buildReading, buildSources, collectInformation, prepareEdition } from "./reading.mjs";
 import { createEmptyStore, mergeTimeline, purgeTweets } from "./store.mjs";
 
 const EVENING = new Date("2026-12-27T19:01:00Z");
+const SITES = ["bvoltaire.fr", "europe1.fr"];
 
 function createTweet(id, time, text, overrides = {}) {
     return {
@@ -38,8 +40,8 @@ function createStore(tweets) {
 function prepare(store) {
     const edition = findEdition(EVENING);
     const tweets = selectTweets(store, edition);
-    const infos = collectInformation(store, tweets);
-    const lines = buildReading(store, edition, tweets.length, infos, null).trim().split("\n");
+    const infos = collectInformation(store, tweets, SITES);
+    const lines = buildReading(store, edition, tweets.length, infos, SITES, null).trim().split("\n");
 
     return {
         lines: lines.slice(lines.findIndex((line) => line.startsWith("## "))),
@@ -103,9 +105,8 @@ test("une info reprise n'a qu'un texte et crédite tous les comptes", () => {
     const { lines, sources } = prepare(store);
 
     assert.deepEqual(lines, [
-        "## PRIORITAIRES (3 sources ou plus)",
+        "## INFOS",
         `3 x3 11h15 ${text} samedi`,
-        "## UNE SEULE SOURCE",
         "1 10h00 Le Sénat examine un projet de loi sur les chambres d'agriculture",
     ]);
     assert.deepEqual(sources.entries[0].aliases, [2, 3, 4, 5]);
@@ -142,9 +143,8 @@ test("un commentaire crédite l'info citée et garde sa ligne", () => {
     const { lines, sources } = prepare(store);
 
     assert.deepEqual(lines, [
-        "## PRIORITAIRES (3 sources ou plus)",
+        "## INFOS",
         `1 x3 11h00 ${text}`,
-        "## UNE SEULE SOURCE",
         "2 11h05 @f_philippot : Cette réforme est une honte pour tous ceux qui travaillent [à propos du 1]",
     ]);
     assert.deepEqual(sources.entries[0].posts.map((post) => post.role), ["publication", "relais", "relais"]);
@@ -168,7 +168,7 @@ test("un texte court est complété par le résumé de son article", async () =>
 
 test("l'édition est figée après son bouclage puis remplacée par la suivante", async () => {
     const dir = await mkdtemp(join(tmpdir(), "phare-"));
-    const paths = { reading: join(dir, "a-lire.txt"), sources: join(dir, "sources.json"), published: join(dir, "brief.json") };
+    const paths = { reading: join(dir, "a-lire.txt"), sources: join(dir, "sources.json"), published: join(dir, "brief.json"), sites: join(dir, "sites.txt") };
     const store = createStore([createTweet("a", "10:00", "Le Sénat adopte le budget après une nuit entière de débats")]);
     const readEdition = async () => (await readFile(paths.reading, "utf8")).split("\n")[0];
 
@@ -181,6 +181,18 @@ test("l'édition est figée après son bouclage puis remplacée par la suivante"
 
     await prepareEdition(store, new Date("2026-12-27T21:01:00Z"), paths);
     assert.equal(await readEdition(), "# Le Phare, édition 2026-12-28 8 h");
+    await rm(dir, { recursive: true });
+});
+
+test("les sites préférés se lisent dans un fichier et ordonnent les articles", async () => {
+    const dir = await mkdtemp(join(tmpdir(), "phare-"));
+    const path = join(dir, "sites.txt");
+    await writeFile(path, "# Mes sites\n\nbvoltaire.fr\r\nhttps://www.Europe1.fr/politique/\n", "utf8");
+
+    assert.deepEqual(await readPreferredSites(path), SITES);
+    assert.deepEqual(await readPreferredSites(join(dir, "absent.txt")), []);
+    assert.equal(findPreferenceRank("https://www.europe1.fr/a", SITES), 1);
+    assert.equal(findPreferenceRank("https://faux-europe1.fr/a", SITES), Infinity);
     await rm(dir, { recursive: true });
 });
 

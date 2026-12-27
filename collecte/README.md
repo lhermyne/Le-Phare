@@ -36,19 +36,18 @@ du soir (24 h). Le premier relevé après le bouclage fige les deux fichiers pen
 rédiger et de publier. L'édition suivante les écrase ensuite.
 
 ```
-## PRIORITAIRES (3 sources ou plus)
 12+★ x4 18h42 Texte de l'information // Résumé de l'article <https://adresse-de-l-article>
   ↳ 31+ 18h55 Même sujet, avec d'autres mots
-## UNE SEULE SOURCE
 57 19h10 @compte : Propos d'une personne [à propos du 12]
 ```
 
 - **Un seul texte par information** : reprises, retweets et partages du même article sont réunis, et
   chaque compte est crédité dans `sources.json`. Un commentaire compte comme relais et garde sa ligne.
-- **Priorité (`xN`)** : nombre de sources distinctes sur le sujet, même avec des formulations
+- **Reprises (`xN`)** : nombre de sources distinctes sur le sujet, qui donne l'ordre de la liste, même avec des formulations
   différentes (`↳`). Deux comptes d'une même rédaction comptent pour une source.
 - **Bilans** : deux textes proches dont les chiffres diffèrent restent séparés, avec leur heure.
-- **`+`** : un article est lié. **`★`** : il vient d'une source préférée (`lib/media-accounts.mjs`).
+- **`+`** : un article est lié. **`★`** : il vient d'un site préféré. La liste se modifie dans
+  [redaction/sites-preferes.txt](../redaction/sites-preferes.txt), sans toucher au crawler.
 - **Numéro** : le plus petit libre, rendu à la purge du tweet, après 24 h.
 - **Écartés** : textes de moins de 40 caractères sans article, appels aux dons, rediffusions.
 - **Longueur** : 500 caractères par texte, 300 par résumé d'article.

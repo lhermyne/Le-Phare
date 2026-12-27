@@ -1,5 +1,5 @@
 /**
- * Ce que le crawler sait des comptes : médias, éditions d'un même média et sources préférées.
+ * Ce que le crawler sait des comptes : médias et éditions d'un même média.
  */
 
 /**
@@ -22,16 +22,6 @@ const OUTLETS = new Map([
     ["armees_gouv", "armees"], ["gouvernementfr", "gouvernement"],
     ["observatoireid", "observatoire-immigration"], ["hexagone_org", "hexagone"],
 ]);
-
-/** Sites à consulter en priorité, repris de redaction/SOURCES.md. */
-const PREFERRED_SITES = [
-    "frontieresmedia.fr", "bvoltaire.fr", "rc.fr", "cnews.fr", "europe1.fr", "lemediaen442.fr",
-    "omertamedia.fr", "lejdd.fr", "valeursactuelles.com", "sudradio.fr", "fdesouche.com", "tvl.fr",
-    "eurolibertes.com", "breizh-info.com", "lincorrect.org", "revue-elements.com", "frontpopulaire.fr",
-    "lecourrierdesstrateges.fr", "tribunepopulaire.com", "unebonnedroite.fr", "lafuria.fr",
-    "ripostelaique.com", "polemia.com", "occidentis.fr", "marc-vanguard.com", "lemediapourtous.fr",
-    "francesoir.fr", "lefigaro.fr",
-];
 
 /** @typedef {import("./syndication.mjs").Tweet} Tweet */
 
@@ -58,10 +48,4 @@ export function countSources(tweets) {
         return OUTLETS.get(account) ?? account;
     });
     return new Set(sources).size;
-}
-
-/** @param {string} url */
-export function isPreferredSite(url) {
-    const { hostname } = new URL(url);
-    return PREFERRED_SITES.some((site) => hostname === site || hostname.endsWith(`.${site}`));
 }

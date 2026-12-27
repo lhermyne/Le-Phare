@@ -1,6 +1,6 @@
 /**
  * Fichiers de l'édition en cours, écrasés à chaque relevé puis figés au bouclage :
- *   - a-lire.txt : ce que l'IA lit, une ligne par information, les plus relayées en tête ;
+ *   - a-lire.txt : ce que l'IA lit, une ligne par information, dans l'ordre des reprises ;
  *   - sources.json : pour chaque numéro, les posts et articles que la publication affiche.
  */
 
@@ -11,8 +11,9 @@ import { cleanQuote } from "./clean-text.mjs";
 import { describeCoverage, findEdition, selectTweets } from "./edition.mjs";
 import { groupTweets } from "./grouping.mjs";
 import { readJson, writeJson } from "./json-file.mjs";
-import { countSources, findSpeaker, isPreferredSite } from "./media-accounts.mjs";
+import { countSources, findSpeaker } from "./media-accounts.mjs";
 import { formatParis } from "./paris-time.mjs";
+import { findPreferenceRank, readPreferredSites } from "./preferred-sites.mjs";
 import { shorten } from "./shorten.mjs";
 import { buildStories } from "./stories.mjs";
 
@@ -23,8 +24,6 @@ const MIN_TEXT_LENGTH = 40;
 const SHORT_TEXT_LENGTH = 150;
 /** Une citation sert à comprendre le propos : inutile de la reprendre en entier. */
 const MAX_QUOTE_LENGTH = 200;
-/** À partir de ce nombre de sources distinctes, l'information est prioritaire. */
-const PRIORITY_SOURCES = 3;
 const MORNING_HOUR = 8;
 const DAY_MS = 24 * 3_600_000;
 
@@ -51,6 +50,7 @@ const PROMOTION_PATTERN = new RegExp([
  * @property {number} sourceCount                Sources distinctes de tout le sujet
  * @property {number} storyNumber                Numéro de la première information du sujet
  * @property {import("./articles.mjs").Article[]} articles   Sources préférées en premier
+ * @property {boolean} hasPreferredArticle       Le premier article vient d'un site préféré
  * @property {string} latestAt                   Dernière publication (ISO)
  */
 
@@ -95,6 +95,7 @@ const PROMOTION_PATTERN = new RegExp([
 /**
  * @typedef {Object} PublishedEdition   Contenu de site/brief.json
  * @property {string} date
+ * @property {{text: string}[]} [essential]
  * @property {{topics: PublishedTopic[]}[]} sections
  */
 
@@ -103,7 +104,7 @@ const PROMOTION_PATTERN = new RegExp([
  * l'IA et la publication travaillent ainsi sur le même contenu.
  * @param {TweetStore} store
  * @param {Date} now
- * @param {{reading: string, sources: string, published: string}} paths
+ * @param {{reading: string, sources: string, published: string, sites: string}} paths
  */
 export async function prepareEdition(store, now, paths) {
     const edition = findEdition(now);
@@ -113,10 +114,11 @@ export async function prepareEdition(store, now, paths) {
 
     const published = await readJson(paths.published, null);
     const tweets = selectTweets(store, edition);
-    const infos = collectInformation(store, tweets);
+    const sites = await readPreferredSites(paths.sites);
+    const infos = collectInformation(store, tweets, sites);
 
     await writeJson(paths.sources, buildSources(store, edition, tweets.length, infos));
-    await writeFile(paths.reading, buildReading(store, edition, tweets.length, infos, published), "utf8");
+    await writeFile(paths.reading, buildReading(store, edition, tweets.length, infos, sites, published), "utf8");
 }
 
 /**
@@ -133,12 +135,13 @@ function isFrozen(sources, edition) {
  * Informations utiles, des plus relayées aux moins relayées.
  * @param {TweetStore} store
  * @param {import("./syndication.mjs").Tweet[]} tweets
+ * @param {string[]} sites   Sites préférés
  * @returns {Information[]}
  */
-export function collectInformation(store, tweets) {
+export function collectInformation(store, tweets, sites) {
     const groups = groupTweets(tweets, (tweet) => findArticles(store, tweet));
     const stories = buildStories(groups)
-        .map((story) => describeStory(story))
+        .map((story) => describeStory(story, sites))
         .sort((a, b) => b.sourceCount - a.sourceCount || a.infos[0].latestAt.localeCompare(b.infos[0].latestAt));
 
     return stories.flatMap((story) => story.infos).filter(isUseful);
@@ -147,15 +150,16 @@ export function collectInformation(store, tweets) {
 /**
  * Compte les sources du sujet entier : reprises, relais et formulations différentes.
  * @param {TweetGroup[]} groups
+ * @param {string[]} sites
  * @returns {{sourceCount: number, infos: Information[]}}
  */
-function describeStory(groups) {
+function describeStory(groups, sites) {
     const tweets = groups.flatMap((group) => [...group.tweets, ...group.relays]);
     const sourceCount = countSources(tweets);
     const storyNumber = groups[0].lead.number;
     return {
         sourceCount,
-        infos: groups.map((group) => createInformation(group, sourceCount, storyNumber)),
+        infos: groups.map((group) => createInformation(group, sourceCount, storyNumber, sites)),
     };
 }
 
@@ -163,14 +167,20 @@ function describeStory(groups) {
  * @param {TweetGroup} group
  * @param {number} sourceCount
  * @param {number} storyNumber
+ * @param {string[]} sites
  * @returns {Information}
  */
-function createInformation(group, sourceCount, storyNumber) {
+function createInformation(group, sourceCount, storyNumber, sites) {
+    const ranked = group.articles
+        .map((article) => ({ article, rank: findPreferenceRank(article.url, sites) }))
+        .sort((a, b) => (a.rank === b.rank ? 0 : a.rank - b.rank));
+
     return {
         group,
         sourceCount,
         storyNumber,
-        articles: [...group.articles].sort((a, b) => isPreferredSite(b.url) - isPreferredSite(a.url)),
+        articles: ranked.map(({ article }) => article),
+        hasPreferredArticle: ranked.length > 0 && ranked[0].rank !== Infinity,
         latestAt: group.tweets.at(-1).created_at,
     };
 }
@@ -183,17 +193,6 @@ function isUseful({ group, articles }) {
     return group.text.length >= MIN_TEXT_LENGTH
         || (!group.subject && cleanQuote(group.lead).length >= MIN_TEXT_LENGTH)
         || (!group.subject && articles.some((article) => article.title !== ""));
-}
-
-/**
- * Rang de la rubrique : 2 prioritaire, 1 reprise, 0 source unique.
- * @param {Information} info
- */
-function findRank({ sourceCount }) {
-    if (sourceCount >= PRIORITY_SOURCES) {
-        return 2;
-    }
-    return sourceCount > 1 ? 1 : 0;
 }
 
 // ---------------------------------------------------------------------------
@@ -253,33 +252,30 @@ function describePost(tweet, role) {
  * @param {Edition} edition
  * @param {number} postCount
  * @param {Information[]} infos
+ * @param {string[]} sites
  * @param {PublishedEdition|null} previous   Dernière édition de 20 h en ligne
  * @returns {string}
  */
-export function buildReading(store, edition, postCount, infos, previous) {
+export function buildReading(store, edition, postCount, infos, sites, previous) {
     const parts = [
-        buildHeader(store, edition, postCount, infos.length),
+        buildHeader(store, edition, postCount, infos.length, sites),
         ...buildPreviousTopics(edition, previous),
-        ...buildSection(`PRIORITAIRES (${PRIORITY_SOURCES} sources ou plus)`, infos, 2),
-        ...buildSection("REPRISES (2 sources)", infos, 1),
-        ...buildSection("UNE SEULE SOURCE", infos, 0),
+        "## INFOS",
+        ...buildLines(infos),
     ];
     return `${parts.join("\n")}\n`;
 }
 
 /**
- * @param {string} title
+ * Les lignes d'un même sujet se suivent ; « ↳ » les rattache à la première.
  * @param {Information[]} infos
- * @param {number} rank
  * @returns {string[]}
  */
-function buildSection(title, infos, rank) {
-    const selected = infos.filter((info) => findRank(info) === rank);
-    const lines = selected.map((info, index) => {
-        const isContinuation = selected[index - 1]?.storyNumber === info.storyNumber;
+function buildLines(infos) {
+    return infos.map((info, index) => {
+        const isContinuation = infos[index - 1]?.storyNumber === info.storyNumber;
         return `${isContinuation ? "  ↳ " : ""}${describeInformation(info, isContinuation)}`;
     });
-    return lines.length === 0 ? [] : [`## ${title}`, ...lines];
 }
 
 /**
@@ -287,14 +283,16 @@ function buildSection(title, infos, rank) {
  * @param {Edition} edition
  * @param {number} postCount
  * @param {number} infoCount
+ * @param {string[]} sites
  */
-function buildHeader(store, edition, postCount, infoCount) {
+function buildHeader(store, edition, postCount, infoCount, sites) {
     const lines = [
         `# Le Phare, édition ${edition.date} ${edition.hour} h`,
         `Période : ${formatParis(edition.start)} → ${formatParis(edition.end)} (Paris). Dernier relevé : ${formatParis(store.updated_at)}.`,
         `${postCount} posts, ${infoCount} infos, des plus reprises aux moins reprises.`,
-        "Format : numéro, « + » si un article est lié, « ★ » s'il vient d'une source préférée, « xN » pour N sources distinctes sur le sujet, heure, « @compte : » si c'est le propos d'une personne, texte, « // » résumé de l'article, « <adresse> » de l'article à lire. « ↳ » : même sujet que la ligne du dessus.",
+        "Format : numéro, « + » si un article est lié, « ★ » s'il vient d'un site préféré, « xN » pour N sources distinctes sur le sujet, heure, « @compte : » si c'est le propos d'une personne, texte, « // » résumé de l'article, « <adresse> » de l'article à lire. « ↳ » : même sujet que la ligne du dessus.",
         "Si deux bilans diffèrent, l'heure la plus tardive fait foi.",
+        `Sites préférés, dans l'ordre : ${sites.join(", ")}.`,
     ];
 
     const coverage = describeCoverage(store, edition);
@@ -321,16 +319,18 @@ function buildPreviousTopics(edition, previous) {
     }
 
     const topics = previous.sections.flatMap((section) => section.topics);
-    const wordCount = topics.reduce((total, topic) => total + countWords(topic), 0);
+    const essential = (previous.essential ?? []).map(({ text }) => text);
+    const visible = countWords([...essential, ...topics.flatMap(({ title, summary }) => [title, summary])]);
+    const details = countWords(topics.flatMap(({ detail }) => detail));
     return [
-        `## SUJETS DE LA VEILLE (${wordCount} mots déjà en ligne)`,
+        `## SUJETS DE LA VEILLE (déjà en ligne : ${visible} mots visibles, ${visible + details} avec les détails)`,
         ...topics.map((topic) => `${topic.id} | ${topic.title} | ${firstSentence(topic.summary)}`),
     ];
 }
 
-/** @param {PublishedTopic} topic */
-function countWords(topic) {
-    return [topic.title, topic.summary, ...topic.detail].join(" ").split(/\s+/).length;
+/** @param {string[]} texts */
+function countWords(texts) {
+    return texts.join(" ").split(/\s+/).filter(Boolean).length;
 }
 
 /** @param {string} text */
@@ -342,9 +342,8 @@ function firstSentence(text) {
  * @param {Information} info
  * @param {boolean} isContinuation   La ligne précédente donne déjà le nombre de sources
  */
-function describeInformation({ group, sourceCount, articles, latestAt }, isContinuation) {
+function describeInformation({ group, sourceCount, articles, hasPreferredArticle, latestAt }, isContinuation) {
     const [article] = articles;
-    const hasPreferredArticle = article !== undefined && isPreferredSite(article.url);
 
     const marks = [`${group.lead.number}${article ? "+" : ""}${hasPreferredArticle ? "★" : ""}`];
     if (sourceCount > 1 && !isContinuation) {

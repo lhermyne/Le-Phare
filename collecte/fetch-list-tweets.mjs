@@ -38,7 +38,7 @@ const SCRIPT_DIR = dirname(fileURLToPath(import.meta.url));
  * @typedef {Object} Options
  * @property {string} listId
  * @property {number} hours
- * @property {{tweets: string, reading: string, sources: string, compact: string, gaps: string, published: string}} paths
+ * @property {{tweets: string, reading: string, sources: string, compact: string, gaps: string, published: string, sites: string}} paths
  */
 
 /** @returns {Options} */
@@ -67,6 +67,7 @@ function readOptions() {
             compact: join(dataDir, "tweets-compact.json"),
             gaps: join(dataDir, "gaps.json"),
             published: join(dataDir, "..", "site", "brief.json"),
+            sites: join(dataDir, "..", "redaction", "sites-preferes.txt"),
         },
     };
 }
