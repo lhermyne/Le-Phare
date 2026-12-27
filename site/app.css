@@ -378,3 +378,8 @@ html{scroll-padding-top:122px}
  html{scroll-padding-top:102px}
 }
 @media(prefers-reduced-motion:reduce){.compact-brand{transition:none!important}}
+
+#edition-info .coverage-note{padding:2px 0;font-size:11px;border-bottom:1px solid var(--filet)}
+#edition-info .coverage-note summary{min-height:26px;padding:0;gap:5px}
+#edition-info .coverage-note summary b{font:500 11px/1.3 Libre Franklin,Arial,sans-serif}
+#edition-info .coverage-note summary svg{width:13px;height:13px}

@@ -661,8 +661,9 @@ let refreshNavigation;
       const notice=[view.notice,view.isSample?'Édition de démonstration':''].filter(Boolean).join(' ');
       const last=asText((view.update||view.base).lastCollection);
       const gaps=view.alert.match(/\d\d h \d\d à \d\d h \d\d/g)||[];
-      const label=gaps.length?' · '+gaps.length+' créneau'+(gaps.length>1?'x':'')+' à vérifier':'';
+      const label=gaps.length?' · '+gaps.length+' créneau'+(gaps.length>1?'x':''):'';
       const coverage=view.alert
+        .replace(/Données du fil arrêtées à [^.]+\. Les publications /g,'').replace(/ ne sont pas couvertes\./g,'.')
         .replace(/Publications potentiellement manquantes /g,'')
         .replace(/Couverture déclarée incomplète\.\s*/g,'')
         .replace(/Couverture déclarée incomplète sur 24 h\. Aucun créneau manquant localisé dans cette fenêtre\./g,'Signal incomplet sur 24 h, sans trou localisé.')
