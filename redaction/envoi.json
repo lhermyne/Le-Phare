@@ -1,228 +1,352 @@
 {
-  "date": "2026-12-26",
-  "edition": 20,
-  "revision": "43d67941187a0ce72348378e903d8fe61793244a",
+  "date": "2026-12-27",
+  "edition": 8,
+  "revision": "04d526b583a9e6fb363a75c4e655e17a6360e85b",
   "essential": [
     {
-      "ref": "blocage-ou-va-ma-france",
-      "text": "La justice ordonne le blocage de tout le site « Où va ma France ? », consacré à l’immigration et à la délinquance."
+      "ref": "asile-roissy",
+      "text": "À Roissy, un rapport sénatorial décrit les limites juridiques de l’hébergement des demandeurs d’asile à la frontière."
     },
     {
-      "ref": "finlande-russie",
-      "text": "La Finlande enquête sur une intrusion présumée d’un avion russe, deux jours après avoir abattu un missile."
+      "ref": "classement-personnalites",
+      "text": "Dans le classement CSA des personnalités préférées, Marine Le Pen est cinquième et Jordan Bardella dixième."
     },
     {
-      "ref": "ukraine-kiev",
-      "text": "À Kiev, 3 000 immeubles sont sans chauffage après la reprise des frappes russes."
+      "ref": "glucksmann-tribune",
+      "text": "Une tribune de 140 militants socialistes critique le parallèle établi par Raphaël Glucksmann entre LFI et le RN."
     },
     {
-      "ref": "houthis-riyad",
-      "text": "Un missile houthi intercepté au-dessus de Riyad fait deux morts et 24 blessés."
+      "ref": "budget-entreprises",
+      "text": "Le budget 2027 prévoit 13,2 milliards d’euros de prélèvements supplémentaires pour les entreprises, selon Bercy."
     },
     {
-      "ref": "tchad-boko-haram",
-      "text": "Au Tchad, Boko Haram tue au moins 56 soldats."
+      "ref": "drone-pologne",
+      "text": "Un drone probablement russe s’est écrasé dans le sud-est de la Pologne après une brève incursion."
     },
     {
-      "ref": "cuba-navire-americain",
-      "text": "Cuba renforce sa défense alors qu’un navire de guerre américain croise au large."
+      "ref": "secheresse-communes",
+      "text": "Plus de 2 000 communes supplémentaires sont reconnues en catastrophe naturelle pour la sécheresse."
     },
     {
-      "ref": "pantin-mise-en-examen",
-      "text": "À Pantin, le suspect de la défenestration des jumelles est mis en examen et écroué."
+      "ref": "paris-interpellations",
+      "text": "La préfecture de police annonce 28 interpellations après des dégradations à Paris."
     },
     {
-      "ref": "garantie-emeutes",
-      "text": "La garantie émeutes, financée par les assurances, entre en vigueur au 1er janvier."
-    },
-    {
-      "ref": "dette-mission-bercy",
-      "text": "Avec une dette à 119,6 % du PIB, Bercy missionne quatre économistes."
-    },
-    {
-      "ref": "ebola-rdc",
-      "text": "En RDC, Ebola a fait plus de 7 000 morts."
+      "ref": "riner-guadeloupe",
+      "text": "Teddy Riner présente en Guadeloupe ses priorités pour les territoires ultramarins."
     }
   ],
   "sections": [
     {
-      "id": "libertes",
-      "title": "Libertés",
+      "id": "politique",
+      "title": "Politique",
       "topics": [
         {
-          "id": "blocage-ou-va-ma-france",
-          "title": "La justice ordonne le blocage du site « Où va ma France ? »",
-          "summary": "Le tribunal judiciaire de Paris a ordonné aux principaux opérateurs de bloquer l’ensemble du site, qui cartographiait des données sur l’immigration et la délinquance. Le jugement, daté du 9 décembre et rendu public le 22, retient des contenus « susceptibles de constituer » une provocation à la discrimination, à la haine et à la violence.",
+          "id": "classement-personnalites",
+          "title": "Le classement CSA fait une place accrue aux figures politiques",
+          "summary": "Le classement des personnalités préférées des Français réalisé par CSA pour le JDD place Jean-Jacques Goldman en tête, devant Zinédine Zidane et Léon Marchand. Marine Le Pen arrive cinquième et Jordan Bardella dixième. Sarah Knafo et Jean-Luc Mélenchon entrent dans le groupe des cinquante premiers. Ce palmarès mesure les personnalités appréciées ou jugées importantes, sans constituer une intention de vote pour la présidentielle.",
           "detail": [
-            "La demande émanait du parquet de Paris. Le juge civil reproche notamment au site de présenter les étrangers comme une menace criminelle et démographique, de corréler des données sans méthode et de justifier la « remigration ».",
-            "Il ne s’agit pas d’une condamnation pénale et le créateur du site n’était pas partie à la procédure. Des opposants à la décision y voient une censure ; des élus et des associations à l’origine de signalements réclamaient une intervention."
+            "Selon les résultats publiés le 26 décembre, Robert Ménard est 25e et Sarah Knafo 33e. Mélenchon se classe 43e. Au-delà des cinquante premiers, David Lisnard figure au 73e rang, Éric Zemmour au 87e et Bruno Retailleau au 100e.",
+            "CSA a interrogé 1 016 personnes âgées de 15 ans et plus du 10 au 15 décembre. Après une première évaluation des personnalités proposées, les répondants sélectionnent dix noms parmi celles qu’ils apprécient ou jugent importantes."
           ],
           "posts": [
             {
-              "heure": "2026-12-26 13:54",
-              "compte": "Psyhodelik",
-              "extrait": "La justice demande le blocage"
+              "heure": "2026-12-27 05:34",
+              "compte": "Le Parisien | politique",
+              "extrait": "Sondage présidentielle 2027 : Marine Le Pen, Jordan Bardella, Jean-Luc Mélenchon… ces politiques par"
             },
             {
-              "heure": "2026-12-25 23:57",
-              "compte": "Jean-Yves Le Gallou",
-              "extrait": "Un juge seul a ordonné à Orange"
+              "heure": "2026-12-27 05:44",
+              "compte": "Le Parisien",
+              "extrait": "Sondage présidentielle 2027 : Marine Le Pen, Jordan Bardella, Jean-Luc Mélenchon… ces politiques par"
+            },
+            {
+              "heure": "2026-12-27 06:57",
+              "compte": "Europe 1",
+              "extrait": "Personnalités préférées des Français : Jean-Jacques Goldman toujours en tête, les sportifs et les po"
             }
           ],
           "articles": [
             {
-              "media": "Le Rempart",
-              "title": "La justice fait bloquer MaFrance.app, le site d’« Où va ma France ? »",
-              "url": "https://www.le-rempart.org/articles/671"
+              "media": "Le JDD",
+              "title": "Top 50 du JDD : Le Pen et Bardella dominent, Mélenchon signe une percée",
+              "url": "https://www.lejdd.fr/politique/top-50-du-jdd-le-pen-et-bardella-dominent-melenchon-signe-une-percee-192282"
             },
             {
-              "media": "TSA",
-              "title": "France : un site qui cartographiait les musulmans bloqué",
-              "url": "https://www.tsa-algerie.com/france-la-plateforme-dextreme-droite-qui-cartographiait-les-musulmans-bloquee/"
+              "media": "Le Parisien",
+              "title": "Sondage présidentielle 2027 : ces politiques parmi les personnalités préférées des Français",
+              "url": "https://www.leparisien.fr/elections/presidentielle/sondage-presidentielle-2027-marine-le-pen-jordan-bardella-jean-luc-melenchon-ces-politiques-parmi-les-personnalites-preferees-des-francais-27-12-2026-XXFNJJGEUVCC5JRAFUDOEEOSGQ.php"
+            }
+          ]
+        },
+        {
+          "id": "glucksmann-tribune",
+          "title": "Des militants socialistes contestent le parallèle de Glucksmann entre LFI et le RN",
+          "summary": "Une tribune publiée dans Libération le 26 décembre et signée par 140 militants socialistes critique le rapprochement rhétorique fait par Raphaël Glucksmann entre La France insoumise et le Rassemblement national. Les signataires jugent cette comparaison préjudiciable à la stratégie de rassemblement de la gauche. Elle intervient après le meeting du candidat à la présidentielle du 6 décembre, au cours duquel il avait rejeté l’hypothèse d’un second tour opposant Jean-Luc Mélenchon à Marine Le Pen.",
+          "detail": [
+            "Les auteurs estiment que la formule fragilise le front républicain et risque d’accentuer les divisions à gauche. Parmi eux figurent des élus locaux et d’anciens maires, selon les comptes rendus de la tribune.",
+            "Glucksmann avait indiqué considérer l’arrivée de l’extrême droite au pouvoir comme la menace principale, tout en maintenant ses distances avec LFI. Le coordinateur de LFI, Manuel Bompard, a salué le texte des militants socialistes."
+          ],
+          "posts": [
+            {
+              "heure": "2026-12-26 23:52",
+              "compte": "Le Parisien | politique",
+              "extrait": "« Une faute morale » : Raphaël Glucksmann critiqué par des militants socialistes après avoir mis « u"
+            },
+            {
+              "heure": "2026-12-27 02:24",
+              "compte": "Le Parisien",
+              "extrait": "« Une faute morale » : Raphaël Glucksmann critiqué par des militants socialistes après avoir mis « u"
+            }
+          ],
+          "articles": [
+            {
+              "media": "Le Parisien",
+              "title": "« Une faute morale » : Raphaël Glucksmann critiqué par des militants socialistes",
+              "url": "https://www.leparisien.fr/elections/presidentielle/une-faute-morale-raphael-glucksmann-critique-par-des-militants-socialistes-apres-avoir-mis-un-signe-egal-entre-lfi-et-lextreme-droite-26-12-2026-EPD6UFZDRFGBRMTQA2LEFJFPLY.php"
+            },
+            {
+              "media": "Le HuffPost",
+              "title": "Dans une tribune parue dans Libération, 140 militants socialistes dénoncent la faute morale de Raphaël Glucksmann",
+              "url": "https://www.huffingtonpost.fr/politique/article/dans-une-tribune-parue-dans-liberation-140-militants-socialistes-denoncent-la-faute-morale-de-raphael-glucksmann_378844.html"
+            }
+          ]
+        },
+        {
+          "id": "riner-guadeloupe",
+          "title": "Teddy Riner lance ses meetings de campagne en Guadeloupe",
+          "summary": "Teddy Riner a tenu le 26 décembre en Guadeloupe son premier grand meeting dans la perspective de la présidentielle de 2027. Le judoka a placé l’accès à l’eau au centre de ses propositions pour l’archipel et défendu sa légitimité à se présenter. Il a annoncé vouloir engager un plan de l’eau sur cinq ans s’il était élu, avec une participation d’entreprises françaises et une maîtrise publique du dispositif.",
+          "detail": [
+            "Le candidat a également évoqué les conséquences de la pollution au chlordécone et l’accompagnement des habitants dans leurs démarches d’indemnisation. Il a cité les apprentissages fondamentaux et la pratique sportive parmi ses priorités éducatives.",
+            "Le Monde rapporte qu’environ 400 personnes assistaient à la réunion aux Abymes. Des élus locaux ont évoqué la recherche des parrainages nécessaires pour figurer sur le bulletin de vote. La visite doit se poursuivre dimanche par des rencontres avec des acteurs économiques et associatifs."
+          ],
+          "posts": [
+            {
+              "heure": "2026-12-27 07:38",
+              "compte": "Sud Radio",
+              "extrait": "🔴Présidentielle 2027 : Teddy Riner tente de relancer sa campagne en Guadeloupe https://www.sudradio"
+            }
+          ],
+          "articles": [
+            {
+              "media": "Outre-mer La 1ère",
+              "title": "Présidentielle 2027 : Teddy Riner relance sa campagne en Guadeloupe et fait de l’eau sa priorité",
+              "url": "https://la1ere.franceinfo.fr/guadeloupe/presidentielle-2027-teddy-riner-relance-sa-campagne-en-guadeloupeet-fait-de-l-eau-sa-priorite-pour-le-territoire-1770959.html"
+            },
+            {
+              "media": "Le Monde",
+              "title": "Présidentielle 2027 : Teddy Riner en Guadeloupe pour relancer sa campagne",
+              "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/27/presidentielle-2027-teddy-riner-en-guadeloupe-pour-relancer-sa-campagne_6825757_6205049.html"
             }
           ]
         }
       ]
     },
     {
-      "id": "securite",
-      "title": "Sécurité et justice",
+      "id": "institutions",
+      "title": "Institutions et libertés",
       "topics": [
         {
-          "id": "pantin-mise-en-examen",
-          "title": "Jumelles défenestrées à Pantin : le suspect mis en examen et écroué",
-          "summary": "L’homme de 48 ans soupçonné d’avoir défenestré mercredi les jumelles de trois mois de son ancienne compagne a été mis en examen pour meurtre et tentatives de meurtre, puis placé en détention provisoire.",
+          "id": "asile-roissy",
+          "title": "À Roissy, les sénateurs signalent les départs de demandeurs d’asile hébergés",
+          "summary": "Un rapport sénatorial enregistré le 19 novembre décrit une difficulté d’application de la procédure d’asile à la frontière à Roissy. Selon les rapporteurs, l’absence d’adaptation législative française empêche de restreindre la liberté de circulation des demandeurs hébergés dans un lieu dédié, sauf menace pour l’ordre public. Le ministère de l’Intérieur leur a indiqué qu’au 30 septembre, 64 % des personnes ayant rejoint cet hébergement étaient considérées comme en fuite.",
           "detail": [
-            "Une enfant est morte et sa sœur restait en réanimation, avec un pronostic vital engagé. La mise en examen vise aussi une tentative de meurtre sur la mère.",
-            "Le suspect, qui n’est pas le père des enfants, conteste les faits malgré des témoignages concordants. Il reste présumé innocent."
+            "La procédure européenne applicable depuis le 12 juin prévoit un examen au fond dans un délai maximal de douze semaines. Les rapporteurs précisent que les demandeurs doivent signer un registre de présence et qu’une absence de plus de 48 heures vaut retrait implicite de la demande.",
+            "Le rapport indique que seules sept procédures de retour à la frontière étaient arrivées à leur terme au 18 novembre. Le taux de 64 % porte sur les personnes entrées dans l’hébergement. Les sénateurs soulignent qu’il ne compte pas les départs antérieurs à leur arrivée ni certains départs ultérieurs."
           ],
           "posts": [
             {
-              "heure": "2026-12-26 15:08",
-              "compte": "Europe 1",
-              "extrait": "le suspect mis en examen pour meurtre"
+              "heure": "2026-12-27 06:57",
+              "compte": "Le JDD",
+              "extrait": "Immigration : à Roissy, la zone d’attente que les demandeurs d’asile peuvent quitter librement https"
+            }
+          ],
+          "articles": [
+            {
+              "media": "Sénat",
+              "title": "Avis sur la mission Immigration, asile et intégration, 19 novembre 2026",
+              "url": "https://www.senat.fr/rap/a26-162-2/a26-162-21.pdf"
             },
             {
-              "heure": "2026-12-26 15:08",
+              "media": "Le JDD",
+              "title": "Immigration : à Roissy, la zone d’attente que les demandeurs d’asile peuvent quitter librement",
+              "url": "https://www.lejdd.fr/Societe/immigration-a-roissy-la-zone-dattente-que-les-demandeurs-dasile-peuvent-quitter-librement-192312"
+            }
+          ]
+        },
+        {
+          "id": "lunettes-meta",
+          "title": "Aux Pays-Bas, un juge interdit provisoirement la vente des lunettes Meta",
+          "summary": "Le tribunal d’Amsterdam a interdit le 24 décembre la vente aux Pays-Bas de lunettes connectées de Meta. Le juge des référés a également interdit à l’entreprise de traiter des enregistrements de résidents néerlandais pour entraîner ses modèles d’intelligence artificielle. La décision porte sur les risques pour la vie privée des personnes susceptibles d’être filmées par les utilisateurs. Elle ne s’applique pas automatiquement à la France, où les lunettes restent commercialisées.",
+          "detail": [
+            "Le jugement relève que la caméra et son voyant lumineux peuvent passer inaperçus. Le tribunal estime que l’usage courant de ces appareils risque de porter atteinte à la vie privée de tiers, y compris dans des espaces ouverts au public.",
+            "Les appareils déjà vendus ne doivent pas être modifiés au titre de cette décision. Meta conteste l’évaluation du fonctionnement de ses produits et de leurs protections. En France, le parquet de Paris avait annoncé en septembre des enquêtes après des plaintes de femmes filmées dans la rue, sans préciser la marque des appareils."
+          ],
+          "posts": [
+            {
+              "heure": "2026-12-27 06:33",
               "compte": "Le Parisien",
-              "extrait": "Il est placé en détention provisoire"
+              "extrait": "Interdites aux Pays-Bas, bannies dans l’enceinte de Westminster et dans les parcs norvégiens..."
             }
           ],
           "articles": [
             {
-              "media": "Crimesite",
-              "title": "Bébés défenestrés à Pantin : le suspect mis en examen pour meurtre",
-              "url": "https://crimesite.com/fr/bebes-defenestres-a-pantin-le-suspect-mis-en-examen-pour-meurtre-65942183"
+              "media": "Tribunal d’Amsterdam",
+              "title": "Verkoop Meta-bril in Nederland verboden, 24 décembre 2026",
+              "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden"
+            },
+            {
+              "media": "Les Numériques",
+              "title": "La justice interdit la vente des lunettes Meta aux Pays-Bas",
+              "url": "https://www.lesnumeriques.com/lunette-connectee/les-gens-ne-peuvent-plus-etre-librement-eux-memes-la-justice-interdit-la-vente-des-lunettes-meta-aux-pays-bas-n270021.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "france",
+      "title": "France et territoires",
+      "topics": [
+        {
+          "id": "paris-interpellations",
+          "title": "Paris : 28 interpellations après des dégradations",
+          "summary": "La préfecture de police de Paris a annoncé samedi 26 décembre 28 interpellations après des dégradations et des incivilités dans les rues de la capitale. Elle avait signalé la circulation sur les réseaux sociaux d’appels à des rassemblements non déclarés. Selon la préfecture, les interventions ont permis un retour au calme en fin de journée. Les circonstances individuelles des interpellations et les éventuelles suites judiciaires ne sont pas précisées dans le communiqué.",
+          "detail": [
+            "Des vidéos diffusées en ligne montrent notamment des rassemblements aux abords du canal Saint-Martin, dans les 10e et 11e arrondissements, rapporte Le Monde.",
+            "La préfecture distingue les appels diffusés en ligne des actes constatés dans les rues. Le nombre annoncé correspond aux personnes interpellées, sans préjuger de leur responsabilité pénale."
+          ],
+          "posts": [
+            {
+              "heure": "2026-12-27 06:15",
+              "compte": "Alain Weber",
+              "extrait": "Rien ne va plus… décidément !"
+            }
+          ],
+          "articles": [
+            {
+              "media": "Le Monde",
+              "title": "À Paris, 28 personnes interpellées après des dégradations lors de manifestations sauvages",
+              "url": "https://www.lemonde.fr/societe/article/2026/12/26/a-paris-28-personnes-interpellees-apres-des-degradations-lors-de-manifestations-sauvages-annonce-la-prefecture-de-police_6825520_3224.html"
+            },
+            {
+              "media": "Le Parisien",
+              "title": "Paris : 28 interpellations ce samedi après des manifestations sauvages",
+              "url": "https://www.leparisien.fr/paris-75/paris-28-interpellations-ce-samedi-26-decembre-apres-des-manifestations-sauvages-relayees-sur-les-reseaux-sociaux-26-12-2026-4IX4YS4GGRHHRCE4SSCS6ULHLQ.php"
             }
           ]
         },
         {
-          "id": "villejuif-fusillade",
-          "title": "Villejuif : un mort et un blessé grave par balles le jour de Noël",
-          "summary": "Des tirs rue Youri-Gagarine ont fait un mort et un blessé grave vendredi en fin de matinée. Plusieurs suspects ont pris la fuite.",
+          "id": "secheresse-communes",
+          "title": "Sécheresse : plus de 2 000 communes supplémentaires reconnues en catastrophe naturelle",
+          "summary": "Un arrêté publié au Journal officiel le 24 décembre reconnaît l’état de catastrophe naturelle pour des mouvements de terrain liés à la sécheresse et à la réhydratation des sols en 2026. Selon le décompte de l’Observatoire sécheresse et habitat cité par la presse, 2 141 communes de 62 départements sont concernées. Elles s’ajoutent aux 960 communes déjà reconnues par un arrêté publié en novembre, portant le total recensé à 3 101.",
           "detail": [
-            "Le parquet de Créteil a ouvert une enquête. La piste d’un règlement de comptes était examinée."
+            "Le retrait et le gonflement des sols argileux au gré des variations d’humidité peuvent provoquer des fissures dans les bâtiments. Parmi les départements comptant le plus de nouvelles communes reconnues figurent la Moselle, le Cher et la Meurthe-et-Moselle.",
+            "La reconnaissance ouvre la voie à une déclaration auprès de l’assureur pour les dommages concernés. Les habitants doivent vérifier que leur commune et la période du sinistre figurent dans l’arrêté. Franceinfo indique un délai de trente jours après la publication pour effectuer la déclaration."
           ],
           "posts": [
             {
-              "heure": "2026-12-25 22:49",
+              "heure": "2026-12-26 20:01",
               "compte": "Le Parisien",
-              "extrait": "l’effroi après la fusillade mortelle"
+              "extrait": "Plus de 2000 nouvelles communes sont désormais reconnues en état de catastrophe naturelle à cause de"
             }
           ],
           "articles": [
             {
-              "media": "Actu17",
-              "title": "Villejuif : un mort et un blessé grave après des coups de feu en pleine rue",
-              "url": "https://actu17.fr/faits-divers/villejuif-un-mort-et-un-blesse-grave-apres-des-coups-de-feu-en-pleine-rue.html"
+              "media": "Franceinfo",
+              "title": "L’état de catastrophe naturelle en raison de la sécheresse de 2026 reconnu pour plus de 2 000 nouvelles communes",
+              "url": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/secheresse/l-etat-de-catastrophe-naturelle-en-raison-de-la-secheresse-de-2026-reconnu-pour-plus-de-2-000-nouvelles-communes-en-france_8345240.html"
+            },
+            {
+              "media": "Le Parisien",
+              "title": "Fissures sur votre maison : plus de 2 000 nouvelles communes reconnues",
+              "url": "https://www.leparisien.fr/environnement/climat/fissures-sur-votre-maison-plus-de-2-000-nouvelles-communes-reconnues-en-catastrophe-naturelle-a-cause-de-la-secheresse-2026-etes-vous-concerne-26-12-2026-7DR24M3XABAGJIU5BCLKMTSM5M.php"
             }
           ]
         },
         {
-          "id": "saint-savournin-agression",
-          "title": "Bouches-du-Rhône : une femme meurt un mois après une attaque au marteau",
-          "summary": "Véronique Bruno, agressée devant son domicile à Saint-Savournin le 26 novembre, est morte à l’hôpital le 23 décembre.",
+          "id": "joy-recherches",
+          "title": "Disparition de Joy : les recherches se poursuivent en Meurthe-et-Moselle",
+          "summary": "Les recherches pour retrouver Joy, 15 ans, doivent se poursuivre dimanche 27 décembre après une battue organisée la veille à Bauzemont, en Meurthe-et-Moselle. L’adolescente a quitté le domicile familial dans la nuit du 23 au 24 décembre. Une enquête pour disparition inquiétante est conduite sous l’autorité du procureur de Nancy. Les gendarmes privilégient la piste accidentelle tout en indiquant ne pas exclure les autres hypothèses.",
           "detail": [
-            "Trois personnes avaient été attaquées, dont son mari. Un passant avait maîtrisé l’agresseur présumé, un habitant du village placé ensuite en garde à vue."
+            "Environ 60 gendarmes et plus de 250 bénévoles ont participé aux recherches samedi, selon l’AFP. Des effets personnels, dont la trottinette et le téléphone de l’adolescente, ont été retrouvés près du canal ou dans l’eau, d’après les comptes rendus de presse.",
+            "La battue citoyenne a été encadrée par les gendarmes. Les autorités invitent les personnes disposant d’informations à contacter la gendarmerie de Lunéville. Aucun dénouement n’était annoncé dans les articles consultés au bouclage."
           ],
           "posts": [
             {
-              "heure": "2026-12-26 18:16",
+              "heure": "2026-12-26 21:19",
               "compte": "Le Parisien",
-              "extrait": "Véronique est morte un mois après l’attaque"
-            }
-          ],
-          "articles": [
+              "extrait": "Téléphone retrouvé, recherches, enquête… ce que l’on sait de la disparition de Joy Valentin, 15 ans,"
+            },
             {
-              "media": "Actu17",
-              "title": "Saint-Savournin : agressée à coups de marteau devant chez elle, une femme décède",
-              "url": "https://actu17.fr/faits-divers/saint-savournin-agressee-a-coups-de-marteau-devant-chez-elle-une-femme-decede.html"
-            }
-          ]
-        },
-        {
-          "id": "kessaci-menaces",
-          "title": "Amine Kessaci de nouveau menacé après son soutien à Raphaël Glucksmann",
-          "summary": "Un message adressé sur X à la DZ Mafia a visé le militant marseillais contre le narcotrafic, dont deux frères ont été tués.",
-          "detail": [
-            "Raphaël Glucksmann a dénoncé un appel au meurtre et demandé des sanctions contre les auteurs ainsi que la suppression des comptes de groupes mafieux."
-          ],
-          "posts": [
+              "heure": "2026-12-26 21:45",
+              "compte": "Europe 1",
+              "extrait": "Meurthe-et-Moselle : Joy, l'adolescente disparue, reste introuvable, la piste accidentelle privilégi"
+            },
             {
-              "heure": "2026-12-26 03:42",
-              "compte": "Le Parisien | politique",
-              "extrait": "Amine Kessaci visé par de nouvelles menaces de mort"
-            }
-          ],
-          "articles": [
-            {
-              "media": "Entrevue",
-              "title": "« Il reste encore un frère » : Amine Kessaci visé par un message adressé à la DZ Mafia",
-              "url": "https://entrevue.fr/politique/il-reste-encore-un-frere-amine-kessaci-vise-par-un-message-adresse-a-la-dz/"
-            }
-          ]
-        },
-        {
-          "id": "suez-cyberattaque",
-          "title": "Cyberattaque : les portails d’abonnés de Suez suspendus",
-          "summary": "Suez a confirmé un incident de sécurité sur son portail « Tout sur mon eau » et suspendu l’accès par précaution. Un relevé spécialisé recense 27 portails de services d’eau hors service.",
-          "detail": [
-            "Aucune interruption de la distribution d’eau potable n’a été établie et aucune fuite de données personnelles n’était publiquement confirmée."
-          ],
-          "posts": [
-            {
-              "heure": "2026-12-26 13:28",
-              "compte": "Tribune Populaire🌐",
-              "extrait": "Le piratage de SUEZ prend une ampleur nationale"
-            }
-          ],
-          "articles": [
-            {
-              "media": "FrenchBreaches",
-              "title": "Cyberattaque chez SUEZ : 27 sites d’eau hors service",
-              "url": "https://frenchbreaches.com/blog/cyberattaque-suez-liste-villes-sites-eau-concernes"
-            }
-          ]
-        },
-        {
-          "id": "la-ciotat-piratage",
-          "title": "La Ciotat : le site de la ville piraté le jour de Noël",
-          "summary": "Le site communal affichait encore samedi un message de l’auteur présumé, qui revendique le vol de plus de 11 Go de données, dont des pièces d’identité.",
-          "detail": [
-            "La mairie n’avait pas confirmé le vol de données et les volumes annoncés restent invérifiés. La prudence s’impose face aux messages se présentant comme venant des services municipaux."
-          ],
-          "posts": [
-            {
-              "heure": "2026-12-26 13:34",
+              "heure": "2026-12-26 22:04",
               "compte": "Le Parisien",
-              "extrait": "victime d’un piratage"
+              "extrait": "La battue citoyenne conduite ce samedi par la gendarmerie n’a pas permis de retrouver Joy, l’adolesc"
+            },
+            {
+              "heure": "2026-12-27 06:27",
+              "compte": "Sud Radio",
+              "extrait": "🔴Disparition de Joy en Moselle : l'adolescente disparue toujours introuvable, la piste accidentelle"
+            },
+            {
+              "heure": "2026-12-27 07:07",
+              "compte": "CNEWS",
+              "extrait": "Capitaine Marc Rollang, porte-parole de l’UNPRG et rédacteur à “La voix du gendarme”, détaille le dé"
             }
           ],
           "articles": [
             {
-              "media": "MCE TV",
-              "title": "La Ciotat visée par un piratage revendiquant 11 Go de données",
-              "url": "https://mcetv.ouest-france.fr/2026/la-ciotat-piratage-donnees-pieces-identite/"
+              "media": "Franceinfo",
+              "title": "Enquête ouverte, battue organisée, trottinette retrouvée : disparition de Joy",
+              "url": "https://www.franceinfo.fr/faits-divers/enquete-ouverte-battue-organisee-trottinette-retrouvee-ce-que-l-on-sait-de-la-disparition-de-joy-une-adolescente-de-15-ans-en-meurthe-et-moselle_8345102.html"
+            },
+            {
+              "media": "France 24 avec AFP",
+              "title": "Meurthe-et-Moselle : l’adolescente disparue toujours introuvable",
+              "url": "https://www.france24.com/fr/info-en-continu/20261226-meurthe-et-moselle-l-adolescente-disparue-toujours-introuvable-poursuite-des-recherches-dimanche"
+            }
+          ]
+        },
+        {
+          "id": "eglises-protection",
+          "title": "Des communes renforcent la protection des objets et bâtiments religieux",
+          "summary": "Des communes renforcent la sécurité de leurs églises face aux vols de mobilier et de métaux. Dans le Cantal, la commune de Pleaux a notamment équipé l’église Saint-Sauveur d’une alarme et de vidéoprotection, rapporte Le Parisien le 27 décembre. En Île-de-France, des dizaines de descentes de gouttières en cuivre ont été dérobées au cours du mois de décembre sur des bâtiments religieux.",
+          "detail": [
+            "Les vols de métaux touchent les façades autant que les objets conservés à l’intérieur. Les communes doivent protéger des édifices anciens dont les accès et les équipements compliquent parfois la sécurisation.",
+            "Le ministère de l’Intérieur avait recensé 843 actes antichrétiens en 2025, en hausse de 9 % sur un an. Ce recensement administratif couvre des faits de nature diverse et ne correspond pas au seul nombre de cambriolages d’églises."
+          ],
+          "posts": [
+            {
+              "heure": "2026-12-27 06:58",
+              "compte": "Le Parisien",
+              "extrait": "Cambriolages et dégradations en hausse, marché noir… La difficile protection des églises en France"
+            },
+            {
+              "heure": "2026-12-27 07:23",
+              "compte": "Le Parisien",
+              "extrait": "Dans le Cantal, les églises se barricadent pour protéger leurs trésors des voleurs"
+            }
+          ],
+          "articles": [
+            {
+              "media": "Le Parisien",
+              "title": "Dans le Cantal, les églises se barricadent pour protéger leurs trésors des voleurs",
+              "url": "https://www.leparisien.fr/cantal-15/dans-le-cantal-les-eglises-se-barricadent-pour-proteger-leurs-tresors-des-voleurs-27-12-2026-EJCCQK572BDQTDG5ZPAKGBNYME.php"
+            },
+            {
+              "media": "Le Parisien",
+              "title": "Avant Noël, des dizaines de gouttières volées sur des églises en Île-de-France",
+              "url": "https://www.leparisien.fr/essonne-91/on-vit-dans-un-monde-pas-possible-avant-noel-des-dizaines-de-gouttieres-volees-sur-des-eglises-en-ile-de-france-27-12-2026-3SD5QF6DFVALVFRVMWFXHWFJXE.php"
+            },
+            {
+              "media": "Ministère de l’Intérieur",
+              "title": "Actes antireligieux : tendances 2025",
+              "url": "https://www.interieur.gouv.fr/actualites/communiques-de-presse/actes-antireligieux-tendances-2025"
             }
           ]
         }
@@ -230,198 +354,28 @@
     },
     {
       "id": "economie",
-      "title": "Économie et territoires",
+      "title": "Économie",
       "topics": [
         {
-          "id": "garantie-emeutes",
-          "title": "Émeutes : la nouvelle garantie d’assurance s’appliquera au 1er janvier",
-          "summary": "Le décret publié le 23 décembre crée un mécanisme d’indemnisation géré par la Caisse centrale de réassurance et financé par une contribution prélevée sur les assurances de dommages.",
+          "id": "budget-entreprises",
+          "title": "Le budget 2027 accroît les prélèvements sur les entreprises",
+          "summary": "Le budget adopté avant Noël prévoit un effort fiscal supplémentaire des entreprises en 2027. D’après les chiffres de Bercy rapportés par Le Parisien le 26 décembre, les prélèvements augmenteraient de 13,2 milliards d’euros par rapport à 2026. Le gouvernement vise un déficit public de 5 % du PIB. Le calcul varie selon que sont comptées ou non les contributions exceptionnelles reconduites alors que leur extinction avait été envisagée.",
           "detail": [
-            "La qualification d’émeute suppose plus de 150 participants et un préjudice dépassant un seuil fixé par arrêté. La surprime est plafonnée par la loi à 1,5 %.",
-            "Le dispositif fait débat : ses critiques y voient un transfert du coût des violences vers les assurés."
+            "Le montant atteint 21,2 milliards d’euros en intégrant deux dispositifs reconduits, selon le quotidien. La surtaxe sur l’impôt sur les sociétés des très grands groupes représenterait 6,25 milliards d’euros. La contribution exceptionnelle sur les complémentaires santé est évaluée à 1,1 milliard.",
+            "Le texte budgétaire a été adopté après recours à l’article 49.3 de la Constitution. Des représentants patronaux cités par le journal redoutent des effets sur l’investissement et l’emploi. Ces conséquences restent des anticipations des acteurs interrogés."
           ],
           "posts": [
             {
-              "heure": "2026-12-25 23:13",
-              "compte": "Le Point",
-              "extrait": "nouveau dispositif d’indemnisation des victimes"
-            },
-            {
-              "heure": "2026-12-26 07:00",
-              "compte": "CNEWS",
-              "extrait": "Ce sont les victimes qui vont prioritairement passer à la caisse"
-            }
-          ],
-          "articles": [
-            {
-              "media": "LCP",
-              "title": "Pillages et dégradations du 17 octobre : la garantie émeutes entrera en vigueur le 1er janvier",
-              "url": "https://lcp.fr/actualites/pillages-et-degradations-du-17-octobre-la-garantie-emeutes-entrera-en-vigueur-le-1er"
-            }
-          ]
-        },
-        {
-          "id": "dette-mission-bercy",
-          "title": "Dette publique : Bercy confie une nouvelle mission à quatre économistes",
-          "summary": "Xavier Jaravel, Xavier Ragot, Jean-Luc Tavernier et Natacha Valla doivent proposer des pistes de redressement d’ici au 15 février.",
-          "detail": [
-            "Selon l’Insee, la dette atteignait 3 631,2 milliards d’euros, soit 119,6 % du PIB, à la fin du troisième trimestre."
-          ],
-          "posts": [
-            {
-              "heure": "2026-12-26 10:44",
-              "compte": "Le JDD",
-              "extrait": "Bercy missionne quatre économistes"
-            }
-          ],
-          "articles": [
-            {
-              "media": "Économie Matin",
-              "title": "Dette publique : pourquoi Bercy charge quatre économistes d’étudier la Grèce et l’Italie",
-              "url": "https://www.economiematin.fr/dette-publique-bercy-economistes-grece-italie-reformes-2027"
-            }
-          ]
-        },
-        {
-          "id": "stellantis-arrets",
-          "title": "Stellantis suspendra des lignes à Sochaux et à Rennes en février",
-          "summary": "Annoncée le 24 décembre, la mesure vise à réduire les stocks face à une demande ralentie.",
-          "detail": [
-            "Rennes-La Janais sera à l’arrêt du 1er au 28 février 2027. Sochaux connaîtra sept jours et demi supplémentaires de chômage technique."
-          ],
-          "posts": [
-            {
-              "heure": "2026-12-26 09:28",
-              "compte": "François Asselineau 🇫🇷",
-              "extrait": "Stellantis va arrêter"
-            }
-          ],
-          "articles": [
-            {
-              "media": "Anadolu",
-              "title": "France : Stellantis suspendra sa production à Rennes et à Sochaux en février",
-              "url": "https://www.aa.com.tr/fr/france/france-stellantis-suspendra-sa-production-%C3%A0-rennes-et-%C3%A0-sochaux-en-f%C3%A9vrier/4169964"
-            }
-          ]
-        },
-        {
-          "id": "alpine-a390",
-          "title": "Risque d’incendie : 1 152 Alpine A390 en circulation à immobiliser",
-          "summary": "Renault demande aux propriétaires de ne plus conduire ces véhicules en raison d’un défaut de l’onduleur du moteur arrière.",
-          "detail": [
-            "Ce défaut peut provoquer une surchauffe et un risque d’incendie. Le chiffre de 1 800 véhicules, également diffusé, inclut des voitures qui ne circulent pas."
-          ],
-          "posts": [
-            {
-              "heure": "2026-12-26 13:00",
-              "compte": "Agence France-Presse",
-              "extrait": "a demandé de cesser de conduire plus de 1.100 voitures"
-            }
-          ],
-          "articles": [
-            {
-              "media": "Boursorama avec AFP",
-              "title": "Renault immobilise plus de 1 100 voitures Alpine pour risque d’incendie",
-              "url": "https://www.boursorama.com/bourse/actualites/renault-immobilise-plus-de-1-100-voitures-alpine-pour-risque-d-incendie-1bfac8767cecb58e21d1c15524a2260e"
-            }
-          ]
-        },
-        {
-          "id": "rer-b-interruption",
-          "title": "RER B : plusieurs semaines de réparations entre Antony et Le Guichet",
-          "summary": "Aucune date de reprise n’est fixée après l’incendie survenu le 19 décembre dans un local de signalisation à Massy-Palaiseau.",
-          "detail": [
-            "De nombreux câbles ont brûlé. La RATP devait faire un nouveau point en début de semaine prochaine."
-          ],
-          "posts": [
-            {
-              "heure": "2026-12-26 19:17",
+              "heure": "2026-12-26 20:24",
               "compte": "Le Parisien",
-              "extrait": "pas de reprise du trafic en vue entre Antony et Le Guichet"
+              "extrait": "Surtaxe, charges sociales… Comment les entreprises vont massivement contribuer au budget 2027"
             }
           ],
           "articles": [
             {
-              "media": "Sortiraparis",
-              "title": "RER B : le point sur la coupure entre Antony et Le Guichet avant le Nouvel An",
-              "url": "https://www.sortiraparis.com/actualites/a-paris/articles/361976-rer-b-le-point-sur-la-coupure-entre-antony-et-le-guichet-avant-le-nouvel-an"
-            }
-          ]
-        },
-        {
-          "id": "sainte-soline-derogation",
-          "title": "Sainte-Soline : l’État ouvre la voie au remplissage de la réserve d’eau",
-          "summary": "Les préfectures concernées ont accordé une dérogation à la protection d’espèces d’oiseaux, assortie de mesures d’évitement et de compensation.",
-          "detail": [
-            "Une autorisation de prélèvement reste attendue. Les partisans des réserves y voient une assurance contre la sécheresse ; les opposants dénoncent un accaparement de l’eau et des recours sont envisagés."
-          ],
-          "posts": [
-            {
-              "heure": "2026-12-26 12:13",
-              "compte": "Le JDD",
-              "extrait": "l’État ouvre la voie au remplissage de la mégabassine"
-            }
-          ],
-          "articles": [
-            {
-              "media": "Ouest-France",
-              "title": "« Bassines » : feu vert au remplissage à Sainte-Soline, « passage en force » selon les opposants",
-              "url": "https://www.ouest-france.fr/environnement/eau/mega-bassine/bassines-feu-vert-au-remplissage-a-sainte-soline-passage-en-force-selon-les-opposants-007ce254-ff95-11f1-941a-fad2d65d6924"
-            }
-          ]
-        },
-        {
-          "id": "bhv-fermeture",
-          "title": "Le BHV Marais et le BHV Parly 2 ferment dimanche soir",
-          "summary": "Les deux magasins baisseront définitivement le rideau le 27 décembre, deux semaines plus tôt que prévu.",
-          "detail": [
-            "La société exploitante est en redressement judiciaire. Environ 650 salariés sont concernés et le tribunal doit statuer le 11 janvier."
-          ],
-          "posts": [
-            {
-              "heure": "2026-12-26 10:47",
-              "compte": "Boulevard Voltaire",
-              "extrait": "BHV Paris, c’est fini"
-            }
-          ],
-          "articles": [
-            {
-              "media": "Sortiraparis",
-              "title": "BHV Marais : le grand magasin ferme définitivement le 27 décembre",
-              "url": "https://www.sortiraparis.com/actualites/a-paris/articles/361936-bhv-marais-a-paris-vers-une-fermeture-definitive-en-janvier-2027-apres-170-ans-d-histoire"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "politique",
-      "title": "Politique",
-      "topics": [
-        {
-          "id": "lisnard-audiovisuel",
-          "title": "Présidentielle : David Lisnard renonce à privatiser France 2",
-          "summary": "Le candidat de Nouvelle Énergie abandonne cette proposition et mise désormais sur la fermeture de chaînes publiques.",
-          "detail": [
-            "Il juge que le marché publicitaire ne permet pas cette privatisation et vise plus d’un milliard d’euros d’économies après audit. Sarah Knafo défend au contraire la privatisation de l’audiovisuel public."
-          ],
-          "posts": [
-            {
-              "heure": "2026-12-26 14:59",
-              "compte": "Jon De Lorraine",
-              "extrait": "David Lisnard se ravise"
-            },
-            {
-              "heure": "2026-12-26 18:15",
-              "compte": "Sarah Knafo",
-              "extrait": "mais le PRIVATISER"
-            }
-          ],
-          "articles": [
-            {
-              "media": "Beloud, d’après Capital",
-              "title": "David Lisnard renonce à privatiser France 2 et vise un milliard d’euros d’économies",
-              "url": "https://www.beloud.com/news/154182384"
+              "media": "Le Parisien",
+              "title": "Surtaxe, charges sociales… Comment les entreprises vont massivement contribuer au budget 2027",
+              "url": "https://www.leparisien.fr/economie/surtaxe-charges-sociales-comment-les-entreprises-vont-massivement-contribuer-au-budget-2027-26-12-2026-KZ2MRSWC6FF3VALPJJ4W5COVZM.php"
             }
           ]
         }
@@ -432,267 +386,167 @@
       "title": "International",
       "topics": [
         {
-          "id": "finlande-russie",
-          "title": "Finlande : après un missile abattu, un avion russe soupçonné d’intrusion",
-          "summary": "Helsinki enquête sur une violation présumée de son espace aérien vendredi soir, deux jours après avoir abattu un missile de croisière venu de Russie.",
+          "id": "drone-pologne",
+          "title": "Un drone probablement russe tombe dans le sud-est de la Pologne",
+          "summary": "Un drone a pénétré samedi 26 décembre dans l’espace aérien polonais avant de s’écraser près de la frontière ukrainienne. Le ministre de la Défense, Władysław Kosiniak-Kamysz, l’a décrit comme probablement russe. Selon ses premières constatations, des moyens ukrainiens de guerre électronique auraient perturbé sa trajectoire. L’appareil est tombé loin des habitations, dans le secteur de Miętkie-Kolonia. Aucun blessé n’a été signalé par les autorités polonaises.",
           "detail": [
-            "Le président Alexander Stubb juge que l’engin était très probablement un Kh-101 chargé d’explosifs, sans indice d’une attaque délibérée contre la Finlande.",
-            "L’ambassadeur russe a été convoqué. L’armée de l’air finlandaise indique avoir été avertie par le contrôle aérien de Saint-Pétersbourg avant l’entrée du missile."
+            "Le commandement opérationnel situe l’incursion à 19 h 24. Le ministre affirme que les systèmes polonais ont suivi l’appareil dès son entrée et qu’il a parcouru environ 20 kilomètres en deux minutes et demie.",
+            "Des militaires et des policiers ont été mobilisés sur place. L’incident survient pendant une attaque russe contre l’Ukraine. L’origine de l’appareil et le rôle du brouillage demeurent présentés comme des conclusions préliminaires par le ministre."
           ],
           "posts": [
             {
-              "heure": "2026-12-25 22:46",
-              "compte": "Le Parisien | politique",
-              "extrait": "La Finlande soupçonne un avion militaire russe"
-            }
-          ],
-          "articles": [
-            {
-              "media": "Ouest-France",
-              "title": "Missile russe, nouvel incident aérien : ce que l’on sait",
-              "url": "https://www.ouest-france.fr/europe/russie/missile-russe-nouvel-incident-aerien-ce-que-lon-sait-des-violations-presumees-de-lespace-aerien-finlandais-ca3e7a20-00fe-11f2-8655-5e6c9321deed"
-            }
-          ]
-        },
-        {
-          "id": "ukraine-kiev",
-          "title": "Kiev privée de chauffage dès la fin de la trêve de Noël",
-          "summary": "La Russie a repris ses frappes balistiques dans la nuit. Volodymyr Zelensky fait état de 3 000 immeubles sans chauffage.",
-          "detail": [
-            "Il affirme que des centaines de milliers d’habitants manquent d’électricité ou d’eau et réclame une désescalade. Moscou et Kiev s’accusent d’avoir violé la trêve."
-          ],
-          "posts": [
-            {
-              "heure": "2026-12-26 18:00",
-              "compte": "Agence France-Presse",
-              "extrait": "des milliers d'immeubles résidentiels de Kiev"
+              "heure": "2026-12-26 21:35",
+              "compte": "Jon De Lorraine",
+              "extrait": "🔴🇵🇱🇫🇮 ALERTE INFO – Un drone russe vient de s’écraser en Pologne. Selon les premières constatat"
             },
             {
-              "heure": "2026-12-26 00:32",
-              "compte": "Le Parisien",
-              "extrait": "sur fond d’accusations réciproques"
-            }
-          ],
-          "articles": [
-            {
-              "media": "Libnanews",
-              "title": "Kyiv : 3 000 immeubles privés de chauffage après la trêve de Noël, selon Zelensky",
-              "url": "https://libnanews.com/kyiv-3-000-immeubles-prives-de-chauffage-apres-la-treve-de-noel-selon-zelensky/"
-            }
-          ]
-        },
-        {
-          "id": "houthis-riyad",
-          "title": "Riyad : deux morts après l’interception d’un missile houthi",
-          "summary": "Des débris ont tué deux femmes et blessé 24 personnes dans la capitale saoudienne.",
-          "detail": [
-            "Les Houthis présentent leurs tirs comme des représailles aux bombardements de centrales au Yémen. Il s’agit de la première attaque meurtrière sur Riyad depuis octobre."
-          ],
-          "posts": [
-            {
-              "heure": "2026-12-26 18:34",
-              "compte": "CNEWS",
-              "extrait": "première attaque meurtrière dans la capitale saoudienne"
-            }
-          ],
-          "articles": [
-            {
-              "media": "Ouest-France",
-              "title": "L’Arabie saoudite ciblée par de nouvelles attaques houthies",
-              "url": "https://www.ouest-france.fr/monde/arabie-saoudite/larabie-saoudite-ciblee-par-de-nouvelles-attaques-houthies-deux-morts-et-plusieurs-blesses-apres-linterception-dun-missile-a-riyad-fd144bb8-014a-11f2-a58a-82dd8596aa49"
-            }
-          ]
-        },
-        {
-          "id": "tchad-boko-haram",
-          "title": "Tchad : au moins 56 soldats tués par Boko Haram",
-          "summary": "L’armée tchadienne fait aussi état de 145 blessés après de violents combats dans la région du lac Tchad.",
-          "detail": [
-            "Le commandant de la zone figure parmi les morts. L’armée affirme avoir tué plus de 200 combattants, un bilan non vérifié. Emmanuel Macron a condamné l’attaque."
-          ],
-          "posts": [
-            {
-              "heure": "2026-12-26 07:40",
-              "compte": "Europe 1",
-              "extrait": "56 soldats tués et 145 blessés"
-            }
-          ],
-          "articles": [
-            {
-              "media": "Al Jazeera",
-              "title": "Chad says 56 soldiers killed in Boko Haram attack",
-              "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack"
-            }
-          ]
-        },
-        {
-          "id": "cuba-navire-americain",
-          "title": "Cuba se prépare, un navire de guerre américain repéré au large",
-          "summary": "L’USS Hershel « Woody » Williams a été filmé jeudi près des côtes cubaines, après des exercices américains dans la région et des menaces d’intervention de Donald Trump.",
-          "detail": [
-            "La Havane dit avoir renforcé ses préparatifs de défense. Le président américain a déclaré : « On verra ce qui se passe avec Cuba. » Aucun plan d’intervention n’est confirmé."
-          ],
-          "posts": [
-            {
-              "heure": "2026-12-26 14:58",
+              "heure": "2026-12-26 22:15",
               "compte": "Le Figaro",
-              "extrait": "un navire de guerre américain près des côtes cubaines"
+              "extrait": "Un drone «très probablement russe» a violé l’espace aérien polonais. → https://l.lefigaro.fr/eSkC"
             },
             {
-              "heure": "2026-12-26 17:18",
-              "compte": "Le JDD",
-              "extrait": "sur fond de menaces de Donald Trump"
+              "heure": "2026-12-27 00:11",
+              "compte": "Le Point",
+              "extrait": "« Les Russes provoquent nos défenses aériennes » : un drone « probablement russe » s’écrase en Polog"
+            },
+            {
+              "heure": "2026-12-27 01:21",
+              "compte": "ThinkerView",
+              "extrait": "[Retweet de @L_ThinkTank] ❗️[ 🇵🇱 POLOGNE | 🇺🇦 UKRAINE | 🇷🇺 RUSSIE ]"
             }
           ],
           "articles": [
             {
-              "media": "Ouest-France",
-              "title": "Un navire de guerre américain repéré au large de Cuba",
-              "url": "https://www.ouest-france.fr/monde/cuba/un-navire-de-guerre-americain-repere-au-large-de-cuba-sur-fond-de-menaces-de-donald-trump-denvahir-lile-c0b86f2e-00d1-11f2-a58a-82dd8596aa49"
+              "media": "PAP",
+              "title": "Szef MON: dron, najprawdopodobniej rosyjski, upadł 13 km od Hrubieszowa",
+              "url": "https://www.pap.pl/aktualnosci/naruszenie-polskiej-przestrzeni-powietrznej-szef-mon-o-szczegolach"
             },
             {
-              "media": "Al Jazeera",
-              "title": "US warship seen near Cuba after Trump’s latest threat",
-              "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far"
+              "media": "Le Figaro",
+              "title": "Un drone probablement russe a violé l’espace aérien polonais",
+              "url": "https://www.lefigaro.fr/international/un-drone-tres-probablement-russe-a-viole-l-espace-aerien-polonais-avant-de-s-ecraser-pres-de-la-frontiere-ukrainienne-20261226"
             }
           ]
         },
         {
-          "id": "liban-aeroport",
-          "title": "Le Hezbollah bloque de nouveau l’accès à l’aéroport de Beyrouth",
-          "summary": "Ses partisans ont coupé les routes avec des pneus enflammés et des gravats, au lendemain de la trêve de Noël.",
+          "id": "conscription-russie",
+          "title": "La Russie prévoit 286 000 appelés au service militaire en 2027",
+          "summary": "Vladimir Poutine a signé le 25 décembre un décret prévoyant l’appel de 286 000 citoyens russes au service militaire obligatoire en 2027. Le contingent annoncé dépasse de 25 000 celui fixé pour 2026. Le texte concerne les hommes de 18 à 30 ans remplissant les conditions de conscription et ne faisant pas partie de la réserve. Les convocations sont prévues tout au long de l’année.",
           "detail": [
-            "La crise porte sur une saisie d’explosifs revendiqués par le mouvement et, plus largement, sur son désarmement. Des vols ont été annulés."
+            "La Russie poursuit sa guerre contre l’Ukraine. Le chiffre du décret désigne les appelés du service obligatoire et ne constitue pas, à lui seul, une annonce de déploiement de ces hommes sur le front.",
+            "RFI rappelle que les convocations peuvent désormais intervenir à tout moment de l’année. Le service militaire obligatoire dure un an. Le contingent fixé par le décret précédent était de 261 000 personnes."
           ],
           "posts": [
             {
-              "heure": "2026-12-26 17:00",
-              "compte": "Agence France-Presse",
-              "extrait": "le Hezbollah a bloqué samedi les axes routiers"
+              "heure": "2026-12-27 00:09",
+              "compte": "Le Parisien | politique",
+              "extrait": "Guerre en Ukraine : Vladimir Poutine signe un décret pour appeler 25 000 jeunes Russes supplémentair"
+            },
+            {
+              "heure": "2026-12-27 01:24",
+              "compte": "ThinkerView",
+              "extrait": "\"Le document entend convoquer 286 000 citoyens âgés de 18 à 30 ans pour leur service militaire oblig"
             }
           ],
           "articles": [
             {
-              "media": "AFP via Capitol",
-              "title": "Au Liban, le Hezbollah bloque l’aéroport de Beyrouth après une trêve à Noël",
-              "url": "https://www.capitol.fr/fr/actualites/categorie/a-la-une/au-liban-le-hezbollah-bloque-l-aeroport-de-beyrouth-apres-une-treve-a-noel-afp-9bc51f35c2dfee08232a32fe1deca75ce7ceb579"
+              "media": "RFI",
+              "title": "Russie : objectif 286 000 appelés pour le service militaire en 2027",
+              "url": "https://www.rfi.fr/fr/europe/20261226-guerre-en-ukraine-vladimir-poutine-annonce-la-conscription-de-25-000-russes"
+            },
+            {
+              "media": "Meduza",
+              "title": "Putin signs decree to draft 286,000 Russians for mandatory military service in 2027",
+              "url": "https://meduza.io/en/news/2026/12/25/putin-signs-decree-to-draft-286-000-russians-for-mandatory-military-service-in-2027"
             }
           ]
         },
         {
-          "id": "irak-ambassade",
-          "title": "Bagdad : une milice pro-iranienne menace le secteur de l’ambassade américaine",
-          "summary": "Les brigades du Hezbollah irakien ont appelé les riverains à s’éloigner à partir de 18 heures, après des arrestations dans leurs rangs.",
+          "id": "israel-manifestation",
+          "title": "À Tel-Aviv, une manifestation contre le gouvernement dégénère",
+          "summary": "Plusieurs milliers de personnes ont manifesté le 26 décembre à Tel-Aviv à l’appel de l’ancien Premier ministre Benyamin Nétanyahou contre le gouvernement de Gadi Eisenkot. Des heurts ont éclaté avec la police et des manifestants ont bloqué un axe routier majeur. La police a annoncé avoir mobilisé plus de 2 000 agents. Dans un bilan communiqué au cours de la nuit, elle a fait état de 31 policiers blessés et de 29 interpellations.",
           "detail": [
-            "Le gouvernement irakien promet de frapper quiconque menace la sécurité du pays. Téhéran appelle toutes les parties à la retenue."
+            "La mobilisation intervient une semaine après un précédent rassemblement marqué par des violences inhabituelles. Les autorités policières ont attribué une partie des incidents à des participants ayant utilisé des engins pyrotechniques et allumé des feux.",
+            "Avant la manifestation, Gadi Eisenkot avait mis en garde contre l’incitation aux violences. Les bilans des blessés et interpellations proviennent de la police et restent susceptibles d’évoluer."
           ],
           "posts": [
             {
-              "heure": "2026-12-26 15:59",
+              "heure": "2026-12-27 00:46",
               "compte": "Le Parisien",
-              "extrait": "un groupe pro-iranien menace de frapper"
+              "extrait": "Israël : nouvelles scènes de violence à Tel Aviv lors d’une manifestation à l’appel de Benyamin Neta"
             }
           ],
           "articles": [
             {
-              "media": "La Libre avec AFP",
-              "title": "L’Irak met en garde un groupe pro-iranien après des menaces contre les intérêts américains",
-              "url": "https://www.lalibre.be/dernieres-depeches/2026/12/26/lirak-met-en-garde-un-groupe-pro-iranien-apres-des-menaces-contre-les-interets-americains-JPLDQXJKDNFEVLWSMUJBRUCMMI/"
-            }
-          ]
-        },
-        {
-          "id": "coree-sous-marins",
-          "title": "La Corée du Sud lance son programme de sous-marins nucléaires",
-          "summary": "Le président Lee Jae Myung affirme que le processus de construction a commencé, au nom d’une défense assurée par le pays lui-même.",
-          "detail": [
-            "L’uranium enrichi devra être acheté aux États-Unis, avec qui les modalités restent en discussion."
-          ],
-          "posts": [
+              "media": "Franceinfo avec AFP",
+              "title": "Plusieurs milliers de manifestants à Tel-Aviv pour une nouvelle mobilisation antigouvernementale",
+              "url": "https://www.franceinfo.fr/monde/israel/plusieurs-milliers-de-manifestants-a-tel-aviv-pour-une-nouvelle-mobilisation-antigouvernementale-a-l-appel-de-benyamin-netanyahou_8345474.html"
+            },
             {
-              "heure": "2026-12-26 15:28",
-              "compte": "Europe 1",
-              "extrait": "programme de sous-marins nucléaires"
-            }
-          ],
-          "articles": [
-            {
-              "media": "Europe 1",
-              "title": "Corée du Sud : le président Lee annonce le lancement d’un programme de sous-marins nucléaires",
-              "url": "https://www.europe1.fr/international/coree-du-sud-le-president-lee-annonce-le-lancement-dun-programme-de-sous-marins-nucleaires-1264069"
-            }
-          ]
-        },
-        {
-          "id": "gleizes-detention",
-          "title": "Algérie : Christophe Gleizes a passé un second Noël en prison",
-          "summary": "Le journaliste français, condamné à sept ans pour « apologie du terrorisme », est détenu depuis juin 2025.",
-          "detail": [
-            "Ses recours sont épuisés ; sa libération dépend d’une grâce du président Tebboune."
-          ],
-          "posts": [
-            {
-              "heure": "2026-12-26 06:51",
-              "compte": "Alain Weber",
-              "extrait": "Christophe Gleizes vient de passer son second Noël en prison"
-            }
-          ],
-          "articles": [
-            {
-              "media": "Sud Radio",
-              "title": "Christophe Gleizes et Mourad Zeghidi passeront Noël en prison",
-              "url": "https://www.sudradio.fr/sud-radio/noel-en-prison-christophe-gleizes-et-mourad-zeghidi-toujours-detenus-sans-perspective-de-liberation"
-            }
-          ]
-        },
-        {
-          "id": "ebola-rdc",
-          "title": "Ebola en RDC : plus de 7 000 morts",
-          "summary": "Les autorités recensent 7 021 morts pour 13 946 cas confirmés au 24 décembre.",
-          "detail": [
-            "La flambée de souche Bundibugyo, déclarée à la mi-mai, est la plus meurtrière qu’ait connue le pays."
-          ],
-          "posts": [
-            {
-              "heure": "2026-12-26 19:32",
-              "compte": "Agence France-Presse",
-              "extrait": "a fait plus de 7.000 morts sur près de 14.000 cas confirmés"
-            }
-          ],
-          "articles": [
-            {
-              "media": "Ministère de la Santé de la RDC",
-              "title": "Ebola Bundibugyo en RDC — SitRep n°224",
-              "url": "https://www.sante.gouv.cd/epidemie/ebola-bundibugyo"
-            }
-          ]
-        },
-        {
-          "id": "el-nino",
-          "title": "El Niño : intempéries meurtrières en Amérique du Sud",
-          "summary": "L’Équateur compte au moins 17 morts, le Pérou 73 dans une seule coulée de boue et le Paraguay 28 depuis le 8 décembre.",
-          "detail": [
-            "L’Équateur a décrété l’état d’urgence et suspendu sa principale raffinerie. Le Paraguay a ordonné des évacuations."
-          ],
-          "posts": [
-            {
-              "heure": "2026-12-26 18:53",
-              "compte": "Europe 1",
-              "extrait": "une ville évacuée au Paraguay"
-            }
-          ],
-          "articles": [
-            {
-              "media": "Euronews",
-              "title": "Équateur : au moins 17 morts dans des inondations et des glissements de terrain",
-              "url": "https://fr.euronews.com/2026/12/26/equateur-au-moins-17-morts-dans-des-inondations-et-des-glissements-de-terrain"
+              "media": "Le Parisien avec AFP",
+              "title": "Israël : nouvelles scènes de violence à Tel Aviv",
+              "url": "https://www.leparisien.fr/international/israel/israel-nouvelles-scenes-de-violence-a-tel-aviv-lors-dune-manifestation-a-lappel-de-benyamin-netanyahou-26-12-2026-VFNLJKT2SFCIZB6LT4VE7RZ3ZY.php"
             }
           ]
         }
       ]
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "ref": "lisnard-audiovisuel",
+      "kind": "ajout",
+      "text": "Sur la droite, Le Parisien rapporte que Bruno Retailleau entend poursuivre la présentation de son programme avant de trancher son avenir dans la course. Sarah Knafo dit vouloir soutenir Éric Zemmour avec enthousiasme, tandis que l’hypothèse d’un rapprochement avec David Lisnard reste évoquée dans les rangs politiques. Aucun ralliement n’est annoncé.",
+      "posts": [
+        {
+          "heure": "2026-12-26 21:51",
+          "compte": "Le Parisien | politique",
+          "extrait": "Présidentielle 2027 : vers un rapprochement Knafo-Lisnard ? « L’hypothèse est crédible » https://l.l"
+        },
+        {
+          "heure": "2026-12-27 06:10",
+          "compte": "Le Parisien",
+          "extrait": "Présidentielle 2027 : pourquoi Bruno Retailleau n’a pas rejoint David Lisnard https://l.leparisien.f"
+        }
+      ],
+      "articles": [
+        {
+          "media": "Le Parisien",
+          "title": "Présidentielle 2027 : pourquoi Bruno Retailleau n’a pas rejoint David Lisnard",
+          "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-pourquoi-bruno-retailleau-na-pas-rejoint-david-lisnard-27-12-2026-PYKEHXFJ65CQNCLOATLSSFDDIY.php"
+        },
+        {
+          "media": "Le Parisien",
+          "title": "Présidentielle 2027 : vers un rapprochement Knafo-Lisnard ?",
+          "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-vers-un-rapprochement-knafo-lisnard-lhypothese-est-credible-26-12-2026-UQKLQSQ5PNEVRCMZ46GRC3LHFU.php"
+        }
+      ]
+    },
+    {
+      "ref": "cuba-navire-americain",
+      "kind": "ajout",
+      "text": "Une analyse des données publiques de vol par l’AFP a identifié plus de vingt avions ravitailleurs redéployés vers la Floride en 24 heures le 26 décembre. Ces mouvements alimentent les spéculations sur une éventuelle intervention américaine sans établir qu’une opération a été décidée. Le président cubain Miguel Díaz-Canel a déclaré que son pays ne se rendrait pas en cas d’agression.",
+      "posts": [
+        {
+          "heure": "2026-12-26 23:01",
+          "compte": "Le Parisien | politique",
+          "extrait": "Cuba : plus de 20 avions ravitailleurs américains déployés en Floride en 24 heures, un navire de gue"
+        }
+      ],
+      "articles": [
+        {
+          "media": "Le Parisien avec AFP",
+          "title": "Cuba : plus de 20 avions ravitailleurs américains déployés en Floride",
+          "url": "https://www.leparisien.fr/international/etats-unis/cuba-plus-de-20-avions-ravitailleurs-americains-deployes-en-floride-en-24-heures-un-navire-de-guerre-apercu-pres-de-lile-26-12-2026-X2AZ5NCBQZG4TF6UEBVWEKBQMY.php"
+        },
+        {
+          "media": "RFI avec AFP",
+          "title": "Cuba : l’armée américaine repositionne des avions ravitailleurs en Floride",
+          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261226-cuba-l-arm%C3%A9e-am%C3%A9ricaine-repositionne-des-avions-ravitailleurs-en-floride"
+        }
+      ]
+    }
+  ],
   "brief": [],
   "changed": [],
   "watch": []
