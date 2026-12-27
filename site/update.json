@@ -1,1 +1,655 @@
-{}
+{
+  "date": "2026-12-27",
+  "edition": 8,
+  "baseDate": "2026-12-26",
+  "generatedAt": "2026-12-27T07:00:00.000Z",
+  "windowHours": 12,
+  "postsAnalysed": 220,
+  "period": "La nuit de 20 h à 8 h",
+  "alert": "Couverture incomplète sur la période demandée.\nDonnées du fil arrêtées à 07 h 51. Les publications du 27/12 de 07 h 51 à 08 h 00 ne sont pas couvertes.",
+  "lastCollection": "2026-12-27 07:51",
+  "essential": [
+    {
+      "ref": "asile-roissy",
+      "text": "À Roissy, un rapport sénatorial décrit les limites juridiques de l’hébergement des demandeurs d’asile à la frontière."
+    },
+    {
+      "ref": "classement-personnalites",
+      "text": "Dans le classement CSA des personnalités préférées, Marine Le Pen est cinquième et Jordan Bardella dixième."
+    },
+    {
+      "ref": "glucksmann-tribune",
+      "text": "Une tribune de 140 militants socialistes critique le parallèle établi par Raphaël Glucksmann entre LFI et le RN."
+    },
+    {
+      "ref": "budget-entreprises",
+      "text": "Le budget 2027 prévoit 13,2 milliards d’euros de prélèvements supplémentaires pour les entreprises, selon Bercy."
+    },
+    {
+      "ref": "drone-pologne",
+      "text": "Un drone probablement russe s’est écrasé dans le sud-est de la Pologne après une brève incursion."
+    },
+    {
+      "ref": "secheresse-communes",
+      "text": "Plus de 2 000 communes supplémentaires sont reconnues en catastrophe naturelle pour la sécheresse."
+    },
+    {
+      "ref": "paris-interpellations",
+      "text": "La préfecture de police annonce 28 interpellations après des dégradations à Paris."
+    },
+    {
+      "ref": "riner-guadeloupe",
+      "text": "Teddy Riner présente en Guadeloupe ses priorités pour les territoires ultramarins."
+    }
+  ],
+  "sections": [
+    {
+      "id": "politique",
+      "title": "Politique",
+      "topics": [
+        {
+          "id": "classement-personnalites",
+          "title": "Le classement CSA fait une place accrue aux figures politiques",
+          "summary": "Le classement des personnalités préférées des Français réalisé par CSA pour le JDD place Jean-Jacques Goldman en tête, devant Zinédine Zidane et Léon Marchand. Marine Le Pen arrive cinquième et Jordan Bardella dixième. Sarah Knafo et Jean-Luc Mélenchon entrent dans le groupe des cinquante premiers. Ce palmarès mesure les personnalités appréciées ou jugées importantes, sans constituer une intention de vote pour la présidentielle.",
+          "detail": [
+            "Selon les résultats publiés le 26 décembre, Robert Ménard est 25e et Sarah Knafo 33e. Mélenchon se classe 43e. Au-delà des cinquante premiers, David Lisnard figure au 73e rang, Éric Zemmour au 87e et Bruno Retailleau au 100e.",
+            "CSA a interrogé 1 016 personnes âgées de 15 ans et plus du 10 au 15 décembre. Après une première évaluation des personnalités proposées, les répondants sélectionnent dix noms parmi celles qu’ils apprécient ou jugent importantes."
+          ],
+          "sources": [
+            {
+              "kind": "article",
+              "label": "Le JDD",
+              "url": "https://www.lejdd.fr/politique/top-50-du-jdd-le-pen-et-bardella-dominent-melenchon-signe-une-percee-192282"
+            },
+            {
+              "kind": "article",
+              "label": "Le Parisien",
+              "url": "https://www.leparisien.fr/elections/presidentielle/sondage-presidentielle-2027-marine-le-pen-jordan-bardella-jean-luc-melenchon-ces-politiques-parmi-les-personnalites-preferees-des-francais-27-12-2026-XXFNJJGEUVCC5JRAFUDOEEOSGQ.php"
+            },
+            {
+              "kind": "post",
+              "label": "Le Parisien | politique · 05:34"
+            },
+            {
+              "kind": "post",
+              "label": "Le Parisien · 05:44"
+            },
+            {
+              "kind": "post",
+              "label": "Europe 1 · 06:57"
+            }
+          ]
+        },
+        {
+          "id": "glucksmann-tribune",
+          "title": "Des militants socialistes contestent le parallèle de Glucksmann entre LFI et le RN",
+          "summary": "Une tribune publiée dans Libération le 26 décembre et signée par 140 militants socialistes critique le rapprochement rhétorique fait par Raphaël Glucksmann entre La France insoumise et le Rassemblement national. Les signataires jugent cette comparaison préjudiciable à la stratégie de rassemblement de la gauche. Elle intervient après le meeting du candidat à la présidentielle du 6 décembre, au cours duquel il avait rejeté l’hypothèse d’un second tour opposant Jean-Luc Mélenchon à Marine Le Pen.",
+          "detail": [
+            "Les auteurs estiment que la formule fragilise le front républicain et risque d’accentuer les divisions à gauche. Parmi eux figurent des élus locaux et d’anciens maires, selon les comptes rendus de la tribune.",
+            "Glucksmann avait indiqué considérer l’arrivée de l’extrême droite au pouvoir comme la menace principale, tout en maintenant ses distances avec LFI. Le coordinateur de LFI, Manuel Bompard, a salué le texte des militants socialistes."
+          ],
+          "sources": [
+            {
+              "kind": "article",
+              "label": "Le Parisien",
+              "url": "https://www.leparisien.fr/elections/presidentielle/une-faute-morale-raphael-glucksmann-critique-par-des-militants-socialistes-apres-avoir-mis-un-signe-egal-entre-lfi-et-lextreme-droite-26-12-2026-EPD6UFZDRFGBRMTQA2LEFJFPLY.php"
+            },
+            {
+              "kind": "article",
+              "label": "Le HuffPost",
+              "url": "https://www.huffingtonpost.fr/politique/article/dans-une-tribune-parue-dans-liberation-140-militants-socialistes-denoncent-la-faute-morale-de-raphael-glucksmann_378844.html"
+            },
+            {
+              "kind": "post",
+              "label": "Le Parisien | politique · 23:52"
+            },
+            {
+              "kind": "post",
+              "label": "Le Parisien · 02:24"
+            }
+          ]
+        },
+        {
+          "id": "riner-guadeloupe",
+          "title": "Teddy Riner lance ses meetings de campagne en Guadeloupe",
+          "summary": "Teddy Riner a tenu le 26 décembre en Guadeloupe son premier grand meeting dans la perspective de la présidentielle de 2027. Le judoka a placé l’accès à l’eau au centre de ses propositions pour l’archipel et défendu sa légitimité à se présenter. Il a annoncé vouloir engager un plan de l’eau sur cinq ans s’il était élu, avec une participation d’entreprises françaises et une maîtrise publique du dispositif.",
+          "detail": [
+            "Le candidat a également évoqué les conséquences de la pollution au chlordécone et l’accompagnement des habitants dans leurs démarches d’indemnisation. Il a cité les apprentissages fondamentaux et la pratique sportive parmi ses priorités éducatives.",
+            "Le Monde rapporte qu’environ 400 personnes assistaient à la réunion aux Abymes. Des élus locaux ont évoqué la recherche des parrainages nécessaires pour figurer sur le bulletin de vote. La visite doit se poursuivre dimanche par des rencontres avec des acteurs économiques et associatifs."
+          ],
+          "sources": [
+            {
+              "kind": "article",
+              "label": "Outre-mer La 1ère",
+              "url": "https://la1ere.franceinfo.fr/guadeloupe/presidentielle-2027-teddy-riner-relance-sa-campagne-en-guadeloupeet-fait-de-l-eau-sa-priorite-pour-le-territoire-1770959.html"
+            },
+            {
+              "kind": "article",
+              "label": "Le Monde",
+              "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/27/presidentielle-2027-teddy-riner-en-guadeloupe-pour-relancer-sa-campagne_6825757_6205049.html"
+            },
+            {
+              "kind": "post",
+              "label": "Sud Radio · 07:38"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "institutions",
+      "title": "Institutions et libertés",
+      "topics": [
+        {
+          "id": "asile-roissy",
+          "title": "À Roissy, les sénateurs signalent les départs de demandeurs d’asile hébergés",
+          "summary": "Un rapport sénatorial enregistré le 19 novembre décrit une difficulté d’application de la procédure d’asile à la frontière à Roissy. Selon les rapporteurs, l’absence d’adaptation législative française empêche de restreindre la liberté de circulation des demandeurs hébergés dans un lieu dédié, sauf menace pour l’ordre public. Le ministère de l’Intérieur leur a indiqué qu’au 30 septembre, 64 % des personnes ayant rejoint cet hébergement étaient considérées comme en fuite.",
+          "detail": [
+            "La procédure européenne applicable depuis le 12 juin prévoit un examen au fond dans un délai maximal de douze semaines. Les rapporteurs précisent que les demandeurs doivent signer un registre de présence et qu’une absence de plus de 48 heures vaut retrait implicite de la demande.",
+            "Le rapport indique que seules sept procédures de retour à la frontière étaient arrivées à leur terme au 18 novembre. Le taux de 64 % porte sur les personnes entrées dans l’hébergement. Les sénateurs soulignent qu’il ne compte pas les départs antérieurs à leur arrivée ni certains départs ultérieurs."
+          ],
+          "sources": [
+            {
+              "kind": "article",
+              "label": "Sénat",
+              "url": "https://www.senat.fr/rap/a26-162-2/a26-162-21.pdf"
+            },
+            {
+              "kind": "article",
+              "label": "Le JDD",
+              "url": "https://www.lejdd.fr/Societe/immigration-a-roissy-la-zone-dattente-que-les-demandeurs-dasile-peuvent-quitter-librement-192312"
+            },
+            {
+              "kind": "post",
+              "label": "Le JDD · 06:57"
+            }
+          ]
+        },
+        {
+          "id": "lunettes-meta",
+          "title": "Aux Pays-Bas, un juge interdit provisoirement la vente des lunettes Meta",
+          "summary": "Le tribunal d’Amsterdam a interdit le 24 décembre la vente aux Pays-Bas de lunettes connectées de Meta. Le juge des référés a également interdit à l’entreprise de traiter des enregistrements de résidents néerlandais pour entraîner ses modèles d’intelligence artificielle. La décision porte sur les risques pour la vie privée des personnes susceptibles d’être filmées par les utilisateurs. Elle ne s’applique pas automatiquement à la France, où les lunettes restent commercialisées.",
+          "detail": [
+            "Le jugement relève que la caméra et son voyant lumineux peuvent passer inaperçus. Le tribunal estime que l’usage courant de ces appareils risque de porter atteinte à la vie privée de tiers, y compris dans des espaces ouverts au public.",
+            "Les appareils déjà vendus ne doivent pas être modifiés au titre de cette décision. Meta conteste l’évaluation du fonctionnement de ses produits et de leurs protections. En France, le parquet de Paris avait annoncé en septembre des enquêtes après des plaintes de femmes filmées dans la rue, sans préciser la marque des appareils."
+          ],
+          "sources": [
+            {
+              "kind": "article",
+              "label": "Tribunal d’Amsterdam",
+              "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden"
+            },
+            {
+              "kind": "article",
+              "label": "Les Numériques",
+              "url": "https://www.lesnumeriques.com/lunette-connectee/les-gens-ne-peuvent-plus-etre-librement-eux-memes-la-justice-interdit-la-vente-des-lunettes-meta-aux-pays-bas-n270021.html"
+            },
+            {
+              "kind": "post",
+              "label": "Le Parisien · 06:33"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "france",
+      "title": "France et territoires",
+      "topics": [
+        {
+          "id": "paris-interpellations",
+          "title": "Paris : 28 interpellations après des dégradations",
+          "summary": "La préfecture de police de Paris a annoncé samedi 26 décembre 28 interpellations après des dégradations et des incivilités dans les rues de la capitale. Elle avait signalé la circulation sur les réseaux sociaux d’appels à des rassemblements non déclarés. Selon la préfecture, les interventions ont permis un retour au calme en fin de journée. Les circonstances individuelles des interpellations et les éventuelles suites judiciaires ne sont pas précisées dans le communiqué.",
+          "detail": [
+            "Des vidéos diffusées en ligne montrent notamment des rassemblements aux abords du canal Saint-Martin, dans les 10e et 11e arrondissements, rapporte Le Monde.",
+            "La préfecture distingue les appels diffusés en ligne des actes constatés dans les rues. Le nombre annoncé correspond aux personnes interpellées, sans préjuger de leur responsabilité pénale."
+          ],
+          "sources": [
+            {
+              "kind": "article",
+              "label": "Le Monde",
+              "url": "https://www.lemonde.fr/societe/article/2026/12/26/a-paris-28-personnes-interpellees-apres-des-degradations-lors-de-manifestations-sauvages-annonce-la-prefecture-de-police_6825520_3224.html"
+            },
+            {
+              "kind": "article",
+              "label": "Le Parisien",
+              "url": "https://www.leparisien.fr/paris-75/paris-28-interpellations-ce-samedi-26-decembre-apres-des-manifestations-sauvages-relayees-sur-les-reseaux-sociaux-26-12-2026-4IX4YS4GGRHHRCE4SSCS6ULHLQ.php"
+            },
+            {
+              "kind": "post",
+              "label": "Alain Weber · 06:15"
+            }
+          ]
+        },
+        {
+          "id": "secheresse-communes",
+          "title": "Sécheresse : plus de 2 000 communes supplémentaires reconnues en catastrophe naturelle",
+          "summary": "Un arrêté publié au Journal officiel le 24 décembre reconnaît l’état de catastrophe naturelle pour des mouvements de terrain liés à la sécheresse et à la réhydratation des sols en 2026. Selon le décompte de l’Observatoire sécheresse et habitat cité par la presse, 2 141 communes de 62 départements sont concernées. Elles s’ajoutent aux 960 communes déjà reconnues par un arrêté publié en novembre, portant le total recensé à 3 101.",
+          "detail": [
+            "Le retrait et le gonflement des sols argileux au gré des variations d’humidité peuvent provoquer des fissures dans les bâtiments. Parmi les départements comptant le plus de nouvelles communes reconnues figurent la Moselle, le Cher et la Meurthe-et-Moselle.",
+            "La reconnaissance ouvre la voie à une déclaration auprès de l’assureur pour les dommages concernés. Les habitants doivent vérifier que leur commune et la période du sinistre figurent dans l’arrêté. Franceinfo indique un délai de trente jours après la publication pour effectuer la déclaration."
+          ],
+          "sources": [
+            {
+              "kind": "article",
+              "label": "Franceinfo",
+              "url": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/secheresse/l-etat-de-catastrophe-naturelle-en-raison-de-la-secheresse-de-2026-reconnu-pour-plus-de-2-000-nouvelles-communes-en-france_8345240.html"
+            },
+            {
+              "kind": "article",
+              "label": "Le Parisien",
+              "url": "https://www.leparisien.fr/environnement/climat/fissures-sur-votre-maison-plus-de-2-000-nouvelles-communes-reconnues-en-catastrophe-naturelle-a-cause-de-la-secheresse-2026-etes-vous-concerne-26-12-2026-7DR24M3XABAGJIU5BCLKMTSM5M.php"
+            },
+            {
+              "kind": "post",
+              "label": "Le Parisien · 20:01"
+            }
+          ]
+        },
+        {
+          "id": "joy-recherches",
+          "title": "Disparition de Joy : les recherches se poursuivent en Meurthe-et-Moselle",
+          "summary": "Les recherches pour retrouver Joy, 15 ans, doivent se poursuivre dimanche 27 décembre après une battue organisée la veille à Bauzemont, en Meurthe-et-Moselle. L’adolescente a quitté le domicile familial dans la nuit du 23 au 24 décembre. Une enquête pour disparition inquiétante est conduite sous l’autorité du procureur de Nancy. Les gendarmes privilégient la piste accidentelle tout en indiquant ne pas exclure les autres hypothèses.",
+          "detail": [
+            "Environ 60 gendarmes et plus de 250 bénévoles ont participé aux recherches samedi, selon l’AFP. Des effets personnels, dont la trottinette et le téléphone de l’adolescente, ont été retrouvés près du canal ou dans l’eau, d’après les comptes rendus de presse.",
+            "La battue citoyenne a été encadrée par les gendarmes. Les autorités invitent les personnes disposant d’informations à contacter la gendarmerie de Lunéville. Aucun dénouement n’était annoncé dans les articles consultés au bouclage."
+          ],
+          "sources": [
+            {
+              "kind": "article",
+              "label": "Franceinfo",
+              "url": "https://www.franceinfo.fr/faits-divers/enquete-ouverte-battue-organisee-trottinette-retrouvee-ce-que-l-on-sait-de-la-disparition-de-joy-une-adolescente-de-15-ans-en-meurthe-et-moselle_8345102.html"
+            },
+            {
+              "kind": "article",
+              "label": "France 24 avec AFP",
+              "url": "https://www.france24.com/fr/info-en-continu/20261226-meurthe-et-moselle-l-adolescente-disparue-toujours-introuvable-poursuite-des-recherches-dimanche"
+            },
+            {
+              "kind": "post",
+              "label": "Le Parisien · 21:19"
+            },
+            {
+              "kind": "post",
+              "label": "Europe 1 · 21:45"
+            },
+            {
+              "kind": "post",
+              "label": "Le Parisien · 22:04"
+            },
+            {
+              "kind": "post",
+              "label": "Sud Radio · 06:27"
+            },
+            {
+              "kind": "post",
+              "label": "CNEWS · 07:07"
+            }
+          ]
+        },
+        {
+          "id": "eglises-protection",
+          "title": "Des communes renforcent la protection des objets et bâtiments religieux",
+          "summary": "Des communes renforcent la sécurité de leurs églises face aux vols de mobilier et de métaux. Dans le Cantal, la commune de Pleaux a notamment équipé l’église Saint-Sauveur d’une alarme et de vidéoprotection, rapporte Le Parisien le 27 décembre. En Île-de-France, des dizaines de descentes de gouttières en cuivre ont été dérobées au cours du mois de décembre sur des bâtiments religieux.",
+          "detail": [
+            "Les vols de métaux touchent les façades autant que les objets conservés à l’intérieur. Les communes doivent protéger des édifices anciens dont les accès et les équipements compliquent parfois la sécurisation.",
+            "Le ministère de l’Intérieur avait recensé 843 actes antichrétiens en 2025, en hausse de 9 % sur un an. Ce recensement administratif couvre des faits de nature diverse et ne correspond pas au seul nombre de cambriolages d’églises."
+          ],
+          "sources": [
+            {
+              "kind": "article",
+              "label": "Le Parisien",
+              "url": "https://www.leparisien.fr/cantal-15/dans-le-cantal-les-eglises-se-barricadent-pour-proteger-leurs-tresors-des-voleurs-27-12-2026-EJCCQK572BDQTDG5ZPAKGBNYME.php"
+            },
+            {
+              "kind": "article",
+              "label": "Le Parisien",
+              "url": "https://www.leparisien.fr/essonne-91/on-vit-dans-un-monde-pas-possible-avant-noel-des-dizaines-de-gouttieres-volees-sur-des-eglises-en-ile-de-france-27-12-2026-3SD5QF6DFVALVFRVMWFXHWFJXE.php"
+            },
+            {
+              "kind": "article",
+              "label": "Ministère de l’Intérieur",
+              "url": "https://www.interieur.gouv.fr/actualites/communiques-de-presse/actes-antireligieux-tendances-2025"
+            },
+            {
+              "kind": "post",
+              "label": "Le Parisien · 06:58"
+            },
+            {
+              "kind": "post",
+              "label": "Le Parisien · 07:23"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economie",
+      "title": "Économie",
+      "topics": [
+        {
+          "id": "budget-entreprises",
+          "title": "Le budget 2027 accroît les prélèvements sur les entreprises",
+          "summary": "Le budget adopté avant Noël prévoit un effort fiscal supplémentaire des entreprises en 2027. D’après les chiffres de Bercy rapportés par Le Parisien le 26 décembre, les prélèvements augmenteraient de 13,2 milliards d’euros par rapport à 2026. Le gouvernement vise un déficit public de 5 % du PIB. Le calcul varie selon que sont comptées ou non les contributions exceptionnelles reconduites alors que leur extinction avait été envisagée.",
+          "detail": [
+            "Le montant atteint 21,2 milliards d’euros en intégrant deux dispositifs reconduits, selon le quotidien. La surtaxe sur l’impôt sur les sociétés des très grands groupes représenterait 6,25 milliards d’euros. La contribution exceptionnelle sur les complémentaires santé est évaluée à 1,1 milliard.",
+            "Le texte budgétaire a été adopté après recours à l’article 49.3 de la Constitution. Des représentants patronaux cités par le journal redoutent des effets sur l’investissement et l’emploi. Ces conséquences restent des anticipations des acteurs interrogés."
+          ],
+          "sources": [
+            {
+              "kind": "article",
+              "label": "Le Parisien",
+              "url": "https://www.leparisien.fr/economie/surtaxe-charges-sociales-comment-les-entreprises-vont-massivement-contribuer-au-budget-2027-26-12-2026-KZ2MRSWC6FF3VALPJJ4W5COVZM.php"
+            },
+            {
+              "kind": "post",
+              "label": "Le Parisien · 20:24"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "international",
+      "title": "International",
+      "topics": [
+        {
+          "id": "drone-pologne",
+          "title": "Un drone probablement russe tombe dans le sud-est de la Pologne",
+          "summary": "Un drone a pénétré samedi 26 décembre dans l’espace aérien polonais avant de s’écraser près de la frontière ukrainienne. Le ministre de la Défense, Władysław Kosiniak-Kamysz, l’a décrit comme probablement russe. Selon ses premières constatations, des moyens ukrainiens de guerre électronique auraient perturbé sa trajectoire. L’appareil est tombé loin des habitations, dans le secteur de Miętkie-Kolonia. Aucun blessé n’a été signalé par les autorités polonaises.",
+          "detail": [
+            "Le commandement opérationnel situe l’incursion à 19 h 24. Le ministre affirme que les systèmes polonais ont suivi l’appareil dès son entrée et qu’il a parcouru environ 20 kilomètres en deux minutes et demie.",
+            "Des militaires et des policiers ont été mobilisés sur place. L’incident survient pendant une attaque russe contre l’Ukraine. L’origine de l’appareil et le rôle du brouillage demeurent présentés comme des conclusions préliminaires par le ministre."
+          ],
+          "sources": [
+            {
+              "kind": "article",
+              "label": "PAP",
+              "url": "https://www.pap.pl/aktualnosci/naruszenie-polskiej-przestrzeni-powietrznej-szef-mon-o-szczegolach"
+            },
+            {
+              "kind": "article",
+              "label": "Le Figaro",
+              "url": "https://www.lefigaro.fr/international/un-drone-tres-probablement-russe-a-viole-l-espace-aerien-polonais-avant-de-s-ecraser-pres-de-la-frontiere-ukrainienne-20261226"
+            },
+            {
+              "kind": "post",
+              "label": "Jon De Lorraine · 21:35"
+            },
+            {
+              "kind": "post",
+              "label": "Le Figaro · 22:15"
+            },
+            {
+              "kind": "post",
+              "label": "Le Point · 00:11"
+            },
+            {
+              "kind": "post",
+              "label": "ThinkerView · 01:21"
+            }
+          ]
+        },
+        {
+          "id": "conscription-russie",
+          "title": "La Russie prévoit 286 000 appelés au service militaire en 2027",
+          "summary": "Vladimir Poutine a signé le 25 décembre un décret prévoyant l’appel de 286 000 citoyens russes au service militaire obligatoire en 2027. Le contingent annoncé dépasse de 25 000 celui fixé pour 2026. Le texte concerne les hommes de 18 à 30 ans remplissant les conditions de conscription et ne faisant pas partie de la réserve. Les convocations sont prévues tout au long de l’année.",
+          "detail": [
+            "La Russie poursuit sa guerre contre l’Ukraine. Le chiffre du décret désigne les appelés du service obligatoire et ne constitue pas, à lui seul, une annonce de déploiement de ces hommes sur le front.",
+            "RFI rappelle que les convocations peuvent désormais intervenir à tout moment de l’année. Le service militaire obligatoire dure un an. Le contingent fixé par le décret précédent était de 261 000 personnes."
+          ],
+          "sources": [
+            {
+              "kind": "article",
+              "label": "RFI",
+              "url": "https://www.rfi.fr/fr/europe/20261226-guerre-en-ukraine-vladimir-poutine-annonce-la-conscription-de-25-000-russes"
+            },
+            {
+              "kind": "article",
+              "label": "Meduza",
+              "url": "https://meduza.io/en/news/2026/12/25/putin-signs-decree-to-draft-286-000-russians-for-mandatory-military-service-in-2027"
+            },
+            {
+              "kind": "post",
+              "label": "Le Parisien | politique · 00:09"
+            },
+            {
+              "kind": "post",
+              "label": "ThinkerView · 01:24"
+            }
+          ]
+        },
+        {
+          "id": "israel-manifestation",
+          "title": "À Tel-Aviv, une manifestation contre le gouvernement dégénère",
+          "summary": "Plusieurs milliers de personnes ont manifesté le 26 décembre à Tel-Aviv à l’appel de l’ancien Premier ministre Benyamin Nétanyahou contre le gouvernement de Gadi Eisenkot. Des heurts ont éclaté avec la police et des manifestants ont bloqué un axe routier majeur. La police a annoncé avoir mobilisé plus de 2 000 agents. Dans un bilan communiqué au cours de la nuit, elle a fait état de 31 policiers blessés et de 29 interpellations.",
+          "detail": [
+            "La mobilisation intervient une semaine après un précédent rassemblement marqué par des violences inhabituelles. Les autorités policières ont attribué une partie des incidents à des participants ayant utilisé des engins pyrotechniques et allumé des feux.",
+            "Avant la manifestation, Gadi Eisenkot avait mis en garde contre l’incitation aux violences. Les bilans des blessés et interpellations proviennent de la police et restent susceptibles d’évoluer."
+          ],
+          "sources": [
+            {
+              "kind": "article",
+              "label": "Franceinfo avec AFP",
+              "url": "https://www.franceinfo.fr/monde/israel/plusieurs-milliers-de-manifestants-a-tel-aviv-pour-une-nouvelle-mobilisation-antigouvernementale-a-l-appel-de-benyamin-netanyahou_8345474.html"
+            },
+            {
+              "kind": "article",
+              "label": "Le Parisien avec AFP",
+              "url": "https://www.leparisien.fr/international/israel/israel-nouvelles-scenes-de-violence-a-tel-aviv-lors-dune-manifestation-a-lappel-de-benyamin-netanyahou-26-12-2026-VFNLJKT2SFCIZB6LT4VE7RZ3ZY.php"
+            },
+            {
+              "kind": "post",
+              "label": "Le Parisien · 00:46"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "updates": [
+    {
+      "ref": "lisnard-audiovisuel",
+      "kind": "ajout",
+      "text": "Sur la droite, Le Parisien rapporte que Bruno Retailleau entend poursuivre la présentation de son programme avant de trancher son avenir dans la course. Sarah Knafo dit vouloir soutenir Éric Zemmour avec enthousiasme, tandis que l’hypothèse d’un rapprochement avec David Lisnard reste évoquée dans les rangs politiques. Aucun ralliement n’est annoncé.",
+      "sources": [
+        {
+          "kind": "article",
+          "label": "Le Parisien",
+          "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-pourquoi-bruno-retailleau-na-pas-rejoint-david-lisnard-27-12-2026-PYKEHXFJ65CQNCLOATLSSFDDIY.php"
+        },
+        {
+          "kind": "article",
+          "label": "Le Parisien",
+          "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-vers-un-rapprochement-knafo-lisnard-lhypothese-est-credible-26-12-2026-UQKLQSQ5PNEVRCMZ46GRC3LHFU.php"
+        },
+        {
+          "kind": "post",
+          "label": "Le Parisien | politique · 21:51"
+        },
+        {
+          "kind": "post",
+          "label": "Le Parisien · 06:10"
+        }
+      ]
+    },
+    {
+      "ref": "cuba-navire-americain",
+      "kind": "ajout",
+      "text": "Une analyse des données publiques de vol par l’AFP a identifié plus de vingt avions ravitailleurs redéployés vers la Floride en 24 heures le 26 décembre. Ces mouvements alimentent les spéculations sur une éventuelle intervention américaine sans établir qu’une opération a été décidée. Le président cubain Miguel Díaz-Canel a déclaré que son pays ne se rendrait pas en cas d’agression.",
+      "sources": [
+        {
+          "kind": "article",
+          "label": "Le Parisien avec AFP",
+          "url": "https://www.leparisien.fr/international/etats-unis/cuba-plus-de-20-avions-ravitailleurs-americains-deployes-en-floride-en-24-heures-un-navire-de-guerre-apercu-pres-de-lile-26-12-2026-X2AZ5NCBQZG4TF6UEBVWEKBQMY.php"
+        },
+        {
+          "kind": "article",
+          "label": "RFI avec AFP",
+          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261226-cuba-l-arm%C3%A9e-am%C3%A9ricaine-repositionne-des-avions-ravitailleurs-en-floride"
+        },
+        {
+          "kind": "post",
+          "label": "Le Parisien | politique · 23:01"
+        }
+      ]
+    }
+  ],
+  "watch": [],
+  "brief": [],
+  "changed": [],
+  "sourcesArticles": [
+    {
+      "media": "Le JDD",
+      "title": "Top 50 du JDD : Le Pen et Bardella dominent, Mélenchon signe une percée",
+      "url": "https://www.lejdd.fr/politique/top-50-du-jdd-le-pen-et-bardella-dominent-melenchon-signe-une-percee-192282"
+    },
+    {
+      "media": "Le Parisien",
+      "title": "Sondage présidentielle 2027 : ces politiques parmi les personnalités préférées des Français",
+      "url": "https://www.leparisien.fr/elections/presidentielle/sondage-presidentielle-2027-marine-le-pen-jordan-bardella-jean-luc-melenchon-ces-politiques-parmi-les-personnalites-preferees-des-francais-27-12-2026-XXFNJJGEUVCC5JRAFUDOEEOSGQ.php"
+    },
+    {
+      "media": "Le Parisien",
+      "title": "« Une faute morale » : Raphaël Glucksmann critiqué par des militants socialistes",
+      "url": "https://www.leparisien.fr/elections/presidentielle/une-faute-morale-raphael-glucksmann-critique-par-des-militants-socialistes-apres-avoir-mis-un-signe-egal-entre-lfi-et-lextreme-droite-26-12-2026-EPD6UFZDRFGBRMTQA2LEFJFPLY.php"
+    },
+    {
+      "media": "Le HuffPost",
+      "title": "Dans une tribune parue dans Libération, 140 militants socialistes dénoncent la faute morale de Raphaël Glucksmann",
+      "url": "https://www.huffingtonpost.fr/politique/article/dans-une-tribune-parue-dans-liberation-140-militants-socialistes-denoncent-la-faute-morale-de-raphael-glucksmann_378844.html"
+    },
+    {
+      "media": "Outre-mer La 1ère",
+      "title": "Présidentielle 2027 : Teddy Riner relance sa campagne en Guadeloupe et fait de l’eau sa priorité",
+      "url": "https://la1ere.franceinfo.fr/guadeloupe/presidentielle-2027-teddy-riner-relance-sa-campagne-en-guadeloupeet-fait-de-l-eau-sa-priorite-pour-le-territoire-1770959.html"
+    },
+    {
+      "media": "Le Monde",
+      "title": "Présidentielle 2027 : Teddy Riner en Guadeloupe pour relancer sa campagne",
+      "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/27/presidentielle-2027-teddy-riner-en-guadeloupe-pour-relancer-sa-campagne_6825757_6205049.html"
+    },
+    {
+      "media": "Sénat",
+      "title": "Avis sur la mission Immigration, asile et intégration, 19 novembre 2026",
+      "url": "https://www.senat.fr/rap/a26-162-2/a26-162-21.pdf"
+    },
+    {
+      "media": "Le JDD",
+      "title": "Immigration : à Roissy, la zone d’attente que les demandeurs d’asile peuvent quitter librement",
+      "url": "https://www.lejdd.fr/Societe/immigration-a-roissy-la-zone-dattente-que-les-demandeurs-dasile-peuvent-quitter-librement-192312"
+    },
+    {
+      "media": "Tribunal d’Amsterdam",
+      "title": "Verkoop Meta-bril in Nederland verboden, 24 décembre 2026",
+      "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden"
+    },
+    {
+      "media": "Les Numériques",
+      "title": "La justice interdit la vente des lunettes Meta aux Pays-Bas",
+      "url": "https://www.lesnumeriques.com/lunette-connectee/les-gens-ne-peuvent-plus-etre-librement-eux-memes-la-justice-interdit-la-vente-des-lunettes-meta-aux-pays-bas-n270021.html"
+    },
+    {
+      "media": "Le Monde",
+      "title": "À Paris, 28 personnes interpellées après des dégradations lors de manifestations sauvages",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/26/a-paris-28-personnes-interpellees-apres-des-degradations-lors-de-manifestations-sauvages-annonce-la-prefecture-de-police_6825520_3224.html"
+    },
+    {
+      "media": "Le Parisien",
+      "title": "Paris : 28 interpellations ce samedi après des manifestations sauvages",
+      "url": "https://www.leparisien.fr/paris-75/paris-28-interpellations-ce-samedi-26-decembre-apres-des-manifestations-sauvages-relayees-sur-les-reseaux-sociaux-26-12-2026-4IX4YS4GGRHHRCE4SSCS6ULHLQ.php"
+    },
+    {
+      "media": "Franceinfo",
+      "title": "L’état de catastrophe naturelle en raison de la sécheresse de 2026 reconnu pour plus de 2 000 nouvelles communes",
+      "url": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/secheresse/l-etat-de-catastrophe-naturelle-en-raison-de-la-secheresse-de-2026-reconnu-pour-plus-de-2-000-nouvelles-communes-en-france_8345240.html"
+    },
+    {
+      "media": "Le Parisien",
+      "title": "Fissures sur votre maison : plus de 2 000 nouvelles communes reconnues",
+      "url": "https://www.leparisien.fr/environnement/climat/fissures-sur-votre-maison-plus-de-2-000-nouvelles-communes-reconnues-en-catastrophe-naturelle-a-cause-de-la-secheresse-2026-etes-vous-concerne-26-12-2026-7DR24M3XABAGJIU5BCLKMTSM5M.php"
+    },
+    {
+      "media": "Franceinfo",
+      "title": "Enquête ouverte, battue organisée, trottinette retrouvée : disparition de Joy",
+      "url": "https://www.franceinfo.fr/faits-divers/enquete-ouverte-battue-organisee-trottinette-retrouvee-ce-que-l-on-sait-de-la-disparition-de-joy-une-adolescente-de-15-ans-en-meurthe-et-moselle_8345102.html"
+    },
+    {
+      "media": "France 24 avec AFP",
+      "title": "Meurthe-et-Moselle : l’adolescente disparue toujours introuvable",
+      "url": "https://www.france24.com/fr/info-en-continu/20261226-meurthe-et-moselle-l-adolescente-disparue-toujours-introuvable-poursuite-des-recherches-dimanche"
+    },
+    {
+      "media": "Le Parisien",
+      "title": "Dans le Cantal, les églises se barricadent pour protéger leurs trésors des voleurs",
+      "url": "https://www.leparisien.fr/cantal-15/dans-le-cantal-les-eglises-se-barricadent-pour-proteger-leurs-tresors-des-voleurs-27-12-2026-EJCCQK572BDQTDG5ZPAKGBNYME.php"
+    },
+    {
+      "media": "Le Parisien",
+      "title": "Avant Noël, des dizaines de gouttières volées sur des églises en Île-de-France",
+      "url": "https://www.leparisien.fr/essonne-91/on-vit-dans-un-monde-pas-possible-avant-noel-des-dizaines-de-gouttieres-volees-sur-des-eglises-en-ile-de-france-27-12-2026-3SD5QF6DFVALVFRVMWFXHWFJXE.php"
+    },
+    {
+      "media": "Ministère de l’Intérieur",
+      "title": "Actes antireligieux : tendances 2025",
+      "url": "https://www.interieur.gouv.fr/actualites/communiques-de-presse/actes-antireligieux-tendances-2025"
+    },
+    {
+      "media": "Le Parisien",
+      "title": "Surtaxe, charges sociales… Comment les entreprises vont massivement contribuer au budget 2027",
+      "url": "https://www.leparisien.fr/economie/surtaxe-charges-sociales-comment-les-entreprises-vont-massivement-contribuer-au-budget-2027-26-12-2026-KZ2MRSWC6FF3VALPJJ4W5COVZM.php"
+    },
+    {
+      "media": "PAP",
+      "title": "Szef MON: dron, najprawdopodobniej rosyjski, upadł 13 km od Hrubieszowa",
+      "url": "https://www.pap.pl/aktualnosci/naruszenie-polskiej-przestrzeni-powietrznej-szef-mon-o-szczegolach"
+    },
+    {
+      "media": "Le Figaro",
+      "title": "Un drone probablement russe a violé l’espace aérien polonais",
+      "url": "https://www.lefigaro.fr/international/un-drone-tres-probablement-russe-a-viole-l-espace-aerien-polonais-avant-de-s-ecraser-pres-de-la-frontiere-ukrainienne-20261226"
+    },
+    {
+      "media": "RFI",
+      "title": "Russie : objectif 286 000 appelés pour le service militaire en 2027",
+      "url": "https://www.rfi.fr/fr/europe/20261226-guerre-en-ukraine-vladimir-poutine-annonce-la-conscription-de-25-000-russes"
+    },
+    {
+      "media": "Meduza",
+      "title": "Putin signs decree to draft 286,000 Russians for mandatory military service in 2027",
+      "url": "https://meduza.io/en/news/2026/12/25/putin-signs-decree-to-draft-286-000-russians-for-mandatory-military-service-in-2027"
+    },
+    {
+      "media": "Franceinfo avec AFP",
+      "title": "Plusieurs milliers de manifestants à Tel-Aviv pour une nouvelle mobilisation antigouvernementale",
+      "url": "https://www.franceinfo.fr/monde/israel/plusieurs-milliers-de-manifestants-a-tel-aviv-pour-une-nouvelle-mobilisation-antigouvernementale-a-l-appel-de-benyamin-netanyahou_8345474.html"
+    },
+    {
+      "media": "Le Parisien avec AFP",
+      "title": "Israël : nouvelles scènes de violence à Tel Aviv",
+      "url": "https://www.leparisien.fr/international/israel/israel-nouvelles-scenes-de-violence-a-tel-aviv-lors-dune-manifestation-a-lappel-de-benyamin-netanyahou-26-12-2026-VFNLJKT2SFCIZB6LT4VE7RZ3ZY.php"
+    },
+    {
+      "media": "Le Parisien",
+      "title": "Présidentielle 2027 : pourquoi Bruno Retailleau n’a pas rejoint David Lisnard",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-pourquoi-bruno-retailleau-na-pas-rejoint-david-lisnard-27-12-2026-PYKEHXFJ65CQNCLOATLSSFDDIY.php"
+    },
+    {
+      "media": "Le Parisien",
+      "title": "Présidentielle 2027 : vers un rapprochement Knafo-Lisnard ?",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-vers-un-rapprochement-knafo-lisnard-lhypothese-est-credible-26-12-2026-UQKLQSQ5PNEVRCMZ46GRC3LHFU.php"
+    },
+    {
+      "media": "Le Parisien avec AFP",
+      "title": "Cuba : plus de 20 avions ravitailleurs américains déployés en Floride",
+      "url": "https://www.leparisien.fr/international/etats-unis/cuba-plus-de-20-avions-ravitailleurs-americains-deployes-en-floride-en-24-heures-un-navire-de-guerre-apercu-pres-de-lile-26-12-2026-X2AZ5NCBQZG4TF6UEBVWEKBQMY.php"
+    },
+    {
+      "media": "RFI avec AFP",
+      "title": "Cuba : l’armée américaine repositionne des avions ravitailleurs en Floride",
+      "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261226-cuba-l-arm%C3%A9e-am%C3%A9ricaine-repositionne-des-avions-ravitailleurs-en-floride"
+    }
+  ],
+  "sourcesAccounts": [],
+  "compactRevision": "04d526b583a9e6fb363a75c4e655e17a6360e85b"
+}
