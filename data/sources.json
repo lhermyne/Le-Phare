@@ -3,9 +3,9 @@
   "edition": 20,
   "period_start": "2026-12-27T19:00:00.000Z",
   "period_end": "2026-12-28T19:00:00.000Z",
-  "generated_at": "2026-12-28T13:31:01.527Z",
-  "coverage": "Publications non couvertes du 28/12 de 14 h 31 à 20 h 00. Trous possibles : du 27/12 de 19 h 24 à 20 h 28.",
-  "post_count": 828,
+  "generated_at": "2026-12-28T14:01:01.578Z",
+  "coverage": "Publications non couvertes du 28/12 de 15 h 01 à 20 h 00. Trous possibles : du 27/12 de 19 h 24 à 20 h 28.",
+  "post_count": 874,
   "entries": [
     {
       "number": 969,
@@ -541,6 +541,79 @@
       ]
     },
     {
+      "number": 415,
+      "aliases": [
+        415,
+        420
+      ],
+      "source_count": 4,
+      "story": 415,
+      "posts": [
+        {
+          "account": "Le Point",
+          "published_at": "2026-12-28 13:10",
+          "url": "https://x.com/LePoint/status/2137521611427516654",
+          "role": "publication"
+        },
+        {
+          "account": "Le Point",
+          "published_at": "2026-12-28 13:13",
+          "url": "https://x.com/LePoint/status/2137522245828542821",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 436,
+      "aliases": [
+        436,
+        473
+      ],
+      "source_count": 4,
+      "story": 415,
+      "posts": [
+        {
+          "account": "Agence France-Presse",
+          "published_at": "2026-12-28 13:45",
+          "url": "https://x.com/afpfr/status/2137530276821524809",
+          "role": "publication"
+        },
+        {
+          "account": "Fdesouche.com",
+          "published_at": "2026-12-28 14:26",
+          "url": "https://x.com/F_Desouche/status/2137540633648570473",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.fdesouche.com/2026/12/26/bauzemont-joy-valentin-15-ans-avis-de-recherche-national/",
+          "media": "Fdesouche",
+          "title": "Bauzemont (54) – Un corps retrouvé au cours des recherches de Joy Valentin, 15 ans (MàJ)",
+          "description": "Les plongeurs de la gendarmerie ont découvert un corps dans le canal de la Marne au Rhin. À 14 h 14, son identité n’avait pas encore été confirmée.",
+          "published_at": "2026-12-28T13:19:00+00:00"
+        }
+      ]
+    },
+    {
+      "number": 1164,
+      "aliases": [
+        1164
+      ],
+      "source_count": 4,
+      "story": 415,
+      "posts": [
+        {
+          "account": "Le Figaro",
+          "published_at": "2026-12-28 14:59",
+          "url": "https://x.com/Le_Figaro/status/2137548930384535597",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
       "number": 1127,
       "aliases": [
         193,
@@ -864,62 +937,6 @@
         }
       ],
       "articles": []
-    },
-    {
-      "number": 415,
-      "aliases": [
-        415,
-        420
-      ],
-      "source_count": 3,
-      "story": 415,
-      "posts": [
-        {
-          "account": "Le Point",
-          "published_at": "2026-12-28 13:10",
-          "url": "https://x.com/LePoint/status/2137521611427516654",
-          "role": "publication"
-        },
-        {
-          "account": "Le Point",
-          "published_at": "2026-12-28 13:13",
-          "url": "https://x.com/LePoint/status/2137522245828542821",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
-      "number": 436,
-      "aliases": [
-        436,
-        473
-      ],
-      "source_count": 3,
-      "story": 415,
-      "posts": [
-        {
-          "account": "Agence France-Presse",
-          "published_at": "2026-12-28 13:45",
-          "url": "https://x.com/afpfr/status/2137530276821524809",
-          "role": "publication"
-        },
-        {
-          "account": "Fdesouche.com",
-          "published_at": "2026-12-28 14:26",
-          "url": "https://x.com/F_Desouche/status/2137540633648570473",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.fdesouche.com/2026/12/26/bauzemont-joy-valentin-15-ans-avis-de-recherche-national/",
-          "media": "Fdesouche",
-          "title": "Bauzemont (54) – Un corps retrouvé au cours des recherches de Joy Valentin, 15 ans (MàJ)",
-          "description": "Les plongeurs de la gendarmerie ont découvert un corps dans le canal de la Marne au Rhin. À 14 h 14, son identité n’avait pas encore été confirmée.",
-          "published_at": "2026-12-28T13:19:00+00:00"
-        }
-      ]
     },
     {
       "number": 419,
@@ -1605,6 +1622,55 @@
       ]
     },
     {
+      "number": 50,
+      "aliases": [
+        50,
+        138
+      ],
+      "source_count": 2,
+      "story": 50,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-28 05:40",
+          "url": "https://x.com/le_Parisien/status/2137408296952987821",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-28 08:22",
+          "url": "https://x.com/le_Parisien/status/2137448984331567205",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1165,
+      "aliases": [
+        1165
+      ],
+      "source_count": 2,
+      "story": 50,
+      "posts": [
+        {
+          "account": "Gouvernement",
+          "published_at": "2026-12-28 15:00",
+          "url": "https://x.com/gouvernementFR/status/2137549135100444725",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.info.gouv.fr/actualite/ce-qui-change-en-janvier-2027",
+          "media": "info.gouv.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
       "number": 151,
       "aliases": [
         151
@@ -1851,7 +1917,8 @@
     {
       "number": 267,
       "aliases": [
-        267
+        267,
+        487
       ],
       "source_count": 2,
       "story": 203,
@@ -1861,9 +1928,23 @@
           "published_at": "2026-12-28 10:43",
           "url": "https://x.com/CNEWS/status/2137484687803072747",
           "role": "publication"
+        },
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-28 14:38",
+          "url": "https://x.com/Europe1/status/2137543632097787911",
+          "role": "publication"
         }
       ],
-      "articles": []
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/politique/frappes-americaines-sur-cuba-en-france-ca-peut-devenir-un-enjeu-politique-presidentiel-estime-jean-christophe-gallien-1264573",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
     },
     {
       "number": 214,
@@ -2604,6 +2685,38 @@
         }
       ],
       "articles": []
+    },
+    {
+      "number": 339,
+      "aliases": [
+        339,
+        1163
+      ],
+      "source_count": 2,
+      "story": 339,
+      "posts": [
+        {
+          "account": "Ni Oubli Ni Pardon",
+          "published_at": "2026-12-28 11:55",
+          "url": "https://x.com/NiONiPardon/status/2137502646260871177",
+          "role": "publication"
+        },
+        {
+          "account": "Le Média en 4⃣-4⃣-2⃣",
+          "published_at": "2026-12-28 14:59",
+          "url": "https://x.com/LeMediaEn442/status/2137548888454127759",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://lemediaen442.fr/interview-deric-keen-ni-oubli-ni-pardon-tout-est-grave-dans-le-papier-rien-ne-pourra-etre-efface/",
+          "media": "lemediaen442.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
     },
     {
       "number": 828,
@@ -5882,30 +5995,6 @@
       ]
     },
     {
-      "number": 50,
-      "aliases": [
-        50,
-        138
-      ],
-      "source_count": 1,
-      "story": 50,
-      "posts": [
-        {
-          "account": "Le Parisien",
-          "published_at": "2026-12-28 05:40",
-          "url": "https://x.com/le_Parisien/status/2137408296952987821",
-          "role": "publication"
-        },
-        {
-          "account": "Le Parisien",
-          "published_at": "2026-12-28 08:22",
-          "url": "https://x.com/le_Parisien/status/2137448984331567205",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
       "number": 141,
       "aliases": [
         141
@@ -8757,31 +8846,6 @@
       "articles": []
     },
     {
-      "number": 339,
-      "aliases": [
-        339
-      ],
-      "source_count": 1,
-      "story": 339,
-      "posts": [
-        {
-          "account": "Ni Oubli Ni Pardon",
-          "published_at": "2026-12-28 11:55",
-          "url": "https://x.com/NiONiPardon/status/2137502646260871177",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://lemediaen442.fr/interview-deric-keen-ni-oubli-ni-pardon-tout-est-grave-dans-le-papier-rien-ne-pourra-etre-efface/",
-          "media": "lemediaen442.fr",
-          "title": "",
-          "description": "",
-          "published_at": null
-        }
-      ]
-    },
-    {
       "number": 340,
       "aliases": [
         340
@@ -10835,6 +10899,392 @@
           "account": "Le JDD",
           "published_at": "2026-12-28 14:30",
           "url": "https://x.com/leJDD/status/2137541694287458629",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 481,
+      "aliases": [
+        481
+      ],
+      "source_count": 1,
+      "story": 481,
+      "posts": [
+        {
+          "account": "Polémia",
+          "published_at": "2026-12-28 14:30",
+          "url": "https://x.com/_polemia/status/2137541824860373467",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 483,
+      "aliases": [
+        483
+      ],
+      "source_count": 1,
+      "story": 483,
+      "posts": [
+        {
+          "account": "Le Média en 4⃣-4⃣-2⃣",
+          "published_at": "2026-12-28 14:33",
+          "url": "https://x.com/LeMediaEn442/status/2137542504568312117",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://lemediaen442.fr/pour-respecter-le-pluralisme-politique-bfmtv-rediffuse-en-boucle-un-meeting-de-la-france-insoumise-pendant-les-fetes/",
+          "media": "lemediaen442.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 484,
+      "aliases": [
+        484
+      ],
+      "source_count": 1,
+      "story": 484,
+      "posts": [
+        {
+          "account": "Fdesouche.com",
+          "published_at": "2026-12-28 14:35",
+          "url": "https://x.com/F_Desouche/status/2137542856516485427",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.fdesouche.com/2026/12/28/toulouse-sortie-discotheque-vtc-deux-coups-couteau-thorax-couple-interpelle/",
+          "media": "Fdesouche",
+          "title": "Toulouse (31) – Poignardé au thorax en attendant son VTC à la sortie d’une discothèque, un homme est hospitalisé dans un état critique",
+          "description": "Le blessé a été transporté à l’hôpital de Rangueil. L’homme interpellé avec sa compagne reconnaît les coups de couteau et affirme s’être défendu.",
+          "published_at": "2026-12-28T13:15:47+00:00"
+        }
+      ]
+    },
+    {
+      "number": 488,
+      "aliases": [
+        488
+      ],
+      "source_count": 1,
+      "story": 488,
+      "posts": [
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2026-12-28 14:39",
+          "url": "https://x.com/leparisien_pol/status/2137543977087754675",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 490,
+      "aliases": [
+        490
+      ],
+      "source_count": 1,
+      "story": 490,
+      "posts": [
+        {
+          "account": "ThinkerView",
+          "published_at": "2026-12-28 14:39",
+          "url": "https://x.com/Thinker_View/status/2137544004921352659",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 491,
+      "aliases": [
+        491
+      ],
+      "source_count": 1,
+      "story": 491,
+      "posts": [
+        {
+          "account": "Le Point",
+          "published_at": "2026-12-28 14:40",
+          "url": "https://x.com/LePoint/status/2137544121091080466",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 492,
+      "aliases": [
+        492
+      ],
+      "source_count": 1,
+      "story": 492,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-28 14:40",
+          "url": "https://x.com/le_Parisien/status/2137544258370322568",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 493,
+      "aliases": [
+        493
+      ],
+      "source_count": 1,
+      "story": 493,
+      "posts": [
+        {
+          "account": "Fdesouche.com",
+          "published_at": "2026-12-28 14:41",
+          "url": "https://x.com/F_Desouche/status/2137544370588983632",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.fdesouche.com/2026/12/28/venissieux-minguettes-jeune-homme-blesse-balle-cuisse-voiture-volee/",
+          "media": "Fdesouche",
+          "title": "Vénissieux (69) – Un jeune homme blessé par balle à la cuisse aux Minguettes. Ses agresseurs auraient pris sa voiture",
+          "description": "Blessé à la cuisse droite aux Minguettes, le jeune homme a trouvé refuge dans une rue voisine. Selon Le Progrès, il aurait déposé plainte pour le vol de sa voiture.",
+          "published_at": "2026-12-28T13:15:52+00:00"
+        }
+      ]
+    },
+    {
+      "number": 497,
+      "aliases": [
+        497
+      ],
+      "source_count": 1,
+      "story": 497,
+      "posts": [
+        {
+          "account": "ThinkerView",
+          "published_at": "2026-12-28 14:42",
+          "url": "https://x.com/Thinker_View/status/2137544782528266438",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 500,
+      "aliases": [
+        500
+      ],
+      "source_count": 1,
+      "story": 500,
+      "posts": [
+        {
+          "account": "Le Média en 4⃣-4⃣-2⃣",
+          "published_at": "2026-12-28 14:46",
+          "url": "https://x.com/LeMediaEn442/status/2137545748380103128",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://lemediaen442.fr/apres-neuf-ans-de-macronie-bercy-recrute-quatre-economistes-pour-aider-le-successeur-de-macron-a-reduire-le-deficit/",
+          "media": "lemediaen442.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 502,
+      "aliases": [
+        502
+      ],
+      "source_count": 1,
+      "story": 502,
+      "posts": [
+        {
+          "account": "Boulevard Voltaire",
+          "published_at": "2026-12-28 14:47",
+          "url": "https://x.com/BVoltaire/status/2137546040819511713",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.bvoltaire.fr/serbie-une-election-presidentielle-sous-tension-internationale/",
+          "media": "Boulevard Voltaire",
+          "title": "Serbie : une élection présidentielle sous tension... internationale - Boulevard Voltaire",
+          "description": "Avec cette élection, la Serbie, une fois encore, est à la croisée de son destin.",
+          "published_at": "2026-12-27T09:30:47+00:00"
+        }
+      ]
+    },
+    {
+      "number": 503,
+      "aliases": [
+        503
+      ],
+      "source_count": 1,
+      "story": 503,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-28 14:48",
+          "url": "https://x.com/le_Parisien/status/2137546177788719380",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 508,
+      "aliases": [
+        508
+      ],
+      "source_count": 1,
+      "story": 508,
+      "posts": [
+        {
+          "account": "ThinkerView",
+          "published_at": "2026-12-28 14:49",
+          "url": "https://x.com/Thinker_View/status/2137546596216955358",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1153,
+      "aliases": [
+        1153
+      ],
+      "source_count": 1,
+      "story": 1153,
+      "posts": [
+        {
+          "account": "Sud Radio",
+          "published_at": "2026-12-28 14:52",
+          "url": "https://x.com/SudRadio/status/2137547347559092387",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.sudradio.fr/societe/harry-potter-deja-accusee-de-transphobie-j-k-rowling-declenche-une-nouvelle-polemique",
+          "media": "Sud Radio",
+          "title": "Harry Potter : J.K. Rowling provoque une nouvelle polémique",
+          "description": "J.K. Rowling est au cœur d'une nouvelle controverse après avoir répondu à un internaute qui plaisantait sur la nouvelle série Harry Potter.",
+          "published_at": "2026-12-28T13:51:22+00:00"
+        }
+      ]
+    },
+    {
+      "number": 1155,
+      "aliases": [
+        1155
+      ],
+      "source_count": 1,
+      "story": 1155,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-28 14:54",
+          "url": "https://x.com/le_Parisien/status/2137547662169620874",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 485,
+      "aliases": [
+        485,
+        1156
+      ],
+      "source_count": 1,
+      "story": 485,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-28 14:35",
+          "url": "https://x.com/le_Parisien/status/2137543011672412400",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2026-12-28 14:54",
+          "url": "https://x.com/leparisien_pol/status/2137547745992863767",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1157,
+      "aliases": [
+        1157
+      ],
+      "source_count": 1,
+      "story": 1157,
+      "posts": [
+        {
+          "account": "Valeurs actuelles",
+          "published_at": "2026-12-28 14:55",
+          "url": "https://x.com/Valeurs/status/2137547876159164692",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1161,
+      "aliases": [
+        1161
+      ],
+      "source_count": 1,
+      "story": 1161,
+      "posts": [
+        {
+          "account": "Le Média en 4⃣-4⃣-2⃣",
+          "published_at": "2026-12-28 14:58",
+          "url": "https://x.com/LeMediaEn442/status/2137548849598152793",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://lemediaen442.fr/cuba-trump-frappes-la-havane-blocus-petrolier/",
+          "media": "lemediaen442.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 1162,
+      "aliases": [
+        1162
+      ],
+      "source_count": 1,
+      "story": 1162,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-28 14:58",
+          "url": "https://x.com/CNEWS/status/2137548857655668811",
           "role": "publication"
         }
       ],
@@ -13010,31 +13460,6 @@
       "articles": []
     },
     {
-      "number": 307,
-      "aliases": [
-        307
-      ],
-      "source_count": 1,
-      "story": 307,
-      "posts": [
-        {
-          "account": "LCP",
-          "published_at": "2026-12-28 11:15",
-          "url": "https://x.com/LCP/status/2137492748072567145",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://lcp.fr/actualites/attaque-unilaterale-folie-meurtriere-crime-la-classe-politique-francaise-condamne-l",
-          "media": "LCP - Assemblée Nationale",
-          "title": "\"Attaque unilatérale\", \"folie meurtrière\", \"crime\": la classe politique française condamne l'attaque américaine contre Cuba | LCP - Assemblée nationale",
-          "description": "Les premières réactions politiques françaises à l'attaque américaine contre Cuba sont très critiques à l'égard du président américain Donald Trump. Les candidats à l'élection présidentielle Raphaël Glucksmann, Jean-Luc Mélenchon, Fabien Roussel, Dominique de Villepin ou encore Édouard Philippe…",
-          "published_at": "2026-12-28T11:15:25+01:00"
-        }
-      ]
-    },
-    {
       "number": 1032,
       "aliases": [
         1032
@@ -13063,23 +13488,6 @@
           "account": "Daniel Conversano ⏩ e/acc 🚀",
           "published_at": "2026-12-28 11:21",
           "url": "https://x.com/dannyconversano/status/2137494135397380306",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
-      "number": 1036,
-      "aliases": [
-        1036
-      ],
-      "source_count": 1,
-      "story": 1036,
-      "posts": [
-        {
-          "account": "Les Patriotes",
-          "published_at": "2026-12-28 11:23",
-          "url": "https://x.com/_LesPatriotes/status/2137494562134454435",
           "role": "publication"
         }
       ],
@@ -14457,6 +14865,283 @@
           "account": "Psyhodelik",
           "published_at": "2026-12-28 14:28",
           "url": "https://x.com/Psyhodelikus/status/2137541272781140242",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 482,
+      "aliases": [
+        482
+      ],
+      "source_count": 1,
+      "story": 482,
+      "posts": [
+        {
+          "account": "Reprenons le contrôle !",
+          "published_at": "2026-12-28 14:32",
+          "url": "https://x.com/RLC_officiel/status/2137542103936675915",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 486,
+      "aliases": [
+        486
+      ],
+      "source_count": 1,
+      "story": 486,
+      "posts": [
+        {
+          "account": "Psyhodelik",
+          "published_at": "2026-12-28 14:36",
+          "url": "https://x.com/Psyhodelikus/status/2137543164894544381",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 489,
+      "aliases": [
+        489
+      ],
+      "source_count": 1,
+      "story": 489,
+      "posts": [
+        {
+          "account": "Kroc Blanc",
+          "published_at": "2026-12-28 14:39",
+          "url": "https://x.com/KbgStream/status/2137543991155724576",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 494,
+      "aliases": [
+        494
+      ],
+      "source_count": 1,
+      "story": 494,
+      "posts": [
+        {
+          "account": "Damien Rieu",
+          "published_at": "2026-12-28 14:41",
+          "url": "https://x.com/DamienRieu/status/2137544377346179389",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 496,
+      "aliases": [
+        307,
+        496
+      ],
+      "source_count": 1,
+      "story": 496,
+      "posts": [
+        {
+          "account": "LCP",
+          "published_at": "2026-12-28 11:15",
+          "url": "https://x.com/LCP/status/2137492748072567145",
+          "role": "publication"
+        },
+        {
+          "account": "LCP",
+          "published_at": "2026-12-28 14:42",
+          "url": "https://x.com/LCP/status/2137544769970819400",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://lcp.fr/actualites/attaque-unilaterale-folie-meurtriere-crime-la-classe-politique-francaise-condamne-l",
+          "media": "LCP - Assemblée Nationale",
+          "title": "\"Attaque unilatérale\", \"folie meurtrière\", \"crime\": la classe politique française condamne l'attaque américaine contre Cuba | LCP - Assemblée nationale",
+          "description": "Les premières réactions politiques françaises à l'attaque américaine contre Cuba sont très critiques à l'égard du président américain Donald Trump. Les candidats à l'élection présidentielle Raphaël Glucksmann, Jean-Luc Mélenchon, Fabien Roussel, Dominique de Villepin ou encore Édouard Philippe…",
+          "published_at": "2026-12-28T11:15:25+01:00"
+        }
+      ]
+    },
+    {
+      "number": 504,
+      "aliases": [
+        504
+      ],
+      "source_count": 1,
+      "story": 504,
+      "posts": [
+        {
+          "account": "Les Patriotes",
+          "published_at": "2026-12-28 14:49",
+          "url": "https://x.com/_LesPatriotes/status/2137546502474207601",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 505,
+      "aliases": [
+        505
+      ],
+      "source_count": 1,
+      "story": 505,
+      "posts": [
+        {
+          "account": "Les Patriotes",
+          "published_at": "2026-12-28 14:49",
+          "url": "https://x.com/_LesPatriotes/status/2137546516902347027",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 506,
+      "aliases": [
+        506
+      ],
+      "source_count": 1,
+      "story": 506,
+      "posts": [
+        {
+          "account": "Les Patriotes",
+          "published_at": "2026-12-28 14:49",
+          "url": "https://x.com/_LesPatriotes/status/2137546528348926062",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 507,
+      "aliases": [
+        507
+      ],
+      "source_count": 1,
+      "story": 507,
+      "posts": [
+        {
+          "account": "Les Patriotes",
+          "published_at": "2026-12-28 14:49",
+          "url": "https://x.com/_LesPatriotes/status/2137546548368302159",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 509,
+      "aliases": [
+        509
+      ],
+      "source_count": 1,
+      "story": 509,
+      "posts": [
+        {
+          "account": "Les Patriotes",
+          "published_at": "2026-12-28 14:50",
+          "url": "https://x.com/_LesPatriotes/status/2137546621407940635",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1036,
+      "aliases": [
+        1036,
+        510
+      ],
+      "source_count": 1,
+      "story": 1036,
+      "posts": [
+        {
+          "account": "Les Patriotes",
+          "published_at": "2026-12-28 11:23",
+          "url": "https://x.com/_LesPatriotes/status/2137494562134454435",
+          "role": "publication"
+        },
+        {
+          "account": "Les Patriotes",
+          "published_at": "2026-12-28 14:50",
+          "url": "https://x.com/_LesPatriotes/status/2137546645483196461",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1150,
+      "aliases": [
+        1150
+      ],
+      "source_count": 1,
+      "story": 1150,
+      "posts": [
+        {
+          "account": "Psyhodelik",
+          "published_at": "2026-12-28 14:51",
+          "url": "https://x.com/Psyhodelikus/status/2137546951285694544",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1152,
+      "aliases": [
+        1152
+      ],
+      "source_count": 1,
+      "story": 1152,
+      "posts": [
+        {
+          "account": "Le Figaro Culture",
+          "published_at": "2026-12-28 14:52",
+          "url": "https://x.com/Figaro_Culture/status/2137547288184832213",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1154,
+      "aliases": [
+        1154
+      ],
+      "source_count": 1,
+      "story": 1154,
+      "posts": [
+        {
+          "account": "Psyhodelik",
+          "published_at": "2026-12-28 14:54",
+          "url": "https://x.com/Psyhodelikus/status/2137547641785548894",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1160,
+      "aliases": [
+        1160
+      ],
+      "source_count": 1,
+      "story": 1160,
+      "posts": [
+        {
+          "account": "François Asselineau 🇫🇷",
+          "published_at": "2026-12-28 14:56",
+          "url": "https://x.com/f_asselineau/status/2137548345946083362",
           "role": "publication"
         }
       ],
