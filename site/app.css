@@ -229,6 +229,8 @@ footer>a[href="#haut"]{margin-left:auto}
 /* Grain d'impression et usure légère de l'encre. */
 .stamp,.morning-stamp {
   opacity:.95;
+}
+.morning-stamp {
   filter:url(#encre-tampon);
 }
 
