@@ -574,7 +574,7 @@ let refreshNavigation;
       const indicator = view.alert
         ? '<button type="button" id="coverage-toggle" aria-label="Couverture partielle" aria-controls="coverage-info" aria-expanded="false">'+note+arrow+'</button>'
         : '';
-      document.querySelector('#edition-info').innerHTML='<div class="meta"><span class="reading-times">'+clock+'<span class="reading-full">'+reading+'</span><span class="reading-compact" aria-hidden="true">'+esc(compactReading)+'</span>'+indicator+'</span><span class="stats">'+esc(view.period)+' · '+view.postsAnalysed+' publications · '+topics.size+' sujets</span><button id="expand-all"><span>Tout déplier</span>'+arrow+'</button></div>'+
+      document.querySelector('#edition-info').innerHTML='<div class="meta"><span class="reading-times">'+clock+'<span class="reading-full">'+reading+'</span><span class="reading-compact" aria-hidden="true">'+esc(compactReading)+'</span></span>'+indicator+'<span class="stats">'+esc(view.period)+' · '+view.postsAnalysed+' publications · '+topics.size+' sujets</span><button id="expand-all"><span>Tout déplier</span>'+arrow+'</button></div>'+
         (notice?'<p class="note">'+esc(notice)+'</p>':'')+
         (view.alert?'<p id="coverage-info" hidden>'+esc(coverageText)+'</p>':'');
       const toggleCoverage = document.getElementById('coverage-toggle');

@@ -427,6 +427,7 @@ body .sticky-shell nav a:after {bottom:8px}
 #edition-info .meta {border-bottom:0}
 .meta #coverage-toggle {
   position:relative;
+  margin-inline:auto;
   gap:1px;
   padding:0;
   border:0;
@@ -451,5 +452,7 @@ body .sticky-shell nav a:after {bottom:8px}
 }
 @media(max-width:740px){
   #edition-info .meta .reading-times {flex:0 1 auto}
+  #edition-info .meta #coverage-toggle + .stats + #expand-all {margin-left:0}
+  body main>.grid:has(.essentials-panel) {padding-top:0}
   #coverage-info {font-size:11px}
 }
