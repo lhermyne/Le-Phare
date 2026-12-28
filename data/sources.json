@@ -3,9 +3,9 @@
   "edition": 8,
   "period_start": "2026-12-28T19:00:00.000Z",
   "period_end": "2026-12-29T07:00:00.000Z",
-  "generated_at": "2026-12-28T23:01:01.516Z",
-  "coverage": "Publications non couvertes du 29/12 de 00 h 01 à 08 h 00.",
-  "post_count": 180,
+  "generated_at": "2026-12-28T23:31:01.594Z",
+  "coverage": "Publications non couvertes du 29/12 de 00 h 31 à 08 h 00.",
+  "post_count": 189,
   "entries": [
     {
       "number": 1358,
@@ -104,6 +104,48 @@
         }
       ],
       "articles": []
+    },
+    {
+      "number": 1373,
+      "aliases": [
+        1373
+      ],
+      "source_count": 2,
+      "story": 1373,
+      "posts": [
+        {
+          "account": "Le Figaro",
+          "published_at": "2026-12-28 20:36",
+          "url": "https://x.com/Le_Figaro/status/2137633856530321913",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 902,
+      "aliases": [
+        902
+      ],
+      "source_count": 2,
+      "story": 1373,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-28 23:12",
+          "url": "https://x.com/Europe1/status/2137672950643933588",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/international/nous-serons-tous-libres-a-miami-les-exiles-cubains-celebrent-les-frappes-americaines-contre-le-regime-de-la-havane-1264939",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
     },
     {
       "number": 1387,
@@ -811,23 +853,6 @@
           "account": "Valeurs actuelles",
           "published_at": "2026-12-28 20:36",
           "url": "https://x.com/Valeurs/status/2137633805859209487",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
-      "number": 1373,
-      "aliases": [
-        1373
-      ],
-      "source_count": 1,
-      "story": 1373,
-      "posts": [
-        {
-          "account": "Le Figaro",
-          "published_at": "2026-12-28 20:36",
-          "url": "https://x.com/Le_Figaro/status/2137633856530321913",
           "role": "publication"
         }
       ],
@@ -2389,31 +2414,6 @@
       "articles": []
     },
     {
-      "number": 902,
-      "aliases": [
-        902
-      ],
-      "source_count": 1,
-      "story": 902,
-      "posts": [
-        {
-          "account": "Europe 1",
-          "published_at": "2026-12-28 23:12",
-          "url": "https://x.com/Europe1/status/2137672950643933588",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.europe1.fr/international/nous-serons-tous-libres-a-miami-les-exiles-cubains-celebrent-les-frappes-americaines-contre-le-regime-de-la-havane-1264939",
-          "media": "europe1.fr",
-          "title": "",
-          "description": "",
-          "published_at": null
-        }
-      ]
-    },
-    {
       "number": 886,
       "aliases": [
         886,
@@ -2639,6 +2639,147 @@
           "account": "Une Bonne Droite 🥊",
           "published_at": "2026-12-28 23:57",
           "url": "https://x.com/BonneDroite/status/2137684408966517154",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 3,
+      "aliases": [
+        3
+      ],
+      "source_count": 1,
+      "story": 3,
+      "posts": [
+        {
+          "account": "Jean-Yves Le Gallou",
+          "published_at": "2026-12-29 00:02",
+          "url": "https://x.com/jylgallou/status/2137685574949499166",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 4,
+      "aliases": [
+        4
+      ],
+      "source_count": 1,
+      "story": 4,
+      "posts": [
+        {
+          "account": "Fdesouche.com",
+          "published_at": "2026-12-29 00:04",
+          "url": "https://x.com/F_Desouche/status/2137686265659003244",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.fdesouche.com/2026/12/28/paris-balzac-vin-comedie-humaine-84-fois/",
+          "media": "Fdesouche",
+          "title": "Paris (75) – Quel vin Balzac cite-t-il 84 fois dans « La Comédie humaine » ?",
+          "description": "À Passy, la Maison de Balzac montre comment une bouteille suffit au romancier pour situer un convive dans la société du XIXᵉ siècle.",
+          "published_at": "2026-12-28T22:36:58+00:00"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "aliases": [
+        5
+      ],
+      "source_count": 1,
+      "story": 5,
+      "posts": [
+        {
+          "account": "Fdesouche.com",
+          "published_at": "2026-12-29 00:06",
+          "url": "https://x.com/F_Desouche/status/2137686643708416083",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.fdesouche.com/2026/12/29/la-garde-var-blesse-par-balle-noel-cite-romain-rolland/",
+          "media": "Fdesouche",
+          "title": "La Garde (83) – Un homme de 24 ans grièvement blessé par balle le soir de Noël, un suspect de 36 ans placé en garde à vue",
+          "description": "Un homme de 24 ans a été touché à l’abdomen le 25 décembre dans la cité Romain-Rolland. Son pronostic vital était engagé lors de son transfert à Toulon.",
+          "published_at": "2026-12-28T23:02:16+00:00"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "aliases": [
+        6
+      ],
+      "source_count": 1,
+      "story": 6,
+      "posts": [
+        {
+          "account": "Fdesouche.com",
+          "published_at": "2026-12-29 00:06",
+          "url": "https://x.com/F_Desouche/status/2137686756879126910",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.fdesouche.com/2026/12/22/centrafrique-expulses-etats-unis-temoignages-bangui/",
+          "media": "Fdesouche",
+          "title": "Expulsée des États-Unis vers la Centrafrique, Daniela Fuentes, une Cubaine trans de 32 ans, dit avoir dû « détransitionner » pour sa sécurité (MàJ)",
+          "description": "Arrivée à Bangui le 29 août après son expulsion des États-Unis, Daniela Fuentes dit à l’AFP avoir dû changer d’apparence pour sa sécurité. Elle a passé trois mois dans un…",
+          "published_at": "2026-12-28T22:58:32+00:00"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "aliases": [
+        7
+      ],
+      "source_count": 1,
+      "story": 7,
+      "posts": [
+        {
+          "account": "Fdesouche.com",
+          "published_at": "2026-12-29 00:09",
+          "url": "https://x.com/F_Desouche/status/2137687308543336582",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.fdesouche.com/2026/12/29/domremy-la-pucelle-mairie-jeanne-darc-collecte-eric-zemmour/",
+          "media": "Fdesouche",
+          "title": "Domrémy-la-Pucelle (88) – Le maire du village natal de Jeanne d’Arc craint de devoir vendre la mairie. Éric Zemmour soutient la collecte",
+          "description": "Vincent Claudot explique que sa commune de 102 habitants n’a pas les moyens de restaurer la mairie. Les Héritiers de Domrémy veulent réunir 350 000 € pour les travaux et…",
+          "published_at": "2026-12-28T23:02:10+00:00"
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "aliases": [
+        10,
+        11
+      ],
+      "source_count": 1,
+      "story": 10,
+      "posts": [
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2026-12-29 00:26",
+          "url": "https://x.com/leparisien_pol/status/2137691682854580604",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-29 00:27",
+          "url": "https://x.com/le_Parisien/status/2137692038154117619",
           "role": "publication"
         }
       ],
@@ -3383,6 +3524,23 @@
           "account": "Jean-Yves Le Gallou",
           "published_at": "2026-12-28 23:59",
           "url": "https://x.com/jylgallou/status/2137684902996812104",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 9,
+      "aliases": [
+        9
+      ],
+      "source_count": 1,
+      "story": 9,
+      "posts": [
+        {
+          "account": "Jon De Lorraine",
+          "published_at": "2026-12-29 00:19",
+          "url": "https://x.com/jon_delorraine/status/2137689865554645237",
           "role": "publication"
         }
       ],
