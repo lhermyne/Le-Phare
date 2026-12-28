@@ -1,9 +1,9 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2026-12-28T04:01:01.656Z",
+  "updated_at": "2026-12-28T04:31:01.516Z",
   "window_hours": 24,
-  "window_start": "2026-12-27T04:01:01.656Z",
+  "window_start": "2026-12-27T04:31:01.516Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": false,
   "possible_gaps": [
@@ -18,8 +18,64 @@
       "minutes": 64
     }
   ],
-  "count": 910,
+  "count": 912,
   "tweets": [
+    {
+      "number": 49,
+      "id": "2137404362188374503",
+      "created_at": "2026-12-28T04:24:45.000Z",
+      "author": "le_Parisien",
+      "author_name": "Le Parisien",
+      "type": "tweet",
+      "text": "Pour mettre fin aux violences en marge des manifestations, le Premier ministre d’Israël lance un groupe de travail interministériel\n➡️ https://l.leparisien.fr/ewgk",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/le_Parisien/status/2137404362188374503"
+    },
+    {
+      "number": 48,
+      "id": "2137404281993286113",
+      "created_at": "2026-12-28T04:24:26.000Z",
+      "author": "leparisien_pol",
+      "author_name": "Le Parisien | politique",
+      "type": "tweet",
+      "text": "Pour mettre fin aux violences en marge des manifestations, le Premier ministre d’Israël lance un groupe de travail interministériel\n➡️ https://l.leparisien.fr/fq7U",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/leparisien_pol/status/2137404281993286113"
+    },
+    {
+      "number": 47,
+      "id": "2137403282582593792",
+      "created_at": "2026-12-28T04:20:28.000Z",
+      "author": "NiONiPardon",
+      "author_name": "Ni Oubli Ni Pardon",
+      "type": "tweet",
+      "text": "« Je me rends compte que depuis que je me suis fait vacciner, je n'ai plus d'anticorps. À mon avis, le vaccin qu'on nous a mis, c'est une grosse saloperie. On s'est bien fait baiser ! »",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/NiONiPardon/status/2137403282582593792"
+    },
+    {
+      "number": 46,
+      "id": "2137398975372394928",
+      "created_at": "2026-12-28T04:03:21.000Z",
+      "author": "le_Parisien",
+      "author_name": "Le Parisien",
+      "type": "tweet",
+      "text": "À New York, psychose autour de la présence d’un serial killer autour des clubs techno de la ville, après le décès de quatre hommes\n➡️ https://l.leparisien.fr/aCDD",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/le_Parisien/status/2137398975372394928"
+    },
     {
       "number": 45,
       "id": "2137398141573898273",
@@ -12731,56 +12787,55 @@
       "lang": "fr",
       "url": "https://x.com/leparisien_pol/status/2137044385166663982",
       "number": 68
-    },
-    {
-      "id": "2137041911433015591",
-      "created_at": "2026-12-27T04:24:30.000Z",
-      "author": "AldoSterone111",
-      "author_name": "Aldo Sterone",
-      "type": "tweet",
-      "text": "Plusieurs institutions académiques ont arrêté les serveurs qui hébergent les études scientifiques. C’est la grande peur ! Ils sont en train de nettoyer leurs fraudes pour éviter qu’on les découvre !",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/AldoSterone111/status/2137041911433015591",
-      "number": 67
-    },
-    {
-      "id": "2137039607824896427",
-      "created_at": "2026-12-27T04:15:21.000Z",
-      "author": "NiONiPardon",
-      "author_name": "Ni Oubli Ni Pardon",
-      "type": "tweet",
-      "text": "04/2023 Une revue allemande de 43 études conclut que le port prolongé de masques faciaux provoque une hypercapnie légère associée chez l’animal à des mortinaissances, des malformations congénitales, une destruction des cellules testiculaires et des troubles cognitifs",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/NiONiPardon/status/2137039607824896427",
-      "number": 66
     }
   ],
   "links": {
+    "https://l.leparisien.fr/ewgk": {
+      "attempts": 1,
+      "done": false,
+      "article": null
+    },
+    "https://l.leparisien.fr/fq7U": {
+      "attempts": 1,
+      "done": false,
+      "article": null
+    },
+    "https://l.leparisien.fr/aCDD": {
+      "attempts": 1,
+      "done": false,
+      "article": null
+    },
     "https://www.sudradio.fr/": {
       "attempts": 1,
       "done": true,
       "article": null
     },
     "https://l.leparisien.fr/EJwe": {
-      "attempts": 1,
+      "attempts": 2,
       "done": false,
       "article": null
     },
     "https://l.leparisien.fr/1RaH": {
-      "attempts": 2,
-      "done": false,
-      "article": null
+      "attempts": 3,
+      "done": true,
+      "article": {
+        "url": "https://www.leparisien.fr/international/ni-frappes-aeriennes-ni-assassinats-grosse-frayeur-et-confusion-a-beyrouth-apres-des-explosions-chimiques-dans-une-usine-de-chaussures-28-12-2026-HCRLOQWKOZBVNLKNDMQLL4SFRM.php",
+        "media": "leparisien.fr",
+        "title": "« Ni frappes aériennes, ni assassinats » : grosse frayeur et confusion à Beyrouth après des explosions chimiques dans une usine de chaussures",
+        "description": "Dans la capitale libanaise, des explosions ont retenti au beau milieu de la nuit. Le Hezbollah a fait savoir qu’il s’agissait d’une réaction",
+        "published_at": "2026-12-28T03:12:16+01:00"
+      }
     },
     "https://l.leparisien.fr/Gg0F": {
-      "attempts": 2,
-      "done": false,
-      "article": null
+      "attempts": 3,
+      "done": true,
+      "article": {
+        "url": "https://www.leparisien.fr/international/ni-frappes-aeriennes-ni-assassinats-grosse-frayeur-et-confusion-a-beyrouth-apres-des-explosions-chimiques-dans-une-usine-de-chaussures-28-12-2026-HCRLOQWKOZBVNLKNDMQLL4SFRM.php",
+        "media": "leparisien.fr",
+        "title": "« Ni frappes aériennes, ni assassinats » : grosse frayeur et confusion à Beyrouth après des explosions chimiques dans une usine de chaussures",
+        "description": "Dans la capitale libanaise, des explosions ont retenti au beau milieu de la nuit. Le Hezbollah a fait savoir qu’il s’agissait d’une réaction",
+        "published_at": "2026-12-28T03:12:16+01:00"
+      }
     },
     "https://l.lepoint.fr/X4C": {
       "attempts": 3,
