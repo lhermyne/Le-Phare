@@ -568,9 +568,25 @@ let refreshNavigation;
         return h1 + ':' + m1 + '–' + h2 + ':' + m2;
       }).join(' · ');
       const compactReading=times.core+' min'+(times.hasDetail&&times.full>times.core?' · '+times.full+' avec détails':'');
-      document.querySelector('#edition-info').innerHTML='<div class="meta"><span class="reading-times">'+clock+'<span class="reading-full">'+reading+'</span><span class="reading-compact" aria-hidden="true">'+esc(compactReading)+'</span></span><span class="stats">'+esc(view.period)+' · '+view.postsAnalysed+' publications · '+topics.size+' sujets</span><button id="expand-all"><span>Tout déplier</span>'+arrow+'</button></div>'+
+      const coverageText = 'Couverture partielle' + label + (alerts ? ' : ' + alerts : '');
+      const keepOpen = document.getElementById('coverage-info')?.textContent === coverageText
+        && document.getElementById('coverage-toggle')?.getAttribute('aria-expanded') === 'true';
+      const indicator = view.alert
+        ? '<button type="button" id="coverage-toggle" aria-label="Couverture partielle" aria-controls="coverage-info" aria-expanded="false">'+note+arrow+'</button>'
+        : '';
+      document.querySelector('#edition-info').innerHTML='<div class="meta"><span class="reading-times">'+clock+'<span class="reading-full">'+reading+'</span><span class="reading-compact" aria-hidden="true">'+esc(compactReading)+'</span>'+indicator+'</span><span class="stats">'+esc(view.period)+' · '+view.postsAnalysed+' publications · '+topics.size+' sujets</span><button id="expand-all"><span>Tout déplier</span>'+arrow+'</button></div>'+
         (notice?'<p class="note">'+esc(notice)+'</p>':'')+
-        (view.alert?(alerts?'<details class="note coverage-note"><summary>'+note+'<b>Couverture partielle'+label+'</b>'+arrow+'</summary><p tabindex="0">'+esc(alerts)+'</p></details>':'<p class="note coverage-note">Couverture partielle</p>'):'');
+        (view.alert?'<p id="coverage-info" hidden>'+esc(coverageText)+'</p>':'');
+      const toggleCoverage = document.getElementById('coverage-toggle');
+      if (toggleCoverage) {
+        const info = document.getElementById('coverage-info');
+        function showCoverage(open) {
+          info.hidden = !open;
+          toggleCoverage.setAttribute('aria-expanded', String(open));
+        }
+        showCoverage(keepOpen);
+        toggleCoverage.onclick = () => showCoverage(info.hidden);
+      }
       const essentials=(items,title)=>items.length?'<div class="row"><h2>'+title+'</h2><span class="sub" style="color:var(--red)">'+items.length+' point'+(items.length>1?'s clés':' clé')+'</span></div>'+items.map((item,i)=>{
         const found=topics.get(item.ref);
         const mark=found?.s.mark??0;
