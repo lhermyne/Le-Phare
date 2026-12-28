@@ -397,10 +397,7 @@ body main article .actions details:last-child {
   margin:0;
   width:100%;
 }
-body main article .actions details:last-child > summary {
-  width:fit-content;
-  margin:0 0 0 auto;
-}
+
 body .actions details[open] .links {
   gap:2px 16px;
   padding:0 0 6px;
@@ -559,4 +556,23 @@ main article h3 {
   text-align:left;
   text-wrap:pretty;
   hyphens:none;
+}
+
+@media (min-width:741px) {
+  main .lead article h3, main .columns article h3 {font-size:30px}
+  article .summary, article .expanded p, article .focus, .lead a.focus, .list {
+    font-size:19.2px;
+  }
+  body main article .actions .read-toggle,
+  body main article .actions details > summary {font-size:15.6px}
+  body main article .actions details:last-child > summary {
+    width:fit-content;
+    margin-left:0;
+  }
+}
+@media (max-width:740px) {
+  body main article .actions details:last-child > summary {
+    width:fit-content;
+    margin-left:auto;
+  }
 }
