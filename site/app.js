@@ -1,3 +1,5 @@
+import {leadTopic, selectEssentials, measureReading} from './lecture.mjs';
+
 (function () {
     "use strict";
 
@@ -8,7 +10,7 @@
     var DEFAULT_WINDOW_HOURS = 24;
     var MAX_UPDATE_DELAY_HOURS = 20;
     var HOUR_IN_MS = 3600 * 1000;
-    var WORDS_PER_MINUTE = 220;
+
     var NOON_HOUR = 14;
     var DEFAULT_MORNING_EDITION = 8;
     var DEFAULT_EVENING_EDITION = 20;
@@ -148,6 +150,7 @@
         title: asText(raw.title),
         summary: asText(raw.summary),
         detail: asList(raw.detail).map(asText).filter(Boolean),
+        sourceCount: Number(raw.sourceCount) || 0,
         sources: normalizeSourceList(raw.sources),
         isNew: isNew,
         additions: []
@@ -204,6 +207,7 @@
             ref: asText(item.ref),
             kind: item.kind === "correction" ? "correction" : "ajout",
             text: asText(item.text),
+            sourceCount: Number(item.sourceCount) || 0,
             sources: normalizeSourceList(item.sources)
           };
         })
@@ -297,6 +301,9 @@
       sections.forEach(function (section) {
         section.topics.forEach(function (topic) {
           topic.additions = byTopic[topic.id] || [];
+          topic.additions.forEach(function (addition) {
+            topic.sourceCount = Math.max(topic.sourceCount, addition.sourceCount);
+          });
           topic.sources = mergeSources(topic.sources, topic.additions);
         });
       });
@@ -343,7 +350,7 @@
         sections: sections,
         essentialBase: normalizeItems(base.essential, false),
         essentialUpdate: update ? normalizeItems(update.essential, true) : [],
-        changed: normalizeItems(base.changed, false),
+        changed: normalizeItems(base.changed, false).concat(update ? normalizeItems(update.changed, true) : []),
         brief: normalizeItems(base.brief, false).concat(update ? normalizeItems(update.brief, true) : []),
         watch: normalizeItems(base.watch, false).concat(update ? normalizeItems(update.watch, true) : []),
         sourcesArticles: asList(base.sourcesArticles).concat(update ? asList(update.sourcesArticles) : []),
@@ -352,51 +359,6 @@
     }
 
     /* ---------- Temps de lecture ---------- */
-
-    function countWords(text) {
-      return asText(text).split(/\s+/).filter(Boolean).length;
-    }
-
-    function toMinutes(words) {
-      return Math.max(1, Math.round(words / WORDS_PER_MINUTE));
-    }
-
-    function measureReading(view, items) {
-      var totals = { core: 0, detail: 0, fresh: 0 };
-
-      function addCore(words, isNew) {
-        totals.core += words;
-        if (isNew) {
-          totals.fresh += words;
-        }
-      }
-
-      items.forEach(function (item) {
-        addCore(countWords(item.text), item.isNew);
-      });
-
-      view.sections.forEach(function (section) {
-        section.topics.forEach(function (topic) {
-          addCore(countWords(topic.title) + countWords(topic.summary), topic.isNew);
-          topic.detail.forEach(function (paragraph) {
-            totals.detail += countWords(paragraph);
-            if (topic.isNew) {
-              totals.fresh += countWords(paragraph);
-            }
-          });
-          topic.additions.forEach(function (addition) {
-            addCore(countWords(addition.text), true);
-          });
-        });
-      });
-
-      return {
-        core: toMinutes(totals.core),
-        full: toMinutes(totals.core + totals.detail),
-        fresh: totals.fresh > 0 ? toMinutes(totals.fresh) : 0,
-        hasDetail: totals.detail > 0
-      };
-    }
 
     function describeReading(reading, hasUpdate) {
       var text = "⏱ " + reading.core + " min de lecture";
@@ -574,24 +536,6 @@ let refreshNavigation;
       return '<figure class="news-photo"><div class="photo-print"><img src="'+esc(src)+'" alt="'+esc(image.alt||topic.title)+'" width="1200" height="632" decoding="async" fetchpriority="high"></div><figcaption>Source de l’image · <a href="'+esc(source)+'" target="_blank" rel="noopener noreferrer">'+esc(image.source)+outward+'</a></figcaption></figure>';
     }
 
-    function selectEssentials(view, topics, leadId) {
-      const candidates=new Map();
-      for(const [period,items] of [['morning',view.essentialUpdate],['evening',view.essentialBase]]){
-        for(const item of items){
-          const found=topics.get(item.ref);
-          if(!found||item.ref===leadId||candidates.has(item.ref))continue;
-          const updated=found.t.additions.length>0;
-          const political=/politi|président|élect|élec|institut|assemblée|sénat|gouvernement|parlement/i.test(found.s.title+' '+found.s.id);
-          candidates.set(item.ref,{item,period,priority:updated?0:political?1:2});
-        }
-      }
-      const selected=[...candidates.values()].sort((a,b)=>a.priority-b.priority).slice(0,10);
-      return {
-        morning:selected.filter(entry=>entry.period==='morning').map(entry=>entry.item),
-        evening:selected.filter(entry=>entry.period==='evening').map(entry=>entry.item)
-      };
-    }
-
     function relatedTopic(topics, lead) {
       const ignored=new Set('avec apres avant dans pour sans cette celui celle comme depuis deux trois quatre entre fait faits france francais paris pays jour jours mois annee vendredi samedi dimanche lundi mardi mercredi jeudi matin soir premier derniere nouveau nouvelle selon annonce toujours encore deja'.split(' '));
       const words=text=>new Set((text.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().match(/[a-z]{4,}/g)||[])
@@ -613,9 +557,14 @@ let refreshNavigation;
     }
     function article(t, picture=''){
       const id=topicDomId(t.id);
-      const sources=t.sources.map(s=>link(s.url,s.label));
+      const sources = t.sources.map(source => link(source.url, source.label));
       const details=t.detail.length?'<div id="d-'+id+'" class="expanded" hidden>'+paragraphs(t.detail)+'</div><button type="button" class="read-toggle" aria-expanded="false" aria-controls="d-'+id+'"><span>Lire les détails</span>'+arrow+'</button>':'';
-      const references=sources.length?'<details><summary>Sources ('+sources.length+') '+arrow+'</summary><div class="links">'+sources.join('')+'</div></details>':'';
+      // Les anciennes éditions ne fournissent que la liste de liens.
+      const count = t.sourceCount || sources.length;
+      const label = count === 1 ? '1 source' : count + ' sources';
+      const references = sources.length
+        ? '<details><summary>' + label + ' ' + arrow + '</summary><div class="links">' + sources.join('') + '</div></details>'
+        : '';
       const additions=t.additions.map(a=>'<div class="focus"><b>'+(a.kind==='correction'?'Correction':'Complément')+' du matin</b>'+esc(a.text)+'</div>').join('');
       return '<article id="'+id+'">'+(t.isNew?'<div class="category">Nouveau ce matin</div>':'')+'<h3>'+esc(t.title)+'</h3>'+picture+'<p class="summary">'+esc(t.summary)+'</p>'+additions+'<div class="actions">'+details+references+'</div></article>';
     }
@@ -640,10 +589,9 @@ let refreshNavigation;
         s.mark=rub(s,i);
         s.topics.forEach(t=>topics.set(t.id,{s,t}));
       });
-      const news=view.sections.flatMap(s=>s.topics).filter(t=>t.isNew);
-      const lead=news.find(t=>t.id===view.essentialUpdate[0]?.ref)||news[0]||view.sections[0]?.topics[0];
+      const lead = leadTopic(view);
       if(!lead)return showEmpty();
-      const selectedEssentials=selectEssentials(view,topics,lead.id);
+      const selectedEssentials = selectEssentials(view, topics, lead.id);
       const mainSection=topics.get(lead.id).s;
       const date=view.generated;
       const day=(date?dateFormatter.format(date):view.dateLabel||view.base.date||'Le Phare');
@@ -656,12 +604,19 @@ let refreshNavigation;
       stamp.setAttribute('aria-label',(morning?'Édition du matin, ':'Édition du soir, ')+view.editionNumber+' h');
       syncCompactHeader(view);
       document.title='Le Phare · '+day+' · '+view.editionNumber+' h';
-      const times=measureReading(view,selectedEssentials.morning.concat(selectedEssentials.evening,view.changed));
+      const briefs = view.brief.filter(item => !topics.has(item.ref));
+      const visible = selectedEssentials.morning.concat(selectedEssentials.evening, view.changed, briefs);
+      const times = measureReading(view, visible);
       let reading=describeReading(times,morning).replace(/^⏱ /,'').replaceAll(' · ',' <i>·</i> ');
       const notice=[view.notice,view.isSample?'Édition de démonstration':''].filter(Boolean).join(' ');
-      const gaps=view.alert.match(/\d\d h \d\d à (?:\d\d\/\d\d à )?\d\d h \d\d/g)||[];
-      const label=gaps.length?' · '+gaps.length+' créneau'+(gaps.length>1?'x':''):'';
-      const alerts=gaps.map(range=>range.replace(/\d\d\/\d\d à /,'').replaceAll(' h ',':').replace(' à ','–')).join(' · ');
+      // Le bilan de collecte peut donner la date de fin entre les deux heures.
+      const interval = /(\d{2}) h (\d{2}) [^\d.\n]{1,5}(?:\d{2}\/\d{2} à )?(\d{2}) h (\d{2})/g;
+      const gaps = [...view.alert.matchAll(interval)];
+      const suffix = gaps.length > 1 ? ' créneaux' : ' créneau';
+      const label = gaps.length ? ' · ' + gaps.length + suffix : '';
+      const alerts = gaps.map(([, h1, m1, h2, m2]) => {
+        return h1 + ':' + m1 + '–' + h2 + ':' + m2;
+      }).join(' · ');
       const compactReading=times.core+' min'+(times.hasDetail&&times.full>times.core?' · '+times.full+' avec détails':'');
       document.querySelector('#edition-info').innerHTML='<div class="meta"><span class="reading-times">'+clock+'<span class="reading-full">'+reading+'</span><span class="reading-compact" aria-hidden="true">'+esc(compactReading)+'</span></span><span class="stats">'+esc(view.period)+' · '+view.postsAnalysed+' publications · '+topics.size+' sujets</span><button id="expand-all"><span>Tout déplier</span>'+arrow+'</button></div>'+
         (notice?'<p class="note">'+esc(notice)+'</p>':'')+
@@ -686,13 +641,15 @@ let refreshNavigation;
         if(!rest.length)return;
         groups.push('<section id="'+id+'"><div class="row"><h2 style="'+tone(s.mark)+'">'+icons[s.mark]+esc(s.title)+'</h2><span class="sub">'+(s===mainSection?'À lire aussi':rest.length+' sujet'+(rest.length>1?'s':''))+'</span></div><div class="columns">'+rest.map(t=>article(t)).join('')+'</div></section>');
       });
-      for(const [title,items] of [['Ce qui a changé',view.changed],['En bref',view.brief.filter(item=>!topics.has(item.ref))]]){
+      for(const [title,items] of [['Ce qui a changé',view.changed],['En bref',briefs]]){
         if(items.length)groups.push('<section><h2>'+title+'</h2>'+items.map(i=>'<p class="short"><a href="'+anchor(i)+'">'+esc(i.text)+'</a></p>').join('')+'</section>');
       }
-      const refs=new Map();
-      for(const a of view.sourcesArticles.concat(view.sourcesAccounts)){
-        const title=[a.media||a.name,a.title||a.handle].filter(Boolean).join(' · ');
-        if(title)refs.set(a.url||title,'<p class="short">'+link(a.url,title)+'</p>');
+      const refs = new Map();
+      for (const a of view.sourcesArticles.concat(view.sourcesAccounts)) {
+        const title = [a.media || a.name, a.title || a.handle].filter(Boolean).join(' · ');
+        if (title) {
+          refs.set(a.url || title, '<p class="short">' + link(a.url, title) + '</p>');
+        }
       }
       groups.push('<section id="sources"><details><summary class="row"><h2>Sources</h2>'+arrow+'</summary>'+[...refs.values()].join('')+'</details></section>');
       navItems.push('<a href="#sources">Sources</a>');

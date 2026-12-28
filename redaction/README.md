@@ -1,21 +1,19 @@
 # Le Phare
+
+Lis uniquement `data/a-lire.txt` pour le fil. Reprends sa date et son édition (8 ou 20). À 8 h, les identifiants de la veille figurent en tête. Écris uniquement `redaction/envoi.json`.
+
 ## Rédaction
 
-Une fiche par événement. Privilégie les faits majeurs, même isolés, et les sujets repris par plusieurs comptes distincts. Une dépêche relayée reste une seule source. Priorités : politique française, institutions, souveraineté, sécurité, libertés et grands événements internationaux. Angle conservateur et souverainiste, ton factuel, sans signature ni avis personnel. Titre concret, sujet et action identifiables. Attribue les affirmations et précise les incertitudes utiles au fil du texte. Respecte la présomption d’innocence. Aucune formule de prudence systématique en conclusion.
+Une fiche par événement. Privilégie les faits majeurs même isolés et les reprises par des comptes distincts. Une dépêche relayée reste une seule origine. Priorité à la politique française, aux institutions, à la souveraineté, à la sécurité, aux libertés et aux grands faits internationaux. Angle conservateur et souverainiste, ton factuel, sans signature ni avis personnel. Titres explicites. Attribue les déclarations, respecte la présomption d’innocence et précise les incertitudes utiles dans le récit, sans avertissement final systématique.
 
-Repères de longueur, sans cible fixe. Quelques mots de plus ou de moins sont bienvenus si le texte y gagne en clarté ou en précision. Garde les faits importants même très courts, sans remplissage.
+Repères souples, sans répétition ni remplissage. Résumé autonome de 60 à 80 mots. Détails facultatifs de 30 à 120 mots supplémentaires au total. Complément du matin limité aux nouveautés ou corrections, jusqu’à 120 mots par sujet. Page entière, veille comprise, à 220 mots/min : 8 à 16 min visibles, 32 min maximum avec détails. Préserve les faits importants même très courts.
 
-- Résumé autonome : 60 à 80 mots.
-- Si le résumé suffit, detail=[]. Sinon, 30 à 120 mots supplémentaires au total pour apporter des faits, du contexte ou des conséquences sans répéter le résumé.
-- À 8 h, rattache chaque suite au sujet du soir : jusqu’à 120 mots par sujet, sans minimum, uniquement les nouveautés ou corrections. Traite les nouveaux événements comme des articles.
-- Page cumulée à 220 mots/min : vise 8 à 16 min visibles (1 760 à 3 520 mots), jusqu’à 32 min avec détails (7 040 mots en tout). Compte titres, résumés, compléments, essentiels affichés (10 maximum hors une) et changed. Le soir laisse de la place au matin. Le matin compte aussi la veille. Si nécessaire, condense les détails secondaires puis les brèves de cette édition, préserve les faits majeurs et ne meuble jamais une journée calme.
-
-## Format de rédaction
-
-Exemple à adapter :
+## Envoi
 
 ```json
-{"date":"2026-12-25","edition":20,"revision":"SHA du commit main de 40 caractères","essential":[{"ref":"sujet","text":"Fait principal en une phrase."}],"sections":[{"id":"france","title":"France","topics":[{"id":"sujet","title":"Titre précis","summary":"Synthèse factuelle.","detail":[],"posts":[{"heure":"2026-12-25 15:24","compte":"Nom exact","extrait":"Extrait exact du texte"}],"articles":[{"media":"Média","url":"https://example.org/article","title":"Titre de la source"}]}]}],"updates":[],"brief":[],"changed":[],"watch":[]}
+{"date":"2026-12-28","edition":20,"essential":[{"ref":"sujet","text":"Fait clé"}],"sections":[{"id":"france","title":"France","topics":[{"id":"sujet","title":"Titre concret","summary":"Résumé","detail":[],"posts":[12,57],"articles":[{"media":"Média","title":"Titre","url":"https://example.org/article"}]}]}],"updates":[],"brief":[],"changed":[],"watch":[]}
 ```
-Chaque sujet a un id unique en minuscules ASCII et tirets débutant par une lettre, un post (published_at, author_name, extrait exact contigu de 16 caractères minimum ou texte entier si plus court) et un article consulté avec média, titre et URL HTTPS directe. essential, brief, changed et watch utilisent {ref,text}.
-À 8 h, updates=[{ref: id de la veille, kind: "ajout" ou "correction", text, posts, articles}]. Seuls les événements nouveaux vont dans sections. Si fil présent sans nouveauté vérifiée, rienDeNouveau=true et listes vides.
+
+Identifiants uniques en minuscules ASCII, chiffres et tirets, première lettre obligatoire. Renvois par `ref` et `text`. Dix essentiels au plus hors une. À 8 h, seuls les sujets nouveaux vont dans `sections`. Pour une suite, utilise `updates` avec `{"ref":"sujet-de-la-veille","kind":"ajout","text":"Fait nouveau","posts":[31],"articles":[]}` ou le type `correction`. Sans nouveauté vérifiée le matin, ajoute `rienDeNouveau:true` et laisse les listes vides.
+
+Chaque sujet et complément cite au moins un numéro du fil dans `posts`. Le signe + indique un article lié. Vérifie les articles et recoupe les faits sensibles. Réserve `articles` aux liens directs HTTPS supplémentaires consultés. Si aucun numéro cité ne fournit d’article, ajoute impérativement une source vérifiée.

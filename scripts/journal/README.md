@@ -1,16 +1,11 @@
-# Programmes de publication — aucun réglage éditorial ici
+# Publication du Phare
 
-Ces programmes sont exécutés par GitHub Actions après la mise à jour de redaction/envoi.json.
+Seul un changement de `redaction/envoi.json` sur main déclenche une édition. La collecte renouvelle ses propres fichiers indépendamment.
 
-| Programme | Rôle |
-| --- | --- |
-| publier.mjs | Contrôle le brouillon puis enregistre les éditions. |
-| flux.mjs | Sélectionne les heures et repère les interruptions dans les collectes. |
-| edition.mjs | Vérifie les sources et transforme le brouillon en cartes. |
-| illustrer.mjs | Trouve la photo de la une, sans IA. |
-| verifier-site.mjs | Contrôle que le fichier public correspond au déploiement. |
-| *.test.mjs | Tests locaux à lancer avec `node --test scripts/journal/*.test.mjs`. |
+- `flux.mjs` lit les bornes parisiennes et indexe les numéros et alias de l’instantané.
+- `edition.mjs` valide les renvois, retrouve les posts et fusionne les articles par URL. Le nombre de sources d’une fiche est le maximum des reprises, indépendant du nombre de liens.
+- `publier.mjs` écrit le journal de 20 h dans `site/brief.json` et réinitialise `site/update.json`. À 8 h, seul le complément change. Le compteur partagé avec le site inclut la veille. Les dépassements sont signalés dans le résumé GitHub Actions.
+- `illustrer.mjs` choisit la photo de la une. Une relance manuelle d’une édition déjà composée réutilise aussi sa photo et ses fichiers, sans lire les sources qui ont tourné.
+- `verifier-site.mjs` compare le fichier public avec celui qui a été déployé.
 
-À 20 h, publier.mjs écrit site/brief.json et vide site/update.json. À 8 h, il écrit seulement site/update.json en rattachant les suites aux identifiants du soir. Le navigateur assemble les deux. Les tests sont lancés séparément. Les programmes vérifient les extraits et la forme des liens, la rédaction vérifie les faits.
-
-Les consignes à lire sont dans [redaction](../../redaction/).
+Tests hors ligne : `node --test scripts/journal/*.test.mjs`. Les données fictives restent dans un répertoire temporaire. Les vérifications de forme ne remplacent pas le recoupement des faits.

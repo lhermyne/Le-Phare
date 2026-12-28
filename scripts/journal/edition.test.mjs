@@ -1,73 +1,247 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {slot,coverage,select} from './flux.mjs';
+import {mkdtempSync, mkdirSync, readFileSync, rmSync, writeFileSync} from 'node:fs';
+import {tmpdir} from 'node:os';
+import {join} from 'node:path';
 import {assemble} from './edition.mjs';
+import {publish, report} from './publier.mjs';
+import {measurePage} from '../../site/lecture.mjs';
 
-const evening=slot(Date.parse('2026-12-25T19:00Z'));
-const morning=slot(Date.parse('2026-12-26T07:00Z'));
-const compact={timezone:'Europe/Paris',generated_at:'2026-12-25 20:11',coverage_complete:true,
-  period:'du 2026-12-24 20:11 au 2026-12-25 20:11',context:[],new:[]};
-const post={author_name:'Compte',text:'Texte suffisamment long pour un extrait.',published_at:'2026-12-25 20:00'};
-const entry={posts:[{heure:post.published_at,compte:post.author_name,extrait:post.text}],
-  articles:[{media:'Journal',title:'Article',url:'https://example.org/fait'}]};
+const article = {media: 'Journal', title: '', url: 'https://example.org/article'};
+const post = {
+  account: 'Journal',
+  published_at: '2026-12-27 21:45',
+  url: 'https://x.com/journal/status/12'
+};
 
-test('Le soir retrouve le compact antérieur et exclut les publications de 20 h',()=>{
-  const a={...post,published_at:'2026-12-24 20:00'};
-  const b={...post,published_at:'2026-12-25 18:00'};
-  const input=select(evening,[{...compact,new:[post],context:[b]},
-    {...compact,period:'du 2026-12-24 19:41 au 2026-12-25 19:41',new:[a,b]}],[]);
-  assert.deepEqual(input.tweets,[a,b]);
-  assert.equal(input.meta.alert,'');
+function snapshot() {
+  return {
+    date: '2026-12-27',
+    edition: 20,
+    period_start: '2026-12-26T19:00:00Z',
+    period_end: '2026-12-27T19:00:00Z',
+    generated_at: '2026-12-27T19:05:00Z',
+    post_count: 400,
+    coverage: 'Trous possibles',
+    entries: [
+      {number: 12, aliases: [12, 57], source_count: 6, posts: [post], articles: [article]},
+      {number: 31, aliases: [], source_count: 3, posts: [post], articles: []}
+    ]
+  };
+}
+
+function submission() {
+  return {
+    date: '2026-12-27',
+    edition: 20,
+    essential: [{ref: 'sujet', text: 'Essentiel'}],
+    sections: [{
+      id: 'france',
+      title: 'France',
+      topics: [{id: 'sujet', title: 'Titre', summary: 'Résumé', detail: [], posts: [57, 12, 31]}]
+    }],
+    updates: [],
+    brief: [],
+    changed: [],
+    watch: []
+  };
+}
+
+test('Alias, maximum des reprises, dédoublonnage et titre de secours', () => {
+  const draft = submission();
+  draft.sections[0].topics[0].articles = [article];
+  const edition = assemble(snapshot(), draft);
+  const topic = edition.sections[0].topics[0];
+
+  assert.equal(topic.sourceCount, 6);
+  assert.equal(topic.sources.length, 2);
+  assert.equal(topic.sources[1].url, post.url);
+  assert.match(topic.sources[1].label, /Journal.*21:45/);
+  assert.equal(edition.sourcesArticles[0].title, 'Titre');
+  assert.equal(edition.sourcesAccounts.length, 1);
+  assert.equal(edition.postsAnalysed, 400);
+  assert.equal(edition.alert, 'Trous possibles');
 });
-test('La nuit ne reprend aucune alerte diurne et décrit le retard',()=>{
-  const input=select(morning,[{...compact,new:[post]}],[{gap_detected:true,run_at:'2026-12-25 19:55',message:'entre 2026-12-25 17:36 et 2026-12-25 19:41'}]);
-  assert.match(input.meta.alert,/20 h 11 au 26\/12 à 08 h 00/);
-  assert.doesNotMatch(input.meta.alert,/17 h 36/);
-  const alert=coverage(evening,'2026-12-25 17:38',[],false,'2026-12-24 17:38');
-  assert.match(alert,/17 h 38 à 20 h 00/);
+
+test('Un article ajouté par la rédaction suffit si le post en est dépourvu', () => {
+  const draft = submission();
+  const topic = draft.sections[0].topics[0];
+  topic.posts = [31];
+  assert.throws(() => assemble(snapshot(), draft), /Aucun article/);
+  topic.articles = [{...article, title: 'Enquête'}];
+  assert.equal(assemble(snapshot(), draft).sourcesArticles[0].title, 'Enquête');
+  topic.posts = [];
+  assert.throws(() => assemble(snapshot(), draft), /post/i);
 });
-test('Le nombre de points essentiels reste libre, les sources et les renvois sont obligatoires',()=>{
-  const input=select(evening,[{...compact,new:[post]}],[]);
-  input.tweets=[post];
-  for (const size of [2,10]){
-    const topics=Array.from({length:size},(_,i)=>({...entry,id:'t'+i,title:'Sujet',summary:'Résumé',detail:['Développement']}));
-    const draft={date:evening.date,edition:20,sections:[{id:'fr',title:'France',topics}],essential:topics.map(t=>({ref:t.id,text:'Texte'}))};
-    assert.equal(assemble(input,draft).essential.length,size);
-    assert.throws(()=>assemble(input,{...draft,opinion:'avis'}));
-    assert.throws(()=>assemble(input,{...draft,watch:[{ref:'inconnu',text:'Erreur'}]}));
-    assert.throws(()=>assemble({...input,tweets:[]},draft));
+
+test('Rejet des erreurs de créneau, de sources, de texte et de renvoi', () => {
+  const input = snapshot();
+  const draft = submission();
+  assert.throws(() => assemble(input, {...draft, date: '2026-12-24'}), /Date/);
+  assert.throws(() => assemble(input, {...draft, edition: 8}), /Édition/);
+  assert.throws(() => assemble(input, {...draft, opinion: 'avis'}), /interdite/);
+  assert.throws(() => assemble(input, {...draft, watch: [{ref: 'absent', text: 'Fait'}]}), /Renvoi/);
+  const topic = draft.sections[0].topics[0];
+  topic.posts = [999];
+  assert.throws(() => assemble(input, draft), /999/);
+  topic.posts = [12];
+  topic.detail = [' '];
+  assert.throws(() => assemble(input, draft));
+  topic.detail = [];
+  topic.articles = [{...article, url: 'http://example.org/non'}];
+  assert.throws(() => assemble(input, draft), /HTTPS/);
+  topic.articles = [];
+  draft.sections[0].topics.push(topic);
+  assert.throws(() => assemble(input, draft), /double/);
+});
+
+test('Le complément reprend le sujet de la veille et contribue au temps de lecture', () => {
+  const base = assemble(snapshot(), submission());
+  const input = {
+    ...snapshot(),
+    date: '2026-12-28',
+    edition: 8,
+    period_start: '2026-12-27T19:00:00Z',
+    period_end: '2026-12-28T07:00:00Z'
+  };
+  const draft = {
+    date: input.date,
+    edition: 8,
+    essential: [],
+    sections: [],
+    updates: [{ref: 'sujet', kind: 'ajout', text: 'Deux mots', posts: [57]}]
+  };
+  const update = assemble(input, draft, base);
+  assert.equal(update.updates[0].sources.length, 2);
+  assert.equal(measurePage(base, update).visibleWords, 4);
+  assert.throws(() => assemble(input, draft, {...base, date: '2026-12-22'}), /veille/);
+  draft.updates[0].ref = 'absent';
+  assert.throws(() => assemble(input, draft, base), /introuvable/);
+});
+
+test('Les seuils de lecture préviennent sans bloquer, avant arrondi', t => {
+  const messages = [];
+  t.mock.method(console, 'warn', msg => messages.push(msg));
+  t.mock.method(console, 'log', () => {});
+  const draft = submission();
+  const topic = draft.sections[0].topics[0];
+  topic.summary = 'mot '.repeat(3519);
+  topic.detail = ['mot '.repeat(3520)];
+  const measure = () => report(measurePage(assemble(snapshot(), draft)));
+  assert.doesNotMatch(measure(), /WARNING/);
+  topic.detail = ['mot '.repeat(3521)];
+  assert.match(measure(), /WARNING/);
+  topic.detail = [];
+  topic.summary += 'mot';
+  assert.match(measure(), /WARNING/);
+  assert.equal(messages.length, 2);
+});
+
+test('Relance manuelle sans lecture de sources.json ni réécriture du site', () => {
+  const cwd = process.cwd();
+  const dir = mkdtempSync(join(tmpdir(), 'phare-'));
+  try {
+    process.chdir(dir);
+    mkdirSync('site');
+    mkdirSync('redaction');
+    const draft = submission();
+    const base = assemble(snapshot(), draft);
+    writeFileSync('redaction/envoi.json', JSON.stringify(draft));
+    writeFileSync('site/brief.json', JSON.stringify(base));
+    writeFileSync('site/update.json', '{}');
+    assert.equal(publish({manual: true}).redeploy, true);
+    assert.equal(readFileSync('site/brief.json', 'utf8'), JSON.stringify(base));
+    assert.equal(readFileSync('site/update.json', 'utf8'), '{}');
+  } finally {
+    process.chdir(cwd);
+    rmSync(dir, {recursive: true, force: true});
   }
 });
-test('La mise à jour du matin peut uniquement compléter une fiche',()=>{
-  const input=select(morning,[{...compact,new:[post]}],[]);
-  const draft={date:morning.date,edition:8,essential:[],updates:[{...entry,ref:'veille',text:'Nouveau'}]};
-  const base={date:morning.baseDate,sections:[{topics:[{id:'veille'}]}]};
-  assert.equal(assemble(input,draft,base).updates[0].ref,'veille');
-  assert.throws(()=>assemble(input,draft,{...base,date:'2026-12-22'}));
-});
-test('Les nuits des changements d’heure durent onze et treize heures',()=>{
-  for (const [d,n] of [['2026-03-29',11],['2026-10-25',13]]){
-    const w=slot(Date.parse(d+'T08:00Z'));
-    assert.equal((w.end-w.start)/3600000,n);
-  }
+
+test('Une correction du matin reprend le titre du sujet lorsque la page est sans titre', () => {
+  const base = assemble(snapshot(), submission());
+  const sources = {
+    ...snapshot(),
+    date: '2026-12-28',
+    edition: 8,
+    period_start: '2026-12-27T19:00:00Z',
+    period_end: '2026-12-28T07:00:00Z'
+  };
+  const draft = {
+    date: sources.date,
+    edition: 8,
+    essential: [],
+    updates: [{ref: 'sujet', kind: 'correction', text: 'Rectification', posts: [12]}]
+  };
+  const result = assemble(sources, draft, base);
+  assert.equal(result.sourcesArticles[0].title, 'Titre');
+  assert.equal(result.updates[0].sourceCount, 6);
 });
 
-test('Bouclage courant sans date imposée',()=>assert(Number.isFinite(slot().end)));
+test('Le sommaire exclut la une et les renvois dupliqués entre les deux éditions', () => {
+  const base = assemble(snapshot(), submission());
+  const update = {
+    baseDate: base.date,
+    edition: 8,
+    essential: [{ref: 'sujet', text: 'Suite'}],
+    sections: [{id: 'fr', title: 'France', topics: [
+      {id: 'neuf', title: 'Autre', summary: 'Résumé', detail: ['Un détail']}
+    ]}]
+  };
+  const reading = measurePage(base, update);
+  assert.equal(reading.visibleWords, 5);
+  assert.equal(reading.totalWords, 7);
+});
 
-test('Un article autonome accepte les détails absents ou vides et conserve les contrôles des sources',()=>{
-  const input=select(evening,[{...compact,new:[post]}],[]);
-  input.tweets=[post];
-  const topic={...entry,id:'nouvelle',title:'Titre',summary:'Fait vérifié'};
-  const draft={date:evening.date,edition:20,essential:[],sections:[{id:'fr',title:'France',topics:[topic]}]};
-  for(const detail of [undefined,[]]){
-    topic.detail=detail;
-    assert.deepEqual(assemble(input,draft).sections[0].topics[0].detail,[]);
+test('Les liens des publications et les renvois sont également contrôlés', () => {
+  const input = snapshot();
+  input.entries[0].posts = [{...post, url: 'http://example.org/post'}];
+  assert.throws(() => assemble(input, submission()), /HTTPS/);
+
+  const draft = submission();
+  draft.essential.push(draft.essential[0]);
+  assert.throws(() => assemble(snapshot(), draft), /double/);
+  assert.throws(() => assemble(snapshot(), {...submission(), revision: 'ancien'}), /obsolète/);
+});
+
+test('Une fiche conserve les URL distinctes même si les comptes ont le même nom', () => {
+  const input = snapshot();
+  const entry = input.entries[1];
+  entry.posts = [{...post, url: 'https://x.com/autre/status/31'}];
+  const edition = assemble(input, submission());
+  const topic = edition.sections[0].topics[0];
+  assert.equal(topic.sources.length, 3);
+  assert.equal(topic.sourceCount, 6);
+  assert.equal(edition.sourcesAccounts.length, 2);
+});
+
+test('Le soir écrit la base et retire le complément, un créneau incohérent ne touche à rien', () => {
+  const cwd = process.cwd();
+  const dir = mkdtempSync(join(tmpdir(), 'phare-soir-'));
+  try {
+    process.chdir(dir);
+    for (const name of ['data', 'site', 'redaction']) {
+      mkdirSync(name);
+    }
+
+    const input = snapshot();
+    const now = Date.parse(input.period_end);
+    writeFileSync('redaction/envoi.json', JSON.stringify(submission()));
+    writeFileSync('site/brief.json', '{}');
+    writeFileSync('site/update.json', '{"edition":8}');
+    writeFileSync('data/sources.json', JSON.stringify({...input, edition: 8}));
+    assert.throws(() => publish({now}), /sources.json/);
+    assert.equal(readFileSync('site/brief.json', 'utf8'), '{}');
+    assert.equal(readFileSync('site/update.json', 'utf8'), '{"edition":8}');
+
+    writeFileSync('data/sources.json', JSON.stringify(input));
+    const result = publish({now});
+    assert.equal(result.redeploy, false);
+    assert.equal(JSON.parse(readFileSync(result.file)).date, input.date);
+    assert.deepEqual(JSON.parse(readFileSync('site/update.json')), {});
+    assert.throws(() => publish({now}), /déjà publi/);
+  } finally {
+    process.chdir(cwd);
+    rmSync(dir, {recursive: true, force: true});
   }
-  for(const detail of [null,'texte',[' ']]){
-    topic.detail=detail;
-    assert.throws(()=>assemble(input,draft));
-  }
-  topic.detail=[];
-  topic.articles=[];
-  assert.throws(()=>assemble(input,draft));
 });
