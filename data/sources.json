@@ -3,9 +3,9 @@
   "edition": 8,
   "period_start": "2026-12-27T19:00:00.000Z",
   "period_end": "2026-12-28T07:00:00.000Z",
-  "generated_at": "2026-12-28T04:31:01.516Z",
-  "coverage": "Publications non couvertes du 28/12 de 05 h 31 à 08 h 00. Trous possibles : du 27/12 de 19 h 24 à 20 h 28.",
-  "post_count": 178,
+  "generated_at": "2026-12-28T05:01:01.524Z",
+  "coverage": "Publications non couvertes du 28/12 de 06 h 01 à 08 h 00. Trous possibles : du 27/12 de 19 h 24 à 20 h 28.",
+  "post_count": 181,
   "entries": [
     {
       "number": 875,
@@ -2460,7 +2460,15 @@
           "role": "publication"
         }
       ],
-      "articles": []
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/international/etats-unis/a-new-york-psychose-autour-de-la-presence-dun-serial-killer-autour-des-clubs-techno-de-la-ville-apres-le-deces-de-quatre-hommes-28-12-2026-YIZH67WLRFEEJB4VIEXLYTXIAM.php",
+          "media": "leparisien.fr",
+          "title": "À New York, psychose autour de la présence d’un serial killer autour des clubs techno de la ville, après le décès de quatre hommes",
+          "description": "La communauté de la musique électronique est en émoi, à New York (États-Unis). Quatre hommes sortant de soirée sont morts dans des circonsta",
+          "published_at": "2026-12-28T03:56:00+01:00"
+        }
+      ]
     },
     {
       "number": 48,
@@ -2485,6 +2493,48 @@
         }
       ],
       "articles": []
+    },
+    {
+      "number": 50,
+      "aliases": [
+        50
+      ],
+      "source_count": 1,
+      "story": 50,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-28 05:40",
+          "url": "https://x.com/le_Parisien/status/2137408296952987821",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 52,
+      "aliases": [
+        52
+      ],
+      "source_count": 1,
+      "story": 52,
+      "posts": [
+        {
+          "account": "Causeur.fr",
+          "published_at": "2026-12-28 06:00",
+          "url": "https://x.com/Causeur/status/2137413436497645692",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.causeur.fr/__trashed-339940",
+          "media": "Causeur",
+          "title": "One man, one note",
+          "description": "À l’IEP de Strasbourg, les bloqueurs pensaient avoir conquis le droit de sécher sans pénalité. C'était sans compter avec le ministère de l'Enseignement supérieur. Le nivellement par le bas dans toute sa splendeur. Le 9 novembre, près d’un mois après le début du mouvement gauchiste dans les lycées…",
+          "published_at": "2026-12-28T04:58:00+00:00"
+        }
+      ]
     },
     {
       "number": 805,
@@ -3372,6 +3422,23 @@
           "account": "Ni Oubli Ni Pardon",
           "published_at": "2026-12-28 05:20",
           "url": "https://x.com/NiONiPardon/status/2137403282582593792",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 51,
+      "aliases": [
+        51
+      ],
+      "source_count": 1,
+      "story": 51,
+      "posts": [
+        {
+          "account": "Ni Oubli Ni Pardon",
+          "published_at": "2026-12-28 05:53",
+          "url": "https://x.com/NiONiPardon/status/2137411542828081499",
           "role": "publication"
         }
       ],
