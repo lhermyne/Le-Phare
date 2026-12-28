@@ -1,9 +1,9 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2026-12-28T01:39:22.726Z",
+  "updated_at": "2026-12-28T01:54:30.159Z",
   "window_hours": 24,
-  "window_start": "2026-12-27T01:39:22.726Z",
+  "window_start": "2026-12-27T01:54:30.159Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": false,
   "possible_gaps": [
@@ -18,8 +18,36 @@
       "minutes": 64
     }
   ],
-  "count": 904,
+  "count": 906,
   "tweets": [
+    {
+      "number": 37,
+      "id": "2137364743669301329",
+      "created_at": "2026-12-28T01:47:19.000Z",
+      "author": "leparisien_pol",
+      "author_name": "Le Parisien | politique",
+      "type": "tweet",
+      "text": "« Pas la Chine ni la Russie » : Donald Trump estime que le « plus dangereux ennemi » des États-Unis est… sa Banque Centrale\n➡️ https://l.leparisien.fr/jTQI",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/leparisien_pol/status/2137364743669301329"
+    },
+    {
+      "number": 38,
+      "id": "2137364742616256657",
+      "created_at": "2026-12-28T01:47:19.000Z",
+      "author": "le_Parisien",
+      "author_name": "Le Parisien",
+      "type": "tweet",
+      "text": "« Pas la Chine ni la Russie » : Donald Trump estime que le « plus dangereux ennemi » des États-Unis est… sa Banque Centrale\n➡️ https://l.leparisien.fr/pMB0",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/le_Parisien/status/2137364742616256657"
+    },
     {
       "number": 36,
       "id": "2137358778899087814",
@@ -12678,6 +12706,16 @@
     }
   ],
   "links": {
+    "https://l.leparisien.fr/jTQI": {
+      "attempts": 1,
+      "done": false,
+      "article": null
+    },
+    "https://l.leparisien.fr/pMB0": {
+      "attempts": 1,
+      "done": false,
+      "article": null
+    },
     "https://www.fdesouche.com/2026/05/04/colombey-les-deux-eglises-52-la-boisserie-coeur-intime-du-general-de-gaulle-au-bord-dune-vente-sous-tensions-familiales-et-intervention-de-letat/": {
       "attempts": 1,
       "done": true,
@@ -17528,17 +17566,6 @@
       "attempts": 3,
       "done": true,
       "article": null
-    },
-    "https://l.leparisien.fr/Fnqd": {
-      "attempts": 1,
-      "done": true,
-      "article": {
-        "url": "https://www.leparisien.fr/elections/presidentielle/une-faute-morale-raphael-glucksmann-critique-par-des-militants-socialistes-apres-avoir-mis-un-signe-egal-entre-lfi-et-lextreme-droite-26-12-2026-EPD6UFZDRFGBRMTQA2LEFJFPLY.php",
-        "media": "leparisien.fr",
-        "title": "« Une faute morale » : Raphaël Glucksmann critiqué par des militants socialistes après avoir mis « un signe égal entre LFI et l’extrême droite »",
-        "description": "« Nous, socialistes, n’accepterons jamais que la gauche radicale soit mise sur le même plan que l’extrême droite », écrivent 140 militants s",
-        "published_at": "2026-12-26T18:29:45+01:00"
-      }
     }
   }
 }

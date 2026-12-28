@@ -3,9 +3,9 @@
   "edition": 8,
   "period_start": "2026-12-27T19:00:00.000Z",
   "period_end": "2026-12-28T07:00:00.000Z",
-  "generated_at": "2026-12-28T01:39:22.726Z",
-  "coverage": "Publications non couvertes du 28/12 de 02 h 39 à 08 h 00. Trous possibles : du 27/12 de 19 h 24 à 20 h 28.",
-  "post_count": 165,
+  "generated_at": "2026-12-28T01:54:30.159Z",
+  "coverage": "Publications non couvertes du 28/12 de 02 h 54 à 08 h 00. Trous possibles : du 27/12 de 19 h 24 à 20 h 28.",
+  "post_count": 167,
   "entries": [
     {
       "number": 875,
@@ -2255,6 +2255,30 @@
           "published_at": "2026-12-28T01:06:03+00:00"
         }
       ]
+    },
+    {
+      "number": 37,
+      "aliases": [
+        37,
+        38
+      ],
+      "source_count": 1,
+      "story": 37,
+      "posts": [
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2026-12-28 02:47",
+          "url": "https://x.com/leparisien_pol/status/2137364743669301329",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-28 02:47",
+          "url": "https://x.com/le_Parisien/status/2137364742616256657",
+          "role": "publication"
+        }
+      ],
+      "articles": []
     },
     {
       "number": 805,
