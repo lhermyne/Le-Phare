@@ -3,49 +3,10 @@
   "edition": 20,
   "period_start": "2026-12-27T19:00:00.000Z",
   "period_end": "2026-12-28T19:00:00.000Z",
-  "generated_at": "2026-12-28T09:01:01.592Z",
-  "coverage": "Publications non couvertes du 28/12 de 10 h 01 à 20 h 00. Trous possibles : du 27/12 de 19 h 24 à 20 h 28.",
-  "post_count": 407,
+  "generated_at": "2026-12-28T09:31:01.528Z",
+  "coverage": "Publications non couvertes du 28/12 de 10 h 31 à 20 h 00. Trous possibles : du 27/12 de 19 h 24 à 20 h 28.",
+  "post_count": 460,
   "entries": [
-    {
-      "number": 954,
-      "aliases": [
-        944,
-        951,
-        954
-      ],
-      "source_count": 6,
-      "story": 954,
-      "posts": [
-        {
-          "account": "Ligne Droite • La matinale de RC",
-          "published_at": "2026-12-28 08:29",
-          "url": "https://x.com/Ligne__Droite/status/2137450853292228833",
-          "role": "publication"
-        },
-        {
-          "account": "Le JDD",
-          "published_at": "2026-12-28 08:52",
-          "url": "https://x.com/leJDD/status/2137456543800889771",
-          "role": "publication"
-        },
-        {
-          "account": "Ligne Droite • La matinale de RC",
-          "published_at": "2026-12-28 08:55",
-          "url": "https://x.com/Ligne__Droite/status/2137457380111618209",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.lejdd.fr/International/cuba-donald-trump-annonce-une-frappe-americaine-sur-le-port-de-la-havane-192375",
-          "media": "lejdd.fr",
-          "title": "",
-          "description": "",
-          "published_at": null
-        }
-      ]
-    },
     {
       "number": 969,
       "aliases": [
@@ -56,8 +17,8 @@
         969,
         210
       ],
-      "source_count": 6,
-      "story": 954,
+      "source_count": 7,
+      "story": 969,
       "posts": [
         {
           "account": "Le Figaro",
@@ -93,6 +54,70 @@
           "account": "Agence France-Presse",
           "published_at": "2026-12-28 09:34",
           "url": "https://x.com/afpfr/status/2137467248398782506",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/international/etats-unis/cuba-donald-trump-annonce-que-les-etats-unis-ont-lance-une-frappe-de-precision-et-detruit-une-installation-militaire-a-la-havane-28-12-2026-OQXKPEIW65F4FLKQEUET2NPKAI.php",
+          "media": "leparisien.fr",
+          "title": "Cuba : Donald Trump annonce que les États-Unis « ont lancé une frappe de précision » et détruit une installation militaire à La Havane",
+          "description": "Le président américain Donald Trump a affirmé ce lundi matin que les États-Unis avaient attaqué Cuba. Il a menacé d’une « riposte bien plus",
+          "published_at": "2026-12-28T08:22:41+01:00"
+        }
+      ]
+    },
+    {
+      "number": 194,
+      "aliases": [
+        146,
+        194
+      ],
+      "source_count": 7,
+      "story": 969,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-28 08:32",
+          "url": "https://x.com/Europe1/status/2137451557138354424",
+          "role": "publication"
+        },
+        {
+          "account": "LCP",
+          "published_at": "2026-12-28 09:15",
+          "url": "https://x.com/LCP/status/2137462554133995574",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/international/les-etats-unis-lancent-une-frappe-de-precision-contre-cuba-annonce-donald-trump-1264447",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        },
+        {
+          "url": "https://lcp.fr/actualites/les-etats-unis-menent-une-attaque-de-precision-contre-cuba-donald-trump-promet-de",
+          "media": "LCP - Assemblée Nationale",
+          "title": "Les Etats-Unis mènent une attaque \"de précision\" contre Cuba: Donald Trump promet de nouvelles frappes en cas de riposte | LCP - Assemblée nationale",
+          "description": "Donald Trump a annoncé ce lundi que les États-Unis ont mené une frappe militaire contre \"l'installation militaire et le chantier naval du port de La Havane\", à Cuba. Le Président américain a promis une attaque \"bien plus puissante\" en cas de riposte cubaine.",
+          "published_at": "2026-12-28T09:09:56+01:00"
+        }
+      ]
+    },
+    {
+      "number": 221,
+      "aliases": [
+        221
+      ],
+      "source_count": 7,
+      "story": 969,
+      "posts": [
+        {
+          "account": "Le Crayon",
+          "published_at": "2026-12-28 09:50",
+          "url": "https://x.com/lecrayonmedia/status/2137471355863937493",
           "role": "publication"
         }
       ],
@@ -257,45 +282,6 @@
       ]
     },
     {
-      "number": 194,
-      "aliases": [
-        146,
-        194
-      ],
-      "source_count": 4,
-      "story": 194,
-      "posts": [
-        {
-          "account": "Europe 1",
-          "published_at": "2026-12-28 08:32",
-          "url": "https://x.com/Europe1/status/2137451557138354424",
-          "role": "publication"
-        },
-        {
-          "account": "LCP",
-          "published_at": "2026-12-28 09:15",
-          "url": "https://x.com/LCP/status/2137462554133995574",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.europe1.fr/international/les-etats-unis-lancent-une-frappe-de-precision-contre-cuba-annonce-donald-trump-1264447",
-          "media": "europe1.fr",
-          "title": "",
-          "description": "",
-          "published_at": null
-        },
-        {
-          "url": "https://lcp.fr/actualites/les-etats-unis-menent-une-attaque-de-precision-contre-cuba-donald-trump-promet-de",
-          "media": "LCP - Assemblée Nationale",
-          "title": "Les Etats-Unis mènent une attaque \"de précision\" contre Cuba: Donald Trump promet de nouvelles frappes en cas de riposte | LCP - Assemblée nationale",
-          "description": "Donald Trump a annoncé ce lundi que les États-Unis ont mené une frappe militaire contre \"l'installation militaire et le chantier naval du port de La Havane\", à Cuba. Le Président américain a promis une attaque \"bien plus puissante\" en cas de riposte cubaine.",
-          "published_at": "2026-12-28T09:09:56+01:00"
-        }
-      ]
-    },
-    {
       "number": 974,
       "aliases": [
         156,
@@ -303,7 +289,7 @@
         974
       ],
       "source_count": 4,
-      "story": 194,
+      "story": 85,
       "posts": [
         {
           "account": "Le Parisien",
@@ -324,7 +310,15 @@
           "role": "publication"
         }
       ],
-      "articles": []
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/international/direct-frappe-americaine-a-cuba-trump-menace-lile-dune-attaque-bien-plus-puissante-en-cas-de-riposte-28-12-2026-3DTHKD52JZGETL3S57VM3NYMQY.php",
+          "media": "leparisien.fr",
+          "title": "DIRECT. Frappe des États-Unis à Cuba : pas de nouvelle attaque prévue, indique Donald Trump au Wall Street Journal",
+          "description": "Face aux menaces de frappes des États-Unis, La Havane avait revendiqué dimanche le «droit légitime» à se défendre face à une éventuelle inte",
+          "published_at": "2026-12-28T08:33:28+01:00"
+        }
+      ]
     },
     {
       "number": 853,
@@ -400,6 +394,127 @@
           "published_at": null
         }
       ]
+    },
+    {
+      "number": 182,
+      "aliases": [
+        182,
+        224
+      ],
+      "source_count": 3,
+      "story": 182,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-28 09:06",
+          "url": "https://x.com/CNEWS/status/2137460213728809387",
+          "role": "publication"
+        },
+        {
+          "account": "Régis Le Sommier",
+          "published_at": "2026-12-28 09:29",
+          "url": "https://x.com/LeSommierRgis/status/2137466072605614461",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 184,
+      "aliases": [
+        184
+      ],
+      "source_count": 3,
+      "story": 182,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-28 09:10",
+          "url": "https://x.com/Europe1/status/2137461272287326490",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 190,
+      "aliases": [
+        190,
+        225
+      ],
+      "source_count": 3,
+      "story": 182,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-28 09:14",
+          "url": "https://x.com/CNEWS/status/2137462202328113228",
+          "role": "publication"
+        },
+        {
+          "account": "Régis Le Sommier",
+          "published_at": "2026-12-28 09:31",
+          "url": "https://x.com/LeSommierRgis/status/2137466508033060968",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 874,
+      "aliases": [
+        874,
+        222
+      ],
+      "source_count": 3,
+      "story": 874,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-27 22:02",
+          "url": "https://x.com/Europe1/status/2137292950241464820",
+          "role": "publication"
+        },
+        {
+          "account": "Sud Radio",
+          "published_at": "2026-12-28 09:51",
+          "url": "https://x.com/SudRadio/status/2137471612152615110",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/international/etats-unis-des-elus-americains-mettent-en-garde-contre-une-offensive-militaire-a-cuba-1264345",
+          "media": "Europe 1",
+          "title": "États-Unis : des élus américains mettent en garde contre une offensive militaire à Cuba",
+          "description": "De nombreux élus américains se sont exprimés dimanche contre une intervention militaire à Cuba, alors que le renforcement du dispositif militaire dans la région",
+          "published_at": "2026-12-27T21:56:00+01:00"
+        },
+        {
+          "url": "https://www.sudradio.fr/sud-radio/cuba-ce-que-lon-sait-de-loffensive-des-etats-unis-contre-la-havane",
+          "media": "Sud Radio",
+          "title": "Cuba : ce que l'on sait de l’offensive des États-Unis",
+          "description": "Donald Trump a annoncé ce lundi 28 décembre, une frappe contre des installations militaires du port de La Havane.",
+          "published_at": "2026-12-28T08:51:20+00:00"
+        }
+      ]
+    },
+    {
+      "number": 234,
+      "aliases": [
+        234
+      ],
+      "source_count": 3,
+      "story": 874,
+      "posts": [
+        {
+          "account": "L'Express",
+          "published_at": "2026-12-28 10:06",
+          "url": "https://x.com/LEXPRESS/status/2137475377685786646",
+          "role": "publication"
+        }
+      ],
+      "articles": []
     },
     {
       "number": 818,
@@ -594,42 +709,41 @@
       "articles": []
     },
     {
-      "number": 55,
+      "number": 37,
       "aliases": [
-        55
+        37,
+        38
       ],
       "source_count": 2,
-      "story": 55,
+      "story": 37,
       "posts": [
         {
-          "account": "Le JDD",
-          "published_at": "2026-12-28 06:04",
-          "url": "https://x.com/leJDD/status/2137414247411855400",
+          "account": "Le Parisien | politique",
+          "published_at": "2026-12-28 02:47",
+          "url": "https://x.com/leparisien_pol/status/2137364743669301329",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-28 02:47",
+          "url": "https://x.com/le_Parisien/status/2137364742616256657",
           "role": "publication"
         }
       ],
-      "articles": [
-        {
-          "url": "https://www.lejdd.fr/Societe/brigitte-bardot-la-madrague-ne-deviendra-jamais-un-musee-assure-max-guazzini-192249",
-          "media": "lejdd.fr",
-          "title": "",
-          "description": "",
-          "published_at": null
-        }
-      ]
+      "articles": []
     },
     {
-      "number": 183,
+      "number": 993,
       "aliases": [
-        183
+        993
       ],
       "source_count": 2,
-      "story": 55,
+      "story": 37,
       "posts": [
         {
-          "account": "Le Parisien",
-          "published_at": "2026-12-28 09:07",
-          "url": "https://x.com/le_Parisien/status/2137460437650416072",
+          "account": "CNEWS",
+          "published_at": "2026-12-28 10:22",
+          "url": "https://x.com/CNEWS/status/2137479253155336611",
           "role": "publication"
         }
       ],
@@ -851,6 +965,56 @@
       ]
     },
     {
+      "number": 151,
+      "aliases": [
+        151
+      ],
+      "source_count": 2,
+      "story": 151,
+      "posts": [
+        {
+          "account": "Médias-Presse-Info",
+          "published_at": "2026-12-28 08:35",
+          "url": "https://x.com/InfoMdia/status/2137452253367677172",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.medias-presse.info/sauver-domremy-lmpi-relaie-exceptionnellement-lappel-du/255832/",
+          "media": "medias-presse.info",
+          "title": "MPI relaie exceptionnellement l'appel du maire de Domrémy à sauver le village de sainte Jeanne d’Arc, en grande difficulté financière.",
+          "description": "Le maire de Domrémy lance un appel à l'aide pour sauver le village natal de Jeanne d'Arc en grande difficulté financière. Mobilisons-nous !",
+          "published_at": "2026-12-28T07:30:08+00:00"
+        }
+      ]
+    },
+    {
+      "number": 233,
+      "aliases": [
+        233
+      ],
+      "source_count": 2,
+      "story": 151,
+      "posts": [
+        {
+          "account": "Le JDD",
+          "published_at": "2026-12-28 10:06",
+          "url": "https://x.com/leJDD/status/2137475148995310072",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.lejdd.fr/Societe/domremy-le-maire-lance-un-appel-pour-sauver-le-village-natal-de-jeanne-darc-192303",
+          "media": "lejdd.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
       "number": 952,
       "aliases": [
         952
@@ -883,6 +1047,45 @@
         }
       ],
       "articles": []
+    },
+    {
+      "number": 954,
+      "aliases": [
+        944,
+        951,
+        954
+      ],
+      "source_count": 2,
+      "story": 954,
+      "posts": [
+        {
+          "account": "Ligne Droite • La matinale de RC",
+          "published_at": "2026-12-28 08:29",
+          "url": "https://x.com/Ligne__Droite/status/2137450853292228833",
+          "role": "publication"
+        },
+        {
+          "account": "Le JDD",
+          "published_at": "2026-12-28 08:52",
+          "url": "https://x.com/leJDD/status/2137456543800889771",
+          "role": "publication"
+        },
+        {
+          "account": "Ligne Droite • La matinale de RC",
+          "published_at": "2026-12-28 08:55",
+          "url": "https://x.com/Ligne__Droite/status/2137457380111618209",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.lejdd.fr/International/cuba-donald-trump-annonce-une-frappe-americaine-sur-le-port-de-la-havane-192375",
+          "media": "lejdd.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
     },
     {
       "number": 955,
@@ -958,57 +1161,6 @@
       "articles": []
     },
     {
-      "number": 182,
-      "aliases": [
-        182
-      ],
-      "source_count": 2,
-      "story": 182,
-      "posts": [
-        {
-          "account": "CNEWS",
-          "published_at": "2026-12-28 09:06",
-          "url": "https://x.com/CNEWS/status/2137460213728809387",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
-      "number": 184,
-      "aliases": [
-        184
-      ],
-      "source_count": 2,
-      "story": 182,
-      "posts": [
-        {
-          "account": "Europe 1",
-          "published_at": "2026-12-28 09:10",
-          "url": "https://x.com/Europe1/status/2137461272287326490",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
-      "number": 190,
-      "aliases": [
-        190
-      ],
-      "source_count": 2,
-      "story": 182,
-      "posts": [
-        {
-          "account": "CNEWS",
-          "published_at": "2026-12-28 09:14",
-          "url": "https://x.com/CNEWS/status/2137462202328113228",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
       "number": 143,
       "aliases": [
         143,
@@ -1057,82 +1209,68 @@
       "articles": []
     },
     {
-      "number": 185,
+      "number": 228,
       "aliases": [
-        185,
-        213
+        228
       ],
       "source_count": 2,
-      "story": 185,
+      "story": 228,
       "posts": [
         {
-          "account": "Le Parisien | politique",
-          "published_at": "2026-12-28 09:10",
-          "url": "https://x.com/leparisien_pol/status/2137461291170374011",
-          "role": "publication"
-        },
-        {
-          "account": "Le Parisien",
-          "published_at": "2026-12-28 09:36",
-          "url": "https://x.com/le_Parisien/status/2137467823219970523",
+          "account": "CNEWS",
+          "published_at": "2026-12-28 10:01",
+          "url": "https://x.com/CNEWS/status/2137473967812145196",
           "role": "publication"
         }
       ],
       "articles": []
     },
     {
-      "number": 984,
+      "number": 999,
       "aliases": [
-        984
+        999
       ],
       "source_count": 2,
-      "story": 185,
-      "posts": [
-        {
-          "account": "Agence France-Presse",
-          "published_at": "2026-12-28 10:00",
-          "url": "https://x.com/afpfr/status/2137473645802836348",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
-      "number": 874,
-      "aliases": [
-        874,
-        222
-      ],
-      "source_count": 2,
-      "story": 874,
+      "story": 228,
       "posts": [
         {
           "account": "Europe 1",
-          "published_at": "2026-12-27 22:02",
-          "url": "https://x.com/Europe1/status/2137292950241464820",
+          "published_at": "2026-12-28 10:26",
+          "url": "https://x.com/Europe1/status/2137480294659686742",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 192,
+      "aliases": [
+        192,
+        241
+      ],
+      "source_count": 2,
+      "story": 192,
+      "posts": [
+        {
+          "account": "OMERTA",
+          "published_at": "2026-12-28 09:15",
+          "url": "https://x.com/Omerta_officiel/status/2137462324243972449",
           "role": "publication"
         },
         {
-          "account": "Sud Radio",
-          "published_at": "2026-12-28 09:51",
-          "url": "https://x.com/SudRadio/status/2137471612152615110",
+          "account": "Régis Le Sommier",
+          "published_at": "2026-12-28 10:10",
+          "url": "https://x.com/LeSommierRgis/status/2137476276780781893",
           "role": "publication"
         }
       ],
       "articles": [
         {
-          "url": "https://www.europe1.fr/international/etats-unis-des-elus-americains-mettent-en-garde-contre-une-offensive-militaire-a-cuba-1264345",
-          "media": "Europe 1",
-          "title": "États-Unis : des élus américains mettent en garde contre une offensive militaire à Cuba",
-          "description": "De nombreux élus américains se sont exprimés dimanche contre une intervention militaire à Cuba, alors que le renforcement du dispositif militaire dans la région",
-          "published_at": "2026-12-27T21:56:00+01:00"
-        },
-        {
-          "url": "https://www.sudradio.fr/sud-radio/cuba-ce-que-lon-sait-de-loffensive-des-etats-unis-contre-la-havane",
-          "media": "Sud Radio",
-          "title": "Cuba : ce que l'on sait de l’offensive des États-Unis",
-          "description": "Donald Trump a annoncé ce lundi 28 décembre, une frappe contre des installations militaires du port de La Havane.",
-          "published_at": "2026-12-28T08:51:20+00:00"
+          "url": "https://www.omertamedia.fr/produit/omerta-n15-extreme-centre-le-nouveau-casting-du-macronisme/",
+          "media": "Omerta Média",
+          "title": "OMERTA N°15 : Extrême centre - Le nouveau casting du macronisme - Omerta Média",
+          "description": "Disponible en précommande Ils sont en perte de vitesse mais ne lâcheront rien. Poursuivre l’œuvre mondialiste d’Emmanuel Macron à tout prix, l’accélérer et la renforcer. Mais Glucksmann, Philippe et Attal sont à la peine, les pieds nickelés de l’Extreme centre n’y arrivent pas, trop mauvais. David…",
+          "published_at": "2026-12-21T13:24:34+00:00"
         }
       ]
     },
@@ -1825,7 +1963,7 @@
         852
       ],
       "source_count": 1,
-      "story": 851,
+      "story": 852,
       "posts": [
         {
           "account": "Fdesouche.com est une revue de presse",
@@ -3121,30 +3259,6 @@
       "articles": []
     },
     {
-      "number": 37,
-      "aliases": [
-        37,
-        38
-      ],
-      "source_count": 1,
-      "story": 37,
-      "posts": [
-        {
-          "account": "Le Parisien | politique",
-          "published_at": "2026-12-28 02:47",
-          "url": "https://x.com/leparisien_pol/status/2137364743669301329",
-          "role": "publication"
-        },
-        {
-          "account": "Le Parisien",
-          "published_at": "2026-12-28 02:47",
-          "url": "https://x.com/le_Parisien/status/2137364742616256657",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
       "number": 39,
       "aliases": [
         39
@@ -3305,6 +3419,31 @@
           "title": "One man, one note",
           "description": "À l’IEP de Strasbourg, les bloqueurs pensaient avoir conquis le droit de sécher sans pénalité. C'était sans compter avec le ministère de l'Enseignement supérieur. Le nivellement par le bas dans toute sa splendeur. Le 9 novembre, près d’un mois après le début du mouvement gauchiste dans les lycées…",
           "published_at": "2026-12-28T04:58:00+00:00"
+        }
+      ]
+    },
+    {
+      "number": 55,
+      "aliases": [
+        55
+      ],
+      "source_count": 1,
+      "story": 55,
+      "posts": [
+        {
+          "account": "Le JDD",
+          "published_at": "2026-12-28 06:04",
+          "url": "https://x.com/leJDD/status/2137414247411855400",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.lejdd.fr/Societe/brigitte-bardot-la-madrague-ne-deviendra-jamais-un-musee-assure-max-guazzini-192249",
+          "media": "lejdd.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
         }
       ]
     },
@@ -5014,6 +5153,18 @@
           "published_at": "2026-12-28 08:56",
           "url": "https://x.com/TribunePop23/status/2137457749458063766",
           "role": "publication"
+        },
+        {
+          "account": "Tribune Populaire🌐",
+          "published_at": "2026-12-28 10:07",
+          "url": "https://x.com/TribunePop23/status/2137475526151532800",
+          "role": "relais"
+        },
+        {
+          "account": "Tribune Populaire🌐",
+          "published_at": "2026-12-28 10:13",
+          "url": "https://x.com/TribunePop23/status/2137477038910927062",
+          "role": "relais"
         }
       ],
       "articles": []
@@ -5086,6 +5237,31 @@
       ]
     },
     {
+      "number": 183,
+      "aliases": [
+        183
+      ],
+      "source_count": 1,
+      "story": 183,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-28 09:07",
+          "url": "https://x.com/le_Parisien/status/2137460437650416072",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/culture-loisirs/brigitte-bardot-vive-altercation-entre-son-dernier-compagnon-bernard-dormale-et-le-president-de-la-fondation-max-guazzini-28-12-2026-7EO7DU2ZTBCZVNF5RJDQ7JGMCQ.php",
+          "media": "leparisien.fr",
+          "title": "Brigitte Bardot : vive altercation entre son dernier compagnon Bernard d’Ormale et le président de la fondation Max Guazzini",
+          "description": "« Pauvre con, c’est moi qui vivais avec Brigitte pas toi. Espèce de P* de m**** », a lancé dimanche le dernier compagnon de Brigitte Bardot,",
+          "published_at": "2026-12-28T08:54:58+01:00"
+        }
+      ]
+    },
+    {
       "number": 188,
       "aliases": [
         188
@@ -5126,31 +5302,6 @@
         }
       ],
       "articles": []
-    },
-    {
-      "number": 192,
-      "aliases": [
-        192
-      ],
-      "source_count": 1,
-      "story": 192,
-      "posts": [
-        {
-          "account": "OMERTA",
-          "published_at": "2026-12-28 09:15",
-          "url": "https://x.com/Omerta_officiel/status/2137462324243972449",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.omertamedia.fr/produit/omerta-n15-extreme-centre-le-nouveau-casting-du-macronisme/",
-          "media": "Omerta Média",
-          "title": "OMERTA N°15 : Extrême centre - Le nouveau casting du macronisme - Omerta Média",
-          "description": "Disponible en précommande Ils sont en perte de vitesse mais ne lâcheront rien. Poursuivre l’œuvre mondialiste d’Emmanuel Macron à tout prix, l’accélérer et la renforcer. Mais Glucksmann, Philippe et Attal sont à la peine, les pieds nickelés de l’Extreme centre n’y arrivent pas, trop mauvais. David…",
-          "published_at": "2026-12-21T13:24:34+00:00"
-        }
-      ]
     },
     {
       "number": 193,
@@ -5209,7 +5360,15 @@
           "role": "publication"
         }
       ],
-      "articles": []
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/economie/paracetamol-made-in-france-letat-devoile-la-date-de-la-relocalisation-effective-de-la-production-28-12-2026-4FK3IWEFR5EXJIO7RKY7L7ZHSA.php",
+          "media": "leparisien.fr",
+          "title": "Paracétamol made in France : l’État dévoile la date de la relocalisation effective de la production",
+          "description": "INFO LE PARISIEN. Le ministre de l’Industrie a signé un accord avec les entreprises qui vont produire ce principe actif en France à partir d",
+          "published_at": "2026-12-28T08:15:00+01:00"
+        }
+      ]
     },
     {
       "number": 200,
@@ -5447,6 +5606,38 @@
       ]
     },
     {
+      "number": 185,
+      "aliases": [
+        185,
+        213
+      ],
+      "source_count": 1,
+      "story": 185,
+      "posts": [
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2026-12-28 09:10",
+          "url": "https://x.com/leparisien_pol/status/2137461291170374011",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-28 09:36",
+          "url": "https://x.com/le_Parisien/status/2137467823219970523",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/international/un-homme-qui-avait-assassine-19-handicapes-mentaux-a-larme-blanche-dans-une-residence-execute-par-pendaison-au-japon-28-12-2026-WJGIX325BBG5JO5RYM3QSD5JDM.php",
+          "media": "leparisien.fr",
+          "title": "Un homme qui avait assassiné 19 handicapés mentaux à l’arme blanche dans une résidence exécuté par pendaison au Japon",
+          "description": "Satoshi Uematsu était passé de chambre en chambre dans le foyer pour poignarder les résidents, laissant 19 morts et 26 blessés, avant de se",
+          "published_at": "2026-12-28T08:35:26+01:00"
+        }
+      ]
+    },
+    {
       "number": 214,
       "aliases": [
         214
@@ -5553,7 +5744,15 @@
           "role": "publication"
         }
       ],
-      "articles": []
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-raphael-glucksmann-affirme-que-des-candidats-veulent-soumettre-la-france-a-vladimir-poutine-27-12-2026-S5W6SR24ZJEPVHDIAUDPHVWB3E.php",
+          "media": "leparisien.fr",
+          "title": "Présidentielle 2027 : Raphaël Glucksmann affirme que des candidats veulent « soumettre » la France à Vladimir Poutine",
+          "description": "« Ceux qui font aujourd’hui mine de ne pas voir les attaques russes contre nos nations ne sont pas aptes à diriger un pays comme le nôtre »,",
+          "published_at": "2026-12-27T15:48:56+01:00"
+        }
+      ]
     },
     {
       "number": 223,
@@ -5635,6 +5834,478 @@
           "account": "Une Bonne Droite 🥊",
           "published_at": "2026-12-28 09:57",
           "url": "https://x.com/BonneDroite/status/2137472902794486190",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 227,
+      "aliases": [
+        227,
+        229
+      ],
+      "source_count": 1,
+      "story": 227,
+      "posts": [
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2026-12-28 10:01",
+          "url": "https://x.com/leparisien_pol/status/2137473948233159105",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-28 10:01",
+          "url": "https://x.com/le_Parisien/status/2137474013207339175",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 230,
+      "aliases": [
+        230
+      ],
+      "source_count": 1,
+      "story": 230,
+      "posts": [
+        {
+          "account": "Le Point",
+          "published_at": "2026-12-28 10:02",
+          "url": "https://x.com/LePoint/status/2137474167771721740",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 232,
+      "aliases": [
+        232
+      ],
+      "source_count": 1,
+      "story": 232,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-28 10:04",
+          "url": "https://x.com/CNEWS/status/2137474657762541596",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.cnews.fr/france/2026-12-28/meteo-ou-fera-t-il-le-plus-froid-la-nuit-du-31-decembre-1979797",
+          "media": "CNEWS",
+          "title": "Météo : où fera-t-il le plus froid la nuit du 31 décembre ?",
+          "description": "Si les températures devraient rester relativement clémentes sur une grande partie de l'Hexagone dans la nuit du jeudi 31 décembre au vendredi 1er janvier, certaines",
+          "published_at": "2026-12-28T09:58:20+01:00"
+        }
+      ]
+    },
+    {
+      "number": 235,
+      "aliases": [
+        235
+      ],
+      "source_count": 1,
+      "story": 235,
+      "posts": [
+        {
+          "account": "Tribune Populaire🌐",
+          "published_at": "2026-12-28 10:07",
+          "url": "https://x.com/TribunePop23/status/2137475526151532800",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 236,
+      "aliases": [
+        236
+      ],
+      "source_count": 1,
+      "story": 236,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-28 10:09",
+          "url": "https://x.com/Europe1/status/2137475941383258422",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 237,
+      "aliases": [
+        237
+      ],
+      "source_count": 1,
+      "story": 237,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-28 10:09",
+          "url": "https://x.com/le_Parisien/status/2137476121717604397",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 238,
+      "aliases": [
+        238
+      ],
+      "source_count": 1,
+      "story": 238,
+      "posts": [
+        {
+          "account": "Le Point",
+          "published_at": "2026-12-28 10:10",
+          "url": "https://x.com/LePoint/status/2137476177979994216",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 239,
+      "aliases": [
+        239
+      ],
+      "source_count": 1,
+      "story": 239,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-28 10:10",
+          "url": "https://x.com/CNEWS/status/2137476179590353310",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 250,
+      "aliases": [
+        250
+      ],
+      "source_count": 1,
+      "story": 250,
+      "posts": [
+        {
+          "account": "Tribune Populaire🌐",
+          "published_at": "2026-12-28 10:13",
+          "url": "https://x.com/TribunePop23/status/2137477038910927062",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 251,
+      "aliases": [
+        251
+      ],
+      "source_count": 1,
+      "story": 251,
+      "posts": [
+        {
+          "account": "Boulevard Voltaire",
+          "published_at": "2026-12-28 10:14",
+          "url": "https://x.com/BVoltaire/status/2137477283568865515",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.bvoltaire.fr/dix-films-de-noel-a-voir-ou-a-revoir/",
+          "media": "Boulevard Voltaire",
+          "title": "Dix films de Noël à voir ou à revoir - Boulevard Voltaire",
+          "description": "Il y en a pour tous les goûts et tous les genres. Comme quoi le film de Noël est à la fois éternel et universel.",
+          "published_at": "2026-12-27T12:45:59+00:00"
+        }
+      ]
+    },
+    {
+      "number": 253,
+      "aliases": [
+        253
+      ],
+      "source_count": 1,
+      "story": 253,
+      "posts": [
+        {
+          "account": "Valeurs actuelles",
+          "published_at": "2026-12-28 10:16",
+          "url": "https://x.com/Valeurs/status/2137477719147647031",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 254,
+      "aliases": [
+        254
+      ],
+      "source_count": 1,
+      "story": 254,
+      "posts": [
+        {
+          "account": "Sud Radio",
+          "published_at": "2026-12-28 10:16",
+          "url": "https://x.com/SudRadio/status/2137477762956824801",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 990,
+      "aliases": [
+        990
+      ],
+      "source_count": 1,
+      "story": 990,
+      "posts": [
+        {
+          "account": "Institut ILIADE",
+          "published_at": "2026-12-28 10:20",
+          "url": "https://x.com/InstitutILIADE/status/2137478874241847317",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 991,
+      "aliases": [
+        991
+      ],
+      "source_count": 1,
+      "story": 991,
+      "posts": [
+        {
+          "account": "Le JDD",
+          "published_at": "2026-12-28 10:21",
+          "url": "https://x.com/leJDD/status/2137478958027305467",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.lejdd.fr/Societe/vendee-un-gabonais-sous-oqtf-conteste-son-pointage-a-la-gendarmerie-a-deux-heures-de-marche-192372",
+          "media": "lejdd.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 992,
+      "aliases": [
+        992
+      ],
+      "source_count": 1,
+      "story": 992,
+      "posts": [
+        {
+          "account": "Le JDD",
+          "published_at": "2026-12-28 10:21",
+          "url": "https://x.com/leJDD/status/2137478960711606764",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.lejdd.fr/International/irak-la-guerre-dinfluence-que-se-livrent-washington-et-teheran-pour-controler-bagdad-192270",
+          "media": "lejdd.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 994,
+      "aliases": [
+        994
+      ],
+      "source_count": 1,
+      "story": 994,
+      "posts": [
+        {
+          "account": "Le Point",
+          "published_at": "2026-12-28 10:24",
+          "url": "https://x.com/LePoint/status/2137479760888348957",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 995,
+      "aliases": [
+        995
+      ],
+      "source_count": 1,
+      "story": 995,
+      "posts": [
+        {
+          "account": "Sud Radio",
+          "published_at": "2026-12-28 10:24",
+          "url": "https://x.com/SudRadio/status/2137479840152347124",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.sudradio.fr/sud-radio/retro-2026-leon-xiv-en-france-quatre-jours-depopee-et-une-parenthese-enchantee",
+          "media": "Sud Radio",
+          "title": "Léon XIV en France : 4 jours d'épopée, une parenthèse ...",
+          "description": "Aujourd'hui, retour sur l'événement majeur du mois de septembre : fin septembre, le pape Léon XIV a effectué une visite historique en France.",
+          "published_at": "2026-12-28T09:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "number": 996,
+      "aliases": [
+        996
+      ],
+      "source_count": 1,
+      "story": 996,
+      "posts": [
+        {
+          "account": "ThinkerView",
+          "published_at": "2026-12-28 10:24",
+          "url": "https://x.com/Thinker_View/status/2137479864953516497",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 997,
+      "aliases": [
+        997
+      ],
+      "source_count": 1,
+      "story": 997,
+      "posts": [
+        {
+          "account": "ThinkerView",
+          "published_at": "2026-12-28 10:25",
+          "url": "https://x.com/Thinker_View/status/2137479928652439717",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 998,
+      "aliases": [
+        998
+      ],
+      "source_count": 1,
+      "story": 998,
+      "posts": [
+        {
+          "account": "Sud Radio",
+          "published_at": "2026-12-28 10:26",
+          "url": "https://x.com/SudRadio/status/2137480246882443583",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1000,
+      "aliases": [
+        1000
+      ],
+      "source_count": 1,
+      "story": 1000,
+      "posts": [
+        {
+          "account": "Cercle Aristote",
+          "published_at": "2026-12-28 10:26",
+          "url": "https://x.com/Cercle_Aristote/status/2137480339106701724",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1002,
+      "aliases": [
+        1002
+      ],
+      "source_count": 1,
+      "story": 1002,
+      "posts": [
+        {
+          "account": "Cercle Aristote",
+          "published_at": "2026-12-28 10:27",
+          "url": "https://x.com/Cercle_Aristote/status/2137480563493949500",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1003,
+      "aliases": [
+        1003
+      ],
+      "source_count": 1,
+      "story": 1003,
+      "posts": [
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2026-12-28 10:28",
+          "url": "https://x.com/leparisien_pol/status/2137480891362615747",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1006,
+      "aliases": [
+        1006
+      ],
+      "source_count": 1,
+      "story": 1006,
+      "posts": [
+        {
+          "account": "Le Figaro",
+          "published_at": "2026-12-28 10:30",
+          "url": "https://x.com/Le_Figaro/status/2137481286545764531",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1007,
+      "aliases": [
+        1007
+      ],
+      "source_count": 1,
+      "story": 1007,
+      "posts": [
+        {
+          "account": "ThinkerView",
+          "published_at": "2026-12-28 10:30",
+          "url": "https://x.com/Thinker_View/status/2137481346129817875",
           "role": "publication"
         }
       ],
@@ -6794,31 +7465,6 @@
       "articles": []
     },
     {
-      "number": 151,
-      "aliases": [
-        151
-      ],
-      "source_count": 1,
-      "story": 151,
-      "posts": [
-        {
-          "account": "Médias-Presse-Info",
-          "published_at": "2026-12-28 08:35",
-          "url": "https://x.com/InfoMdia/status/2137452253367677172",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.medias-presse.info/sauver-domremy-lmpi-relaie-exceptionnellement-lappel-du/255832/",
-          "media": "medias-presse.info",
-          "title": "MPI relaie exceptionnellement l'appel du maire de Domrémy à sauver le village de sainte Jeanne d’Arc, en grande difficulté financière.",
-          "description": "Le maire de Domrémy lance un appel à l'aide pour sauver le village natal de Jeanne d'Arc en grande difficulté financière. Mobilisons-nous !",
-          "published_at": "2026-12-28T07:30:08+00:00"
-        }
-      ]
-    },
-    {
       "number": 160,
       "aliases": [
         160
@@ -7225,23 +7871,6 @@
       "articles": []
     },
     {
-      "number": 221,
-      "aliases": [
-        221
-      ],
-      "source_count": 1,
-      "story": 221,
-      "posts": [
-        {
-          "account": "Le Crayon",
-          "published_at": "2026-12-28 09:50",
-          "url": "https://x.com/lecrayonmedia/status/2137471355863937493",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
       "number": 980,
       "aliases": [
         980
@@ -7270,6 +7899,244 @@
           "account": "Sénat",
           "published_at": "2026-12-28 10:00",
           "url": "https://x.com/Senat/status/2137473633115398318",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 984,
+      "aliases": [
+        984
+      ],
+      "source_count": 1,
+      "story": 984,
+      "posts": [
+        {
+          "account": "Agence France-Presse",
+          "published_at": "2026-12-28 10:00",
+          "url": "https://x.com/afpfr/status/2137473645802836348",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 226,
+      "aliases": [
+        226
+      ],
+      "source_count": 1,
+      "story": 226,
+      "posts": [
+        {
+          "account": "Jean-Yves Le Gallou",
+          "published_at": "2026-12-28 10:01",
+          "url": "https://x.com/jylgallou/status/2137473922211979609",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 231,
+      "aliases": [
+        231
+      ],
+      "source_count": 1,
+      "story": 231,
+      "posts": [
+        {
+          "account": "Jon De Lorraine",
+          "published_at": "2026-12-28 10:02",
+          "url": "https://x.com/jon_delorraine/status/2137474279331561865",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 240,
+      "aliases": [
+        240
+      ],
+      "source_count": 1,
+      "story": 240,
+      "posts": [
+        {
+          "account": "Florian Philippot",
+          "published_at": "2026-12-28 10:10",
+          "url": "https://x.com/f_philippot/status/2137476220086366669",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 242,
+      "aliases": [
+        242
+      ],
+      "source_count": 1,
+      "story": 242,
+      "posts": [
+        {
+          "account": "Régis Le Sommier",
+          "published_at": "2026-12-28 10:11",
+          "url": "https://x.com/LeSommierRgis/status/2137476411917263263",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 244,
+      "aliases": [
+        244
+      ],
+      "source_count": 1,
+      "story": 244,
+      "posts": [
+        {
+          "account": "Les Patriotes",
+          "published_at": "2026-12-28 10:11",
+          "url": "https://x.com/_LesPatriotes/status/2137476586186346688",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 245,
+      "aliases": [
+        245
+      ],
+      "source_count": 1,
+      "story": 245,
+      "posts": [
+        {
+          "account": "Les Patriotes",
+          "published_at": "2026-12-28 10:12",
+          "url": "https://x.com/_LesPatriotes/status/2137476773549928579",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 246,
+      "aliases": [
+        246
+      ],
+      "source_count": 1,
+      "story": 246,
+      "posts": [
+        {
+          "account": "Les Patriotes",
+          "published_at": "2026-12-28 10:12",
+          "url": "https://x.com/_LesPatriotes/status/2137476787307475158",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 252,
+      "aliases": [
+        252
+      ],
+      "source_count": 1,
+      "story": 252,
+      "posts": [
+        {
+          "account": "Ni Oubli Ni Pardon",
+          "published_at": "2026-12-28 10:15",
+          "url": "https://x.com/NiONiPardon/status/2137477405379846652",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 987,
+      "aliases": [
+        987
+      ],
+      "source_count": 1,
+      "story": 987,
+      "posts": [
+        {
+          "account": "Kroc Blanc",
+          "published_at": "2026-12-28 10:19",
+          "url": "https://x.com/KbgStream/status/2137478450357141939",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 988,
+      "aliases": [
+        988
+      ],
+      "source_count": 1,
+      "story": 988,
+      "posts": [
+        {
+          "account": "Jean-Yves Le Gallou",
+          "published_at": "2026-12-28 10:19",
+          "url": "https://x.com/jylgallou/status/2137478541990125598",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 989,
+      "aliases": [
+        989
+      ],
+      "source_count": 1,
+      "story": 989,
+      "posts": [
+        {
+          "account": "Jean-Yves Le Gallou",
+          "published_at": "2026-12-28 10:20",
+          "url": "https://x.com/jylgallou/status/2137478742117335174",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1001,
+      "aliases": [
+        1001
+      ],
+      "source_count": 1,
+      "story": 1001,
+      "posts": [
+        {
+          "account": "Jon De Lorraine",
+          "published_at": "2026-12-28 10:27",
+          "url": "https://x.com/jon_delorraine/status/2137480449702207628",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1004,
+      "aliases": [
+        1004
+      ],
+      "source_count": 1,
+      "story": 1004,
+      "posts": [
+        {
+          "account": "L'Express",
+          "published_at": "2026-12-28 10:29",
+          "url": "https://x.com/LEXPRESS/status/2137481145151611083",
           "role": "publication"
         }
       ],
