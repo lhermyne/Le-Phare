@@ -1,9 +1,9 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2026-12-28T00:37:13.563Z",
+  "updated_at": "2026-12-28T00:50:16.766Z",
   "window_hours": 24,
-  "window_start": "2026-12-27T00:37:13.563Z",
+  "window_start": "2026-12-27T00:50:16.766Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": false,
   "possible_gaps": [
@@ -18,8 +18,36 @@
       "minutes": 64
     }
   ],
-  "count": 905,
+  "count": 907,
   "tweets": [
+    {
+      "number": 34,
+      "id": "2137350616863179148",
+      "created_at": "2026-12-28T00:51:11.000Z",
+      "author": "dannyconversano",
+      "author_name": "Daniel Conversano ⏩ e/acc 🚀",
+      "type": "quote",
+      "text": "LE fou rire de l'année, le 28 décembre 2026, j'ai failli attendre ! \n:D",
+      "retweeted_author": null,
+      "quoted_author": "MisterMotok",
+      "quoted_text": "#Finkielkraut: \"… Commeeent? \n- ALAIN VOUS N’AVEZ PAS RÉGLÉ VOS APPAREILS!\"",
+      "lang": "fr",
+      "url": "https://x.com/dannyconversano/status/2137350616863179148"
+    },
+    {
+      "number": 33,
+      "id": "2137347571869749285",
+      "created_at": "2026-12-28T00:39:05.000Z",
+      "author": "tanguy_france",
+      "author_name": "Tanguy David",
+      "type": "retweet",
+      "text": "J'ai recréé le palais disparu des Tuileries.\n\nLouis XVI et Napoléon y ont vécu. Il a brûlé en 1871 et on a rasé les ruines.\n\nIl restait des plans, des gravures et des récits. J'ai demandé à Astra 6.3 de le rebâtir.\n\nVous pouvez l'explorer dans votre navigateur.",
+      "retweeted_author": "AdrienLeKingo",
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/tanguy_france/status/2137347571869749285"
+    },
     {
       "number": 930,
       "id": "2137346561331826833",
@@ -12704,17 +12732,17 @@
       }
     },
     "https://l.leparisien.fr/kKlu": {
-      "attempts": 1,
+      "attempts": 2,
       "done": false,
       "article": null
     },
     "https://l.leparisien.fr/MPOh": {
-      "attempts": 1,
+      "attempts": 2,
       "done": false,
       "article": null
     },
     "https://l.leparisien.fr/EJwp": {
-      "attempts": 1,
+      "attempts": 2,
       "done": false,
       "article": null
     },
@@ -12730,14 +12758,20 @@
       }
     },
     "https://l.leparisien.fr/tQRs": {
-      "attempts": 1,
+      "attempts": 2,
       "done": false,
       "article": null
     },
     "https://l.leparisien.fr/xXMr": {
-      "attempts": 1,
-      "done": false,
-      "article": null
+      "attempts": 2,
+      "done": true,
+      "article": {
+        "url": "https://www.leparisien.fr/faits-divers/nogent-le-roi-des-voisins-se-plaignent-du-bruit-les-gendarmes-decouvrent-un-laboratoire-clandestin-de-drogue-27-12-2026-NYJ77Q7UYNHLFN5EMBKMABL5VM.php",
+        "media": "leparisien.fr",
+        "title": "Nogent-le-Roi : des voisins se plaignent du bruit, les gendarmes découvrent un laboratoire clandestin de drogue",
+        "description": "Plus de 420 kilos de cannabis et d’héroïne ont été saisis dans un pavillon de la commune de 4 000 habitants. Deux suspects ont été placés en",
+        "published_at": "2026-12-27T23:16:54+01:00"
+      }
     },
     "https://www.fdesouche.com/2026/12/27/danemark-immigration-culture-danoise-enquete-electorale-2026/": {
       "attempts": 1,
@@ -12751,22 +12785,28 @@
       }
     },
     "https://l.leparisien.fr/nDvi": {
-      "attempts": 1,
-      "done": false,
-      "article": null
+      "attempts": 2,
+      "done": true,
+      "article": {
+        "url": "https://www.leparisien.fr/sports/football/psg/vous-meritez-un-boycott-a-concarneau-le-prix-des-places-pour-la-reception-du-psg-provoque-la-colere-des-supporters-27-12-2026-HTCT5PGCKJFG7DHQJ4EP566WJA.php",
+        "media": "leparisien.fr",
+        "title": "« Vous méritez un boycott » : à Concarneau, le prix des places pour la réception du PSG provoque la colère des supporters",
+        "description": "Le 9 janvier, l’US Concarneau (Ligue 3) recevra le PSG en 16es de finale de la Coupe de France, mais à Guingamp, à deux heures de route. Déj",
+        "published_at": "2026-12-27T22:57:19+01:00"
+      }
     },
     "https://l.valeursactuelles.com/7Ox": {
-      "attempts": 1,
+      "attempts": 2,
       "done": false,
       "article": null
     },
     "https://l.lefigaro.fr/YEDW": {
-      "attempts": 1,
+      "attempts": 2,
       "done": false,
       "article": null
     },
     "https://l.leparisien.fr/z9EN": {
-      "attempts": 1,
+      "attempts": 2,
       "done": false,
       "article": null
     },
@@ -17530,168 +17570,6 @@
         "description": "« Nous, socialistes, n’accepterons jamais que la gauche radicale soit mise sur le même plan que l’extrême droite », écrivent 140 militants s",
         "published_at": "2026-12-26T18:29:45+01:00"
       }
-    },
-    "https://www.medias-presse.info/dimanche-27-decembre-dimanche-dans-loctave-de-noel-saint-jean-apotre-et-evangeliste-bienheureuse-mathie-de-nazzarei-vierge-second-ordre-franciscain/254624/": {
-      "attempts": 1,
-      "done": true,
-      "article": {
-        "url": "https://www.medias-presse.info/dimanche-27-decembre-dimanche-dans-loctave-de-noel-saint-jean-apotre-et-evangeliste-bienheureuse-mathie-de-nazzarei-vierge-second-ordre-franciscain/254624/",
-        "media": "medias-presse.info",
-        "title": "Dimanche 27 décembre - Dimanche dans l'octave de Noël - Saint Jean, Apôtre et Evangéliste - Bienheureuse Mathie de Nazzarei, Vierge, Second Ordre Franciscain",
-        "description": "Découvrez les lectures et l'évangile du dimanche dans l'octave de Noël ce 27 décembre. Saint Jean et Bienheureuse Mathie de Nazzarei. | MPI",
-        "published_at": "2026-12-27T00:30:32+00:00"
-      }
-    },
-    "https://l.leparisien.fr/tQRJ": {
-      "attempts": 1,
-      "done": true,
-      "article": {
-        "url": "https://www.leparisien.fr/international/ukraine/guerre-en-ukraine-vladimir-poutine-signe-un-decret-pour-appeler-25-000-jeunes-russes-supplementaires-dans-les-rangs-de-larmee-en-2027-26-12-2026-ALZ7T7AFOFBVZGU2BBYNLAR24E.php",
-        "media": "leparisien.fr",
-        "title": "Guerre en Ukraine : Vladimir Poutine signe un décret pour appeler 25 000 jeunes Russes supplémentaires dans les rangs de l’armée en 2027",
-        "description": "Le document entend convoquer 286 000 citoyens âgés de 18 à 30 ans pour leur service militaire obligatoire en 2027 contre 261 000 en 2026. Un",
-        "published_at": "2026-12-26T23:42:00+01:00"
-      }
-    },
-    "https://l.leparisien.fr/MPOj": {
-      "attempts": 1,
-      "done": true,
-      "article": {
-        "url": "https://www.leparisien.fr/faits-divers/enseignante-devouee-maman-aimante-la-reunion-sous-le-choc-apres-lassassinat-danny-50-ans-son-compagnon-mis-en-examen-26-12-2026-XJDAJESHWFH43DUCJI7IOHCZ5M.php",
-        "media": "leparisien.fr",
-        "title": "« Enseignante dévouée, maman aimante » : La Réunion sous le choc après l’assassinat d’Anny, 50 ans, son compagnon mis en examen",
-        "description": "Anny Chow Ting Cheung, enseignante de 50 ans, a été retrouvée morte dans la piscine de son domicile de Saint-Joseph, à La Réunion, le 18 nov",
-        "published_at": "2026-12-26T15:35:50+01:00"
-      }
-    },
-    "https://l.leparisien.fr/RbKr": {
-      "attempts": 1,
-      "done": true,
-      "article": {
-        "url": "https://www.leparisien.fr/international/israel/israel-nouvelles-scenes-de-violence-a-tel-aviv-lors-dune-manifestation-a-lappel-de-benyamin-netanyahou-26-12-2026-VFNLJKT2SFCIZB6LT4VE7RZ3ZY.php",
-        "media": "leparisien.fr",
-        "title": "Israël : nouvelles scènes de violence à Tel-Aviv lors d’une manifestation à l’appel de Benyamin Netanyahou, des dizaines de blessés",
-        "description": "Une semaine après des émeutes d’une rare intensité dans le pays, des milliers de manifestants ont bloqué un axe routier de la métropole à l’",
-        "published_at": "2026-12-26T23:56:54+01:00"
-      }
-    },
-    "https://l.leparisien.fr/kKlX": {
-      "attempts": 1,
-      "done": true,
-      "article": {
-        "url": "https://www.leparisien.fr/international/israel/israel-nouvelles-scenes-de-violence-a-tel-aviv-lors-dune-manifestation-a-lappel-de-benyamin-netanyahou-26-12-2026-VFNLJKT2SFCIZB6LT4VE7RZ3ZY.php",
-        "media": "leparisien.fr",
-        "title": "Israël : nouvelles scènes de violence à Tel-Aviv lors d’une manifestation à l’appel de Benyamin Netanyahou, des dizaines de blessés",
-        "description": "Une semaine après des émeutes d’une rare intensité dans le pays, des milliers de manifestants ont bloqué un axe routier de la métropole à l’",
-        "published_at": "2026-12-26T23:56:54+01:00"
-      }
-    },
-    "https://www.thinkerview.com/marc-endeweld-largent-magique-pour-eux-les-dettes-pour-nous/": {
-      "attempts": 1,
-      "done": true,
-      "article": {
-        "url": "https://www.thinkerview.com/marc-endeweld-largent-magique-pour-eux-les-dettes-pour-nous/",
-        "media": "Thinkerview",
-        "title": "Marc Endeweld : L'argent magique pour eux, les dettes pour nous ? - Thinkerview",
-        "description": "Marc Endeweld : journaliste d’investigation et écrivain français. Il est connu pour ses enquêtes sur...",
-        "published_at": "2026-12-10T15:33:05+00:00"
-      }
-    },
-    "https://www.youtube.com/live/dePAn-neqbw?is=x1vynisv8BOh7MlP": {
-      "attempts": 1,
-      "done": true,
-      "article": null
-    },
-    "https://x.com/f_asselineau/status/2136449367343013943?s=20": {
-      "attempts": 1,
-      "done": true,
-      "article": null
-    },
-    "https://l.bfmtv.com/lihC": {
-      "attempts": 3,
-      "done": true,
-      "article": null
-    },
-    "https://l.lepoint.fr/9BF": {
-      "attempts": 1,
-      "done": true,
-      "article": {
-        "url": "https://www.lepoint.fr/monde/les-russes-provoquent-nos-defenses-aeriennes-un-drone-probablement-russe-secrase-en-pologne-YNE2FGZAZJGUVOR576EOZRVVB4/",
-        "media": "lepoint.fr",
-        "title": "",
-        "description": "",
-        "published_at": null
-      }
-    },
-    "https://www.youtube.com/watch?v=YDT5f5sQSGA": {
-      "attempts": 1,
-      "done": true,
-      "article": null
-    },
-    "https://l.leparisien.fr/UpZN": {
-      "attempts": 1,
-      "done": true,
-      "article": {
-        "url": "https://www.leparisien.fr/international/ukraine/guerre-en-ukraine-vladimir-poutine-signe-un-decret-pour-appeler-25-000-jeunes-russes-supplementaires-dans-les-rangs-de-larmee-en-2027-26-12-2026-ALZ7T7AFOFBVZGU2BBYNLAR24E.php",
-        "media": "leparisien.fr",
-        "title": "Guerre en Ukraine : Vladimir Poutine signe un décret pour appeler 25 000 jeunes Russes supplémentaires dans les rangs de l’armée en 2027",
-        "description": "Le document entend convoquer 286 000 citoyens âgés de 18 à 30 ans pour leur service militaire obligatoire en 2027 contre 261 000 en 2026. Un",
-        "published_at": "2026-12-26T23:42:00+01:00"
-      }
-    },
-    "https://nuncapasanada.github.io/": {
-      "attempts": 1,
-      "done": true,
-      "article": null
-    },
-    "https://librejournal.fr/article/contre-lextreme-droite-une-lueur-dans-la-nuit/": {
-      "attempts": 1,
-      "done": true,
-      "article": {
-        "url": "https://librejournal.fr/article/contre-lextreme-droite-une-lueur-dans-la-nuit/",
-        "media": "Libre Journal",
-        "title": "Contre l’extrême droite : une lueur dans la nuit - Libre Journal",
-        "description": "Un rapide retour sur l’année qui vient de s’écouler montre que la montée des nationaux-populistes n’a rien d’inéluctable. À condition de rassembler largement…",
-        "published_at": "2026-12-24T22:34:30+00:00"
-      }
-    },
-    "https://l.leparisien.fr/cGu3": {
-      "attempts": 1,
-      "done": true,
-      "article": {
-        "url": "https://www.leparisien.fr/faits-divers/linfluenceuse-aux-24-millions-dabonnes-fitness-bunnie-sbahle-mpisane-retrouvee-morte-a-33-ans-poignardee-a-la-veille-de-noel-26-12-2026-ZBE72Y3XR5GJXJM7IBAFQ7E5RY.php",
-        "media": "leparisien.fr",
-        "title": "L’influenceuse aux 2,4 millions d’abonnés « Fitness Bunnie », Sbahle Mpisane, retrouvée morte à 33 ans, poignardée à la veille de Noël",
-        "description": "Âgée de 33 ans et suivie par 2,4 millions d’abonnés sur Instagram, Sbahle Mpisane a été découverte sans vie par un passant dans le quartier",
-        "published_at": "2026-12-26T17:59:15+01:00"
-      }
-    },
-    "https://l.lefigaro.fr/FPVM": {
-      "attempts": 1,
-      "done": true,
-      "article": {
-        "url": "https://www.lefigaro.fr/conso/cheque-liquide-ou-virement-faut-il-declarer-l-argent-recu-a-noel-20261226",
-        "media": "Le Figaro",
-        "title": "Chèque, liquide ou virement : faut-il déclarer l’argent reçu à Noël ?",
-        "description": "Des règles particulières de fiscalité s’appliquent aux enveloppes reçues sous le sapin de Noël, à certaines conditions.",
-        "published_at": "2026-12-26T11:09:53+01:00"
-      }
-    },
-    "https://l.leparisien.fr/m7cA": {
-      "attempts": 1,
-      "done": true,
-      "article": {
-        "url": "https://www.leparisien.fr/elections/presidentielle/une-faute-morale-raphael-glucksmann-critique-par-des-militants-socialistes-apres-avoir-mis-un-signe-egal-entre-lfi-et-lextreme-droite-26-12-2026-EPD6UFZDRFGBRMTQA2LEFJFPLY.php",
-        "media": "leparisien.fr",
-        "title": "« Une faute morale » : Raphaël Glucksmann critiqué par des militants socialistes après avoir mis « un signe égal entre LFI et l’extrême droite »",
-        "description": "« Nous, socialistes, n’accepterons jamais que la gauche radicale soit mise sur le même plan que l’extrême droite », écrivent 140 militants s",
-        "published_at": "2026-12-26T18:29:45+01:00"
-      }
-    },
-    "https://youtu.be/opoJ0dpLgU8": {
-      "attempts": 1,
-      "done": true,
-      "article": null
     }
   }
 }
