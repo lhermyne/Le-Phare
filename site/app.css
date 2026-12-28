@@ -456,3 +456,22 @@ body .sticky-shell nav a:after {bottom:8px}
   body main>.grid:has(.essentials-panel) {padding-top:0}
   #coverage-info {font-size:11px}
 }
+
+.morning-stamp {
+  display:block;
+  width:fit-content;
+  margin:3px 3px 11px;
+  padding:3px 6px;
+  border:1.5px solid currentColor;
+  outline:1px solid currentColor;
+  outline-offset:2px;
+  border-radius:2px;
+  color:var(--tone,var(--red));
+  font:850 10px/1.15 'Libre Franklin',Arial,sans-serif;
+  letter-spacing:1px;
+  text-transform:uppercase;
+  white-space:nowrap;
+  opacity:.9;
+}
+.night .morning-stamp {color:var(--pale,var(--red))}
+.morning-stamp + h3 {margin-top:0}
