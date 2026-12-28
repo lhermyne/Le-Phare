@@ -515,7 +515,10 @@ let refreshNavigation;
       const references = sources.length
         ? '<details><summary>' + label + ' ' + arrow + '</summary><div class="links">' + sources.join('') + '</div></details>'
         : '';
-      const additions=t.additions.map(a=>'<div class="focus"><b>'+(a.kind==='correction'?'Correction':'Complément')+' du matin</b>'+esc(a.text)+'</div>').join('');
+      const additions = t.additions.map(item => {
+        const label = item.kind === 'correction' ? 'Correction du matin' : 'Mise à jour';
+        return '<p class="summary"><strong><em>'+label+' —</em></strong> '+esc(item.text)+'</p>';
+      }).join('');
       return '<article id="'+id+'">'+(t.isNew?'<div class="category">Nouveau ce matin</div>':'')+'<h3>'+esc(t.title)+'</h3>'+picture+'<p class="summary">'+esc(t.summary)+'</p>'+additions+'<div class="actions">'+details+references+'</div></article>';
     }
 
