@@ -3,9 +3,9 @@
   "edition": 8,
   "period_start": "2026-12-28T19:00:00.000Z",
   "period_end": "2026-12-29T07:00:00.000Z",
-  "generated_at": "2026-12-28T21:31:01.571Z",
-  "coverage": "Publications non couvertes du 28/12 de 22 h 31 à 29/12 à 08 h 00.",
-  "post_count": 133,
+  "generated_at": "2026-12-28T22:01:01.650Z",
+  "coverage": "Publications non couvertes du 28/12 de 23 h 01 à 29/12 à 08 h 00.",
+  "post_count": 154,
   "entries": [
     {
       "number": 1358,
@@ -691,31 +691,6 @@
       "articles": []
     },
     {
-      "number": 1372,
-      "aliases": [
-        1372
-      ],
-      "source_count": 1,
-      "story": 1372,
-      "posts": [
-        {
-          "account": "Fdesouche.com",
-          "published_at": "2026-12-28 20:30",
-          "url": "https://x.com/F_Desouche/status/2137632419926757548",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.fdesouche.com/2026/12/28/noublions-pas-kevin-roudesly-cauet-avignon-28-decembre-2013/",
-          "media": "Fdesouche",
-          "title": "N’oublions pas Kévin Roudesly-Cauet, 21 ans. Le 28 décembre 2013 à Avignon (84), le frère de sa petite amie le tue parce qu’il refuse leur relation",
-          "description": "Kévin, éboueur au Grand Avignon, se levait à cinq heures. Roger-Samir Kouider, le frère d’Imène, l’a tué au pied de son immeuble. Sa peine de trente ans de réclusion criminelle…",
-          "published_at": "2026-12-28T19:30:00+00:00"
-        }
-      ]
-    },
-    {
       "number": 803,
       "aliases": [
         803
@@ -727,23 +702,6 @@
           "account": "CNEWS",
           "published_at": "2026-12-28 20:32",
           "url": "https://x.com/CNEWS/status/2137632901424464236",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
-      "number": 867,
-      "aliases": [
-        867
-      ],
-      "source_count": 1,
-      "story": 803,
-      "posts": [
-        {
-          "account": "CNEWS",
-          "published_at": "2026-12-28 22:24",
-          "url": "https://x.com/CNEWS/status/2137661059825598702",
           "role": "publication"
         }
       ],
@@ -1279,6 +1237,38 @@
       "articles": []
     },
     {
+      "number": 1372,
+      "aliases": [
+        1372,
+        874
+      ],
+      "source_count": 1,
+      "story": 1372,
+      "posts": [
+        {
+          "account": "Fdesouche.com",
+          "published_at": "2026-12-28 20:30",
+          "url": "https://x.com/F_Desouche/status/2137632419926757548",
+          "role": "publication"
+        },
+        {
+          "account": "Pierre Sautarel",
+          "published_at": "2026-12-28 21:34",
+          "url": "https://x.com/FrDesouche/status/2137648386421727420",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.fdesouche.com/2026/12/28/noublions-pas-kevin-roudesly-cauet-avignon-28-decembre-2013/",
+          "media": "Fdesouche",
+          "title": "N’oublions pas Kévin Roudesly-Cauet, 21 ans. Le 28 décembre 2013 à Avignon (84), le frère de sa petite amie le tue parce qu’il refuse leur relation",
+          "description": "Kévin, éboueur au Grand Avignon, se levait à cinq heures. Roger-Samir Kouider, le frère d’Imène, l’a tué au pied de son immeuble. Sa peine de trente ans de réclusion criminelle…",
+          "published_at": "2026-12-28T19:30:00+00:00"
+        }
+      ]
+    },
+    {
       "number": 828,
       "aliases": [
         828,
@@ -1740,6 +1730,12 @@
           "published_at": "2026-12-28 22:09",
           "url": "https://x.com/TribunePop23/status/2137657164454072586",
           "role": "publication"
+        },
+        {
+          "account": "Tribune Populaire🌐",
+          "published_at": "2026-12-28 22:35",
+          "url": "https://x.com/TribunePop23/status/2137663833946681463",
+          "role": "relais"
         }
       ],
       "articles": []
@@ -1872,6 +1868,40 @@
       "articles": []
     },
     {
+      "number": 867,
+      "aliases": [
+        867
+      ],
+      "source_count": 1,
+      "story": 867,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-28 22:24",
+          "url": "https://x.com/CNEWS/status/2137661059825598702",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 875,
+      "aliases": [
+        875
+      ],
+      "source_count": 1,
+      "story": 867,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-28 22:32",
+          "url": "https://x.com/CNEWS/status/2137663094356644050",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
       "number": 868,
       "aliases": [
         868
@@ -1958,6 +1988,317 @@
           "account": "ThinkerView",
           "published_at": "2026-12-28 22:30",
           "url": "https://x.com/Thinker_View/status/2137662449465917661",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 876,
+      "aliases": [
+        876
+      ],
+      "source_count": 1,
+      "story": 876,
+      "posts": [
+        {
+          "account": "Le Point",
+          "published_at": "2026-12-28 22:34",
+          "url": "https://x.com/LePoint/status/2137663457516539962",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 877,
+      "aliases": [
+        877
+      ],
+      "source_count": 1,
+      "story": 877,
+      "posts": [
+        {
+          "account": "Tribune Populaire🌐",
+          "published_at": "2026-12-28 22:35",
+          "url": "https://x.com/TribunePop23/status/2137663833946681463",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 878,
+      "aliases": [
+        878
+      ],
+      "source_count": 1,
+      "story": 878,
+      "posts": [
+        {
+          "account": "Fdesouche.com",
+          "published_at": "2026-12-28 22:38",
+          "url": "https://x.com/F_Desouche/status/2137664532004601871",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.fdesouche.com/2026/12/28/nogent-sur-seine-gendarmes-insultes-camera-pieton/",
+          "media": "Fdesouche",
+          "title": "Nogent-sur-Seine (10) – Des gendarmes traités de « sale Français cochon » lors d’une intervention filmée par leur caméra-piéton",
+          "description": "À Nogent-sur-Seine, un homme de 25 ans filmait les gendarmes pour Snapchat en les insultant. Leur caméra-piéton était elle aussi allumée. Le tribunal de Troyes l’a condamné à dix mois…",
+          "published_at": "2026-12-28T21:35:30+00:00"
+        }
+      ]
+    },
+    {
+      "number": 879,
+      "aliases": [
+        879
+      ],
+      "source_count": 1,
+      "story": 879,
+      "posts": [
+        {
+          "account": "Fdesouche.com",
+          "published_at": "2026-12-28 22:38",
+          "url": "https://x.com/F_Desouche/status/2137664556105187431",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.fdesouche.com/2026/12/28/newport-charlene-dowsell-albert-williams-perpetuite-injure/",
+          "media": "Fdesouche",
+          "title": "Newport (pays de Galles) – Charlene Dowsell poignardée dans le dos. Son meurtrier, condamné à perpétuité, l’a insultée en visant sa couleur de peau",
+          "description": "À Newport, Albert Williams a poignardé Charlene Dowsell dans le dos. Deux comptes rendus d’audience rapportent l’injure visant sa couleur de peau. Il devra passer au moins 21 ans en…",
+          "published_at": "2026-12-28T21:36:08+00:00"
+        }
+      ]
+    },
+    {
+      "number": 882,
+      "aliases": [
+        882
+      ],
+      "source_count": 1,
+      "story": 882,
+      "posts": [
+        {
+          "account": "ThinkerView",
+          "published_at": "2026-12-28 22:43",
+          "url": "https://x.com/Thinker_View/status/2137665780451778641",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 885,
+      "aliases": [
+        885
+      ],
+      "source_count": 1,
+      "story": 885,
+      "posts": [
+        {
+          "account": "ThinkerView",
+          "published_at": "2026-12-28 22:46",
+          "url": "https://x.com/Thinker_View/status/2137666634600898741",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 886,
+      "aliases": [
+        886
+      ],
+      "source_count": 1,
+      "story": 886,
+      "posts": [
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2026-12-28 22:47",
+          "url": "https://x.com/leparisien_pol/status/2137666846585434312",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/international/cuba/merci-trump-en-floride-la-communaute-anticastriste-celebre-les-bombardements-americains-sur-cuba-28-12-2026-BHW63PWYKFGN5MS7AZA4EHQETY.php",
+          "media": "leparisien.fr",
+          "title": "« Merci Trump » : en Floride, la communauté anticastriste célèbre les bombardements américains sur Cuba",
+          "description": "Dès l’annonce des frappes lancées dans la nuit par l’administration Trump sur le port de La Havane, la communauté cubaine exilée en Floride",
+          "published_at": "2026-12-28T22:21:03+01:00"
+        }
+      ]
+    },
+    {
+      "number": 887,
+      "aliases": [
+        887
+      ],
+      "source_count": 1,
+      "story": 887,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-28 22:52",
+          "url": "https://x.com/Europe1/status/2137667921354617189",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/international/au-vatican-le-pape-leon-xiv-bouscule-la-tradition-en-adoptant-un-chien-1264933",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 888,
+      "aliases": [
+        888
+      ],
+      "source_count": 1,
+      "story": 888,
+      "posts": [
+        {
+          "account": "Tribune Populaire🌐",
+          "published_at": "2026-12-28 22:53",
+          "url": "https://x.com/TribunePop23/status/2137668226808938804",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 889,
+      "aliases": [
+        889
+      ],
+      "source_count": 1,
+      "story": 889,
+      "posts": [
+        {
+          "account": "ThinkerView",
+          "published_at": "2026-12-28 22:55",
+          "url": "https://x.com/Thinker_View/status/2137668696940122308",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 890,
+      "aliases": [
+        890
+      ],
+      "source_count": 1,
+      "story": 890,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-28 22:56",
+          "url": "https://x.com/le_Parisien/status/2137668943565205891",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 891,
+      "aliases": [
+        891
+      ],
+      "source_count": 1,
+      "story": 891,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-28 22:57",
+          "url": "https://x.com/Europe1/status/2137669176890208289",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/politique/passe-darmes-avec-david-lisnard-francois-bayrou-a-ete-le-faiseur-de-roi-mais-aujourdhui-il-me-semble-depasse-estime-eric-revel-1262084",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 892,
+      "aliases": [
+        892
+      ],
+      "source_count": 1,
+      "story": 892,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-28 22:57",
+          "url": "https://x.com/Europe1/status/2137669179696152658",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/politique/david-lisnard-affiche-ses-ambitions-presidentielles-et-detaille-les-contours-de-son-projet-politique-1264936",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 893,
+      "aliases": [
+        893
+      ],
+      "source_count": 1,
+      "story": 893,
+      "posts": [
+        {
+          "account": "Fdesouche.com",
+          "published_at": "2026-12-28 23:00",
+          "url": "https://x.com/F_Desouche/status/2137670024332468657",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.fdesouche.com/2026/12/28/angleterre-wethersfield-centre-demandeurs-asile-medecins-generalistes-reform-uk/",
+          "media": "Fdesouche",
+          "title": "Angleterre – À Wethersfield, la densité de généralistes prévue au centre pour demandeurs d’asile atteint 5,8 fois la moyenne, selon Reform UK",
+          "description": "Selon Reform UK, le contrat de l’ancienne base de la RAF prévoit un généraliste pour 368 places, contre un pour 2 137 patients en moyenne en Angleterre.",
+          "published_at": "2026-12-28T21:54:26+00:00"
+        }
+      ]
+    },
+    {
+      "number": 894,
+      "aliases": [
+        894
+      ],
+      "source_count": 1,
+      "story": 894,
+      "posts": [
+        {
+          "account": "Tribune Populaire🌐",
+          "published_at": "2026-12-28 23:00",
+          "url": "https://x.com/TribunePop23/status/2137670157619400986",
           "role": "publication"
         }
       ],
@@ -2498,6 +2839,74 @@
           "account": "Jon De Lorraine",
           "published_at": "2026-12-28 22:29",
           "url": "https://x.com/jon_delorraine/status/2137662265025310892",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 880,
+      "aliases": [
+        880
+      ],
+      "source_count": 1,
+      "story": 880,
+      "posts": [
+        {
+          "account": "Jon De Lorraine",
+          "published_at": "2026-12-28 22:38",
+          "url": "https://x.com/jon_delorraine/status/2137664563898454139",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 881,
+      "aliases": [
+        881
+      ],
+      "source_count": 1,
+      "story": 881,
+      "posts": [
+        {
+          "account": "Psyhodelik",
+          "published_at": "2026-12-28 22:42",
+          "url": "https://x.com/Psyhodelikus/status/2137665443603091566",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 883,
+      "aliases": [
+        883
+      ],
+      "source_count": 1,
+      "story": 883,
+      "posts": [
+        {
+          "account": "Psyhodelik",
+          "published_at": "2026-12-28 22:45",
+          "url": "https://x.com/Psyhodelikus/status/2137666172719894570",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 884,
+      "aliases": [
+        884
+      ],
+      "source_count": 1,
+      "story": 884,
+      "posts": [
+        {
+          "account": "Damien Rieu",
+          "published_at": "2026-12-28 22:46",
+          "url": "https://x.com/DamienRieu/status/2137666452849414463",
           "role": "publication"
         }
       ],
