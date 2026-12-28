@@ -2,58 +2,88 @@
 # Un site ou un compte X (@nom) par ligne. L'ordre ne compte pas.
 # Le crawler relit ce fichier à chaque relevé.
 
-# --- Médias et revues ---
-frontieresmedia.fr
-bvoltaire.fr
-rc.fr
-cnews.fr
-europe1.fr
-lemediaen442.fr
-omertamedia.fr
-lejdd.fr
-valeursactuelles.com
-sudradio.fr
-fdesouche.com
-tvl.fr
-eurolibertes.com
-breizh-info.com
-lincorrect.org
-revue-elements.com
-frontpopulaire.fr
-lecourrierdesstrateges.fr
-tribunepopulaire.com
-unebonnedroite.fr
-franc-tireur.fr
-lafuria.fr
-ripostelaique.com
-agoravox.fr
-thinkerview.com
-marc-vanguard.com
-occidentis.fr
-lemediapourtous.fr
-francesoir.fr
+# --- Presse, radios et télévisions ---
 lefigaro.fr
 leparisien.fr
+lejdd.fr                 # Le JDD et JDNews
+cnews.fr
+europe1.fr
+sudradio.fr
+lepoint.fr
+lesechos.fr
+atlantico.fr
+valeursactuelles.com     # Valeurs actuelles et VA+
+bvoltaire.fr
+lincorrect.org
+frontpopulaire.fr
+tribunepopulaire.com
+frontieresmedia.fr       # Frontières et L'Infiltré
+unebonnedroite.fr
+occidentis.fr
+causeur.fr
+marianne.net
+contrepoints.org
+lafuria.fr
+tvl.fr
+eurolibertes.com
+rc.fr                    # Radio Courtoisie, Ligne Droite, Restons Courtois
+omertamedia.fr
+lemediapourtous.fr
+thinkerview.com
+fdesouche.com
+ripostelaique.com
+lemediaen442.fr
+lecourrierdesstrateges.fr
+agoravox.fr
+francesoir.fr
+franc-tireur.fr
 
-# --- Associations et observatoires ---
-asla.fr
+# --- Revues et idées ---
+revue-elements.com
+revueconflits.com
+commentaire.fr
+revuepolitique.fr
+revuedesdeuxmondes.fr
+institut-iliade.com
 polemia.com
 cerclearistote.fr
-collectif-nemesis.com
-institutpourlajustice.org
+
+# --- Bretagne ---
+breizh-info.com
+abp.bzh
+7seizh.info
+stourm.news
+partinationalbreton.com
+
+# --- Presse chrétienne ---
+famillechretienne.fr
+lesalonbeige.fr
+fr.aleteia.org
+rcf.fr
+la-croix.com
+
+# --- Instituts et observatoires ---
 observatoire-immigration.fr
 ojim.fr
-
-# --- Ajouts proposés par Claude, à garder ou à retirer ---
-causeur.fr
-atlantico.fr
-contrepoints.org
-revueconflits.com
-tocsin-media.fr
-lopinion.fr
-famillechretienne.fr
+observatoire-violences.fr
+observatoireduwokisme.fr
+institutpourlajustice.org
+fondapol.org
+institut-thomas-more.org
+institutdeslibertes.org
 ifrap.org
-observatoire-hexagone.org
+fr.irefeurope.org
+institutmontaigne.org
+ifpfrance.org
+fondationpontneuf.fr
+
+# --- Analystes et mouvements ---
+marc-vanguard.com
+asla.fr
+collectif-nemesis.com
+objectif-remigration.fr
+# EROS, Alain Weber : compte X uniquement (ci-dessous). Comité du 9 mai : aucune adresse.
+# present.fr retiré : l'adresse mène désormais à un site d'idées de cadeaux.
 
 # --- Comptes X ---
 @Frontieresmedia
@@ -92,6 +122,11 @@ observatoire-hexagone.org
 @Le_Figaro
 @le_Parisien
 @leparisien_pol
+@LePoint
+@LesEchos
+@MarianneleMag
+@LaCroix
+@InstitutILIADE
 @ASLA_asso
 @_polemia
 @Cercle_Aristote
@@ -107,6 +142,4 @@ observatoire-hexagone.org
 @Stourm39280
 @pnbsbb
 @Causeur
-@Tocsin_Media
 @revueconflits
-@Hexagone_org
