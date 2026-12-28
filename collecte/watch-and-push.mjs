@@ -113,6 +113,21 @@ async function ensureClone(options) {
     if (origin !== options.remote) {
         throw new Error(`${options.cloneDir} pointe vers ${origin} au lieu de ${options.remote} : dossier refusé.`);
     }
+
+    await completePartialClone(options.cloneDir);
+}
+
+/**
+ * Une copie limitée à `data` priverait le crawler des sources préférées et de l'édition
+ * de la veille, lues dans `redaction` et `site`.
+ * @param {string} cloneDir
+ */
+async function completePartialClone(cloneDir) {
+    const isPartial = await git(cloneDir, ["config", "--type=bool", "--default=false", "core.sparseCheckout"]);
+    if (isPartial === "true") {
+        await git(cloneDir, ["sparse-checkout", "disable"]);
+        log("Copie partielle du dépôt complétée.");
+    }
 }
 
 /** @param {string} cloneDir */
