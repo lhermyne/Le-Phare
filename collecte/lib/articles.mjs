@@ -191,7 +191,7 @@ export async function fetchArticle(url) {
  */
 function describeRefusedPage(status, url) {
     const isRefusal = [401, 402, 403, 429].includes(status);
-    if (!isRefusal || url.pathname.length < MIN_ARTICLE_PATH_LENGTH) {
+    if (!isRefusal || url.protocol !== "https:" || url.pathname.length < MIN_ARTICLE_PATH_LENGTH) {
         throw new Error(`HTTP ${status}`);
     }
     return {
@@ -271,7 +271,7 @@ export function parseArticle(html, pageUrl) {
     const url = chooseUrl(html, pageUrl);
     const title = meta.get("og:title") ?? decodeEntities(html.match(/<title[^>]*>([^<]*)<\/title>/i)?.[1] ?? "");
 
-    if (url.pathname === "/" || title === "") {
+    if (url.protocol !== "https:" || url.pathname === "/" || title === "") {
         return null;
     }
 
