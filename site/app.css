@@ -225,7 +225,7 @@ footer>a[href="#haut"]{margin-left:auto}
 
 /* Une image distante, imprimée sur le papier du journal. */
 .news-photo{margin:0 0 16px}
-.news-photo img{display:block;box-sizing:border-box;width:100%;height:auto;border:1px solid #211e19;padding:5px;background:#efe1c2}
+.news-photo img{display:block;box-sizing:border-box;width:100%;height:auto;aspect-ratio:auto;object-fit:contain;mix-blend-mode:normal;border:1px solid #292219;padding:5px;background:#efe1c2}
 
 .news-photo figcaption{position:static;background:none;color:inherit;padding:6px 0 0;font:11px/1.45 'Libre Franklin', Arial,sans-serif;letter-spacing:0;text-transform:none}
 .news-photo figcaption a{border-bottom:1px dotted}
