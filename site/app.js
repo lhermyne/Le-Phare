@@ -456,7 +456,19 @@ let refreshNavigation;
  observer.observe(document.body);
  observer.observe(masthead);
  document.addEventListener('toggle',schedule,true);
- function remap(){sections=getLinks();active=null;update()}
+ function fadeTopics(){
+   tray.classList.toggle('more-left',tray.scrollLeft>1);
+   tray.classList.toggle('more-right',tray.scrollWidth-tray.clientWidth-tray.scrollLeft>1);
+ }
+ tray.addEventListener('scroll',fadeTopics,{passive:true});
+ window.addEventListener('resize',fadeTopics);
+ document.fonts.ready.then(fadeTopics);
+ function remap(){
+   sections=getLinks();
+   active=null;
+   update();
+   fadeTopics();
+ }
  refreshNavigation=remap;
 })();
 

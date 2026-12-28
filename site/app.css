@@ -486,3 +486,32 @@ h3:has(.morning-stamp) {
 }
 .night .morning-stamp {color:var(--pale,var(--red))}
 article:has(.morning-stamp) {padding-top:26px}
+
+/* Les extrémités s'effacent uniquement s'il reste des rubriques à parcourir. */
+nav div {
+  mask-image:linear-gradient(to right, transparent, black var(--fade-left,0px), black calc(100% - var(--fade-right,0px)), transparent);
+}
+nav div.more-left {--fade-left:26px}
+nav div.more-right {--fade-right:32px}
+article .summary, article .expanded p {
+  text-align:justify;
+  text-align-last:left;
+  text-wrap:wrap;
+}
+article > .summary:first-of-type::first-letter {
+  float:left;
+  font:900 2.95em/.87 Play,Georgia,serif;
+  padding:.05em .09em 0 0;
+  color:var(--tone,var(--red));
+}
+.night article > .summary:first-of-type::first-letter {color:var(--pale,var(--red))}
+@supports (initial-letter:2) or (-webkit-initial-letter:2) {
+  article > .summary:first-of-type::first-letter {
+    float:none;
+    -webkit-initial-letter:2;
+    initial-letter:2;
+    font-size:inherit;
+    line-height:inherit;
+    padding:0 .09em 0 0;
+  }
+}
