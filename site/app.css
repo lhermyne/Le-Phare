@@ -226,13 +226,13 @@ footer>a[href="#haut"]{margin-left:auto}
 /* Une image distante, imprimée sur le papier du journal. */
 .news-photo{margin:0 0 16px}
 .news-photo .photo-print{position:relative;isolation:isolate;background:var(--papier) center/760px auto;mask:url(papier/haut.png) left top/360px 6px repeat-x,linear-gradient(black,black) center/100% calc(100% - 8px) no-repeat,url(papier/bas.png) right bottom/340px 6px repeat-x}
-.news-photo img{width:100%;height:auto;aspect-ratio:1.9;object-fit:cover;filter:grayscale(.55) sepia(.12) contrast(.95) url(#photo-newsprint);mix-blend-mode:multiply}
-.news-photo .photo-print:after{content:"";position:absolute;inset:0;pointer-events:none;background:url(papier/clair.webp) center/470px;mix-blend-mode:multiply;opacity:.18}
+.news-photo img{display:block;width:100%;height:auto}
+
 .news-photo figcaption{position:static;background:none;color:inherit;padding:6px 0 0;font:11px/1.45 'Libre Franklin', Arial,sans-serif;letter-spacing:0;text-transform:none}
 .news-photo figcaption a{border-bottom:1px dotted}
 .news-photo figcaption .ext{font-size:12px}
 .night .news-photo .photo-print{background:#d7c5a2}
-.night .news-photo img{filter:grayscale(.55) sepia(.12) contrast(.95) url(#photo-newsprint);mix-blend-mode:multiply}
+
 .night .news-photo figcaption{color:var(--pale,currentColor)}
 
 /* Grain d'impression et usure légère de l'encre. */

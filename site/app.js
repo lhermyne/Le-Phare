@@ -533,7 +533,12 @@ let refreshNavigation;
       const image=illustration?.image;
       const src=safeUrl(image?.src), source=safeUrl(image?.sourceUrl);
       if(!src||!source||illustration.topicId!==topic.id||illustration.date!==edition.date||illustration.edition!==view.editionNumber)return '';
-      return '<figure class="news-photo"><div class="photo-print"><img src="'+esc(src)+'" alt="'+esc(image.alt||topic.title)+'" width="1200" height="632" decoding="async" fetchpriority="high"></div><figcaption>Source de l’image · <a href="'+esc(source)+'" target="_blank" rel="noopener noreferrer">'+esc(image.source)+outward+'</a></figcaption></figure>';
+      const print=image.print;
+      const printed=/^[a-f0-9]{64}$/.test(print?.hash) && print.width>0 && print.height>0;
+      const photo=printed?'./une.webp?v='+print.hash:src;
+      const dimensions=printed?' width="'+Number(print.width)+'" height="'+Number(print.height)+'"':'';
+      const fallback=printed?' data-original="'+esc(src)+'"':'';
+      return '<figure class="news-photo"><div class="photo-print"><img src="'+esc(photo)+'"'+dimensions+fallback+' alt="'+esc(image.alt||topic.title)+'" decoding="async" fetchpriority="high"></div><figcaption>Source de l’image · <a href="'+esc(source)+'" target="_blank" rel="noopener noreferrer">'+esc(image.source)+outward+'</a></figcaption></figure>';
     }
 
     function relatedTopic(topics, lead) {
@@ -671,7 +676,14 @@ let refreshNavigation;
       }
       const leadImage=app.querySelector('.news-photo img');
       if(leadImage){
-        const hidePhoto=()=>leadImage.closest('figure').remove();
+        const hidePhoto=()=>{
+          if(leadImage.dataset.original){
+            leadImage.src=leadImage.dataset.original;
+            leadImage.removeAttribute('data-original');
+            return;
+          }
+          leadImage.closest('figure').remove();
+        };
         leadImage.onerror=hidePhoto;
         if(leadImage.complete&&!leadImage.naturalWidth)hidePhoto();
       }
