@@ -1,4 +1,4 @@
-import {rubriques, regrouper} from './rubriques.mjs';
+import {rubriques, regrouper} from './rubriques.mjs?v=medias';
 import {leadTopic, selectEssentials, measureReading} from './lecture.mjs';
 
 (function () {
@@ -246,6 +246,14 @@ import {leadTopic, selectEssentials, measureReading} from './lecture.mjs';
       return delay > 0 && delay < MAX_UPDATE_DELAY_HOURS * HOUR_IN_MS;
     }
 
+    // Un média compte une fois, même si son article et son post sont cités.
+    function sourceIdentity(source) {
+      const name = source.label.split(/\s+·\s+\d{1,2}:\d{2}|\s*\/\s*AFP\b|\s+avec\s+(?:l['’])?AFP\b/i)[0];
+      return name.toLowerCase().normalize('NFD').replace(/\p{M}/gu, '')
+        .replace(/^www\./, '').replace(/\.(fr|com|net|org|eu)$/,'')
+        .replace(/[^a-z0-9]/g,'') || source.url;
+    }
+
     function sourceKey(source) {
       return source.url || source.label;
     }
@@ -453,8 +461,8 @@ let refreshNavigation;
 })();
 
     const {clock,note,arrow}=printAssets;
-    const icons = rubriques.map(({path}) =>
-      '<svg class="sign" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="'+path+'"/></svg>'
+    const icons = rubriques.map(({id,path}) =>
+      '<svg class="sign" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path '+(id==='europe'?'fill="currentColor" stroke="none" ':'')+'d="'+path+'"/></svg>'
     );
     const esc=s=>asText(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
     const tone=i=>'--tone:'+rubriques[i].ink+';--pale:'+rubriques[i].pale;
@@ -502,7 +510,7 @@ let refreshNavigation;
       const sources = t.sources.map(source => link(source.url, source.label));
       const details=t.detail.length?'<div id="d-'+id+'" class="expanded" hidden>'+paragraphs(t.detail)+'</div><button type="button" class="read-toggle" aria-expanded="false" aria-controls="d-'+id+'"><span>Lire les détails</span>'+arrow+'</button>':'';
       // Les anciennes éditions ne fournissent que la liste de liens.
-      const count = t.sourceCount || sources.length;
+      const count = new Set(t.sources.map(sourceIdentity)).size;
       const label = count === 1 ? '1 source' : count + ' sources';
       const references = sources.length
         ? '<details><summary>' + label + ' ' + arrow + '</summary><div class="links">' + sources.join('') + '</div></details>'

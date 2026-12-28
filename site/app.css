@@ -396,3 +396,8 @@ main section .columns article:only-child {
   padding-bottom: 0;
   margin-bottom: 0;
 }
+
+body main article .actions details:only-child > summary {
+  width: fit-content;
+  margin-left: auto;
+}
