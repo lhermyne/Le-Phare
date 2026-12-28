@@ -3,9 +3,9 @@
   "edition": 20,
   "period_start": "2026-12-27T19:00:00.000Z",
   "period_end": "2026-12-28T19:00:00.000Z",
-  "generated_at": "2026-12-28T13:01:01.560Z",
-  "coverage": "Publications non couvertes du 28/12 de 14 h 01 à 20 h 00. Trous possibles : du 27/12 de 19 h 24 à 20 h 28.",
-  "post_count": 799,
+  "generated_at": "2026-12-28T13:31:01.527Z",
+  "coverage": "Publications non couvertes du 28/12 de 14 h 31 à 20 h 00. Trous possibles : du 27/12 de 19 h 24 à 20 h 28.",
+  "post_count": 828,
   "entries": [
     {
       "number": 969,
@@ -146,6 +146,38 @@
         }
       ],
       "articles": []
+    },
+    {
+      "number": 430,
+      "aliases": [
+        418,
+        430
+      ],
+      "source_count": 8,
+      "story": 969,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-28 13:11",
+          "url": "https://x.com/le_Parisien/status/2137521934921261493",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2026-12-28 13:40",
+          "url": "https://x.com/leparisien_pol/status/2137529168619581948",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/international/cuba/frappes-americaines-sur-cuba-quelle-est-cette-base-navale-de-la-havane-visee-par-les-etats-unis-28-12-2026-I64PXO5N75FX7KHCKODOFRH7BA.php",
+          "media": "leparisien.fr",
+          "title": "Frappes américaines sur Cuba : quelle est cette base navale de La Havane visée par les États-Unis ?",
+          "description": "Donald Trump a annoncé ce lundi que les États-Unis avaient frappé un chantier naval dans la capitale cubaine. Selon le président américain,",
+          "published_at": "2026-12-28T12:53:49+01:00"
+        }
+      ]
     },
     {
       "number": 85,
@@ -834,42 +866,24 @@
       "articles": []
     },
     {
-      "number": 392,
+      "number": 415,
       "aliases": [
-        392
+        415,
+        420
       ],
       "source_count": 3,
-      "story": 392,
-      "posts": [
-        {
-          "account": "Europe 1",
-          "published_at": "2026-12-28 12:37",
-          "url": "https://x.com/Europe1/status/2137513146986238281",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.europe1.fr/faits-divers/disparition-de-joy-en-meurthe-et-moselle-un-corps-a-ete-retrouve-annonce-une-source-proche-de-lenquete-1264576",
-          "media": "europe1.fr",
-          "title": "",
-          "description": "",
-          "published_at": null
-        }
-      ]
-    },
-    {
-      "number": 412,
-      "aliases": [
-        412
-      ],
-      "source_count": 3,
-      "story": 392,
+      "story": 415,
       "posts": [
         {
           "account": "Le Point",
-          "published_at": "2026-12-28 13:06",
-          "url": "https://x.com/LePoint/status/2137520485764055127",
+          "published_at": "2026-12-28 13:10",
+          "url": "https://x.com/LePoint/status/2137521611427516654",
+          "role": "publication"
+        },
+        {
+          "account": "Le Point",
+          "published_at": "2026-12-28 13:13",
+          "url": "https://x.com/LePoint/status/2137522245828542821",
           "role": "publication"
         }
       ],
@@ -878,19 +892,34 @@
     {
       "number": 436,
       "aliases": [
-        436
+        436,
+        473
       ],
       "source_count": 3,
-      "story": 392,
+      "story": 415,
       "posts": [
         {
           "account": "Agence France-Presse",
           "published_at": "2026-12-28 13:45",
           "url": "https://x.com/afpfr/status/2137530276821524809",
           "role": "publication"
+        },
+        {
+          "account": "Fdesouche.com",
+          "published_at": "2026-12-28 14:26",
+          "url": "https://x.com/F_Desouche/status/2137540633648570473",
+          "role": "publication"
         }
       ],
-      "articles": []
+      "articles": [
+        {
+          "url": "https://www.fdesouche.com/2026/12/26/bauzemont-joy-valentin-15-ans-avis-de-recherche-national/",
+          "media": "Fdesouche",
+          "title": "Bauzemont (54) – Un corps retrouvé au cours des recherches de Joy Valentin, 15 ans (MàJ)",
+          "description": "Les plongeurs de la gendarmerie ont découvert un corps dans le canal de la Marne au Rhin. À 14 h 14, son identité n’avait pas encore été confirmée.",
+          "published_at": "2026-12-28T13:19:00+00:00"
+        }
+      ]
     },
     {
       "number": 419,
@@ -2082,6 +2111,23 @@
       "articles": []
     },
     {
+      "number": 466,
+      "aliases": [
+        466
+      ],
+      "source_count": 2,
+      "story": 1009,
+      "posts": [
+        {
+          "account": "Le Point",
+          "published_at": "2026-12-28 14:19",
+          "url": "https://x.com/LePoint/status/2137539033148375472",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
       "number": 1011,
       "aliases": [
         1011
@@ -2246,6 +2292,48 @@
       ]
     },
     {
+      "number": 368,
+      "aliases": [
+        368
+      ],
+      "source_count": 2,
+      "story": 368,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-28 12:13",
+          "url": "https://x.com/CNEWS/status/2137507246875541731",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.cnews.fr/france/2026-12-28/un-nouveau-foyer-de-grippe-aviaire-detecte-dans-les-deux-sevres-la-france-perd",
+          "media": "CNEWS",
+          "title": "Un nouveau foyer de grippe aviaire détecté dans les Deux-Sèvres, la France perd son «statut indemne»",
+          "description": "Un nouveau foyer de grippe aviaire a été détecté dans les Deux-Sèvres où 20.000 volailles d'un élevage de poules pondeuses ont été euthanasiées",
+          "published_at": "2026-12-28T11:47:17+01:00"
+        }
+      ]
+    },
+    {
+      "number": 468,
+      "aliases": [
+        468
+      ],
+      "source_count": 2,
+      "story": 368,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-28 14:22",
+          "url": "https://x.com/le_Parisien/status/2137539565162557610",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
       "number": 329,
       "aliases": [
         329,
@@ -2296,6 +2384,65 @@
           "account": "ThinkerView",
           "published_at": "2026-12-28 12:23",
           "url": "https://x.com/Thinker_View/status/2137509619077353505",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 475,
+      "aliases": [
+        475
+      ],
+      "source_count": 2,
+      "story": 385,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-28 14:28",
+          "url": "https://x.com/le_Parisien/status/2137541189821722801",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 392,
+      "aliases": [
+        392
+      ],
+      "source_count": 2,
+      "story": 392,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-28 12:37",
+          "url": "https://x.com/Europe1/status/2137513146986238281",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/faits-divers/disparition-de-joy-en-meurthe-et-moselle-un-corps-a-ete-retrouve-annonce-une-source-proche-de-lenquete-1264576",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 412,
+      "aliases": [
+        412
+      ],
+      "source_count": 2,
+      "story": 392,
+      "posts": [
+        {
+          "account": "Le Point",
+          "published_at": "2026-12-28 13:06",
+          "url": "https://x.com/LePoint/status/2137520485764055127",
           "role": "publication"
         }
       ],
@@ -4828,30 +4975,6 @@
       ]
     },
     {
-      "number": 74,
-      "aliases": [
-        74,
-        75
-      ],
-      "source_count": 1,
-      "story": 74,
-      "posts": [
-        {
-          "account": "Le Parisien | politique",
-          "published_at": "2026-12-28 06:43",
-          "url": "https://x.com/leparisien_pol/status/2137424236289413379",
-          "role": "publication"
-        },
-        {
-          "account": "Le Parisien",
-          "published_at": "2026-12-28 06:43",
-          "url": "https://x.com/le_Parisien/status/2137424288294879455",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
       "number": 76,
       "aliases": [
         76
@@ -6368,7 +6491,9 @@
     {
       "number": 426,
       "aliases": [
-        426
+        426,
+        452,
+        471
       ],
       "source_count": 1,
       "story": 195,
@@ -6377,6 +6502,18 @@
           "account": "Le Point",
           "published_at": "2026-12-28 13:36",
           "url": "https://x.com/LePoint/status/2137528208128090525",
+          "role": "publication"
+        },
+        {
+          "account": "Le Point",
+          "published_at": "2026-12-28 14:02",
+          "url": "https://x.com/LePoint/status/2137534730065293362",
+          "role": "publication"
+        },
+        {
+          "account": "Le Point",
+          "published_at": "2026-12-28 14:25",
+          "url": "https://x.com/LePoint/status/2137540389137473963",
           "role": "publication"
         }
       ],
@@ -8989,31 +9126,6 @@
       ]
     },
     {
-      "number": 368,
-      "aliases": [
-        368
-      ],
-      "source_count": 1,
-      "story": 368,
-      "posts": [
-        {
-          "account": "CNEWS",
-          "published_at": "2026-12-28 12:13",
-          "url": "https://x.com/CNEWS/status/2137507246875541731",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.cnews.fr/france/2026-12-28/un-nouveau-foyer-de-grippe-aviaire-detecte-dans-les-deux-sevres-la-france-perd",
-          "media": "CNEWS",
-          "title": "Un nouveau foyer de grippe aviaire détecté dans les Deux-Sèvres, la France perd son «statut indemne»",
-          "description": "Un nouveau foyer de grippe aviaire a été détecté dans les Deux-Sèvres où 20.000 volailles d'un élevage de poules pondeuses ont été euthanasiées",
-          "published_at": "2026-12-28T11:47:17+01:00"
-        }
-      ]
-    },
-    {
       "number": 369,
       "aliases": [
         369
@@ -9987,30 +10099,6 @@
       ]
     },
     {
-      "number": 415,
-      "aliases": [
-        415,
-        420
-      ],
-      "source_count": 1,
-      "story": 415,
-      "posts": [
-        {
-          "account": "Le Point",
-          "published_at": "2026-12-28 13:10",
-          "url": "https://x.com/LePoint/status/2137521611427516654",
-          "role": "publication"
-        },
-        {
-          "account": "Le Point",
-          "published_at": "2026-12-28 13:13",
-          "url": "https://x.com/LePoint/status/2137522245828542821",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
       "number": 1126,
       "aliases": [
         1126
@@ -10110,31 +10198,6 @@
       "articles": []
     },
     {
-      "number": 1148,
-      "aliases": [
-        1148
-      ],
-      "source_count": 1,
-      "story": 1148,
-      "posts": [
-        {
-          "account": "Fdesouche.com",
-          "published_at": "2026-12-28 13:30",
-          "url": "https://x.com/F_Desouche/status/2137526601684300164",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.fdesouche.com/2026/12/28/la-france-des-villages-06-anglards-de-salers-buron/",
-          "media": "Fdesouche",
-          "title": "Anglards-de-Salers (15) – Pourquoi pouvait-on entrer dans la cave à fromages de ce buron sans descendre une marche ?",
-          "description": "Dans les pâturages d’Anglards-de-Salers, imagine que tu portes un fromage tout juste fabriqué. Au buron d’Espinassoles, tu peux le déposer à la cave en restant au même niveau.",
-          "published_at": "2026-12-28T12:00:00+00:00"
-        }
-      ]
-    },
-    {
       "number": 423,
       "aliases": [
         423
@@ -10180,30 +10243,6 @@
           "account": "Cercle Aristote",
           "published_at": "2026-12-28 13:40",
           "url": "https://x.com/Cercle_Aristote/status/2137529142732111926",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
-      "number": 430,
-      "aliases": [
-        418,
-        430
-      ],
-      "source_count": 1,
-      "story": 430,
-      "posts": [
-        {
-          "account": "Le Parisien",
-          "published_at": "2026-12-28 13:11",
-          "url": "https://x.com/le_Parisien/status/2137521934921261493",
-          "role": "publication"
-        },
-        {
-          "account": "Le Parisien | politique",
-          "published_at": "2026-12-28 13:40",
-          "url": "https://x.com/leparisien_pol/status/2137529168619581948",
           "role": "publication"
         }
       ],
@@ -10414,6 +10453,388 @@
           "account": "Le Figaro",
           "published_at": "2026-12-28 14:00",
           "url": "https://x.com/Le_Figaro/status/2137534143244149182",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 453,
+      "aliases": [
+        453
+      ],
+      "source_count": 1,
+      "story": 453,
+      "posts": [
+        {
+          "account": "TVL",
+          "published_at": "2026-12-28 14:03",
+          "url": "https://x.com/tvlofficiel/status/2137534895601729835",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 454,
+      "aliases": [
+        454
+      ],
+      "source_count": 1,
+      "story": 454,
+      "posts": [
+        {
+          "account": "ThinkerView",
+          "published_at": "2026-12-28 14:06",
+          "url": "https://x.com/Thinker_View/status/2137535563183878543",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.lepoint.fr/monde/vladimir-poutine-a-t-il-enrole-les-dalton-la-redoutable-mafia-turque-pour-destabiliser-leurope-PLQOKRTBMBFUDAOBFUQNAPIBPY/",
+          "media": "lepoint.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 457,
+      "aliases": [
+        457
+      ],
+      "source_count": 1,
+      "story": 457,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-28 14:08",
+          "url": "https://x.com/CNEWS/status/2137536283446579599",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.cnews.fr/france/2026-12-28/elles-font-expertiser-les-bijoux-de-leur-grand-mere-et-decouvrent-un-saphir",
+          "media": "CNEWS",
+          "title": "Elles font expertiser les bijoux de leur grand-mère et découvrent un saphir estimé à un million d’euros",
+          "description": "Deux sœurs de la région bordelaise ont eu une surprise de taille en faisant examiner des bijoux hérités de leur grand-mère. Parmi les pièces, une bague sertie d'un",
+          "published_at": "2026-12-28T12:23:30+01:00"
+        }
+      ]
+    },
+    {
+      "number": 458,
+      "aliases": [
+        458
+      ],
+      "source_count": 1,
+      "story": 458,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-28 14:13",
+          "url": "https://x.com/Europe1/status/2137537368433271039",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/faits-divers/essonne-un-homme-grievement-blesse-au-couteau-a-evry-courcouronnes-apres-avoir-ete-insulte-sur-tiktok-1264618",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 459,
+      "aliases": [
+        459
+      ],
+      "source_count": 1,
+      "story": 459,
+      "posts": [
+        {
+          "account": "Sud Radio",
+          "published_at": "2026-12-28 14:13",
+          "url": "https://x.com/SudRadio/status/2137537505482441209",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.sudradio.fr/on-parle-auto/ants-permis-de-conduire-demarches",
+          "media": "Sud Radio",
+          "title": "ANTS permis de conduire : démarches, délais et coût",
+          "description": "ANTS permis de conduire : premier permis, permis rose, fin de validité, permis étranger, France Identité. Délais, coûts et sites payants à éviter.",
+          "published_at": "2026-12-28T13:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "number": 74,
+      "aliases": [
+        74,
+        75,
+        460
+      ],
+      "source_count": 1,
+      "story": 74,
+      "posts": [
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2026-12-28 06:43",
+          "url": "https://x.com/leparisien_pol/status/2137424236289413379",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-28 06:43",
+          "url": "https://x.com/le_Parisien/status/2137424288294879455",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2026-12-28 14:14",
+          "url": "https://x.com/leparisien_pol/status/2137537778804301886",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 461,
+      "aliases": [
+        461
+      ],
+      "source_count": 1,
+      "story": 461,
+      "posts": [
+        {
+          "account": "Boulevard Voltaire",
+          "published_at": "2026-12-28 14:15",
+          "url": "https://x.com/BVoltaire/status/2137537802242072840",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 462,
+      "aliases": [
+        462
+      ],
+      "source_count": 1,
+      "story": 462,
+      "posts": [
+        {
+          "account": "ThinkerView",
+          "published_at": "2026-12-28 14:16",
+          "url": "https://x.com/Thinker_View/status/2137538094098477505",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 464,
+      "aliases": [
+        464
+      ],
+      "source_count": 1,
+      "story": 464,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-28 14:18",
+          "url": "https://x.com/Europe1/status/2137538567752573078",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/international/saisie-de-lonu-sanctions-contre-washington-les-reactions-politiques-apres-la-frappe-des-etats-unis-sur-cuba-1264588",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 465,
+      "aliases": [
+        465
+      ],
+      "source_count": 1,
+      "story": 465,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-28 14:19",
+          "url": "https://x.com/CNEWS/status/2137539020624138387",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 467,
+      "aliases": [
+        467
+      ],
+      "source_count": 1,
+      "story": 467,
+      "posts": [
+        {
+          "account": "Fdesouche.com",
+          "published_at": "2026-12-28 14:21",
+          "url": "https://x.com/F_Desouche/status/2137539354754994210",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.fdesouche.com/2026/12/28/audiences-la-grande-vadrouille-record-france-2-mercato-jamel-debbouze-tf1/",
+          "media": "Fdesouche",
+          "title": "À 60 ans, « La Grande Vadrouille » bat un record sur France 2, loin devant « Mercato » avec Jamel Debbouze",
+          "description": "Dimanche 27 décembre, « La Grande Vadrouille » a rassemblé 34,4 % du public. Selon France Télévisions, aucun film n’avait atteint une telle part d’audience sur France 2 depuis 2020.…",
+          "published_at": "2026-12-28T12:52:54+00:00"
+        }
+      ]
+    },
+    {
+      "number": 469,
+      "aliases": [
+        469
+      ],
+      "source_count": 1,
+      "story": 469,
+      "posts": [
+        {
+          "account": "Fdesouche.com",
+          "published_at": "2026-12-28 14:23",
+          "url": "https://x.com/F_Desouche/status/2137540012660982126",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.fdesouche.com/2026/12/28/tinqueux-marne-voitures-volees-hangar-conteneurs-afrique-reims/",
+          "media": "Fdesouche",
+          "title": "Tinqueux (51) – Des voitures volées transitaient par un hangar avant leur expédition vers l’Afrique. Deux cousins mauritaniens restent en détention",
+          "description": "Deux voitures volées ont été découvertes dans un hangar de la Marne. La cour d’appel de Reims a confirmé le placement en détention de deux cousins qui nient toute implication.",
+          "published_at": "2026-12-28T13:15:41+00:00"
+        }
+      ]
+    },
+    {
+      "number": 470,
+      "aliases": [
+        470
+      ],
+      "source_count": 1,
+      "story": 470,
+      "posts": [
+        {
+          "account": "ThinkerView",
+          "published_at": "2026-12-28 14:25",
+          "url": "https://x.com/Thinker_View/status/2137540374663197156",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1148,
+      "aliases": [
+        1148,
+        477
+      ],
+      "source_count": 1,
+      "story": 1148,
+      "posts": [
+        {
+          "account": "Fdesouche.com",
+          "published_at": "2026-12-28 13:30",
+          "url": "https://x.com/F_Desouche/status/2137526601684300164",
+          "role": "publication"
+        },
+        {
+          "account": "Fdesouche.com",
+          "published_at": "2026-12-28 14:28",
+          "url": "https://x.com/F_Desouche/status/2137541303122403710",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.fdesouche.com/2026/12/28/la-france-des-villages-06-anglards-de-salers-buron/",
+          "media": "Fdesouche",
+          "title": "Anglards-de-Salers (15) – Pourquoi pouvait-on entrer dans la cave à fromages de ce buron sans descendre une marche ?",
+          "description": "Dans les pâturages d’Anglards-de-Salers, imagine que tu portes un fromage tout juste fabriqué. Au buron d’Espinassoles, tu peux le déposer à la cave en restant au même niveau.",
+          "published_at": "2026-12-28T12:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "number": 478,
+      "aliases": [
+        478
+      ],
+      "source_count": 1,
+      "story": 478,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-28 14:29",
+          "url": "https://x.com/CNEWS/status/2137541424996368500",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.cnews.fr/monde/2026-12-28/cuba-pourquoi-les-etats-unis-convoitent-ils-cette-ile-depuis-deux-siecles-malgre",
+          "media": "cnews.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 479,
+      "aliases": [
+        479
+      ],
+      "source_count": 1,
+      "story": 479,
+      "posts": [
+        {
+          "account": "Le Figaro",
+          "published_at": "2026-12-28 14:30",
+          "url": "https://x.com/Le_Figaro/status/2137541690659369139",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 480,
+      "aliases": [
+        480
+      ],
+      "source_count": 1,
+      "story": 480,
+      "posts": [
+        {
+          "account": "Le JDD",
+          "published_at": "2026-12-28 14:30",
+          "url": "https://x.com/leJDD/status/2137541694287458629",
           "role": "publication"
         }
       ],
@@ -13926,6 +14347,116 @@
           "account": "Florian Philippot",
           "published_at": "2026-12-28 13:59",
           "url": "https://x.com/f_philippot/status/2137533860585804017",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 455,
+      "aliases": [
+        455
+      ],
+      "source_count": 1,
+      "story": 455,
+      "posts": [
+        {
+          "account": "Aldo Sterone",
+          "published_at": "2026-12-28 14:07",
+          "url": "https://x.com/AldoSterone111/status/2137535982459027955",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 456,
+      "aliases": [
+        456
+      ],
+      "source_count": 1,
+      "story": 456,
+      "posts": [
+        {
+          "account": "Le Rempart",
+          "published_at": "2026-12-28 14:08",
+          "url": "https://x.com/rempart_media/status/2137536232817144267",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 463,
+      "aliases": [
+        463
+      ],
+      "source_count": 1,
+      "story": 463,
+      "posts": [
+        {
+          "account": "Damien Rieu",
+          "published_at": "2026-12-28 14:16",
+          "url": "https://x.com/DamienRieu/status/2137538182749003996",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 472,
+      "aliases": [
+        472
+      ],
+      "source_count": 1,
+      "story": 472,
+      "posts": [
+        {
+          "account": "Ni Oubli Ni Pardon",
+          "published_at": "2026-12-28 14:25",
+          "url": "https://x.com/NiONiPardon/status/2137540468485341394",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 474,
+      "aliases": [
+        474
+      ],
+      "source_count": 1,
+      "story": 474,
+      "posts": [
+        {
+          "account": "Dreuz",
+          "published_at": "2026-12-28 14:26",
+          "url": "https://x.com/Dreuz_1fo/status/2137540641672331467",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.dreuz.com/2026/12/les-detracteurs-de-j-k-rowling-lui-reprochent-de-contredire-le-dogme-officiel-de-lepoque-335721.html",
+          "media": "Dreuz",
+          "title": "Les détracteurs de J.K. Rowling lui reprochent de contredire le dogme officiel de l’époque - Dreuz",
+          "description": "Dans les attaques ciblant l’auteur de Harry Potter en raison de ses prises de position sur la transidentité, comme sur tant d’autres sujets de la semaine écoulée, l’aveuglement idéologique l’emporte sur les faits, estime Gilles-William Goldnadel. Nous vivons sous l’empire du déni et de…",
+          "published_at": "2026-12-28T13:26:07+00:00"
+        }
+      ]
+    },
+    {
+      "number": 476,
+      "aliases": [
+        476
+      ],
+      "source_count": 1,
+      "story": 476,
+      "posts": [
+        {
+          "account": "Psyhodelik",
+          "published_at": "2026-12-28 14:28",
+          "url": "https://x.com/Psyhodelikus/status/2137541272781140242",
           "role": "publication"
         }
       ],
