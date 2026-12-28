@@ -3,9 +3,9 @@
   "edition": 20,
   "period_start": "2026-12-27T19:00:00.000Z",
   "period_end": "2026-12-28T19:00:00.000Z",
-  "generated_at": "2026-12-28T15:01:01.656Z",
-  "coverage": "Publications non couvertes du 28/12 de 16 h 01 à 20 h 00. Trous possibles : du 27/12 de 19 h 24 à 20 h 28.",
-  "post_count": 967,
+  "generated_at": "2026-12-28T15:31:02.451Z",
+  "coverage": "Publications non couvertes du 28/12 de 16 h 31 à 20 h 00. Trous possibles : du 27/12 de 19 h 24 à 20 h 28.",
+  "post_count": 1004,
   "entries": [
     {
       "number": 969,
@@ -176,6 +176,137 @@
           "title": "Frappes américaines sur Cuba : quelle est cette base navale de La Havane visée par les États-Unis ?",
           "description": "Donald Trump a annoncé ce lundi que les États-Unis avaient frappé un chantier naval dans la capitale cubaine. Selon le président américain,",
           "published_at": "2026-12-28T12:53:49+01:00"
+        }
+      ]
+    },
+    {
+      "number": 392,
+      "aliases": [
+        392
+      ],
+      "source_count": 6,
+      "story": 392,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-28 12:37",
+          "url": "https://x.com/Europe1/status/2137513146986238281",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/faits-divers/disparition-de-joy-en-meurthe-et-moselle-un-corps-a-ete-retrouve-annonce-une-source-proche-de-lenquete-1264576",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 412,
+      "aliases": [
+        412
+      ],
+      "source_count": 6,
+      "story": 392,
+      "posts": [
+        {
+          "account": "Le Point",
+          "published_at": "2026-12-28 13:06",
+          "url": "https://x.com/LePoint/status/2137520485764055127",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1162,
+      "aliases": [
+        1162,
+        512,
+        524
+      ],
+      "source_count": 6,
+      "story": 392,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-28 14:58",
+          "url": "https://x.com/CNEWS/status/2137548857655668811",
+          "role": "publication"
+        },
+        {
+          "account": "Sud Radio",
+          "published_at": "2026-12-28 15:03",
+          "url": "https://x.com/SudRadio/status/2137550016189227230",
+          "role": "publication"
+        },
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-28 15:10",
+          "url": "https://x.com/CNEWS/status/2137551773858672945",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.sudradio.fr/sud-radio/disparition-de-joy-valentin-le-corps-repeche-est-tres-probablement-celui-de-ladolescente",
+          "media": "Sud Radio",
+          "title": "Le corps repêché est « très probablement » celui de Joy ...",
+          "description": "Selon une source proche de l’enquête, un corps a été découvert dans le canal de Bauzemont, où se poursuivent les recherches de Joy Valentin.",
+          "published_at": "2026-12-28T14:04:00+00:00"
+        }
+      ]
+    },
+    {
+      "number": 527,
+      "aliases": [
+        527
+      ],
+      "source_count": 6,
+      "story": 392,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-28 15:11",
+          "url": "https://x.com/le_Parisien/status/2137552079090544744",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/faits-divers/disparition-de-joy-valentin-15-ans-en-meurthe-et-moselle-un-corps-a-ete-retrouve-28-12-2026-TOUPAQU2RNGYZN7O3JNZPX6IBM.php",
+          "media": "leparisien.fr",
+          "title": "Disparition de Joy en Meurthe-et-Moselle : le corps retrouvé est « à 99 % » celui de l’adolescente, la thèse accidentelle privilégiée",
+          "description": "Un corps a été retrouvé dans le cadre des recherches liées à la disparition de Joy Valentin, le 24 décembre, près de Nancy. Il s’agit vraise",
+          "published_at": "2026-12-28T12:32:40+01:00"
+        }
+      ]
+    },
+    {
+      "number": 1200,
+      "aliases": [
+        1200
+      ],
+      "source_count": 6,
+      "story": 392,
+      "posts": [
+        {
+          "account": "Le JDD",
+          "published_at": "2026-12-28 16:29",
+          "url": "https://x.com/leJDD/status/2137571619400831454",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.lejdd.fr/Societe/meurthe-et-moselle-ce-que-lon-sait-de-la-disparition-de-joy-192423",
+          "media": "lejdd.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
         }
       ]
     },
@@ -363,13 +494,14 @@
       ]
     },
     {
-      "number": 974,
+      "number": 532,
       "aliases": [
         156,
         962,
         974,
         1013,
-        1118
+        1118,
+        532
       ],
       "source_count": 5,
       "story": 85,
@@ -403,6 +535,12 @@
           "published_at": "2026-12-28 12:58",
           "url": "https://x.com/leJDD/status/2137518492014248171",
           "role": "publication"
+        },
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-28 15:14",
+          "url": "https://x.com/le_Parisien/status/2137552703953998284",
+          "role": "publication"
         }
       ],
       "articles": [
@@ -421,104 +559,6 @@
           "published_at": null
         }
       ]
-    },
-    {
-      "number": 392,
-      "aliases": [
-        392
-      ],
-      "source_count": 5,
-      "story": 392,
-      "posts": [
-        {
-          "account": "Europe 1",
-          "published_at": "2026-12-28 12:37",
-          "url": "https://x.com/Europe1/status/2137513146986238281",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.europe1.fr/faits-divers/disparition-de-joy-en-meurthe-et-moselle-un-corps-a-ete-retrouve-annonce-une-source-proche-de-lenquete-1264576",
-          "media": "europe1.fr",
-          "title": "",
-          "description": "",
-          "published_at": null
-        }
-      ]
-    },
-    {
-      "number": 412,
-      "aliases": [
-        412
-      ],
-      "source_count": 5,
-      "story": 392,
-      "posts": [
-        {
-          "account": "Le Point",
-          "published_at": "2026-12-28 13:06",
-          "url": "https://x.com/LePoint/status/2137520485764055127",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
-      "number": 1162,
-      "aliases": [
-        1162,
-        512,
-        524
-      ],
-      "source_count": 5,
-      "story": 392,
-      "posts": [
-        {
-          "account": "CNEWS",
-          "published_at": "2026-12-28 14:58",
-          "url": "https://x.com/CNEWS/status/2137548857655668811",
-          "role": "publication"
-        },
-        {
-          "account": "Sud Radio",
-          "published_at": "2026-12-28 15:03",
-          "url": "https://x.com/SudRadio/status/2137550016189227230",
-          "role": "publication"
-        },
-        {
-          "account": "CNEWS",
-          "published_at": "2026-12-28 15:10",
-          "url": "https://x.com/CNEWS/status/2137551773858672945",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.sudradio.fr/sud-radio/disparition-de-joy-valentin-le-corps-repeche-est-tres-probablement-celui-de-ladolescente",
-          "media": "Sud Radio",
-          "title": "Le corps repêché est « très probablement » celui de Joy ...",
-          "description": "Selon une source proche de l’enquête, un corps a été découvert dans le canal de Bauzemont, où se poursuivent les recherches de Joy Valentin.",
-          "published_at": "2026-12-28T14:04:00+00:00"
-        }
-      ]
-    },
-    {
-      "number": 527,
-      "aliases": [
-        527
-      ],
-      "source_count": 5,
-      "story": 392,
-      "posts": [
-        {
-          "account": "Le Parisien",
-          "published_at": "2026-12-28 15:11",
-          "url": "https://x.com/le_Parisien/status/2137552079090544744",
-          "role": "publication"
-        }
-      ],
-      "articles": []
     },
     {
       "number": 402,
@@ -595,6 +635,13 @@
           "title": "",
           "description": "",
           "published_at": null
+        },
+        {
+          "url": "https://www.leparisien.fr/international/cuba-emmanuel-macron-deplore-une-action-americaine-menee-en-violation-du-droit-international-les-condamnations-internationales-se-multiplient-28-12-2026-PEKX7GUFIVEUVLKWGRXV2XSA5I.php",
+          "media": "leparisien.fr",
+          "title": "Cuba : Emmanuel Macron déplore une action américaine « menée en violation du droit international », les condamnations internationales se multiplient",
+          "description": "Le président français a condamné lundi les frappes américaines sur Cuba, comme de nombreux autres dirigeants internationaux, et appelé Washi",
+          "published_at": "2026-12-28T14:32:20+01:00"
         },
         {
           "url": "https://lcp.fr/actualites/cuba-emmanuel-macron-deplore-une-attaque-americaine-menee-en-violation-du-droit",
@@ -1199,6 +1246,55 @@
       "articles": []
     },
     {
+      "number": 368,
+      "aliases": [
+        368
+      ],
+      "source_count": 3,
+      "story": 368,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-28 12:13",
+          "url": "https://x.com/CNEWS/status/2137507246875541731",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.cnews.fr/france/2026-12-28/un-nouveau-foyer-de-grippe-aviaire-detecte-dans-les-deux-sevres-la-france-perd",
+          "media": "CNEWS",
+          "title": "Un nouveau foyer de grippe aviaire détecté dans les Deux-Sèvres, la France perd son «statut indemne»",
+          "description": "Un nouveau foyer de grippe aviaire a été détecté dans les Deux-Sèvres où 20.000 volailles d'un élevage de poules pondeuses ont été euthanasiées",
+          "published_at": "2026-12-28T11:47:17+01:00"
+        }
+      ]
+    },
+    {
+      "number": 595,
+      "aliases": [
+        468,
+        595
+      ],
+      "source_count": 3,
+      "story": 368,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-28 14:22",
+          "url": "https://x.com/le_Parisien/status/2137539565162557610",
+          "role": "publication"
+        },
+        {
+          "account": "Agence France-Presse",
+          "published_at": "2026-12-28 16:20",
+          "url": "https://x.com/afpfr/status/2137569269856481529",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
       "number": 818,
       "aliases": [
         818
@@ -1557,47 +1653,6 @@
           "account": "CNEWS",
           "published_at": "2026-12-28 06:51",
           "url": "https://x.com/CNEWS/status/2137426257243488577",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
-      "number": 37,
-      "aliases": [
-        37,
-        38
-      ],
-      "source_count": 2,
-      "story": 37,
-      "posts": [
-        {
-          "account": "Le Parisien | politique",
-          "published_at": "2026-12-28 02:47",
-          "url": "https://x.com/leparisien_pol/status/2137364743669301329",
-          "role": "publication"
-        },
-        {
-          "account": "Le Parisien",
-          "published_at": "2026-12-28 02:47",
-          "url": "https://x.com/le_Parisien/status/2137364742616256657",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
-      "number": 993,
-      "aliases": [
-        993
-      ],
-      "source_count": 2,
-      "story": 37,
-      "posts": [
-        {
-          "account": "CNEWS",
-          "published_at": "2026-12-28 10:22",
-          "url": "https://x.com/CNEWS/status/2137479253155336611",
           "role": "publication"
         }
       ],
@@ -2542,45 +2597,6 @@
       ]
     },
     {
-      "number": 13,
-      "aliases": [
-        13,
-        326
-      ],
-      "source_count": 2,
-      "story": 13,
-      "posts": [
-        {
-          "account": "Fdesouche.com",
-          "published_at": "2026-12-27 23:57",
-          "url": "https://x.com/F_Desouche/status/2137322063777911296",
-          "role": "publication"
-        },
-        {
-          "account": "Europe 1",
-          "published_at": "2026-12-28 11:47",
-          "url": "https://x.com/Europe1/status/2137500573016416419",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.fdesouche.com/2026/12/27/valence-fontbarlettes-homme-tue-par-balles-voiture-incendiee-chabeuil/",
-          "media": "Fdesouche",
-          "title": "Valence (26) – Un homme tué par balles à Fontbarlettes. Trois personnes interpellées près d’une voiture incendiée à Chabeuil",
-          "description": "Le 27 décembre vers 18 h 30, un homme a reçu plusieurs balles place de l’Europe, à Fontbarlettes. Il est mort une heure plus tard à l’hôpital. La police a…",
-          "published_at": "2026-12-27T22:51:36+00:00"
-        },
-        {
-          "url": "https://www.europe1.fr/faits-divers/un-homme-tue-par-balles-a-valence-trois-personnes-en-garde-a-vue-1264552",
-          "media": "europe1.fr",
-          "title": "",
-          "description": "",
-          "published_at": null
-        }
-      ]
-    },
-    {
       "number": 990,
       "aliases": [
         990,
@@ -2637,48 +2653,6 @@
       ]
     },
     {
-      "number": 368,
-      "aliases": [
-        368
-      ],
-      "source_count": 2,
-      "story": 368,
-      "posts": [
-        {
-          "account": "CNEWS",
-          "published_at": "2026-12-28 12:13",
-          "url": "https://x.com/CNEWS/status/2137507246875541731",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.cnews.fr/france/2026-12-28/un-nouveau-foyer-de-grippe-aviaire-detecte-dans-les-deux-sevres-la-france-perd",
-          "media": "CNEWS",
-          "title": "Un nouveau foyer de grippe aviaire détecté dans les Deux-Sèvres, la France perd son «statut indemne»",
-          "description": "Un nouveau foyer de grippe aviaire a été détecté dans les Deux-Sèvres où 20.000 volailles d'un élevage de poules pondeuses ont été euthanasiées",
-          "published_at": "2026-12-28T11:47:17+01:00"
-        }
-      ]
-    },
-    {
-      "number": 468,
-      "aliases": [
-        468
-      ],
-      "source_count": 2,
-      "story": 368,
-      "posts": [
-        {
-          "account": "Le Parisien",
-          "published_at": "2026-12-28 14:22",
-          "url": "https://x.com/le_Parisien/status/2137539565162557610",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
       "number": 329,
       "aliases": [
         329,
@@ -2729,40 +2703,6 @@
           "account": "ThinkerView",
           "published_at": "2026-12-28 12:23",
           "url": "https://x.com/Thinker_View/status/2137509619077353505",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
-      "number": 475,
-      "aliases": [
-        475
-      ],
-      "source_count": 2,
-      "story": 385,
-      "posts": [
-        {
-          "account": "Le Parisien",
-          "published_at": "2026-12-28 14:28",
-          "url": "https://x.com/le_Parisien/status/2137541189821722801",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
-      "number": 532,
-      "aliases": [
-        532
-      ],
-      "source_count": 2,
-      "story": 385,
-      "posts": [
-        {
-          "account": "Le Parisien",
-          "published_at": "2026-12-28 15:14",
-          "url": "https://x.com/le_Parisien/status/2137552703953998284",
           "role": "publication"
         }
       ],
@@ -3030,6 +2970,103 @@
           "account": "VA+",
           "published_at": "2026-12-28 15:26",
           "url": "https://x.com/VAplus_/status/2137555915129971021",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 584,
+      "aliases": [
+        13,
+        326,
+        584
+      ],
+      "source_count": 2,
+      "story": 584,
+      "posts": [
+        {
+          "account": "Fdesouche.com",
+          "published_at": "2026-12-27 23:57",
+          "url": "https://x.com/F_Desouche/status/2137322063777911296",
+          "role": "publication"
+        },
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-28 11:47",
+          "url": "https://x.com/Europe1/status/2137500573016416419",
+          "role": "publication"
+        },
+        {
+          "account": "Fdesouche.com",
+          "published_at": "2026-12-28 16:09",
+          "url": "https://x.com/F_Desouche/status/2137566726216634371",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.fdesouche.com/2026/12/27/valence-fontbarlettes-homme-tue-par-balles-voiture-incendiee-chabeuil/",
+          "media": "Fdesouche",
+          "title": "Valence (26) – Un homme tué par balles à Fontbarlettes. Trois personnes interpellées près d’une voiture incendiée à Chabeuil",
+          "description": "Le 27 décembre vers 18 h 30, un homme a reçu plusieurs balles place de l’Europe, à Fontbarlettes. Il est mort une heure plus tard à l’hôpital. La police a…",
+          "published_at": "2026-12-27T22:51:36+00:00"
+        },
+        {
+          "url": "https://www.europe1.fr/faits-divers/un-homme-tue-par-balles-a-valence-trois-personnes-en-garde-a-vue-1264552",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 475,
+      "aliases": [
+        475
+      ],
+      "source_count": 2,
+      "story": 385,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-28 14:28",
+          "url": "https://x.com/le_Parisien/status/2137541189821722801",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 573,
+      "aliases": [
+        573
+      ],
+      "source_count": 2,
+      "story": 385,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-28 16:01",
+          "url": "https://x.com/le_Parisien/status/2137564536404099129",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 592,
+      "aliases": [
+        592
+      ],
+      "source_count": 2,
+      "story": 385,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-28 16:18",
+          "url": "https://x.com/le_Parisien/status/2137568878427607162",
           "role": "publication"
         }
       ],
@@ -3791,6 +3828,31 @@
           "title": "Hauts-de-Seine (92) – Arrivé en France à huit ans et condamné quatre fois, dont deux pour stupéfiants, un Congolais de 22 ans fait annuler son OQTF",
           "description": "Le 17 décembre 2026, le tribunal administratif de Cergy-Pontoise a annulé l’obligation de quitter le territoire français (OQTF) sans délai prise par le préfet des Hauts-de-Seine contre un Congolais de…",
           "published_at": "2026-12-28T10:57:30+00:00"
+        }
+      ]
+    },
+    {
+      "number": 590,
+      "aliases": [
+        590
+      ],
+      "source_count": 1,
+      "story": 850,
+      "posts": [
+        {
+          "account": "Fdesouche.com",
+          "published_at": "2026-12-28 16:15",
+          "url": "https://x.com/F_Desouche/status/2137568047900626985",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.fdesouche.com/2026/12/28/nantes-oqtf-camerounais-cinq-condamnations-stupefiants/",
+          "media": "Fdesouche",
+          "title": "Nantes (44) – Après deux OQTF inexécutées et cinq condamnations liées aux stupéfiants, un Camerounais voit sa nouvelle OQTF confirmée",
+          "description": "Le tribunal administratif de Nantes a rejeté le 17 décembre le recours d’un ressortissant camerounais contre l’obligation de quitter la France sans délai prise le 3 septembre par le préfet…",
+          "published_at": "2026-12-28T14:41:59+00:00"
         }
       ]
     },
@@ -4967,6 +5029,30 @@
           "account": "Alain Weber",
           "published_at": "2026-12-28 01:59",
           "url": "https://x.com/alainpaulweber/status/2137352811314635018",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 37,
+      "aliases": [
+        37,
+        38
+      ],
+      "source_count": 1,
+      "story": 37,
+      "posts": [
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2026-12-28 02:47",
+          "url": "https://x.com/leparisien_pol/status/2137364743669301329",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-28 02:47",
+          "url": "https://x.com/le_Parisien/status/2137364742616256657",
           "role": "publication"
         }
       ],
@@ -7618,6 +7704,23 @@
           "published_at": null
         }
       ]
+    },
+    {
+      "number": 993,
+      "aliases": [
+        993
+      ],
+      "source_count": 1,
+      "story": 993,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-28 10:22",
+          "url": "https://x.com/CNEWS/status/2137479253155336611",
+          "role": "publication"
+        }
+      ],
+      "articles": []
     },
     {
       "number": 994,
@@ -11697,7 +11800,15 @@
           "role": "publication"
         }
       ],
-      "articles": []
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/herault-34/devenir-president-grace-a-un-jeu-de-societe-smile-life-et-son-extension-politique-font-deja-un-carton-28-12-2026-3WYPZWK2NBDKRM4SW6Z7JOAZXY.php",
+          "media": "leparisien.fr",
+          "title": "Devenir président grâce à un jeu de société ? « Smile Life » et son extension politique font déjà un carton",
+          "description": "Imaginé et édité à Montpellier par l’ancien journaliste Alexandre Seba, le jeu de société tout juste auréolé d’un Pion d’or pour ses excelle",
+          "published_at": "2026-12-28T14:44:25+01:00"
+        }
+      ]
     },
     {
       "number": 543,
@@ -11771,7 +11882,15 @@
           "role": "publication"
         }
       ],
-      "articles": []
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/international/cuba/cest-sa-derniere-fenetre-dopportunite-que-cherche-vraiment-donald-trump-en-bombardant-cuba-28-12-2026-VKIT42IOQZCNLPCHYZQKFYVNMY.php",
+          "media": "leparisien.fr",
+          "title": "« C’est sa dernière fenêtre d’opportunité » : que cherche vraiment Donald Trump en bombardant Cuba ?",
+          "description": "Après des mois de pression économique, Donald Trump passe à l’offensive militaire à Cuba. Avec l’ambition de faire tomber le régime communis",
+          "published_at": "2026-12-28T14:23:43+01:00"
+        }
+      ]
     },
     {
       "number": 546,
@@ -11838,7 +11957,15 @@
           "role": "publication"
         }
       ],
-      "articles": []
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/pas-de-calais-62/elles-nont-rien-a-envier-a-celles-de-bretagne-les-premieres-huitres-de-la-cote-dopale-debarquent-sur-les-tables-de-fetes-28-12-2026-TQEJ5AJ3NRBA7CIL5G3BIV3HTQ.php",
+          "media": "leparisien.fr",
+          "title": "« Elles n’ont rien à envier à celles de Bretagne ! » : les premières huîtres de la Côte d’Opale débarquent sur les tables de fêtes",
+          "description": "Après plusieurs années d’expérimentation, les huîtres élevées en mer du Nord ont rejoint les étals des poissonneries et certains points de v",
+          "published_at": "2026-12-28T14:13:06+01:00"
+        }
+      ]
     },
     {
       "number": 1172,
@@ -12048,6 +12175,23 @@
       "articles": []
     },
     {
+      "number": 574,
+      "aliases": [
+        574
+      ],
+      "source_count": 1,
+      "story": 569,
+      "posts": [
+        {
+          "account": "Le Figaro",
+          "published_at": "2026-12-28 16:02",
+          "url": "https://x.com/Le_Figaro/status/2137564817787629571",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
       "number": 572,
       "aliases": [
         572
@@ -12101,7 +12245,15 @@
           "role": "publication"
         }
       ],
-      "articles": []
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/international/larmee-serbe-abat-un-mysterieux-drone-qui-survolait-lusine-prva-iskra-touchee-par-une-terrible-explosion-le-12-decembre-28-12-2026-UQUP5PCB3JD57BLRFBEJNXM5DE.php",
+          "media": "leparisien.fr",
+          "title": "L’armée serbe abat un mystérieux drone qui survolait l’usine « Prva Iskra », touchée par une terrible explosion le 12 décembre",
+          "description": "Deux drones non identifiés ont été aperçus dans les airs samedi 26 décembre, dans la banlieue de Belgrade.",
+          "published_at": "2026-12-28T14:42:09+01:00"
+        }
+      ]
     },
     {
       "number": 1177,
@@ -12220,6 +12372,30 @@
       "articles": []
     },
     {
+      "number": 1201,
+      "aliases": [
+        1196,
+        1201
+      ],
+      "source_count": 1,
+      "story": 1183,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-28 16:00",
+          "url": "https://x.com/CNEWS/status/2137564393705513423",
+          "role": "publication"
+        },
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-28 16:29",
+          "url": "https://x.com/CNEWS/status/2137571620818387418",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
       "number": 1184,
       "aliases": [
         1184
@@ -12330,17 +12506,422 @@
       "articles": []
     },
     {
-      "number": 1196,
+      "number": 575,
       "aliases": [
-        1196
+        575
       ],
       "source_count": 1,
-      "story": 1196,
+      "story": 575,
+      "posts": [
+        {
+          "account": "Le JDD",
+          "published_at": "2026-12-28 16:03",
+          "url": "https://x.com/leJDD/status/2137565004576575508",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.lejdd.fr/politique/gloria-fidel-quand-melenchon-rendait-un-hommage-vibrant-a-fidel-castro-192420",
+          "media": "lejdd.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 576,
+      "aliases": [
+        576
+      ],
+      "source_count": 1,
+      "story": 576,
       "posts": [
         {
           "account": "CNEWS",
-          "published_at": "2026-12-28 16:00",
-          "url": "https://x.com/CNEWS/status/2137564393705513423",
+          "published_at": "2026-12-28 16:04",
+          "url": "https://x.com/CNEWS/status/2137565309540192686",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 577,
+      "aliases": [
+        577
+      ],
+      "source_count": 1,
+      "story": 577,
+      "posts": [
+        {
+          "account": "Le Média en 4⃣-4⃣-2⃣",
+          "published_at": "2026-12-28 16:06",
+          "url": "https://x.com/LeMediaEn442/status/2137565864459178037",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://lemediaen442.fr/macron-promettait-de-desengorger-les-urgences-avant-fin-2024-un-departement-entier-impose-desormais-de-telephoner-avant-de-sy-rendre/",
+          "media": "lemediaen442.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 578,
+      "aliases": [
+        578
+      ],
+      "source_count": 1,
+      "story": 578,
+      "posts": [
+        {
+          "account": "Boulevard Voltaire",
+          "published_at": "2026-12-28 16:07",
+          "url": "https://x.com/BVoltaire/status/2137566007082229957",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.bvoltaire.fr/le-sucre-plus-dangereux-que-le-djihadisme/",
+          "media": "Boulevard Voltaire",
+          "title": "Le sucre, plus dangereux que le djihadisme ? - Boulevard Voltaire",
+          "description": "À coups de comparaisons statistiques douteuses, certains s’emploient à relativiser la menace du terrorisme islamiste.",
+          "published_at": "2026-12-28T14:50:51+00:00"
+        }
+      ]
+    },
+    {
+      "number": 580,
+      "aliases": [
+        580
+      ],
+      "source_count": 1,
+      "story": 580,
+      "posts": [
+        {
+          "account": "Le Point",
+          "published_at": "2026-12-28 16:07",
+          "url": "https://x.com/LePoint/status/2137566101823160487",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 581,
+      "aliases": [
+        581
+      ],
+      "source_count": 1,
+      "story": 581,
+      "posts": [
+        {
+          "account": "Jean MESSIHA",
+          "published_at": "2026-12-28 16:08",
+          "url": "https://x.com/JeanMessiha/status/2137566284812316992",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 582,
+      "aliases": [
+        582
+      ],
+      "source_count": 1,
+      "story": 582,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-28 16:08",
+          "url": "https://x.com/CNEWS/status/2137566437929607508",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 583,
+      "aliases": [
+        583
+      ],
+      "source_count": 1,
+      "story": 583,
+      "posts": [
+        {
+          "account": "Fdesouche.com",
+          "published_at": "2026-12-28 16:09",
+          "url": "https://x.com/F_Desouche/status/2137566626492911940",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.fdesouche.com/2026/12/25/villejuif-94-un-mort-et-un-blesse-grave-apres-des-coups-de-feu-en-pleine-rue-ce-midi-pres-dun-point-de-deal/",
+          "media": "Fdesouche",
+          "title": "Villejuif (94) – L’homme tué à Noël était soupçonné de gérer plusieurs points de deal, selon Le Parisien",
+          "description": "L’homme tué par balles à Villejuif le 25 décembre était soupçonné de gérer plusieurs points de deal, rapporte Le Parisien. Les enquêteurs cherchent encore à déterminer le mobile des tirs,…",
+          "published_at": "2026-12-28T14:41:59+00:00"
+        }
+      ]
+    },
+    {
+      "number": 585,
+      "aliases": [
+        585
+      ],
+      "source_count": 1,
+      "story": 585,
+      "posts": [
+        {
+          "account": "TVL",
+          "published_at": "2026-12-28 16:11",
+          "url": "https://x.com/tvlofficiel/status/2137567106304553445",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 586,
+      "aliases": [
+        586
+      ],
+      "source_count": 1,
+      "story": 586,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-28 16:12",
+          "url": "https://x.com/le_Parisien/status/2137567434932396436",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 588,
+      "aliases": [
+        588
+      ],
+      "source_count": 1,
+      "story": 588,
+      "posts": [
+        {
+          "account": "Le Point",
+          "published_at": "2026-12-28 16:13",
+          "url": "https://x.com/LePoint/status/2137567586913255743",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 589,
+      "aliases": [
+        589
+      ],
+      "source_count": 1,
+      "story": 589,
+      "posts": [
+        {
+          "account": "Le Figaro",
+          "published_at": "2026-12-28 16:14",
+          "url": "https://x.com/Le_Figaro/status/2137567827683119323",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 594,
+      "aliases": [
+        594
+      ],
+      "source_count": 1,
+      "story": 594,
+      "posts": [
+        {
+          "account": "Alain Weber",
+          "published_at": "2026-12-28 16:19",
+          "url": "https://x.com/alainpaulweber/status/2137569094991839500",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 597,
+      "aliases": [
+        597
+      ],
+      "source_count": 1,
+      "story": 597,
+      "posts": [
+        {
+          "account": "Fdesouche.com",
+          "published_at": "2026-12-28 16:21",
+          "url": "https://x.com/F_Desouche/status/2137569544969261567",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.fdesouche.com/2026/12/28/saint-uze-drome-tirs-arme-automatique-maison-voiture-incendiee/",
+          "media": "Fdesouche",
+          "title": "Saint-Uze (26) – Dans un village de 2 000 habitants, des tirs d’arme automatique touchent une maison et une voiture prend feu",
+          "description": "Des tirs d’arme automatique ont touché la façade d’une maison dans la nuit du vendredi 25 au samedi 26 décembre à Saint-Uze, village de 2 000 habitants du nord de…",
+          "published_at": "2026-12-28T14:41:59+00:00"
+        }
+      ]
+    },
+    {
+      "number": 599,
+      "aliases": [
+        599
+      ],
+      "source_count": 1,
+      "story": 599,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-28 16:22",
+          "url": "https://x.com/CNEWS/status/2137569981680230417",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 600,
+      "aliases": [
+        600
+      ],
+      "source_count": 1,
+      "story": 600,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-28 16:24",
+          "url": "https://x.com/Europe1/status/2137570274262286553",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1197,
+      "aliases": [
+        1197
+      ],
+      "source_count": 1,
+      "story": 600,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-28 16:27",
+          "url": "https://x.com/Europe1/status/2137571088506798178",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 602,
+      "aliases": [
+        602
+      ],
+      "source_count": 1,
+      "story": 602,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-28 16:27",
+          "url": "https://x.com/le_Parisien/status/2137571045867757981",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1198,
+      "aliases": [
+        1198
+      ],
+      "source_count": 1,
+      "story": 1198,
+      "posts": [
+        {
+          "account": "Fdesouche.com",
+          "published_at": "2026-12-28 16:28",
+          "url": "https://x.com/F_Desouche/status/2137571304358179138",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.fdesouche.com/2026/12/28/troyes-sac-benevole-secours-populaire-interdiction-territoire/",
+          "media": "Fdesouche",
+          "title": "Troyes (10) – Il vole le sac de la bénévole du Secours populaire qui l’aidait. Huit mois ferme et deux ans d’interdiction du territoire français",
+          "description": "Une bénévole du Secours populaire de Troyes a reconnu, sur une image de vidéosurveillance d’un bureau de tabac, l’homme qui venait d’utiliser sa carte bancaire. Elle lui donnait régulièrement de…",
+          "published_at": "2026-12-28T14:41:59+00:00"
+        }
+      ]
+    },
+    {
+      "number": 1199,
+      "aliases": [
+        1199
+      ],
+      "source_count": 1,
+      "story": 1199,
+      "posts": [
+        {
+          "account": "Le Point",
+          "published_at": "2026-12-28 16:29",
+          "url": "https://x.com/LePoint/status/2137571589981925673",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1202,
+      "aliases": [
+        1202
+      ],
+      "source_count": 1,
+      "story": 1202,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-28 16:30",
+          "url": "https://x.com/Europe1/status/2137571780759785828",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1203,
+      "aliases": [
+        1203
+      ],
+      "source_count": 1,
+      "story": 1203,
+      "posts": [
+        {
+          "account": "Le Figaro",
+          "published_at": "2026-12-28 16:30",
+          "url": "https://x.com/Le_Figaro/status/2137571955020571127",
           "role": "publication"
         }
       ],
@@ -16708,6 +17289,91 @@
           "account": "Le Crayon",
           "published_at": "2026-12-28 16:00",
           "url": "https://x.com/lecrayonmedia/status/2137564242425401640",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 579,
+      "aliases": [
+        579
+      ],
+      "source_count": 1,
+      "story": 579,
+      "posts": [
+        {
+          "account": "Bruno Attal",
+          "published_at": "2026-12-28 16:07",
+          "url": "https://x.com/Bruno_Attal_/status/2137566037251858751",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 587,
+      "aliases": [
+        587
+      ],
+      "source_count": 1,
+      "story": 587,
+      "posts": [
+        {
+          "account": "Jean MESSIHA",
+          "published_at": "2026-12-28 16:13",
+          "url": "https://x.com/JeanMessiha/status/2137567515324592565",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 591,
+      "aliases": [
+        591
+      ],
+      "source_count": 1,
+      "story": 591,
+      "posts": [
+        {
+          "account": "Jean-Yves Le Gallou",
+          "published_at": "2026-12-28 16:17",
+          "url": "https://x.com/jylgallou/status/2137568564156441011",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 598,
+      "aliases": [
+        598
+      ],
+      "source_count": 1,
+      "story": 598,
+      "posts": [
+        {
+          "account": "L'Express",
+          "published_at": "2026-12-28 16:21",
+          "url": "https://x.com/LEXPRESS/status/2137569660015112333",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 601,
+      "aliases": [
+        601
+      ],
+      "source_count": 1,
+      "story": 601,
+      "posts": [
+        {
+          "account": "Ni Oubli Ni Pardon",
+          "published_at": "2026-12-28 16:25",
+          "url": "https://x.com/NiONiPardon/status/2137570685996130327",
           "role": "publication"
         }
       ],
