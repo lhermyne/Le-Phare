@@ -3,9 +3,9 @@
   "edition": 20,
   "period_start": "2026-12-27T19:00:00.000Z",
   "period_end": "2026-12-28T19:00:00.000Z",
-  "generated_at": "2026-12-28T12:31:01.547Z",
-  "coverage": "Publications non couvertes du 28/12 de 13 h 31 à 20 h 00. Trous possibles : du 27/12 de 19 h 24 à 20 h 28.",
-  "post_count": 769,
+  "generated_at": "2026-12-28T13:01:01.560Z",
+  "coverage": "Publications non couvertes du 28/12 de 14 h 01 à 20 h 00. Trous possibles : du 27/12 de 19 h 24 à 20 h 28.",
+  "post_count": 799,
   "entries": [
     {
       "number": 969,
@@ -828,6 +828,65 @@
           "account": "Le Figaro",
           "published_at": "2026-12-28 12:00",
           "url": "https://x.com/Le_Figaro/status/2137504053798072376",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 392,
+      "aliases": [
+        392
+      ],
+      "source_count": 3,
+      "story": 392,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-28 12:37",
+          "url": "https://x.com/Europe1/status/2137513146986238281",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/faits-divers/disparition-de-joy-en-meurthe-et-moselle-un-corps-a-ete-retrouve-annonce-une-source-proche-de-lenquete-1264576",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 412,
+      "aliases": [
+        412
+      ],
+      "source_count": 3,
+      "story": 392,
+      "posts": [
+        {
+          "account": "Le Point",
+          "published_at": "2026-12-28 13:06",
+          "url": "https://x.com/LePoint/status/2137520485764055127",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 436,
+      "aliases": [
+        436
+      ],
+      "source_count": 3,
+      "story": 392,
+      "posts": [
+        {
+          "account": "Agence France-Presse",
+          "published_at": "2026-12-28 13:45",
+          "url": "https://x.com/afpfr/status/2137530276821524809",
           "role": "publication"
         }
       ],
@@ -2243,48 +2302,6 @@
       "articles": []
     },
     {
-      "number": 392,
-      "aliases": [
-        392
-      ],
-      "source_count": 2,
-      "story": 392,
-      "posts": [
-        {
-          "account": "Europe 1",
-          "published_at": "2026-12-28 12:37",
-          "url": "https://x.com/Europe1/status/2137513146986238281",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.europe1.fr/faits-divers/disparition-de-joy-en-meurthe-et-moselle-un-corps-a-ete-retrouve-annonce-une-source-proche-de-lenquete-1264576",
-          "media": "europe1.fr",
-          "title": "",
-          "description": "",
-          "published_at": null
-        }
-      ]
-    },
-    {
-      "number": 412,
-      "aliases": [
-        412
-      ],
-      "source_count": 2,
-      "story": 392,
-      "posts": [
-        {
-          "account": "Le Point",
-          "published_at": "2026-12-28 13:06",
-          "url": "https://x.com/LePoint/status/2137520485764055127",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
       "number": 383,
       "aliases": [
         383,
@@ -2483,6 +2500,60 @@
           "account": "Marine Le Pen",
           "published_at": "2026-12-28 12:45",
           "url": "https://x.com/MLP_officiel/status/2137515261255438702",
+          "role": "relais"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1112,
+      "aliases": [
+        1112
+      ],
+      "source_count": 2,
+      "story": 1112,
+      "posts": [
+        {
+          "account": "Médias-Presse-Info",
+          "published_at": "2026-12-28 12:55",
+          "url": "https://x.com/InfoMdia/status/2137517686816960657",
+          "role": "publication"
+        },
+        {
+          "account": "Civitas International",
+          "published_at": "2026-12-28 13:41",
+          "url": "https://x.com/Civitas_/status/2137529431161815066",
+          "role": "relais"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.medias-presse.info/effets-secondaires-vaccin-un-jugement-polonais-interessant/255850/",
+          "media": "medias-presse.info",
+          "title": "Un jugement polonais intéressant pour les victimes d'effets secondaires des vaccinations contre le Covid",
+          "description": "Découvrez le jugement du tribunal de Kalisz reconnaissant la responsabilité de l'État polonais suite aux effets secondaires d'un vaccin Covid.",
+          "published_at": "2026-12-28T11:52:33+00:00"
+        }
+      ]
+    },
+    {
+      "number": 442,
+      "aliases": [
+        442
+      ],
+      "source_count": 2,
+      "story": 442,
+      "posts": [
+        {
+          "account": "Les Patriotes",
+          "published_at": "2026-12-28 13:47",
+          "url": "https://x.com/_LesPatriotes/status/2137530931854651674",
+          "role": "publication"
+        },
+        {
+          "account": "Florian Philippot",
+          "published_at": "2026-12-28 13:59",
+          "url": "https://x.com/f_philippot/status/2137533860585804017",
           "role": "relais"
         }
       ],
@@ -6295,6 +6366,23 @@
       "articles": []
     },
     {
+      "number": 426,
+      "aliases": [
+        426
+      ],
+      "source_count": 1,
+      "story": 195,
+      "posts": [
+        {
+          "account": "Le Point",
+          "published_at": "2026-12-28 13:36",
+          "url": "https://x.com/LePoint/status/2137528208128090525",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
       "number": 196,
       "aliases": [
         196
@@ -9863,7 +9951,15 @@
           "role": "publication"
         }
       ],
-      "articles": []
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/faits-divers/licencie-pour-etre-alle-voir-des-matchs-de-foot-en-plein-arret-maladie-un-italien-obtient-gain-de-cause-et-36-000-euros-28-12-2026-Y2Z2XO6MQVEU7MBWLWAVFCXOBY.php",
+          "media": "leparisien.fr",
+          "title": "Licencié pour être allé voir des matchs de foot en plein arrêt maladie, un Italien obtient gain de cause et 36 000 euros",
+          "description": "En Italie, un salarié avait été licencié après la diffusion de photos de matchs de foot sur les réseaux sociaux, le laissant croire présent",
+          "published_at": "2026-12-28T11:55:23+01:00"
+        }
+      ]
     },
     {
       "number": 417,
@@ -9889,23 +9985,6 @@
           "published_at": "2026-12-27T15:00:59+00:00"
         }
       ]
-    },
-    {
-      "number": 418,
-      "aliases": [
-        418
-      ],
-      "source_count": 1,
-      "story": 418,
-      "posts": [
-        {
-          "account": "Le Parisien",
-          "published_at": "2026-12-28 13:11",
-          "url": "https://x.com/le_Parisien/status/2137521934921261493",
-          "role": "publication"
-        }
-      ],
-      "articles": []
     },
     {
       "number": 415,
@@ -10054,6 +10133,291 @@
           "published_at": "2026-12-28T12:00:00+00:00"
         }
       ]
+    },
+    {
+      "number": 423,
+      "aliases": [
+        423
+      ],
+      "source_count": 1,
+      "story": 423,
+      "posts": [
+        {
+          "account": "TVL",
+          "published_at": "2026-12-28 13:31",
+          "url": "https://x.com/tvlofficiel/status/2137526938281381896",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 428,
+      "aliases": [
+        428
+      ],
+      "source_count": 1,
+      "story": 428,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-28 13:38",
+          "url": "https://x.com/CNEWS/status/2137528522159620465",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 429,
+      "aliases": [
+        429
+      ],
+      "source_count": 1,
+      "story": 429,
+      "posts": [
+        {
+          "account": "Cercle Aristote",
+          "published_at": "2026-12-28 13:40",
+          "url": "https://x.com/Cercle_Aristote/status/2137529142732111926",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 430,
+      "aliases": [
+        418,
+        430
+      ],
+      "source_count": 1,
+      "story": 430,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-28 13:11",
+          "url": "https://x.com/le_Parisien/status/2137521934921261493",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2026-12-28 13:40",
+          "url": "https://x.com/leparisien_pol/status/2137529168619581948",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 431,
+      "aliases": [
+        431
+      ],
+      "source_count": 1,
+      "story": 431,
+      "posts": [
+        {
+          "account": "Valeurs actuelles",
+          "published_at": "2026-12-28 13:40",
+          "url": "https://x.com/Valeurs/status/2137529167738769489",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 432,
+      "aliases": [
+        432
+      ],
+      "source_count": 1,
+      "story": 432,
+      "posts": [
+        {
+          "account": "Tribune Populaire🌐",
+          "published_at": "2026-12-28 13:40",
+          "url": "https://x.com/TribunePop23/status/2137529182003564645",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 439,
+      "aliases": [
+        439
+      ],
+      "source_count": 1,
+      "story": 439,
+      "posts": [
+        {
+          "account": "Le JDD",
+          "published_at": "2026-12-28 13:46",
+          "url": "https://x.com/leJDD/status/2137530514592440440",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.lejdd.fr/International/intelligence-artificielle-militaire-la-course-inquietante-aux-robots-tueurs-192258",
+          "media": "lejdd.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 440,
+      "aliases": [
+        440
+      ],
+      "source_count": 1,
+      "story": 440,
+      "posts": [
+        {
+          "account": "Boulevard Voltaire",
+          "published_at": "2026-12-28 13:47",
+          "url": "https://x.com/BVoltaire/status/2137530772294709363",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.bvoltaire.fr/quel-avenir-pour-les-trophees-de-guerre-des-invalides/",
+          "media": "Boulevard Voltaire",
+          "title": "Quel avenir pour les trophées de guerre des Invalides ? - Boulevard Voltaire",
+          "description": "Ces drapeaux, signe de victoire, semblent désormais livrer un dernier combat : celui de leur propre préservation.",
+          "published_at": "2026-12-28T12:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "number": 444,
+      "aliases": [
+        444
+      ],
+      "source_count": 1,
+      "story": 444,
+      "posts": [
+        {
+          "account": "Parti National Breton | Strollad Broadel Breizh",
+          "published_at": "2026-12-28 13:47",
+          "url": "https://x.com/pnbsbb/status/2137530977471873245",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.breizh-info.com/2026/12/27/266559/pourquoi-la-bretagne-doit-reprendre-la-main-et-devenir-autonome/",
+          "media": "BREIZH-INFO",
+          "title": "Pourquoi la Bretagne doit reprendre la main et devenir autonome ?",
+          "description": "Pourquoi réclamer l'autonomie ? Parce que la Bretagne ne décide presque rien de ce qui la concerne. Elle travaille, elle produit, elle nourrit une partie",
+          "published_at": "2026-12-27T06:49:33+00:00"
+        }
+      ]
+    },
+    {
+      "number": 445,
+      "aliases": [
+        445
+      ],
+      "source_count": 1,
+      "story": 445,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-28 13:53",
+          "url": "https://x.com/Europe1/status/2137532310161330515",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/societe/blocage-des-virements-interbancaires-au-nouvel-an-1264600",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 446,
+      "aliases": [
+        446
+      ],
+      "source_count": 1,
+      "story": 446,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-28 13:53",
+          "url": "https://x.com/le_Parisien/status/2137532470635778316",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 447,
+      "aliases": [
+        447
+      ],
+      "source_count": 1,
+      "story": 447,
+      "posts": [
+        {
+          "account": "Boulevard Voltaire",
+          "published_at": "2026-12-28 13:58",
+          "url": "https://x.com/BVoltaire/status/2137533600258052487",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.bvoltaire.fr/made-in-europe-le-grand-renoncement-industriel-europeen/",
+          "media": "Boulevard Voltaire",
+          "title": "« Made in Europe » : le grand renoncement industriel européen - Boulevard Voltaire",
+          "description": "Paris et Berlin s’opposent, Bruxelles hésite : la préférence européenne se dilue au nom de la mondialisation.",
+          "published_at": "2026-12-27T09:00:33+00:00"
+        }
+      ]
+    },
+    {
+      "number": 450,
+      "aliases": [
+        450
+      ],
+      "source_count": 1,
+      "story": 450,
+      "posts": [
+        {
+          "account": "Causeur.fr",
+          "published_at": "2026-12-28 14:00",
+          "url": "https://x.com/Causeur/status/2137534054635282612",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 451,
+      "aliases": [
+        451
+      ],
+      "source_count": 1,
+      "story": 451,
+      "posts": [
+        {
+          "account": "Le Figaro",
+          "published_at": "2026-12-28 14:00",
+          "url": "https://x.com/Le_Figaro/status/2137534143244149182",
+          "role": "publication"
+        }
+      ],
+      "articles": []
     },
     {
       "number": 805,
@@ -13086,31 +13450,6 @@
       "articles": []
     },
     {
-      "number": 1112,
-      "aliases": [
-        1112
-      ],
-      "source_count": 1,
-      "story": 1112,
-      "posts": [
-        {
-          "account": "Médias-Presse-Info",
-          "published_at": "2026-12-28 12:55",
-          "url": "https://x.com/InfoMdia/status/2137517686816960657",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.medias-presse.info/effets-secondaires-vaccin-un-jugement-polonais-interessant/255850/",
-          "media": "medias-presse.info",
-          "title": "Un jugement polonais intéressant pour les victimes d'effets secondaires des vaccinations contre le Covid",
-          "description": "Découvrez le jugement du tribunal de Kalisz reconnaissant la responsabilité de l'État polonais suite aux effets secondaires d'un vaccin Covid.",
-          "published_at": "2026-12-28T11:52:33+00:00"
-        }
-      ]
-    },
-    {
       "number": 1114,
       "aliases": [
         1114
@@ -13145,23 +13484,6 @@
       "articles": []
     },
     {
-      "number": 1121,
-      "aliases": [
-        1121
-      ],
-      "source_count": 1,
-      "story": 1121,
-      "posts": [
-        {
-          "account": "Reprenons le contrôle !",
-          "published_at": "2026-12-28 12:59",
-          "url": "https://x.com/RLC_officiel/status/2137518924346589382",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
       "number": 1123,
       "aliases": [
         1123
@@ -13173,6 +13495,23 @@
           "account": "Reprenons le contrôle !",
           "published_at": "2026-12-28 13:00",
           "url": "https://x.com/RLC_officiel/status/2137519000431030689",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 422,
+      "aliases": [
+        422
+      ],
+      "source_count": 1,
+      "story": 422,
+      "posts": [
+        {
+          "account": "Jordan Bardella",
+          "published_at": "2026-12-28 13:06",
+          "url": "https://x.com/J_Bardella/status/2137520499165163852",
           "role": "publication"
         }
       ],
@@ -13385,6 +13724,208 @@
           "account": "Clément Macchi",
           "published_at": "2026-12-28 13:28",
           "url": "https://x.com/clement_mci/status/2137526162826104837",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 424,
+      "aliases": [
+        424
+      ],
+      "source_count": 1,
+      "story": 424,
+      "posts": [
+        {
+          "account": "Nicolas Dupont-Aignan",
+          "published_at": "2026-12-28 13:34",
+          "url": "https://x.com/dupontaignan/status/2137527678408294455",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 425,
+      "aliases": [
+        425
+      ],
+      "source_count": 1,
+      "story": 425,
+      "posts": [
+        {
+          "account": "Eric Zemmour",
+          "published_at": "2026-12-28 13:35",
+          "url": "https://x.com/ZemmourEric/status/2137527899888468273",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 427,
+      "aliases": [
+        427
+      ],
+      "source_count": 1,
+      "story": 427,
+      "posts": [
+        {
+          "account": "Daniel Conversano ⏩ e/acc 🚀",
+          "published_at": "2026-12-28 13:37",
+          "url": "https://x.com/dannyconversano/status/2137528469424660764",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 433,
+      "aliases": [
+        433
+      ],
+      "source_count": 1,
+      "story": 433,
+      "posts": [
+        {
+          "account": "Civitas International",
+          "published_at": "2026-12-28 13:41",
+          "url": "https://x.com/Civitas_/status/2137529431161815066",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.medias-presse.info/effets-secondaires-vaccin-un-jugement-polonais-interessant/255850/",
+          "media": "medias-presse.info",
+          "title": "Un jugement polonais intéressant pour les victimes d'effets secondaires des vaccinations contre le Covid",
+          "description": "Découvrez le jugement du tribunal de Kalisz reconnaissant la responsabilité de l'État polonais suite aux effets secondaires d'un vaccin Covid.",
+          "published_at": "2026-12-28T11:52:33+00:00"
+        }
+      ]
+    },
+    {
+      "number": 435,
+      "aliases": [
+        435
+      ],
+      "source_count": 1,
+      "story": 435,
+      "posts": [
+        {
+          "account": "Florian Philippot",
+          "published_at": "2026-12-28 13:44",
+          "url": "https://x.com/f_philippot/status/2137530198610309562",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 437,
+      "aliases": [
+        437
+      ],
+      "source_count": 1,
+      "story": 437,
+      "posts": [
+        {
+          "account": "Reprenons le contrôle !",
+          "published_at": "2026-12-28 13:45",
+          "url": "https://x.com/RLC_officiel/status/2137530322082320390",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 438,
+      "aliases": [
+        438
+      ],
+      "source_count": 1,
+      "story": 438,
+      "posts": [
+        {
+          "account": "Ni Oubli Ni Pardon",
+          "published_at": "2026-12-28 13:45",
+          "url": "https://x.com/NiONiPardon/status/2137530358983700726",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 441,
+      "aliases": [
+        441
+      ],
+      "source_count": 1,
+      "story": 441,
+      "posts": [
+        {
+          "account": "Les Patriotes",
+          "published_at": "2026-12-28 13:47",
+          "url": "https://x.com/_LesPatriotes/status/2137530909091917832",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 443,
+      "aliases": [
+        443
+      ],
+      "source_count": 1,
+      "story": 443,
+      "posts": [
+        {
+          "account": "Les Patriotes",
+          "published_at": "2026-12-28 13:47",
+          "url": "https://x.com/_LesPatriotes/status/2137530952557666495",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1121,
+      "aliases": [
+        1121,
+        448
+      ],
+      "source_count": 1,
+      "story": 1121,
+      "posts": [
+        {
+          "account": "Reprenons le contrôle !",
+          "published_at": "2026-12-28 12:59",
+          "url": "https://x.com/RLC_officiel/status/2137518924346589382",
+          "role": "publication"
+        },
+        {
+          "account": "Reprenons le contrôle !",
+          "published_at": "2026-12-28 13:59",
+          "url": "https://x.com/RLC_officiel/status/2137533801584787490",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 449,
+      "aliases": [
+        449
+      ],
+      "source_count": 1,
+      "story": 449,
+      "posts": [
+        {
+          "account": "Florian Philippot",
+          "published_at": "2026-12-28 13:59",
+          "url": "https://x.com/f_philippot/status/2137533860585804017",
           "role": "publication"
         }
       ],
