@@ -25,6 +25,29 @@ function noise(){
  return c;
 }
 const paper=noise();
+const catalog = fetch('./photos/index.json', {cache:'no-cache'})
+ .then(response => response.ok ? response.json() : {})
+ .catch(() => ({}));
+
+async function articlePhoto(target) {
+ const lead = target.querySelector('.news-photo img');
+ if (lead && new URL(lead.src).origin === location.origin) {
+   await lead.decode().catch(() => {});
+   if (lead.naturalWidth) {
+     return {image:lead, credit:target.querySelector('figcaption a')?.textContent};
+   }
+ }
+
+ const photos = await catalog;
+ for (const link of target.querySelectorAll('a.source-ref')) {
+   const file = photos[link.getAttribute('href')];
+   if (!/^[a-f0-9]{24}\.webp$/.test(file)) continue;
+   const image = await loadPicture('./photos/' + file).catch(() => null);
+   if (image) return {image, credit:link.textContent};
+ }
+ return null;
+}
+
 function loadPicture(path){
  const image=new Image();
  image.src=path;
@@ -272,12 +295,9 @@ async function compose(){
  await document.fonts.ready;
 
  const [logo,seal]=await darkPrint;
- const original=target.querySelector('.news-photo img');
- let img=original||personal;
- if(original){
-   await original.decode().catch(()=>{});
-   if(!original.naturalWidth||new URL(original.src).origin!==location.origin)img=personal;
- }
+ const photo=await articlePhoto(target);
+ const original=photo?.image;
+ const img=original||personal;
  if(seq!==version)return;
  const kind=img?(img===original?'original':'personal'):'engrave';
  $('#pickPhoto').hidden=kind==='original';
@@ -312,7 +332,7 @@ async function compose(){
    ctx.drawImage(img,540-w*scale/2,213+(photoH-h*scale)/2,w*scale,h*scale);
    ctx.restore();
    if(kind==='original'){
-     const credit=(target.querySelector('figcaption a')?.textContent||'').split(/[↗→·]/)[0].trim();
+     const credit=(photo.credit||'').split(/[↗→·]/)[0].trim();
      const caption='Photo · '+(credit&&credit.length<=62?credit:'Source de la une');
      ctx.font='italic 21px Georgia';
      ctx.fillStyle='#f8edd8';

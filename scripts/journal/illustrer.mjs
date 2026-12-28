@@ -45,7 +45,7 @@ export function imageMetadata(html, pageUrl) {
   return {src, alt: meta.get('og:image:alt') || meta.get('twitter:image:alt') || ''};
 }
 
-async function articleHtml(url) {
+export async function articleHtml(url) {
   const response = await fetch(url, {
     signal: AbortSignal.timeout(8000),
     headers: {'User-Agent':'LeBrief/1.0 (+https://lhermyne.github.io/Le-Phare/)', Accept:'text/html'}
@@ -65,7 +65,7 @@ async function articleHtml(url) {
 }
 
 /** @param {string} url Adresse HTTPS de la photo originale. */
-async function downloadPhoto(url) {
+export async function downloadPhoto(url) {
   const response = await fetch(url, {
     signal: AbortSignal.timeout(10000),
     headers: {Accept: 'image/jpeg,image/png,image/webp,image/gif'}

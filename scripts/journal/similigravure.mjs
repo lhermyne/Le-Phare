@@ -6,9 +6,10 @@ export {printPhoto};
 /**
  * @param {Buffer} bytes Photo d’origine téléchargée auprès du média.
  * @param {string} [previous] Empreinte du dernier tirage disponible.
+ * @param {string} [file] Destination du tirage.
  * @returns {Promise<{hash:string,width:number,height:number}>} Référence du tirage.
  */
-export async function develop(bytes, previous) {
+export async function develop(bytes, previous, file = 'site/une.webp') {
   const {default: sharp} = await import('sharp');
   const source = sharp(bytes, {limitInputPixels: 32000000, failOn: 'error'});
   const meta = await source.metadata();
@@ -21,7 +22,7 @@ export async function develop(bytes, previous) {
   if (width < 320 || height < 100 || height > 2400) throw new Error('Dimensions hors limites');
 
   const hash = createHash('sha256').update(bytes).update(JSON.stringify({profile, width})).digest('hex');
-  const file = 'site/une.webp';
+
   if (hash !== previous || !existsSync(file)) {
     const rgb = await source.rotate().resize(width, height, {fit: 'fill'})
       .flatten({background: 'white'}).toColourspace('srgb').raw().toBuffer();

@@ -63,6 +63,12 @@ jobs:
           exit 1
       # Un envoi avec GITHUB_TOKEN ne déclenche pas un second workflow push.
       - uses: actions/configure-pages@v5
+      - name: Préparer les photos des cartes de partage
+        continue-on-error: true
+        timeout-minutes: 3
+        run: |
+          node -e "require('sharp')" 2>/dev/null || npm install --no-save --no-package-lock --no-audit --no-fund sharp@0.34.5
+          node scripts/journal/photos-partage.mjs
       - uses: actions/upload-pages-artifact@v4
         with:
           path: site
