@@ -1,34 +1,38 @@
 {
   "date": "2026-12-28",
-  "edition": 8,
+  "edition": 20,
   "essential": [
     {
-      "ref": "cuba-etats-unis",
-      "text": "La Havane dément menacer les États-Unis et revendique son droit de se défendre."
+      "ref": "cuba-frappes",
+      "text": "Cuba annonce rompre ses relations diplomatiques avec Washington après les frappes américaines sur La Havane."
+    },
+    {
+      "ref": "joy-valentin",
+      "text": "Un corps retrouvé à Bauzemont est très probablement celui de Joy Valentin, selon le parquet."
     },
     {
       "ref": "finlande-missile",
-      "text": "La police finlandaise identifie un missile de croisière russe Kh-101."
+      "text": "Poutine reconnaît l’origine russe du missile entré en Finlande et invoque une défaillance technique."
     },
     {
-      "ref": "ukraine-zaporijjia",
-      "text": "Les autorités ukrainiennes annoncent trois morts à Zaporijjia après une frappe russe."
+      "ref": "serbie-presidentielle",
+      "text": "Le candidat soutenu par les étudiants remporte largement la présidentielle serbe selon les résultats provisoires."
     },
     {
-      "ref": "bhv-fermeture",
-      "text": "Le BHV Marais a fermé définitivement plus tôt que prévu après des vols signalés sur place."
+      "ref": "leverkusen-effondrement",
+      "text": "Deux morts dans l’effondrement d’un immeuble à Leverkusen, selon les autorités."
     },
     {
-      "ref": "mistral-incident",
-      "text": "Mistral confirme une intrusion en novembre dans certains espaces de travail Vibe."
+      "ref": "lisnard-institutions",
+      "text": "David Lisnard propose le retour au septennat et un recours important aux ordonnances."
     },
     {
-      "ref": "nogent-stupefiants",
-      "text": "Trois personnes ont été mises en examen après la découverte de plus de 420 kilos de stupéfiants à Nogent-le-Roi."
+      "ref": "budget-2027",
+      "text": "Le Conseil constitutionnel doit se prononcer mercredi sur les budgets de 2027 après onze saisines."
     },
     {
-      "ref": "afd-singa",
-      "text": "L’AFD indique financer à hauteur de 960 000 euros un projet de SINGA consacré aux migrations."
+      "ref": "paracetamol-france",
+      "text": "Le paracétamol produit en France est attendu en pharmacie en juillet 2027."
     }
   ],
   "sections": [
@@ -36,74 +40,304 @@
       "id": "international",
       "topics": [
         {
-          "id": "cuba-etats-unis",
-          "title": "Cuba revendique son droit de se défendre face aux pressions américaines",
-          "summary": "Le ministre cubain des Affaires étrangères Bruno Rodriguez a démenti dimanche que son pays représente une menace pour les États-Unis. Il a revendiqué le droit de Cuba à se défendre après des déclarations de Donald Trump sur les missiles et drones de l’île. Le président américain a évoqué une occasion de libérer Cuba, sans annoncer de décision d’intervention militaire.",
+          "id": "cuba-frappes",
+          "title": "Washington frappe Cuba, La Havane annonce la rupture diplomatique",
+          "summary": "Les États-Unis ont frappé des installations militaires dans le port de La Havane lundi 28 décembre, selon Donald Trump. Le président américain affirme avoir visé un programme cubain de drones et de missiles et menace d’une réponse plus forte en cas de riposte. Le ministre cubain des Affaires étrangères Bruno Rodriguez a annoncé la rupture des relations diplomatiques avec Washington. La réalité de la menace invoquée reste à établir.",
           "detail": [
-            "Des élus américains, dont le démocrate Cory Booker, ont mis en garde contre une opération. Une analyse de données de vol de l’AFP relève l’arrivée d’au moins 22 ravitailleurs américains dans des bases de Floride ces derniers jours. La Communauté caribéenne a proposé sa médiation pour éviter une confrontation."
+            "Emmanuel Macron a dénoncé une action contraire au droit international et appelé Washington à la retenue. Plusieurs candidats à la présidentielle française ont également condamné le recours à la force. Donald Trump a évoqué la possibilité de négociations pendant une courte période."
           ],
           "posts": [
-            85,
-            935,
-            874
+            969,
+            529,
+            515,
+            1201
           ],
           "articles": [
             {
+              "media": "Le Parisien / AFP",
+              "title": "Cuba : Donald Trump annonce que les États-Unis « ont lancé une frappe de précision » et détruit une installation militaire à La Havane",
+              "url": "https://www.leparisien.fr/international/etats-unis/cuba-donald-trump-annonce-que-les-etats-unis-ont-lance-une-frappe-de-precision-et-detruit-une-installation-militaire-a-la-havane-28-12-2026-OQXKPEIW65F4FLKQEUET2NPKAI.php"
+            },
+            {
+              "media": "Le Figaro",
+              "title": "Attaques à Cuba : La Havane annonce la rupture de ses relations diplomatiques avec les États-Unis",
+              "url": "https://www.lefigaro.fr/international/attaques-a-cuba-la-havane-annonce-la-rupture-de-ses-relations-diplomatiques-avec-les-etats-unis-20261228"
+            },
+            {
               "media": "Europe 1 / AFP",
-              "title": "Cuba souligne son « droit légitime » à se défendre et dément menacer les États-Unis",
-              "url": "https://www.europe1.fr/international/cuba-souligne-son-droit-legitime-a-se-defendre-et-dement-menacer-les-etats-unis-1264414"
+              "title": "Frappes américaines à Cuba : Macron déplore une action « menée en violation du droit international », appelle à la « retenue »",
+              "url": "https://www.europe1.fr/politique/frappes-americaines-a-cuba-macron-deplore-une-action-menee-en-violation-du-droit-international-appelle-a-la-retenue-1264579"
             }
           ]
         },
         {
-          "id": "finlande-missile",
-          "title": "La police finlandaise identifie le missile intercepté comme un Kh-101 russe",
-          "summary": "La police finlandaise a confirmé dimanche que l’engin intercepté le 23 décembre au-dessus du pays était un missile de croisière russe Kh-101. Des chasseurs finlandais l’avaient suivi avant sa destruction près de Pyhäjärvi. Les enquêteurs cherchent encore à établir sa destination initiale ainsi que la nature et la quantité des explosifs qu’il contenait.",
-          "detail": [
-            "Les autorités ont récupéré des composants électroniques sur le site d’impact. Les premiers éléments évoquaient un dépôt de munitions à Haapajärvi, mais la destination reste à établir, selon la police. Les gardes-frontières maintiennent des contacts avec leurs homologues russes."
-          ],
+          "id": "mozambique-manlia",
+          "title": "Au Mozambique, une attaque contre une communauté chrétienne fait de nombreuses victimes",
+          "summary": "Dans le nord du Mozambique, une attaque armée contre une chapelle de Manlia le 20 décembre a entraîné l’enlèvement de fidèles, selon des responsables catholiques locaux. L’évêque António Juliasse a annoncé que 34 hommes avaient été retrouvés décapités. Le sort d’autres personnes enlevées reste inconnu. La police mozambicaine a confirmé l’attaque, dans une région confrontée depuis plusieurs années à des violences djihadistes.",
+          "detail": [],
           "posts": [
-            866,
-            898,
-            915
+            728
           ],
           "articles": [
             {
-              "media": "CNEWS / AFP",
-              "title": "Missile russe intercepté en Finlande : ce que révèle l’enquête",
-              "url": "https://www.cnews.fr/monde/2026-12-27/missile-russe-intercepte-en-finlande-ce-que-revele-lenquete-1979647"
+              "media": "Vatican News",
+              "title": "Au Mozambique, attaque djihadiste mortelle contre la communauté chrétienne de Manlia - Vatican News",
+              "url": "https://www.vaticannews.va/fr/eglise/news/2026-12/mozambique-attaque-djihadiste-contre-la-communaute-manlia.html"
+            },
+            {
+              "media": "AIM",
+              "title": "34 dead after armed raid on church in Niassa",
+              "url": "https://aimnews.org/2026/12/27/34-dead-after-armed-raid-on-church-in-niassa/"
+            }
+          ]
+        },
+        {
+          "id": "yaounde-concert",
+          "title": "Une bousculade avant un concert de Tiakola fait 21 morts à Yaoundé",
+          "summary": "Les autorités camerounaises ont annoncé 21 morts et 31 blessés après un mouvement de foule survenu samedi devant le stade militaire de Yaoundé, avant un concert du rappeur français Tiakola. Les organisateurs ont été interpellés pour les besoins de l’enquête, selon le gouvernement. L’artiste a annoncé l’arrêt de sa tournée africaine. Les circonstances précises du drame font encore l’objet d’investigations.",
+          "detail": [
+            "Des témoins cités par Franceinfo disent avoir dû payer un supplément à des agents chargés de la sécurité malgré la possession d’un billet. Ces témoignages doivent être vérifiés par les enquêteurs."
+          ],
+          "posts": [
+            571,
+            1065
+          ],
+          "articles": [
+            {
+              "media": "Franceinfo",
+              "title": "Faux billets, argent réclamé par des militaires chargés de la sécurité… Les premiers éléments de l'enquête après la bousculade mortelle au concert de Tiakola au Cameroun – franceinfo",
+              "url": "https://www.franceinfo.fr/monde/afrique/cameroun/faux-billets-argent-reclame-par-des-militaires-charges-de-la-securite-les-premiers-elements-de-l-enquete-apres-la-bousculade-mortelle-au-concert-de-tiakola-au-cameroun_8346686.html"
+            },
+            {
+              "media": "Le Parisien",
+              "title": "21 morts et 31 blessés : ce que l’on sait du mouvement de foule en marge du concert de Tiakola au Cameroun - Le Parisien",
+              "url": "https://www.leparisien.fr/culture-loisirs/concert-de-tiakola-au-cameroun-le-bilan-du-mouvement-de-foule-salourdit-a-21-morts-et-31-blesses-27-12-2026-JULPD4LQHJECBGBCBIWOQK3VIA.php"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "europe",
+      "topics": [
+        {
+          "id": "finlande-missile",
+          "title": "Poutine invoque une panne après l’incursion d’un missile russe en Finlande",
+          "summary": "Vladimir Poutine a reconnu auprès du président finlandais Alexander Stubb qu’un missile russe avait pénétré dans l’espace aérien finlandais le 23 décembre, selon Helsinki. Le chef du Kremlin a invoqué une défaillance technique. La police finlandaise a identifié l’engin comme un missile de croisière Kh-101. Le président finlandais a demandé qu’un tel incident ne se reproduise pas.",
+          "detail": [
+            "Les enquêteurs examinent les composants récupérés sur le site d’impact pour déterminer la destination initiale du missile et la nature des explosifs qu’il transportait."
+          ],
+          "posts": [
+            866,
+            915,
+            1253
+          ],
+          "articles": [
+            {
+              "media": "Franceinfo",
+              "title": "Vladimir Poutine reconnaît qu'un missile russe a bien violé l'espace aérien de la Finlande avant d'être abattu et défend la thèse d'une \"défaillance technique\" – franceinfo",
+              "url": "https://www.franceinfo.fr/monde/russie/vladimir-poutine-reconnait-qu-un-missile-russe-a-bien-viole-l-espace-aerien-de-la-finlande-avant-d-etre-abattu-et-defend-la-these-d-une-defaillance-technique_8347328.html"
+            },
+            {
+              "media": "Le Parisien / AFP",
+              "title": "Finlande : traqué par des F/A-18 Hornet, l’engin russe intercepté à Pyhäjärvi était bien un missile Kh-101",
+              "url": "https://www.europe1.fr/international/allemagne-effondrement-dun-immeuble-onze-personnes-portees-disparues-1264477"
+            }
+          ]
+        },
+        {
+          "id": "serbie-presidentielle",
+          "title": "Les résultats provisoires donnent une large victoire à Radomir Saičić en Serbie",
+          "summary": "Le professeur de chimie Radomir Saičić, soutenu par le mouvement étudiant, a remporté l’élection présidentielle serbe avec 84,75 % des voix dans les bureaux déjà dépouillés, selon les résultats communiqués lundi. La commission électorale avait traité 8 195 des 8 307 bureaux. La participation demeure faible, autour d’un tiers des inscrits, dans un scrutin boycotté par le parti du président sortant Aleksandar Vučić.",
+          "detail": [],
+          "posts": [
+            875,
+            547,
+            985
+          ],
+          "articles": [
+            {
+              "media": "Gouvernement serbe / RIK",
+              "title": "RIK releases voting results from 8,195 polling stations processed",
+              "url": "https://www.srbija.gov.rs/vest/en/292587/rik-releases-voting-results-from-8195-polling-stations-processed.php"
+            },
+            {
+              "media": "Le Figaro",
+              "title": "Radomir Saičić, le nationaliste orthodoxe porté à la présidence par les étudiants serbes",
+              "url": "https://www.europe1.fr/international/serbie-le-candidat-des-etudiants-radomir-saicic-elu-president-1264342"
+            }
+          ]
+        },
+        {
+          "id": "leverkusen-effondrement",
+          "title": "Deux morts dans l’effondrement d’un immeuble à Leverkusen",
+          "summary": "Deux personnes sont mortes et trois ont été blessées après l’effondrement d’un immeuble résidentiel lundi à Leverkusen, dans l’ouest de l’Allemagne, selon les autorités locales. Les secours poursuivent leurs recherches sous les décombres. L’immeuble de quatre étages s’est effondré dans la nuit après un incendie et une explosion. Les autorités n’ont pas encore établi la cause de l’explosion.",
+          "detail": [],
+          "posts": [
+            1127,
+            694
+          ],
+          "articles": [
+            {
+              "media": "Ville de Leverkusen",
+              "title": "Update Gebäudeeinsturz im Stadtteil Alkenrath: Zwei Tote geborgen | Stadt Leverkusen",
+              "url": "https://www.leverkusen.de/pressemodul/pressemitteilungen/dezember/einsturz-gebaeude-alkenrath"
+            },
+            {
+              "media": "RTS",
+              "title": "Effondrement d'un immeuble à Leverkusen : au moins deux morts | RTS",
+              "url": "https://www.rts.ch/info/monde/2026/article/effondrement-d-un-immeuble-a-leverkusen-au-moins-deux-morts-29460724.html"
             }
           ]
         },
         {
           "id": "ukraine-zaporijjia",
           "title": "Trois morts annoncés après une frappe russe à Zaporijjia",
-          "summary": "Les autorités ukrainiennes ont annoncé trois morts après une frappe russe dans la nuit de dimanche à lundi à Zaporijjia, dans le sud du pays. Une maison du quartier de Dniprovsky a été détruite et plusieurs autres endommagées. Les secours ont retrouvé deux corps sous les décombres après la découverte d’une première victime, selon le gouverneur par intérim.",
+          "summary": "Les autorités ukrainiennes ont annoncé la mort de trois personnes dans une frappe russe survenue dans la nuit de dimanche à lundi à Zaporijjia, dans le sud de l’Ukraine. Une maison du quartier de Dniprovsky a été détruite et plusieurs bâtiments ont été endommagés. Les secours ont retrouvé deux corps sous les décombres après la découverte d’une première victime, selon le gouverneur par intérim.",
           "detail": [],
           "posts": [
             102
           ],
           "articles": [
             {
-              "media": "Le Figaro / AFP",
+              "media": "Le Figaro",
               "title": "Guerre en Ukraine : trois morts dans une frappe russe à Zaporijjia",
               "url": "https://www.lefigaro.fr/international/guerre-en-ukraine-trois-morts-dans-une-frappe-russe-a-zaporijjia-20261228"
+            },
+            {
+              "media": "Franceinfo",
+              "title": "En Ukraine, trois morts dans une frappe russe à Zaporijjia – franceinfo",
+              "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/en-ukraine-trois-morts-dans-une-frappe-russe-a-zaporijjia_8346758.html"
             }
           ]
         },
         {
-          "id": "californie-temple",
-          "title": "Six personnes hospitalisées après une fusillade dans un temple sikh en Californie",
-          "summary": "Six personnes ont été hospitalisées après une fusillade dimanche dans un temple sikh du comté de San Joaquin, en Californie. Le bureau du shérif a annoncé l’arrestation d’une personne et indiqué que la gravité des blessures restait indéterminée. Une enquête est en cours pour établir les circonstances de l’incident survenu à French Camp.",
+          "id": "ukraine-fp7",
+          "title": "Kiev revendique une frappe en Russie avec son missile FP-7",
+          "summary": "Volodymyr Zelensky a affirmé dimanche que l’Ukraine avait frappé une usine en Russie avec un missile balistique FP-7 de fabrication ukrainienne. Le président ukrainien a présenté cette opération comme une première utilisant exclusivement des missiles produits dans son pays pour une telle cible. Kiev cherche à développer ses capacités nationales de frappe. Les effets précis de l’attaque n’ont pas été établis indépendamment.",
           "detail": [],
           "posts": [
-            107
+            806,
+            1016
           ],
           "articles": [
             {
-              "media": "Le Figaro / AFP",
-              "title": "Californie : six personnes hospitalisées après une fusillade dans un temple sikh",
-              "url": "https://www.lefigaro.fr/international/californie-six-personnes-hospitalisees-apres-une-fusillade-dans-un-temple-sikh-20261228"
+              "media": "Franceinfo",
+              "title": "Volodymyr Zelensky affirme que l'Ukraine a frappé une usine en Russie pour la première fois avec son missile balistique FP-7 – franceinfo",
+              "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/volodymyr-zelensky-affirme-que-l-ukraine-a-frappe-une-usine-en-russie-pour-la-premiere-fois-avec-son-missile-balistique-fp-7_8346053.html"
+            },
+            {
+              "media": "Le Parisien",
+              "title": "Guerre en Ukraine : « Une opération cruciale », Zelensky revendique une attaque inédite en Russie avec exclusivement des missiles ukrainiens - Le Parisien",
+              "url": "https://www.leparisien.fr/international/ukraine/guerre-en-ukraine-une-operation-cruciale-zelensky-revendique-une-attaque-inedite-en-russie-avec-exclusivement-des-missiles-ukrainiens-28-12-2026-2S23FVJZ5FEY3FWPB63Q2I3FJA.php"
+            }
+          ]
+        },
+        {
+          "id": "italie-arrivees",
+          "title": "Les débarquements de migrants en Italie ont baissé de 52 %",
+          "summary": "Les arrivées de migrants par mer en Italie ont atteint 31 570 personnes au 24 décembre, contre 65 906 à la même date en 2025, selon le ministère italien de l’Intérieur. Le ministre Matteo Piantedosi a souligné cette baisse d’environ 52 %. Le bilan maritime national ne couvre pas les arrivées terrestres, qui font notamment l’objet de préoccupations à Trieste, sur la route des Balkans.",
+          "detail": [],
+          "posts": [
+            919,
+            685
+          ],
+          "articles": [
+            {
+              "media": "AgenSIR",
+              "title": "Migranti: da inizio anno sbarcate 31.570 persone sulle nostre coste. Quasi 2.300 a dicembre - AgenSIR",
+              "url": "https://www.agensir.it/quotidiano/2026/12/24/migranti-da-inizio-anno-sbarcate-31-570-persone-sulle-nostre-coste-quasi-2-300-a-dicembre/"
+            },
+            {
+              "media": "Le Figaro",
+              "title": "Italie : à Trieste, l’afflux d’exilés tempère le bilan migratoire du gouvernement Meloni",
+              "url": "https://www.lefigaro.fr/international/italie-a-trieste-l-afflux-d-exiles-tempere-le-bilan-migratoire-du-gouvernement-meloni-20261228"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "politique",
+      "topics": [
+        {
+          "id": "lisnard-institutions",
+          "title": "David Lisnard propose le septennat et envisage une démission sans majorité",
+          "summary": "David Lisnard veut rétablir un septennat renouvelable une fois et recourir largement aux ordonnances dès l’été 2027 s’il est élu président. Interrogé sur une éventuelle défaite aux législatives, le candidat de Nouvelle Énergie a dit qu’il en tirerait les conséquences dans un esprit gaullien. Il souhaite aussi interdire le Syndicat de la magistrature, tout en défendant le droit syndical des magistrats.",
+          "detail": [
+            "Sur le voile, il écarte une interdiction générale dans la rue mais souhaite la prévoir pour les petites filles dans l’espace public. Il envisage aussi une possibilité d’interdire certaines tenues manifestement politiques."
+          ],
+          "posts": [
+            214,
+            401,
+            1021,
+            623
+          ],
+          "articles": [
+            {
+              "media": "CNEWS",
+              "title": "Présidentielle 2027 : septennat, ordonnances... Comment David Lisnard compte gouverner la France",
+              "url": "https://www.lefigaro.fr/international/radomir-saicic-le-nationaliste-orthodoxe-porte-a-la-presidence-par-les-etudiants-serbes-20261227"
+            },
+            {
+              "media": "Le JDD",
+              "title": "Septennat, ordonnances, voile… David Lisnard étoffe son programme pour 2027",
+              "url": "https://www.cnews.fr/france/2026-12-28/presidentielle-2027-septennat-ordonnances-comment-david-lisnard-compte-gouverner"
+            }
+          ]
+        },
+        {
+          "id": "lisnard-immigration",
+          "title": "David Lisnard défend des quotas d’immigration inspirés du Canada",
+          "summary": "Le candidat de Nouvelle Énergie souhaite inscrire une charte de l’immigration dans le préambule de la Constitution et mettre en place des quotas. David Lisnard a déjà fixé pour objectif de diviser par huit le nombre de titres de séjour délivrés, en s’inspirant du modèle canadien. Il souhaite également modifier les règles du regroupement familial. Ces propositions restent à traduire en dispositions juridiques précises.",
+          "detail": [],
+          "posts": [
+            530
+          ],
+          "articles": [
+            {
+              "media": "Le Figaro",
+              "title": "Immigration : comment fonctionne le «modèle canadien» dont David Lisnard veut s’inspirer pour la France ?",
+              "url": "https://www.lefigaro.fr/social/immigration-comment-fonctionne-le-modele-canadien-dont-david-lisnard-veut-s-inspirer-pour-la-france-20261228"
+            },
+            {
+              "media": "Le JDD",
+              "title": "Septennat, ordonnances, voile… David Lisnard étoffe son programme pour 2027",
+              "url": "https://www.cnews.fr/france/2026-12-28/presidentielle-2027-septennat-ordonnances-comment-david-lisnard-compte-gouverner"
+            }
+          ]
+        },
+        {
+          "id": "riner-campagne",
+          "title": "Teddy Riner présente ses priorités pour les Outre-mer en Guadeloupe",
+          "summary": "Teddy Riner a tenu samedi son premier meeting de campagne présidentielle aux Abymes, en Guadeloupe. Le champion olympique de judo a notamment évoqué l’accès à l’eau, les conséquences du chlordécone et l’éducation. Il a proposé un grand plan pour l’eau dans les territoires ultramarins. Le candidat a aussi défendu la légitimité de son engagement politique en mettant en avant son parcours professionnel et entrepreneurial.",
+          "detail": [],
+          "posts": [
+            568
+          ],
+          "articles": [
+            {
+              "media": "la1ere.franceinfo.fr",
+              "title": "Présidentielle 2027 : Teddy Riner relance sa campagne en Guadeloupe et fait de l’eau sa priorité pour le territoire - Outre-mer La 1ère",
+              "url": "https://la1ere.franceinfo.fr/guadeloupe/presidentielle-2027-teddy-riner-relance-sa-campagne-en-guadeloupeet-fait-de-l-eau-sa-priorite-pour-le-territoire-1770959.html"
+            }
+          ]
+        },
+        {
+          "id": "afd-singa",
+          "title": "L’AFD finance un projet de SINGA consacré aux migrations",
+          "summary": "L’Agence française de développement indique financer à hauteur de 960 000 euros le projet Voix de la Migration, porté par SINGA en France et en Belgique. Prévu de mai 2025 à mai 2028, le programme comprend des rencontres interculturelles et des formations au traitement médiatique des migrations. La fiche de l’AFD prévoit notamment de former 260 étudiants en journalisme.",
+          "detail": [
+            "Le financement global indiqué atteint 2 277 032 euros. Parmi les partenaires du volet médiatique figure Désinfox-Migration. L’AFD fixe comme objectif un changement positif de perception des migrations chez 70 % des participants aux rencontres."
+          ],
+          "posts": [
+            86
+          ],
+          "articles": [
+            {
+              "media": "AFD",
+              "title": "Voix de la Migration",
+              "url": "https://www.fdesouche.com/2026/12/27/val-de-marne-oqtf-annulee-viol-en-reunion-titre-sejour-melun/"
             }
           ]
         }
@@ -115,9 +349,9 @@
         {
           "id": "melun-oqtf",
           "title": "Le tribunal de Melun annule l’OQTF d’un homme condamné pour viol en réunion",
-          "summary": "Le tribunal administratif de Melun a annulé le 17 décembre un arrêté du préfet du Val-de-Marne refusant le renouvellement du titre de séjour d’un ressortissant marocain et lui imposant de quitter la France. Condamné en 2008 pour viol en réunion, l’homme est marié à une Française. Les juges ont estimé l’atteinte à sa vie privée et familiale disproportionnée.",
+          "summary": "Le tribunal administratif de Melun a annulé le 17 décembre l’arrêté refusant le séjour à un ressortissant marocain et lui imposant de quitter la France. Condamné en 2008 à sept ans de prison pour viol en réunion, l’homme est marié à une Française. Les juges ont estimé que la mesure portait une atteinte disproportionnée à sa vie privée et familiale.",
           "detail": [
-            "Le tribunal a ordonné la délivrance d’un titre temporaire « vie privée et familiale ». Il a notamment retenu la stabilité de son emploi et ses liens familiaux. Le préfet n’avait pas produit de mémoire en défense. Cette décision de première instance porte sur la situation individuelle du requérant."
+            "Le tribunal a notamment retenu son emploi en CDI et les renouvellements précédents de son titre de séjour. Le préfet n’avait pas présenté de mémoire en défense. Le jugement ordonne la délivrance d’un titre temporaire « vie privée et familiale »."
           ],
           "posts": [
             851
@@ -125,24 +359,77 @@
           "articles": [
             {
               "media": "Justiweb",
-              "title": "Tribunal administratif de Melun, jugement n° 2508994 du 17 décembre 2026",
+              "title": "Tribunal administratif de MELUN (première instance), jugement, n° 2508994, 17 décembre 2026 — Justiweb",
               "url": "https://www.justiweb.fr/ta/TA77_DTA_2508994_20261217"
+            },
+            {
+              "media": "fdesouche.com",
+              "title": "Val-de-Marne (94) – Condamné à sept ans de prison pour viol en réunion en 2008, un Marocain voit son OQTF annulée. Le tribunal ordonne au préfet de lui délivrer un titre de séjour - Fdesouche",
+              "url": "https://www.fdesouche.com/2026/12/27/val-de-marne-oqtf-annulee-viol-en-reunion-titre-sejour-melun/"
             }
           ]
         },
         {
           "id": "montreuil-oqtf",
-          "title": "À Montreuil, une OQTF annulée pour un père de deux enfants français",
-          "summary": "Le tribunal administratif de Montreuil a annulé le 18 décembre un arrêté visant un ressortissant ivoirien de 36 ans, père de deux enfants français. L’intéressé avait été condamné pour non-assistance à un mineur en danger. Les juges ont ordonné la délivrance d’un titre de séjour, après examen de sa situation familiale et des motifs avancés par la préfecture.",
+          "title": "À Montreuil, une OQTF annulée au regard de la vie familiale",
+          "summary": "Le tribunal administratif de Montreuil a annulé le 18 décembre un arrêté visant un ressortissant ivoirien, père de deux enfants français. L’intéressé avait été condamné pour non-assistance à un mineur en danger. Le tribunal a examiné sa situation familiale et la menace pour l’ordre public invoquée par la préfecture. Il a ordonné la délivrance d’un titre de séjour, selon le jugement de première instance.",
           "detail": [],
           "posts": [
             852
           ],
           "articles": [
             {
-              "media": "Justiweb",
-              "title": "Tribunal administratif de Montreuil, jugement n° 2502589 du 18 décembre 2026",
-              "url": "https://www.justiweb.fr/ta/TA93_DTA_2502589_20261218"
+              "media": "opendata.justice-administrative.fr",
+              "title": "Données ouvertes (Open Data) | Justice administrative",
+              "url": "https://opendata.justice-administrative.fr/recherche/shareFile/TA93/DTA_2502589_20261218"
+            },
+            {
+              "media": "fdesouche.com",
+              "title": "Montreuil (93) – La justice annule l’OQTF d’un Ivoirien condamné pour non-assistance à un mineur en danger et ordonne la délivrance d’un titre de séjour - Fdesouche",
+              "url": "https://www.fdesouche.com/2026/12/27/montreuil-oqtf-ivoirien-non-assistance-mineur-titre-sejour/"
+            }
+          ]
+        },
+        {
+          "id": "japon-executions",
+          "title": "Le Japon exécute deux condamnés à mort",
+          "summary": "Le Japon a procédé lundi à l’exécution par pendaison de deux hommes condamnés à mort, sur décision du ministère de la Justice. Parmi eux figurait Satoshi Uematsu, reconnu coupable du meurtre de 19 résidents d’un établissement accueillant des personnes handicapées en 2016. Les exécutions ont été annoncées par les autorités japonaises.",
+          "detail": [],
+          "posts": [
+            103,
+            984
+          ],
+          "articles": [
+            {
+              "media": "Franceinfo",
+              "title": "Le Japon exécute par pendaison deux condamnés à mort – franceinfo",
+              "url": "https://www.franceinfo.fr/monde/japon/le-japon-execute-par-pendaison-deux-condamnes-a-mort_8346638.html"
+            },
+            {
+              "media": "Le Figaro",
+              "title": "Japon: le meurtrier de 19 handicapés mentaux exécuté par pendaison",
+              "url": "https://www.lefigaro.fr/international/japon-le-meurtrier-de-19-handicapes-mentaux-execute-par-pendaison-20261228"
+            }
+          ]
+        },
+        {
+          "id": "pluralisme-arcom",
+          "title": "Le Conseil d’État rejette un recours sur le pluralisme audiovisuel",
+          "summary": "Le Conseil d’État a rejeté le recours d’un syndicat de journalistes qui contestait le refus de l’Arcom d’intervenir auprès de France Télévisions et Radio France. Le syndicat dénonçait une sous-représentation de certains courants politiques. La juridiction a rappelé que l’appréciation du pluralisme doit tenir compte de l’ensemble de la programmation et, sauf circonstances particulières, d’une période suffisamment longue.",
+          "detail": [],
+          "posts": [
+            1076
+          ],
+          "articles": [
+            {
+              "media": "Conseil d’État",
+              "title": "Décision n° 505081 - Conseil d'État",
+              "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-12-24/505081"
+            },
+            {
+              "media": "fdesouche.com",
+              "title": "Pluralisme sur France Télévisions et Radio France – Pourquoi le Conseil d’État a jugé cinq jours d’écoute insuffisants - Fdesouche",
+              "url": "https://www.fdesouche.com/2026/12/28/pluralisme-france-televisions-radio-france-conseil-etat-cinq-jours-ecoute/"
             }
           ]
         }
@@ -152,37 +439,77 @@
       "id": "securite",
       "topics": [
         {
-          "id": "nogent-stupefiants",
-          "title": "Plus de 420 kilos de stupéfiants saisis dans un pavillon de Nogent-le-Roi",
-          "summary": "Les gendarmes ont découvert début décembre un laboratoire clandestin de stupéfiants dans un pavillon de Nogent-le-Roi, en Eure-et-Loir. Plus de 420 kilos de drogues ont été saisis, selon le parquet de Paris. Trois personnes ont été mises en examen le 5 décembre. Deux ont été placées en détention provisoire et la propriétaire du logement sous contrôle judiciaire.",
-          "detail": [
-            "L’intervention initiale relevait d’une enquête de voisinage. Le dossier a été transmis à la juridiction interrégionale spécialisée de Paris. Les personnes mises en examen sont notamment poursuivies pour importation et production de stupéfiants en bande organisée."
-          ],
+          "id": "joy-valentin",
+          "title": "Un corps retrouvé à Bauzemont est très probablement celui de Joy Valentin",
+          "summary": "Un corps a été retrouvé lundi dans le canal de la Marne au Rhin à Bauzemont, en Meurthe-et-Moselle, lors des recherches de Joy Valentin, 15 ans, disparue le 24 décembre. Le parquet de Nancy estime qu’il s’agit très probablement de l’adolescente. La piste accidentelle est jugée la plus vraisemblable à ce stade. Une autopsie est prévue mardi pour déterminer les causes du décès.",
+          "detail": [],
           "posts": [
+            392,
+            527,
+            1162,
+            733
+          ],
+          "articles": [
+            {
+              "media": "Le Parisien / AFP",
+              "title": "Disparition de Joy en Meurthe-et-Moselle : le corps retrouvé est « à 99 % » celui de l’adolescente, la thèse accidentelle privilégiée",
+              "url": "https://www.leparisien.fr/faits-divers/disparition-de-joy-valentin-15-ans-en-meurthe-et-moselle-un-corps-a-ete-retrouve-28-12-2026-TOUPAQU2RNGYZN7O3JNZPX6IBM.php"
+            },
+            {
+              "media": "Sud Radio",
+              "title": "Disparition de Joy Valentin : le corps repêché est « très probablement » celui de l’adolescente",
+              "url": "https://www.sudradio.fr/sud-radio/disparition-de-joy-valentin-le-corps-repeche-est-tres-probablement-celui-de-ladolescente"
+            }
+          ]
+        },
+        {
+          "id": "nogent-stupefiants",
+          "title": "Plus de 420 kilos de stupéfiants découverts dans un pavillon de Nogent-le-Roi",
+          "summary": "Une intervention de voisinage a conduit les gendarmes à découvrir le 1er décembre un laboratoire clandestin de stupéfiants dans un pavillon de Nogent-le-Roi, en Eure-et-Loir. Plus de 420 kilos de cannabis et d’héroïne ont été saisis, selon le parquet de Paris. Trois personnes ont été mises en examen le 5 décembre. Deux ont été placées en détention provisoire et la propriétaire sous contrôle judiciaire.",
+          "detail": [],
+          "posts": [
+            913,
             31,
-            913
+            1060
           ],
           "articles": [
             {
               "media": "Le Parisien / AFP",
               "title": "Nogent-le-Roi : des voisins se plaignent du bruit, les gendarmes découvrent un laboratoire clandestin de drogue",
-              "url": "https://www.leparisien.fr/faits-divers/nogent-le-roi-des-voisins-se-plaignent-du-bruit-les-gendarmes-decouvrent-un-laboratoire-clandestin-de-drogue-27-12-2026-NYJ77Q7UYNHLFN5EMBKMABL5VM.php"
+              "url": "https://www.cnews.fr/france/2026-12-28/un-nouveau-foyer-de-grippe-aviaire-detecte-dans-les-deux-sevres-la-france-perd"
+            },
+            {
+              "media": "france3-regions.franceinfo.fr",
+              "title": "420 kilos de drogue retrouvés dans un laboratoire clandestin de fabrication de stupéfiants, trois personnes mises en examen",
+              "url": "https://france3-regions.franceinfo.fr/centre-val-de-loire/eure-et-loir/420-kilos-de-drogue-retrouves-dans-un-laboratoire-clandestin-de-fabrication-de-stupefiants-trois-personnes-mises-en-examen-3472433.html"
             }
           ]
         },
         {
-          "id": "loups-gris-gagny",
-          "title": "Un rassemblement lié aux Loups gris signalé à Gagny",
-          "summary": "Des photos publiées par l’ancien député turc Cemal Çetin montrent un rassemblement à Gagny, en Seine-Saint-Denis, présenté par l’élu comme une rencontre de la fédération turque. Fdesouche y voit un rassemblement lié aux Loups gris, mouvement ultranationaliste dont le groupement de fait a été dissous en France en 2020. La portée juridique de cette réunion n’est pas établie.",
+          "id": "grande-motte-manege",
+          "title": "Une enquête ouverte après la mort d’une enfant dans un manège à La Grande-Motte",
+          "summary": "Une fillette est morte dimanche après être tombée d’une nacelle de manège à La Grande-Motte, dans l’Hérault. Le parquet de Montpellier a ouvert une enquête, notamment pour homicide involontaire. Le propriétaire de l’attraction et un employé ont été placés en garde à vue. Les investigations doivent établir les circonstances de la chute et vérifier les conditions de sécurité de l’installation.",
           "detail": [],
           "posts": [
-            880
+            863,
+            1210,
+            755
           ],
           "articles": [
             {
-              "media": "Fdesouche",
-              "title": "Bien que dissous en France, les Loups gris se sont réunis à l’Association d’amitié franco-turque de Gagny",
-              "url": "https://www.fdesouche.com/2026/12/27/malgre-linterdiction-en-france-des-loups-gris-ils-tenaient-un-rassemblement-a-lassociation-damitie-franco-turque-de-gagny-93-en-presence-de-cemal-cetin-ancien-depute-du-parti-mhp-dont-la-b/"
+              "media": "Le Figaro / AFP",
+              "title": "Hérault : une fillette de six ans meurt dans un accident de manège à La Grande-Motte",
+              "url": "https://www.lefigaro.fr/faits-divers/herault-une-fillette-de-six-ans-meurt-dans-un-accident-de-manege-a-la-grande-motte-20261227"
+            },
+            {
+              "media": "Le Parisien",
+              "title": "Hérault : une petite fille de six ans meurt après un accident de manège au marché de Noël de La Grande-Motte - Le Parisien",
+              "url": "https://www.leparisien.fr/faits-divers/herault-une-petite-fille-de-6-ans-meurt-apres-un-accident-de-manege-au-marche-de-noel-de-la-grande-motte-27-12-2026-AE2D5NYNG5C4HKKXOFL2BZL2BE.php"
+            },
+            {
+              "media": "France 3",
+              "title": "Mort d'une fillette de 7 ans après un accident de manège : deux personnes en garde à vue, la sécurité en question",
+              "url": "https://france3-regions.franceinfo.fr/occitanie/herault/grande-motte/mort-d-une-fillette-de-7-ans-apres-un-accident-de-manege-deux-personnes-en-garde-a-vue-la-securite-en-question-3472244.html"
             }
           ]
         }
@@ -193,36 +520,80 @@
       "topics": [
         {
           "id": "bhv-fermeture",
-          "title": "Le BHV Marais ferme définitivement ses portes avant l’heure prévue",
-          "summary": "Le grand magasin parisien du BHV Marais a fermé dimanche 27 décembre près de deux heures avant l’horaire annoncé, après des vols signalés par un représentant syndical. Les forces de l’ordre sont intervenues pour sécuriser les accès. Cette fermeture définitive intervient après 170 ans d’activité, faute d’offre de reprise jugée suffisamment solide.",
-          "detail": [
-            "Une audience sur la liquidation est attendue en janvier. Les offres examinées le 18 décembre n’avaient pas satisfait les conditions requises, selon l’AFP. Le magasin de Parly 2 ferme également ses portes."
-          ],
+          "title": "Le BHV Marais ferme définitivement après 170 ans d’activité",
+          "summary": "Le grand magasin parisien du BHV Marais a fermé définitivement dimanche, faute d’offre de reprise jugée suffisamment solide. La fermeture a été avancée d’environ deux heures après des vols signalés dans les rayons, selon les témoignages recueillis sur place. Les forces de l’ordre sont intervenues pour sécuriser les accès. Le magasin de Parly 2 a également fermé ses portes.",
+          "detail": [],
           "posts": [
-            110,
             853,
-            879
+            879,
+            357
           ],
           "articles": [
             {
               "media": "Le Parisien / AFP",
-              "title": "Le BHV contraint de fermer définitivement plus tôt que prévu pour des raisons de sécurité",
+              "title": "« Les gens se servent et s’en vont sans payer » : le BHV contraint de fermer définitivement plus tôt que prévu pour « raisons de sécurité »",
               "url": "https://www.leparisien.fr/paris-75/les-gens-se-servent-et-sen-vont-sans-payer-le-bhv-contraint-de-fermer-definitivement-plus-tot-que-prevu-pour-des-raisons-de-securite-27-12-2026-AN3TBA2C3JDUNHTPYZPJ4S4PNQ.php"
             },
             {
-              "media": "Le Figaro / AFP",
+              "media": "Le Figaro",
               "title": "L’emblématique BHV ferme définitivement ses portes ce dimanche",
               "url": "https://www.lefigaro.fr/actualite-france/l-emblematique-bhv-ferme-definitivement-ses-portes-ce-dimanche-20261227"
             }
           ]
         },
         {
-          "id": "impots-decembre",
-          "title": "Le dernier prélèvement fiscal de l’année intervient ce lundi",
-          "summary": "La Direction générale des finances publiques doit effectuer ce lundi 28 décembre le dernier prélèvement fiscal de l’année pour plusieurs millions de contribuables. Sont notamment concernés les foyers qui doivent encore régler un complément d’impôt sur leurs revenus de 2025. Certains contribuables redevables de la taxe d’habitation peuvent également être concernés par cette échéance.",
+          "id": "budget-2027",
+          "title": "Onze saisines du Conseil constitutionnel sur les budgets de 2027",
+          "summary": "Le Conseil constitutionnel doit examiner mercredi 30 décembre les budgets de l’État et de la Sécurité sociale pour 2027, selon une source proche du dossier citée par l’AFP. Onze saisines ont été déposées, dont sept sur le projet de loi de finances et quatre sur celui de la Sécurité sociale. Les règles fiscales applicables aux indemnités de rupture figurent parmi les dispositions contestées.",
           "detail": [],
           "posts": [
-            81
+            1290
+          ],
+          "articles": [
+            {
+              "media": "Le Figaro",
+              "title": "Budget 2027 : le Conseil constitutionnel devrait rendre ses décisions mercredi",
+              "url": "https://www.lefigaro.fr/flash-eco/budget-2027-le-conseil-constitutionnel-devrait-rendre-ses-decisions-mercredi-20261228"
+            },
+            {
+              "media": "Le Parisien",
+              "title": "Budgets 2027 : les députés RN saisissent à leur tour le Conseil constitutionnel - Le Parisien",
+              "url": "https://www.leparisien.fr/politique/budgets-2027-les-deputes-rn-saisissent-a-leur-tour-le-conseil-constitutionnel-23-12-2026-GGTQRELS5ZBB3DDRBJRB4XLZ6I.php"
+            }
+          ]
+        },
+        {
+          "id": "paracetamol-france",
+          "title": "Les premières boîtes de paracétamol fabriqué en France attendues en juillet",
+          "summary": "Les premières boîtes de paracétamol issues d’une production française doivent arriver en pharmacie en juillet 2027, selon le ministère chargé de l’Industrie. Un accord prévoit une revalorisation de six centimes du prix fabricant par boîte, sans hausse du prix pour le patient. Cette relocalisation doit réduire la dépendance aux importations du principe actif, particulièrement visible pendant la pandémie.",
+          "detail": [],
+          "posts": [
+            196,
+            291,
+            519,
+            649
+          ],
+          "articles": [
+            {
+              "media": "Le Parisien",
+              "title": "Paracétamol made in France : l’État dévoile la date de la relocalisation effective de la production - Le Parisien",
+              "url": "https://www.leparisien.fr/economie/paracetamol-made-in-france-letat-devoile-la-date-de-la-relocalisation-effective-de-la-production-28-12-2026-4FK3IWEFR5EXJIO7RKY7L7ZHSA.php"
+            },
+            {
+              "media": "Ministère des Finances",
+              "title": "Accord sur le paracétamol : d’ici 2028, 80 % du paracétamol vendu en France contiendra un principe actif produit sur le territoire national – Presse – Ministère des Finances",
+              "url": "https://presse.economie.gouv.fr/accord-sur-le-paracetamol-dici-2028-80-du-paracetamol-vendu-en-france-contiendra-un-principe-actif-produit-sur-le-territoire-national/"
+            }
+          ]
+        },
+        {
+          "id": "impots-decembre",
+          "title": "Le dernier prélèvement fiscal de 2026 intervient ce lundi",
+          "summary": "La Direction générale des finances publiques prévoit son dernier prélèvement de l’année ce lundi 28 décembre. Il concerne notamment les contribuables qui règlent encore un solde d’impôt sur les revenus de 2025 après la déclaration du printemps. Certains paiements en ligne de taxe d’habitation sur les résidences secondaires ou de taxe sur les logements vacants peuvent également être débités à cette date.",
+          "detail": [],
+          "posts": [
+            81,
+            580
           ],
           "articles": [
             {
@@ -231,50 +602,53 @@
               "url": "https://www.cnews.fr/france/2026-12-28/impots-etes-vous-concerne-par-le-dernier-prelevement-du-fisc-ce-lundi-1979188"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "politique",
-      "topics": [
+        },
         {
-          "id": "afd-singa",
-          "title": "L’AFD finance à hauteur de 960 000 euros un projet de SINGA sur les migrations",
-          "summary": "L’Agence française de développement indique accorder une subvention de 960 000 euros au projet Voix de la Migration, porté par SINGA en France et en Belgique. Le programme vise notamment à favoriser des échanges interculturels et à former 260 étudiants en journalisme au traitement des migrations. La subvention porte sur l’ensemble du projet, prévu de mai 2025 à mai 2028.",
-          "detail": [
-            "La fiche de l’AFD indique un financement global de 2,28 millions d’euros. Elle fixe notamment pour objectif un changement positif de perception des migrations chez 70 % des participants aux rencontres. Désinfox-Migration figure parmi les partenaires du volet médiatique."
-          ],
+          "id": "alsace-rpass",
+          "title": "L’Alsace doit appliquer le R-Pass aux poids lourds le 1er janvier",
+          "summary": "La Collectivité européenne d’Alsace prévoit de taxer dès le 1er janvier les poids lourds d’au moins 3,5 tonnes sur environ 200 kilomètres de routes, notamment l’A35 et une partie de l’A36. Le tarif dépendra du poids et des émissions des véhicules. La collectivité espère percevoir 50 millions d’euros en 2027, destinés notamment à l’entretien routier et au fret alternatif.",
+          "detail": [],
           "posts": [
-            86
+            769,
+            1257
           ],
           "articles": [
             {
-              "media": "AFD",
-              "title": "Voix de la Migration",
-              "url": "https://www.afd.fr/fr/projets/voix-de-la-migration"
+              "media": "Franceinfo / AFP",
+              "title": "L’Alsace va taxer les poids lourds à partir du 1er janvier",
+              "url": "https://www.franceinfo.fr/france/grand-est/bas-rhin/l-alsace-va-taxer-les-poids-lourds-a-partir-du-1er-janvier_8346845.html"
+            },
+            {
+              "media": "Collectivité européenne d’Alsace",
+              "title": "Taxe poids lourds : point sur la mise en place du R-PASS",
+              "url": "https://www.alsace.eu/actualites/taxe-poids-lourds-point-sur-mise-en-place-r-pass/"
             }
           ]
         }
       ]
     },
     {
-      "id": "europe",
+      "id": "ruralite",
       "topics": [
         {
-          "id": "italie-arrivees",
-          "title": "Les arrivées de migrants par mer en Italie ont diminué de 52 %",
-          "summary": "Les arrivées de migrants par la mer en Italie ont atteint 31 570 personnes au 24 décembre, contre 65 906 à la même date en 2025, selon les données du ministère italien de l’Intérieur. Le ministre Matteo Piantedosi a mis en avant cette baisse d’environ 52 %. Ces chiffres portent sur les débarquements recensés depuis le début de l’année.",
-          "detail": [
-            "Le ministère fait également état de 9 050 retours de migrants du 1er janvier au 22 décembre, dont 1 340 retours volontaires assistés. Les périodes de référence diffèrent légèrement de celles utilisées pour les arrivées."
-          ],
+          "id": "grippe-aviaire",
+          "title": "Un nouveau foyer de grippe aviaire fait perdre à la France son statut indemne",
+          "summary": "Un nouveau foyer de grippe aviaire a été confirmé dans un élevage de poules pondeuses des Deux-Sèvres. Environ 20 000 volailles ont été euthanasiées samedi, selon la FNSEA. Cette détection fait perdre à la France son statut indemne, qui suppose l’absence de foyer dans les élevages. Le ministère avait maintenu le niveau de risque élevé en raison de la circulation du virus en Europe.",
+          "detail": [],
           "posts": [
-            919
+            368,
+            595
           ],
           "articles": [
             {
-              "media": "AgenSIR",
-              "title": "Migranti: da inizio anno sbarcate 31.570 persone sulle nostre coste",
-              "url": "https://www.agensir.it/quotidiano/2026/12/24/migranti-da-inizio-anno-sbarcate-31-570-persone-sulle-nostre-coste-quasi-2-300-a-dicembre/"
+              "media": "Franceinfo",
+              "title": "Un nouveau foyer de grippe aviaire détecté dans un élevage des Deux-Sèvres – franceinfo",
+              "url": "https://www.franceinfo.fr/sante/maladie/grippe-aviaire/un-nouveau-foyer-de-grippe-aviaire-detecte-dans-un-elevage-des-deux-sevres_8345996.html"
+            },
+            {
+              "media": "CNEWS",
+              "title": "Un nouveau foyer de grippe aviaire détecté dans les Deux-Sèvres, la France perd son « statut indemne »",
+              "url": "https://www.cnews.fr/france/2026-12-28/un-nouveau-foyer-de-grippe-aviaire-detecte-dans-les-deux-sevres-la-france-perd"
             }
           ]
         }
@@ -286,9 +660,9 @@
         {
           "id": "mistral-incident",
           "title": "Mistral confirme une intrusion dans certains espaces de travail Vibe",
-          "summary": "Mistral AI a confirmé dimanche avoir subi en novembre une intrusion dans un nombre limité d’espaces de travail temporaires de sa plateforme Vibe. L’entreprise affirme avoir contenu l’accès en quelques heures, révoqué les identifiants système volés et informé les clients concernés. Le volume de données éventuellement compromises et le nombre de clients touchés ne sont pas connus publiquement.",
+          "summary": "Mistral AI a confirmé dimanche une intrusion survenue en novembre dans certains espaces de travail temporaires utilisés par Vibe Code et Vibe Work. L’entreprise affirme avoir contenu l’accès en quelques heures et révoqué les identifiants système dérobés. Les clients concernés ont été avertis par courriel. Le nombre de clients touchés et le volume de données éventuellement compromises restent inconnus.",
           "detail": [
-            "Dans un courriel consulté par Radio France, Mistral recommande aux clients concernés de remplacer les secrets éventuellement stockés dans ces espaces et de vérifier toute activité inhabituelle sur leur compte."
+            "Dans le courriel consulté par Radio France, Mistral recommande aux utilisateurs concernés de remplacer les secrets éventuellement stockés dans ces espaces et de vérifier les activités inhabituelles sur leur compte."
           ],
           "posts": [
             868
@@ -297,78 +671,37 @@
             {
               "media": "Franceinfo",
               "title": "Mistral AI confirme avoir été victime d’une cyberattaque, avec des intrusions dans certains de ses espaces de travail",
-              "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/mistral-ai-confirme-avoir-ete-victime-d-une-cyberattaque-avec-des-intrusions-dans-certains-de-ses-espaces-de-travail_8346209.html"
-            },
-            {
-              "media": "Le Figaro / AFP",
-              "title": "IA : « Incident de sécurité » en novembre chez Mistral, qui a depuis renforcé sa plateforme",
-              "url": "https://www.lefigaro.fr/secteur/high-tech/ia-incident-de-securite-en-novembre-chez-mistral-qui-a-depuis-renforce-sa-plateforme-20261227"
+              "url": "https://www.afd.fr/fr/projets/voix-de-la-migration"
             }
           ]
         }
       ]
     },
     {
-      "id": "environnement",
+      "id": "culture",
       "topics": [
         {
-          "id": "vigilance-vent",
-          "title": "Quatre départements en vigilance jaune pour le vent ce lundi",
-          "summary": "Météo-France a placé quatre départements en vigilance jaune pour vent violent ce lundi 28 décembre. Les Pyrénées-Orientales, l’Aude, les Bouches-du-Rhône et le Vaucluse sont concernés. Des rafales soutenues sont attendues dans plusieurs secteurs. Les autorités recommandent de fixer les objets susceptibles d’être emportés et de rester attentif aux prévisions lors des déplacements.",
+          "id": "domremy-mairie",
+          "title": "Le maire de Domrémy appelle à sauver le patrimoine de la commune",
+          "summary": "Le maire de Domrémy-la-Pucelle, dans les Vosges, lance un appel aux dons pour préserver le patrimoine de cette commune associée à Jeanne d’Arc. Vincent Claudot alerte notamment sur l’état de la mairie et les difficultés financières de ce village de 102 habitants. Une collecte a été lancée par l’association Les Héritiers de Domrémy pour soutenir la mobilisation locale.",
           "detail": [],
           "posts": [
-            932
+            151,
+            233,
+            425
           ],
           "articles": [
             {
-              "media": "Franceinfo / Météo-France",
-              "title": "Vigilance jaune vent : rafales soutenues attendues dans 4 départements ce 28 décembre 2026",
-              "url": "https://www.franceinfo.fr/environnement/meteo/alertes-meteo-et-vigilances/vigilance-jaune-vent-rafales-soutenues-attendues-dans-4-departements-ce-28-decembre-2026_8346677.html"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "societe",
-      "topics": [
-        {
-          "id": "concarneau-psg",
-          "title": "Le prix des places pour Concarneau–PSG irrite des supporters",
-          "summary": "Des supporters de l’US Concarneau contestent les tarifs annoncés pour la réception du Paris Saint-Germain en Coupe de France le 9 janvier. Les places sont proposées de 20 à 70 euros pour cette rencontre délocalisée à Guingamp, à environ deux heures de route de Concarneau. Plusieurs internautes ont appelé au boycott de la billetterie sur les réseaux sociaux.",
-          "detail": [],
-          "posts": [
-            28
-          ],
-          "articles": [
-            {
-              "media": "Le Parisien",
-              "title": "« Vous méritez un boycott » : à Concarneau, le prix des places pour la réception du PSG provoque la colère des supporters",
-              "url": "https://www.leparisien.fr/sports/football/psg/vous-meritez-un-boycott-a-concarneau-le-prix-des-places-pour-la-reception-du-psg-provoque-la-colere-des-supporters-27-12-2026-HTCT5PGCKJFG7DHQJ4EP566WJA.php"
+              "media": "Le JDD",
+              "title": "Domrémy : le maire lance un appel pour sauver le village natal de Jeanne d’Arc",
+              "url": "https://www.lejdd.fr/Societe/domremy-le-maire-lance-un-appel-pour-sauver-le-village-natal-de-jeanne-darc-192303"
             }
           ]
         }
       ]
     }
   ],
-  "updates": [
-    {
-      "ref": "serbie-presidentielle",
-      "kind": "ajout",
-      "text": "La Liste étudiante annonce la victoire de Radomir Saicic avec 86,6 % des voix selon les résultats préliminaires. La participation est estimée à environ 33 %. Le professeur de chimie de 65 ans est appelé à succéder à Aleksandar Vučić, dont le parti n’avait pas présenté de candidat.",
-      "posts": [
-        875,
-        864
-      ],
-      "articles": [
-        {
-          "media": "Le Figaro / AFP",
-          "title": "Serbie : la Liste étudiante revendique la victoire de son candidat Radomir Saicic à la présidentielle",
-          "url": "https://www.lefigaro.fr/international/serbie-la-liste-etudiante-revendique-la-victoire-de-son-candidat-radomir-saicic-a-la-presidentielle-20261227"
-        }
-      ]
-    }
-  ],
+  "updates": [],
   "brief": [],
   "changed": [],
   "watch": []
