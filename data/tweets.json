@@ -1,9 +1,9 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2026-12-28T01:54:30.159Z",
+  "updated_at": "2026-12-28T02:11:14.459Z",
   "window_hours": 24,
-  "window_start": "2026-12-27T01:54:30.159Z",
+  "window_start": "2026-12-27T02:11:14.459Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": false,
   "possible_gaps": [
@@ -18,7 +18,7 @@
       "minutes": 64
     }
   ],
-  "count": 906,
+  "count": 905,
   "tweets": [
     {
       "number": 37,
@@ -12689,30 +12689,16 @@
       "lang": "fr",
       "url": "https://x.com/alainpaulweber/status/2137011896481964233",
       "number": 64
-    },
-    {
-      "id": "2137008312139022758",
-      "created_at": "2026-12-27T02:10:59.000Z",
-      "author": "LePoint",
-      "author_name": "Le Point",
-      "type": "tweet",
-      "text": "À Saint-Émilion, tous les grands crus ne sont pas classés. Mais certains réservent de belles surprises. Nos conseils pour dénicher ces pépites méconnues.\n\nPar @Dupont_LePoint\n➡️ https://l.lepoint.fr/eil",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/LePoint/status/2137008312139022758",
-      "number": 63
     }
   ],
   "links": {
     "https://l.leparisien.fr/jTQI": {
-      "attempts": 1,
+      "attempts": 2,
       "done": false,
       "article": null
     },
     "https://l.leparisien.fr/pMB0": {
-      "attempts": 1,
+      "attempts": 2,
       "done": false,
       "article": null
     },
