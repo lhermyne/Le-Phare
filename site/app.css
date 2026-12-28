@@ -153,7 +153,7 @@ body main>section:nth-of-type(n)::after,body.night main>section:nth-of-type(n)::
 body{--fil:url(papier/clair-bord.png)}body.night{--fil:url(papier/nuit-bord.png)}
 body nav{z-index:12}body .toTop{z-index:15}
 body .actions .read-toggle[aria-expanded]{float:left;margin-right:25px}
-body main article .actions .read-toggle[aria-expanded]+details>summary{margin:0}
+
 body .actions .read-toggle[aria-expanded=true]+details{border-top:0}
 @media(max-width:740px){
  body .actions .read-toggle[aria-expanded]{margin-right:0}
@@ -565,14 +565,11 @@ main article h3 {
   }
   body main article .actions .read-toggle,
   body main article .actions details > summary {font-size:15.6px}
-  body main article .actions details:last-child > summary {
-    width:fit-content;
-    margin-left:0;
-  }
 }
-@media (max-width:740px) {
-  body main article .actions details:last-child > summary {
-    width:fit-content;
-    margin-left:auto;
-  }
+
+/* Le compteur garde le même bord droit, avec ou sans détails. */
+body main article .actions details:last-child > summary,
+body main article .actions .read-toggle[aria-expanded] + details:last-child > summary {
+  width:fit-content;
+  margin:0 0 0 auto;
 }
