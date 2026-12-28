@@ -3,9 +3,9 @@
   "edition": 20,
   "period_start": "2026-12-27T19:00:00.000Z",
   "period_end": "2026-12-28T19:00:00.000Z",
-  "generated_at": "2026-12-28T09:31:01.528Z",
-  "coverage": "Publications non couvertes du 28/12 de 10 h 31 à 20 h 00. Trous possibles : du 27/12 de 19 h 24 à 20 h 28.",
-  "post_count": 460,
+  "generated_at": "2026-12-28T09:41:09.871Z",
+  "coverage": "Publications non couvertes du 28/12 de 10 h 41 à 20 h 00. Trous possibles : du 27/12 de 19 h 24 à 20 h 28.",
+  "post_count": 472,
   "entries": [
     {
       "number": 969,
@@ -201,7 +201,15 @@
           "role": "publication"
         }
       ],
-      "articles": []
+      "articles": [
+        {
+          "url": "https://www.lefigaro.fr/international/radomir-saicic-le-nationaliste-orthodoxe-porte-a-la-presidence-par-les-etudiants-serbes-20261227",
+          "media": "Le Figaro",
+          "title": "Radomir Saičić, le nationaliste orthodoxe porté à la présidence par les étudiants serbes",
+          "description": "PORTRAIT - Le premier tour du scrutin a eu lieu ce dimanche en Serbie. Ce professeur d’université, fervent orthodoxe et nationaliste, a remporté la présidentielle dès le premier tour.",
+          "published_at": "2026-12-27T22:19:04+01:00"
+        }
+      ]
     },
     {
       "number": 85,
@@ -514,7 +522,15 @@
           "role": "publication"
         }
       ],
-      "articles": []
+      "articles": [
+        {
+          "url": "https://www.lexpress.fr/monde/amerique/cuba-les-etats-unis-ont-mene-des-frappes-de-precision-sur-la-havane-EZLUA4BRENBZPFRXQUAOVW2UKU/",
+          "media": "L'Express",
+          "title": "Cuba : les Etats-Unis ont mené une frappe de précision sur La Havane",
+          "description": "Les frappes sur la capitale cubaine ont été menées par des F-35, a indiqué le chef du Pentagone. La veille, des élus américains de tous bords s'étaient exprimés contre une intervention militaire sur l'île.",
+          "published_at": "2026-12-28T08:34:20.862Z"
+        }
+      ]
     },
     {
       "number": 818,
@@ -1271,6 +1287,52 @@
           "title": "OMERTA N°15 : Extrême centre - Le nouveau casting du macronisme - Omerta Média",
           "description": "Disponible en précommande Ils sont en perte de vitesse mais ne lâcheront rien. Poursuivre l’œuvre mondialiste d’Emmanuel Macron à tout prix, l’accélérer et la renforcer. Mais Glucksmann, Philippe et Attal sont à la peine, les pieds nickelés de l’Extreme centre n’y arrivent pas, trop mauvais. David…",
           "published_at": "2026-12-21T13:24:34+00:00"
+        }
+      ]
+    },
+    {
+      "number": 185,
+      "aliases": [
+        185,
+        213,
+        262
+      ],
+      "source_count": 2,
+      "story": 185,
+      "posts": [
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2026-12-28 09:10",
+          "url": "https://x.com/leparisien_pol/status/2137461291170374011",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-28 09:36",
+          "url": "https://x.com/le_Parisien/status/2137467823219970523",
+          "role": "publication"
+        },
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-28 10:35",
+          "url": "https://x.com/Europe1/status/2137482492672082067",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/international/un-homme-qui-avait-assassine-19-handicapes-mentaux-a-larme-blanche-dans-une-residence-execute-par-pendaison-au-japon-28-12-2026-WJGIX325BBG5JO5RYM3QSD5JDM.php",
+          "media": "leparisien.fr",
+          "title": "Un homme qui avait assassiné 19 handicapés mentaux à l’arme blanche dans une résidence exécuté par pendaison au Japon",
+          "description": "Satoshi Uematsu était passé de chambre en chambre dans le foyer pour poignarder les résidents, laissant 19 morts et 26 blessés, avant de se",
+          "published_at": "2026-12-28T08:35:26+01:00"
+        },
+        {
+          "url": "https://www.europe1.fr/international/japon-le-meurtrier-de-19-handicapes-mentaux-execute-par-pendaison-1264483",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
         }
       ]
     },
@@ -5578,7 +5640,15 @@
           "role": "publication"
         }
       ],
-      "articles": []
+      "articles": [
+        {
+          "url": "https://www.lepoint.fr/monde/menaces-russes-les-pays-du-nord-affirment-leur-solidarite-avec-la-finlande-BQHP56DPCZFW3JKOGH6ZOYV7JI/",
+          "media": "lepoint.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
     },
     {
       "number": 212,
@@ -5602,38 +5672,6 @@
           "title": "",
           "description": "",
           "published_at": null
-        }
-      ]
-    },
-    {
-      "number": 185,
-      "aliases": [
-        185,
-        213
-      ],
-      "source_count": 1,
-      "story": 185,
-      "posts": [
-        {
-          "account": "Le Parisien | politique",
-          "published_at": "2026-12-28 09:10",
-          "url": "https://x.com/leparisien_pol/status/2137461291170374011",
-          "role": "publication"
-        },
-        {
-          "account": "Le Parisien",
-          "published_at": "2026-12-28 09:36",
-          "url": "https://x.com/le_Parisien/status/2137467823219970523",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.leparisien.fr/international/un-homme-qui-avait-assassine-19-handicapes-mentaux-a-larme-blanche-dans-une-residence-execute-par-pendaison-au-japon-28-12-2026-WJGIX325BBG5JO5RYM3QSD5JDM.php",
-          "media": "leparisien.fr",
-          "title": "Un homme qui avait assassiné 19 handicapés mentaux à l’arme blanche dans une résidence exécuté par pendaison au Japon",
-          "description": "Satoshi Uematsu était passé de chambre en chambre dans le foyer pour poignarder les résidents, laissant 19 morts et 26 blessés, avant de se",
-          "published_at": "2026-12-28T08:35:26+01:00"
         }
       ]
     },
@@ -5702,7 +5740,15 @@
           "role": "publication"
         }
       ],
-      "articles": []
+      "articles": [
+        {
+          "url": "https://www.lepoint.fr/societe/pourquoi-les-films-recents-sont-si-penibles-a-ecouter-a-la-television-VP7IR5KYQRCYBJ27L7VM3P5TV4/",
+          "media": "lepoint.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
     },
     {
       "number": 218,
@@ -5861,7 +5907,15 @@
           "role": "publication"
         }
       ],
-      "articles": []
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/international/apres-16-mois-de-prison-en-russie-pour-possession-de-marijuana-la-footballeuse-bresilienne-leticia-villar-liberee-28-12-2026-EJXG5W2H2BAAZIYJPHN33NE2JI.php",
+          "media": "leparisien.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
     },
     {
       "number": 230,
@@ -5878,7 +5932,15 @@
           "role": "publication"
         }
       ],
-      "articles": []
+      "articles": [
+        {
+          "url": "https://www.lepoint.fr/culture/les-films-que-les-adolescents-de-14-ans-doivent-absolument-voir-05-07-2022-2482159_3.php",
+          "media": "lepoint.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
     },
     {
       "number": 232,
@@ -5954,7 +6016,15 @@
           "role": "publication"
         }
       ],
-      "articles": []
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/societe/elle-ne-veut-pas-se-voir-dans-un-miroir-un-an-apres-le-pere-dune-victime-de-crans-montana-temoigne-28-12-2026-VYS7DYRJMFDBZLCSKMKMVXW7GI.php",
+          "media": "leparisien.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
     },
     {
       "number": 238,
@@ -5971,7 +6041,15 @@
           "role": "publication"
         }
       ],
-      "articles": []
+      "articles": [
+        {
+          "url": "https://www.lepoint.fr/economie/fiche-de-paie-arrets-maladie-retraite-les-nouvelles-regles-du-travail-en-2027-ELVFXPRTEFFWXBSK2TPFA4GXVM/",
+          "media": "lepoint.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
     },
     {
       "number": 239,
@@ -6148,7 +6226,15 @@
           "role": "publication"
         }
       ],
-      "articles": []
+      "articles": [
+        {
+          "url": "https://www.lepoint.fr/debats/policiers-gendarmes-pompiers-nattendons-pas-de-nouveaux-cercueils-pour-leur-dire-merci-XLN67UDEGNHORC2J2Y75A63ZLE/",
+          "media": "lepoint.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
     },
     {
       "number": 995,
@@ -6261,23 +6347,6 @@
       "articles": []
     },
     {
-      "number": 1003,
-      "aliases": [
-        1003
-      ],
-      "source_count": 1,
-      "story": 1003,
-      "posts": [
-        {
-          "account": "Le Parisien | politique",
-          "published_at": "2026-12-28 10:28",
-          "url": "https://x.com/leparisien_pol/status/2137480891362615747",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
       "number": 1006,
       "aliases": [
         1006
@@ -6306,6 +6375,148 @@
           "account": "ThinkerView",
           "published_at": "2026-12-28 10:30",
           "url": "https://x.com/Thinker_View/status/2137481346129817875",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 255,
+      "aliases": [
+        255
+      ],
+      "source_count": 1,
+      "story": 255,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-28 10:30",
+          "url": "https://x.com/Europe1/status/2137481402224414988",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/societe/indemnites-de-licenciement-taxees-en-2027-ces-francais-licencies-en-2026-qui-vont-tout-de-meme-devoir-sacquitter-de-limpot-1264480",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 1003,
+      "aliases": [
+        1003,
+        256
+      ],
+      "source_count": 1,
+      "story": 1003,
+      "posts": [
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2026-12-28 10:28",
+          "url": "https://x.com/leparisien_pol/status/2137480891362615747",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-28 10:31",
+          "url": "https://x.com/le_Parisien/status/2137481543572754612",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/international/expulsee-des-etats-unis-en-centrafrique-une-femme-trans-contrainte-de-detransitionner-pour-une-question-de-securite-28-12-2026-NBFJGYRJGFCBXJC7WOZOB3L5UE.php",
+          "media": "leparisien.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 258,
+      "aliases": [
+        258
+      ],
+      "source_count": 1,
+      "story": 258,
+      "posts": [
+        {
+          "account": "Boulevard Voltaire",
+          "published_at": "2026-12-28 10:33",
+          "url": "https://x.com/BVoltaire/status/2137481977658056889",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 260,
+      "aliases": [
+        260
+      ],
+      "source_count": 1,
+      "story": 260,
+      "posts": [
+        {
+          "account": "Alain Weber",
+          "published_at": "2026-12-28 10:33",
+          "url": "https://x.com/alainpaulweber/status/2137482019646980569",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 261,
+      "aliases": [
+        261
+      ],
+      "source_count": 1,
+      "story": 261,
+      "posts": [
+        {
+          "account": "ThinkerView",
+          "published_at": "2026-12-28 10:35",
+          "url": "https://x.com/Thinker_View/status/2137482458937405844",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 265,
+      "aliases": [
+        265
+      ],
+      "source_count": 1,
+      "story": 265,
+      "posts": [
+        {
+          "account": "Le Point",
+          "published_at": "2026-12-28 10:40",
+          "url": "https://x.com/LePoint/status/2137483944312328484",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 266,
+      "aliases": [
+        266
+      ],
+      "source_count": 1,
+      "story": 266,
+      "posts": [
+        {
+          "account": "Le JDD",
+          "published_at": "2026-12-28 10:41",
+          "url": "https://x.com/leJDD/status/2137484105910518137",
           "role": "publication"
         }
       ],
@@ -8137,6 +8348,74 @@
           "account": "L'Express",
           "published_at": "2026-12-28 10:29",
           "url": "https://x.com/LEXPRESS/status/2137481145151611083",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 257,
+      "aliases": [
+        257
+      ],
+      "source_count": 1,
+      "story": 257,
+      "posts": [
+        {
+          "account": "Le Jarl",
+          "published_at": "2026-12-28 10:32",
+          "url": "https://x.com/le_jarl/status/2137481759809757222",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 259,
+      "aliases": [
+        259
+      ],
+      "source_count": 1,
+      "story": 259,
+      "posts": [
+        {
+          "account": "Jon De Lorraine",
+          "published_at": "2026-12-28 10:33",
+          "url": "https://x.com/jon_delorraine/status/2137482007714074952",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 263,
+      "aliases": [
+        263
+      ],
+      "source_count": 1,
+      "story": 263,
+      "posts": [
+        {
+          "account": "Thaïs d’Escufon",
+          "published_at": "2026-12-28 10:37",
+          "url": "https://x.com/ThaisEscufon/status/2137483051873755325",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 264,
+      "aliases": [
+        264
+      ],
+      "source_count": 1,
+      "story": 264,
+      "posts": [
+        {
+          "account": "Ni Oubli Ni Pardon",
+          "published_at": "2026-12-28 10:40",
+          "url": "https://x.com/NiONiPardon/status/2137483925404414008",
           "role": "publication"
         }
       ],
