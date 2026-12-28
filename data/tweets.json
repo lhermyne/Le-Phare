@@ -1,9 +1,9 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2026-12-28T09:41:09.871Z",
+  "updated_at": "2026-12-28T10:01:01.616Z",
   "window_hours": 24,
-  "window_start": "2026-12-27T09:41:09.871Z",
+  "window_start": "2026-12-27T10:01:01.616Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": false,
   "possible_gaps": [
@@ -18,8 +18,540 @@
       "minutes": 64
     }
   ],
-  "count": 986,
+  "count": 1003,
   "tweets": [
+    {
+      "number": 1024,
+      "id": "2137488895285805468",
+      "created_at": "2026-12-28T10:00:39.000Z",
+      "author": "Le_Figaro",
+      "author_name": "Le Figaro",
+      "type": "tweet",
+      "text": "Marco Rubio justifie l’attaque américaine. →https://l.lefigaro.fr/hG0G",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/Le_Figaro/status/2137488895285805468"
+    },
+    {
+      "number": 1023,
+      "id": "2137488667107111127",
+      "created_at": "2026-12-28T09:59:45.000Z",
+      "author": "CNEWS",
+      "author_name": "CNEWS",
+      "type": "tweet",
+      "text": "A Noël, de nombreuses personnes reçoivent de l’argent en guise de cadeau. Mais cette somme doit-elle être déclarée aux autorités fiscales ? https://mrf.lu/Gc2_c",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/CNEWS/status/2137488667107111127"
+    },
+    {
+      "number": 1022,
+      "id": "2137488417873137898",
+      "created_at": "2026-12-28T09:58:46.000Z",
+      "author": "BonneDroite",
+      "author_name": "Une Bonne Droite 🥊",
+      "type": "tweet",
+      "text": "Tierlist des pires catastrophes en France depuis 1960, notamment en fonction des conséquences qu'on subit encore aujourd'hui.",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/BonneDroite/status/2137488417873137898"
+    },
+    {
+      "number": 1021,
+      "id": "2137488384843210962",
+      "created_at": "2026-12-28T09:58:38.000Z",
+      "author": "leparisien_pol",
+      "author_name": "Le Parisien | politique",
+      "type": "tweet",
+      "text": "Présidentielle 2027 : David Lisnard se dit favorable au rétablissement du septennat, et promet de recourir « largement » aux ordonnances https://l.leparisien.fr/7WGN",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/leparisien_pol/status/2137488384843210962"
+    },
+    {
+      "number": 1020,
+      "id": "2137488074888139222",
+      "created_at": "2026-12-28T09:57:24.000Z",
+      "author": "Cercle_Aristote",
+      "author_name": "Cercle Aristote",
+      "type": "retweet",
+      "text": "L’ignoble Delors, c’est ça :",
+      "retweeted_author": "RodolpheCart",
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/Cercle_Aristote/status/2137488074888139222"
+    },
+    {
+      "number": 1019,
+      "id": "2137488071595561195",
+      "created_at": "2026-12-28T09:57:23.000Z",
+      "author": "Thinker_View",
+      "author_name": "ThinkerView",
+      "type": "retweet",
+      "text": "JUST IN: 🇷🇺🇺🇸🇨🇺 Russia condemns US strikes on Cuba and calls it an \"unprovoked act of aggression.\"",
+      "retweeted_author": "BRICSinfo",
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "en",
+      "url": "https://x.com/Thinker_View/status/2137488071595561195"
+    },
+    {
+      "number": 1018,
+      "id": "2137487517653860587",
+      "created_at": "2026-12-28T09:55:11.000Z",
+      "author": "OccidentisMedia",
+      "author_name": "Occidentis",
+      "type": "tweet",
+      "text": "🚨⚡️ « Alain, vous avez pas réglé vos appareils ! »\n\nMoment de gêne sur le plateau de LCI lorsque la présentatrice soulève les problèmes d’audition du philosophe Alain Finkielkraut.",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/OccidentisMedia/status/2137487517653860587"
+    },
+    {
+      "number": 1017,
+      "id": "2137487250602762392",
+      "created_at": "2026-12-28T09:54:07.000Z",
+      "author": "SudRadio",
+      "author_name": "Sud Radio",
+      "type": "tweet",
+      "text": "💰Pouvoir d’achat : attention aux promesses irréalistes !\n\n🗣️ @jeromedubus au micro de @stephdemuru : « Réduire les dépenses, augmenter les salaires et diminuer la pression fiscale par magie, c’est Merlin l’Enchanteur ! »\n\n🎙️ https://SudRadio.fr",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/SudRadio/status/2137487250602762392"
+    },
+    {
+      "number": 1016,
+      "id": "2137487146290151531",
+      "created_at": "2026-12-28T09:53:42.000Z",
+      "author": "le_Parisien",
+      "author_name": "Le Parisien",
+      "type": "tweet",
+      "text": "Guerre en Ukraine : « Une opération cruciale », Zelensky revendique une attaque inédite en Russie avec exclusivement des missiles ukrainiens\n➡️ https://l.leparisien.fr/Gg0p",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/le_Parisien/status/2137487146290151531"
+    },
+    {
+      "number": 1015,
+      "id": "2137487048068022407",
+      "created_at": "2026-12-28T09:53:19.000Z",
+      "author": "afpfr",
+      "author_name": "Agence France-Presse",
+      "type": "tweet",
+      "text": "🇨🇺🇺🇸 Cuba : Donald Trump a annoncé lundi que les États-Unis avaient mené une frappe visant à éliminer un \"important programme de drones\" à Cuba, et mis en garde le gouvernement communiste contre toute riposte.\n\n➡️ https://u.afp.com/Stwh",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/afpfr/status/2137487048068022407"
+    },
+    {
+      "number": 1014,
+      "id": "2137487041545863522",
+      "created_at": "2026-12-28T09:53:17.000Z",
+      "author": "alainpaulweber",
+      "author_name": "Alain Weber",
+      "type": "tweet",
+      "text": "L’humain est un animal amusant : les mêmes qui s’indignaient théâtralement de l’invasion de l’Ukraine, qui n’acceptaient pas que l’on puisse avoir un avis mitigé, il fallait être contre sous peine d’être, et je reprends leur fine poésie, un \"suce.. de Poutine\", les mêmes",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/alainpaulweber/status/2137487041545863522"
+    },
+    {
+      "number": 1013,
+      "id": "2137486992698986807",
+      "created_at": "2026-12-28T09:53:06.000Z",
+      "author": "leJDD",
+      "author_name": "Le JDD",
+      "type": "tweet",
+      "text": "Frappe sur Cuba : Donald Trump menace d'une attaque «bien plus puissante» en cas de représailles https://ow.ly/xc49106LXE1",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/leJDD/status/2137486992698986807"
+    },
+    {
+      "number": 1012,
+      "id": "2137486990043943003",
+      "created_at": "2026-12-28T09:53:05.000Z",
+      "author": "leJDD",
+      "author_name": "Le JDD",
+      "type": "tweet",
+      "text": "«Nos impôts n’ont pas vocation à financer la propagande» : Lisnard précise son projet pour l’audiovisuel public https://ow.ly/Qnrm106LXE0",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/leJDD/status/2137486990043943003"
+    },
+    {
+      "number": 1011,
+      "id": "2137486984314536321",
+      "created_at": "2026-12-28T09:53:04.000Z",
+      "author": "leJDD",
+      "author_name": "Le JDD",
+      "type": "tweet",
+      "text": "Guerre civile : pourquoi deux spécialistes de la sécurité redoutent un embrasement de la France https://ow.ly/qtze106LXCY",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/leJDD/status/2137486984314536321"
+    },
+    {
+      "number": 1010,
+      "id": "2137486980342522344",
+      "created_at": "2026-12-28T09:53:03.000Z",
+      "author": "Europe1",
+      "author_name": "Europe 1",
+      "type": "tweet",
+      "text": "Frappes sur Cuba : \"C'est un signe de dérèglement inquiétant de la communauté internationale ; il n'y a plus de règles\", se désole Pierre Lellouche, ancien ministre, dans #HDPros #Europe1",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/Europe1/status/2137486980342522344"
+    },
+    {
+      "number": 1008,
+      "id": "2137486966904000931",
+      "created_at": "2026-12-28T09:53:00.000Z",
+      "author": "jon_delorraine",
+      "author_name": "Jon De Lorraine",
+      "type": "tweet",
+      "text": "🇫🇷 Patrick Cohen et France Inter se félicitent d'avoir fait plier David Lisnard sur la privatisation de l’audiovisuel public.",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/jon_delorraine/status/2137486966904000931"
+    },
+    {
+      "number": 1009,
+      "id": "2137486966769758564",
+      "created_at": "2026-12-28T09:53:00.000Z",
+      "author": "LePoint",
+      "author_name": "Le Point",
+      "type": "tweet",
+      "text": "Les États-Unis ont « détruit les installations militaires et le chantier naval du port de La Havane »\n➡️ https://l.lepoint.fr/Zas",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/LePoint/status/2137486966769758564"
+    },
+    {
+      "number": 287,
+      "id": "2137486809110020545",
+      "created_at": "2026-12-28T09:52:22.000Z",
+      "author": "Europe1",
+      "author_name": "Europe 1",
+      "type": "tweet",
+      "text": "Disparition de Joy : les plongeurs reprennent leurs recherches https://ow.ly/7a8p106LXCU",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/Europe1/status/2137486809110020545"
+    },
+    {
+      "number": 286,
+      "id": "2137486461351997767",
+      "created_at": "2026-12-28T09:50:59.000Z",
+      "author": "SudRadio",
+      "author_name": "Sud Radio",
+      "type": "tweet",
+      "text": "💥🚧 En crise, le bâtiment redoute 50 000 emplois détruits d'ici 2027\nhttps://www.sudradio.fr/sud-radio/en-crise-le-batiment-redoute-50-000-emplois-detruits-dici-2027",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/SudRadio/status/2137486461351997767"
+    },
+    {
+      "number": 285,
+      "id": "2137486429353836634",
+      "created_at": "2026-12-28T09:50:51.000Z",
+      "author": "DamienRieu",
+      "author_name": "Damien Rieu",
+      "type": "tweet",
+      "text": "Tesla redonne de l’autonomie aux personnes âgées. On attend quoi ?",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/DamienRieu/status/2137486429353836634"
+    },
+    {
+      "number": 284,
+      "id": "2137486246507114783",
+      "created_at": "2026-12-28T09:50:08.000Z",
+      "author": "Cercle_Aristote",
+      "author_name": "Cercle Aristote",
+      "type": "tweet",
+      "text": "Dès l’élection de Trump, nous avions analysé les besoins de Trump en énergie, en matières premières, etc., dans une émission sur YouTube.\n\nNous illustrons le deux poids deux mesures et les grands écarts de certains, qui justifient pour l’un et sont virulents pour l’autre.\n\nNous",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/Cercle_Aristote/status/2137486246507114783"
+    },
+    {
+      "number": 283,
+      "id": "2137486036309541219",
+      "created_at": "2026-12-28T09:49:18.000Z",
+      "author": "Psyhodelikus",
+      "author_name": "Psyhodelik",
+      "type": "tweet",
+      "text": "48 000 € pour nettoyer 17 voitures ? C’est le montant annoncé par le maire de Colombes.\n\n2 823,53 € par voiture. Mais combien par lavage ? J’aimerais bien voir les colonnes « quantité » et « prix unitaire » de la facture.\n\n🎬 https://youtu.be/jKCfnl3phpU",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/Psyhodelikus/status/2137486036309541219"
+    },
+    {
+      "number": 282,
+      "id": "2137485715516608765",
+      "created_at": "2026-12-28T09:48:01.000Z",
+      "author": "KbgStream",
+      "author_name": "Kroc Blanc",
+      "type": "retweet",
+      "text": "Years of resentment toward game studios came out all at once here.\n“I hate them. I hate them because I know that they hate me.”",
+      "retweeted_author": "hddndoors",
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "en",
+      "url": "https://x.com/KbgStream/status/2137485715516608765"
+    },
+    {
+      "number": 281,
+      "id": "2137485497622839418",
+      "created_at": "2026-12-28T09:47:09.000Z",
+      "author": "gouvernementFR",
+      "author_name": "Gouvernement",
+      "type": "retweet",
+      "text": "D’autres travaux doivent maintenant aboutir :\n- Dès janvier, la publication du décret fixant les critères permettant de déterminer quelles espèces non domestiques peuvent être détenues comme animaux de compagnie ;\n\n- Une meilleure protection des animaux de compagnie lors des",
+      "retweeted_author": "SebLecornu",
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/gouvernementFR/status/2137485497622839418"
+    },
+    {
+      "number": 280,
+      "id": "2137485487031885873",
+      "created_at": "2026-12-28T09:47:07.000Z",
+      "author": "gouvernementFR",
+      "author_name": "Gouvernement",
+      "type": "retweet",
+      "text": "Il faut aussi que notre réponse pénale soit à la hauteur des actes de maltraitance animale.\n\n- Les amendes pour mauvais traitements seront augmentées. Le décret est au Conseil d’État.\n\n- L’interdiction de détenir un animal doit devenir la règle, et non plus l’exception, pour les",
+      "retweeted_author": "SebLecornu",
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/gouvernementFR/status/2137485487031885873"
+    },
+    {
+      "number": 279,
+      "id": "2137485476546113685",
+      "created_at": "2026-12-28T09:47:04.000Z",
+      "author": "gouvernementFR",
+      "author_name": "Gouvernement",
+      "type": "retweet",
+      "text": "La vente de chiens et de chats en animalerie est interdite depuis 2024. Mais il manquait encore le décret permettant de sanctionner ceux qui contournaient cette interdiction. Il est désormais publié.\n\nSur les ventes d’animaux en ligne, une enquête a permis de constater de",
+      "retweeted_author": "SebLecornu",
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/gouvernementFR/status/2137485476546113685"
+    },
+    {
+      "number": 278,
+      "id": "2137485466190434525",
+      "created_at": "2026-12-28T09:47:02.000Z",
+      "author": "gouvernementFR",
+      "author_name": "Gouvernement",
+      "type": "retweet",
+      "text": "La protection animale est une préoccupation légitime de beaucoup de nos compatriotes.\n\nDes lois ont été votées ces dernières années. Encore faut-il prendre les textes réglementaires qui permettent de les appliquer, organiser les contrôles et sanctionner ceux qui les contournent.",
+      "retweeted_author": "SebLecornu",
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/gouvernementFR/status/2137485466190434525"
+    },
+    {
+      "number": 277,
+      "id": "2137485423782092898",
+      "created_at": "2026-12-28T09:46:52.000Z",
+      "author": "Thinker_View",
+      "author_name": "ThinkerView",
+      "type": "retweet",
+      "text": "L’action du Salvador en Haïti devrait être saluée par toute la presse mondiale. Ça fonctionne.\nBukele agit sans arrière-pensée, parce que quelqu’un doit aider le peuple Haitien et qu’il est en mesure de le faire. \nLes haïtiens ne s’y trompent pas, eux.",
+      "retweeted_author": "SebGouspillou",
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/Thinker_View/status/2137485423782092898"
+    },
+    {
+      "number": 276,
+      "id": "2137485422615797972",
+      "created_at": "2026-12-28T09:46:51.000Z",
+      "author": "LePoint",
+      "author_name": "Le Point",
+      "type": "tweet",
+      "text": "Jean-Luc Mélenchon bénéficie de la capitalisation grâce à sa retraite de sénateur, mais ne la recommande pas aux Français. Un paradoxe d’autant plus regrettable qu’elle pourrait financer les retraites tout en diffusant la richesse au plus grand nombre.\n\n➡️ https://l.lepoint.fr/pzU",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/LePoint/status/2137485422615797972"
+    },
+    {
+      "number": 275,
+      "id": "2137485172270305722",
+      "created_at": "2026-12-28T09:45:52.000Z",
+      "author": "_LesPatriotes",
+      "author_name": "Les Patriotes",
+      "type": "retweet",
+      "text": "[Retrouvez le DIRECT intégral de Florian PHILIPPOT (27/12/26) sur https://youtu.be/yI0-XL42Yl8]",
+      "retweeted_author": "FrancoisDESCAM7",
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/_LesPatriotes/status/2137485172270305722"
+    },
+    {
+      "number": 274,
+      "id": "2137485152909676980",
+      "created_at": "2026-12-28T09:45:47.000Z",
+      "author": "_LesPatriotes",
+      "author_name": "Les Patriotes",
+      "type": "retweet",
+      "text": "💥DISSOLUTION DE L’ARCOM !\n🫵Ceux qui vous disent vouloir dissoudre l’ARCOM mais qui ne veulent pas quitter l’UE vous mentent !\n\n[Retrouvez le DIRECT intégral de Florian PHILIPPOT (27/12/26) sur https://youtu.be/yI0-XL42Yl8]",
+      "retweeted_author": "FrancoisDESCAM7",
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/_LesPatriotes/status/2137485152909676980"
+    },
+    {
+      "number": 273,
+      "id": "2137485137743126967",
+      "created_at": "2026-12-28T09:45:44.000Z",
+      "author": "_LesPatriotes",
+      "author_name": "Les Patriotes",
+      "type": "retweet",
+      "text": "😶 Est-ce qu’on peut négocier avec la Commission Européenne ?\n\n[Retrouvez le DIRECT intégral de Florian PHILIPPOT (27/12/26) sur https://youtu.be/yI0-XL42Yl8]",
+      "retweeted_author": "FrancoisDESCAM7",
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/_LesPatriotes/status/2137485137743126967"
+    },
+    {
+      "number": 272,
+      "id": "2137485114707976548",
+      "created_at": "2026-12-28T09:45:38.000Z",
+      "author": "_LesPatriotes",
+      "author_name": "Les Patriotes",
+      "type": "retweet",
+      "text": "🤔LE RACIALISME LÉGAL ?\nL’ARCOM compte désormais les blancs et les non-blancs à l’antenne !🤦‍♂️\n\n🫵Elle ferait mieux de compter la seule diversité qui intéresse les gens : la diversité d’opinions ! \n➡️DISSOLUTION DE L’ARCOM !\n\n(En commentaire : Lien du DIRECT F. PHILIPPOT 27/12/26)",
+      "retweeted_author": "FrancoisDESCAM7",
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/_LesPatriotes/status/2137485114707976548"
+    },
+    {
+      "number": 271,
+      "id": "2137485082981957633",
+      "created_at": "2026-12-28T09:45:30.000Z",
+      "author": "_LesPatriotes",
+      "author_name": "Les Patriotes",
+      "type": "retweet",
+      "text": "Au 1er janvier, l'Union européenne cesse d'importer le GNL russe. Elle franchit ce cap avec des stocks de gaz remplis à 55 % (contre 67 % il y a un an), au plus bas pour la saison depuis 2011, et un détroit d'Ormuz toujours perturbé...\n\nMais rassurez-vous : la Commission se dit «",
+      "retweeted_author": "alainavello",
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/_LesPatriotes/status/2137485082981957633"
+    },
+    {
+      "number": 270,
+      "id": "2137485043362619828",
+      "created_at": "2026-12-28T09:45:21.000Z",
+      "author": "NiceProvenceInf",
+      "author_name": "Nice Provence Info",
+      "type": "tweet",
+      "text": "L’Euro numérique : la nouvelle chimère européenne vouée à l’échec\nFinalement ces pirates font une bonne action\nhttps://nice-provence.info/2026/12/28/bce-recommande-ouvertement-toujours-garder-argent-especes/",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/NiceProvenceInf/status/2137485043362619828"
+    },
+    {
+      "number": 269,
+      "id": "2137484888878338498",
+      "created_at": "2026-12-28T09:44:44.000Z",
+      "author": "Frontieresmedia",
+      "author_name": "Frontières",
+      "type": "tweet",
+      "text": "Palmarès 2026 des personnalités préférées des Français par le JDD : Marine Le Pen arrive en tête des responsables politiques.",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/Frontieresmedia/status/2137484888878338498"
+    },
+    {
+      "number": 268,
+      "id": "2137484726172610703",
+      "created_at": "2026-12-28T09:44:05.000Z",
+      "author": "SudRadio",
+      "author_name": "Sud Radio",
+      "type": "tweet",
+      "text": "💶 Comment redonner du pouvoir d’achat aux Français ?\n\n🗣️ @Rihan_Cypel au micro de @stephdemuru : « Il faut plus d’impôts pour les ultra-riches, lutter contre les dépenses publiques inutiles et instaurer des réformes structurelles. »\n\n🎙️ https://SudRadio.fr",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/SudRadio/status/2137484726172610703"
+    },
+    {
+      "number": 267,
+      "id": "2137484687803072747",
+      "created_at": "2026-12-28T09:43:56.000Z",
+      "author": "CNEWS",
+      "author_name": "CNEWS",
+      "type": "tweet",
+      "text": "Cuba :  «En France, ça peut devenir un enjeu politique présidentiel», estime Jean-Christophe Gallien, politologue, dans #HDPros\n\nToute l'info est à retrouver sur https://cnews.fr",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/CNEWS/status/2137484687803072747"
+    },
     {
       "number": 266,
       "id": "2137484105910518137",
@@ -13529,305 +14061,138 @@
       "lang": "fr",
       "url": "https://x.com/Causeur/status/2137126714140459315",
       "number": 309
-    },
-    {
-      "id": "2137126473307750504",
-      "created_at": "2026-12-27T10:00:31.000Z",
-      "author": "Le_Figaro",
-      "author_name": "Le Figaro",
-      "type": "tweet",
-      "text": "286.000 hommes en service militaire pour 2027. → https://l.lefigaro.fr/vBW7",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/Le_Figaro/status/2137126473307750504",
-      "number": 308
-    },
-    {
-      "id": "2137126432497082575",
-      "created_at": "2026-12-27T10:00:22.000Z",
-      "author": "Cercle_Aristote",
-      "author_name": "Cercle Aristote",
-      "type": "quote",
-      "text": "La question n’est pas souvent posée. Et elle fait bégayer 😅\n\nC’est l’histoire de la bonne et mauvaise invasion.",
-      "retweeted_author": null,
-      "quoted_author": "DariusRochebin",
-      "quoted_text": "Pour l’invasion de l’Irak, pourquoi les dirigeants européens n’ont jamais demandé de sanctions contre les USA?\n\nÉcouter les avis: différence du fait? lâcheté? ou double standard, après tout réaliste, sous l’habillage des grands principes? \n\nT.Breton et P.Servent s’exprimaient:",
-      "lang": "fr",
-      "url": "https://x.com/Cercle_Aristote/status/2137126432497082575",
-      "number": 307
-    },
-    {
-      "id": "2137126359474299307",
-      "created_at": "2026-12-27T10:00:04.000Z",
-      "author": "afpfr",
-      "author_name": "Agence France-Presse",
-      "type": "tweet",
-      "text": "🇨🇺🇺🇸 Sur fond de spéculations autour d'une intervention militaire à Cuba, les États-Unis ont déployé au moins 22 avions ravitailleurs en Floride, près de l'île, selon une analyse de l'AFP. Le président cubain a juré que son pays ne se rendrait pas.\n\n➡️ https://u.afp.com/StUy",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/afpfr/status/2137126359474299307",
-      "number": 306
-    },
-    {
-      "id": "2137125860784390637",
-      "created_at": "2026-12-27T09:58:05.000Z",
-      "author": "le_Parisien",
-      "author_name": "Le Parisien",
-      "type": "tweet",
-      "text": "Interdiction de fêter Noël même pour les touristes : les Maldives rétropédalent après la colère des États-Unis\n➡️ https://l.leparisien.fr/bOr4",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/le_Parisien/status/2137125860784390637",
-      "number": 305
-    },
-    {
-      "id": "2137125497457025348",
-      "created_at": "2026-12-27T09:56:39.000Z",
-      "author": "BonneDroite",
-      "author_name": "Une Bonne Droite 🥊",
-      "type": "quote",
-      "text": "Prochainement : \n\n« J'avais dit qu'il faudrait réduire l'immigration, euh, réduire l'augmentation de l'immigration, pardon, mais malheureusement, les besoins de nos entreprises ne le permettront pas. »",
-      "retweeted_author": null,
-      "quoted_author": "Actu_NP",
-      "quoted_text": "🚨 David Lisnard recule sur la privatisation de l’audiovisuel public : « J’avais dit qu’il faudrait privatiser France Télévisions, euh, France 2, pardon, mais malheureusement, le marché de la publicité ne le permettra pas. »",
-      "lang": "fr",
-      "url": "https://x.com/BonneDroite/status/2137125497457025348",
-      "number": 304
-    },
-    {
-      "id": "2137125416527618444",
-      "created_at": "2026-12-27T09:56:19.000Z",
-      "author": "dannyconversano",
-      "author_name": "Daniel Conversano ⏩ e/acc 🚀",
-      "type": "quote",
-      "text": "Parce que personne n'y croit. \nNi les Noirs, ni les nationalistes. Personne.\nLa Le Corre ne nous fera pas croire qu'elle écoute du Nakamura jusqu'au bout de la nuit en s'éclatant ! C'est cette hypocrisie qui est dénoncée. Cette volonté de montrer qu'on est ouvert à l'autre qui",
-      "retweeted_author": null,
-      "quoted_author": "Eynaud_Marc",
-      "quoted_text": "Une journaliste dit « j’aime bien écouter Kaaris et Aya Nakamura ». Ce qui est son droit le plus strict, \nUne influenceuse déclare un 25 décembre : « elle suce des rappeurs africains ».\nImmense fatigue.",
-      "lang": "fr",
-      "url": "https://x.com/dannyconversano/status/2137125416527618444",
-      "number": 303
-    },
-    {
-      "id": "2137125334512484737",
-      "created_at": "2026-12-27T09:56:00.000Z",
-      "author": "Tocsin_Media",
-      "author_name": "Tocsin",
-      "type": "tweet",
-      "text": "👼 « En Égypte, des milliers de musulmans auraient vu apparaître la Vierge Marie ! »\n\n✝️ « Quand les musulmans ont des apparitions, ils ne voient pas Mahomet, ils voient Jésus ou Marie. En 1968, il y a eu pendant trois ans une apparition sur une église copte. Les premiers à voir",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/Tocsin_Media/status/2137125334512484737",
-      "number": 302
-    },
-    {
-      "id": "2137125050507542784",
-      "created_at": "2026-12-27T09:54:52.000Z",
-      "author": "jon_delorraine",
-      "author_name": "Jon De Lorraine",
-      "type": "tweet",
-      "text": "Privatiser France 2 ? David Lisnard l'avait dit. Finalement, non : le marché publicitaire ne le permettrait pas. Il propose désormais de fermer des chaînes.\n\nMais en quoi avoir moins de chaînes garantit-il plus de pluralisme sur celles qui restent ? On peut diviser le budget de",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/jon_delorraine/status/2137125050507542784",
-      "number": 301
-    },
-    {
-      "id": "2137124880290050189",
-      "created_at": "2026-12-27T09:54:11.000Z",
-      "author": "ArtemisInfos",
-      "author_name": "Artemis",
-      "type": "tweet",
-      "text": "📺 David Lisnard (@davidlisnard) renonce à privatiser France 2.\n\nSon argument : le marché publicitaire ne pourrait pas absorber la vente. Sauf qu'Oddo BHF citait déjà une privatisation limitée à France 2 parmi les options possibles, et qu'aucune étude chiffrée ne démontre",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/ArtemisInfos/status/2137124880290050189",
-      "number": 300
-    },
-    {
-      "id": "2137124610219159751",
-      "created_at": "2026-12-27T09:53:07.000Z",
-      "author": "_LesPatriotes",
-      "author_name": "Les Patriotes",
-      "type": "retweet",
-      "text": "@DariusRochebin Le BREXIT devait être une catastrophe... or on découvre que le seul pays qui a quitté l'UE est sur le point de dépasser ceux qui y restent!\nJe défends le FREXIT, alors je voterai en 2027 pour le frexiteur Florian PHILIPPOT, qui a démissionné du RN devenu anti FREXIT en 2017!",
-      "retweeted_author": "LaureAngeOrange",
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/_LesPatriotes/status/2137124610219159751",
-      "number": 299
-    },
-    {
-      "id": "2137124392370839597",
-      "created_at": "2026-12-27T09:52:15.000Z",
-      "author": "leparisien_pol",
-      "author_name": "Le Parisien | politique",
-      "type": "tweet",
-      "text": "Présidentielle 2027 : pourquoi Bruno Retailleau n’a pas rejoint David Lisnard https://l.leparisien.fr/aCDq",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/leparisien_pol/status/2137124392370839597",
-      "number": 298
-    },
-    {
-      "id": "2137124314918858954",
-      "created_at": "2026-12-27T09:51:57.000Z",
-      "author": "f_philippot",
-      "author_name": "Florian Philippot",
-      "type": "quote",
-      "text": "Et maintenant Cuba ?! 🤦🏻‍♂️\nIl serait temps que les États-Unis arrêtent un peu toutes ces dingueries. \n\nTrump a déjà été lourdement sanctionné par les électeurs suite à la trahison de sa promesse de paix : ça suffit !",
-      "retweeted_author": null,
-      "quoted_author": "franceinfo",
-      "quoted_text": "Les Etats-Unis déploient des avions près de Cuba, le président cubain avertit que le pays ne se rendra pas en cas d' agression américaine https://l.franceinfo.fr/fhO",
-      "lang": "fr",
-      "url": "https://x.com/f_philippot/status/2137124314918858954",
-      "number": 297
-    },
-    {
-      "id": "2137123758800257195",
-      "created_at": "2026-12-27T09:49:44.000Z",
-      "author": "LePoint",
-      "author_name": "Le Point",
-      "type": "tweet",
-      "text": "« On s’est fait jeter » : \n\n➡️ https://l.lepoint.fr/PWJ",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/LePoint/status/2137123758800257195",
-      "number": 296
-    },
-    {
-      "id": "2137123583293899095",
-      "created_at": "2026-12-27T09:49:02.000Z",
-      "author": "leJDD",
-      "author_name": "Le JDD",
-      "type": "tweet",
-      "text": "Maroc : interpellation du rappeur Maes, suspecté d'avoir commandité des assassinats en Île-de-France https://ow.ly/R21x106LWnG",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/leJDD/status/2137123583293899095",
-      "number": 295
-    },
-    {
-      "id": "2137123080480645149",
-      "created_at": "2026-12-27T09:47:02.000Z",
-      "author": "BVoltaire",
-      "author_name": "Boulevard Voltaire",
-      "type": "tweet",
-      "text": "Serbie : une élection présidentielle sous tension... internationale | Par Vincent Arbarétier\nAvec cette élection, la Serbie, une fois encore, est à la croisée de son destin. \n \nhttps://www.bvoltaire.fr/serbie-une-election-presidentielle-sous-tension-internationale/",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/BVoltaire/status/2137123080480645149",
-      "number": 294
-    },
-    {
-      "id": "2137122816382120257",
-      "created_at": "2026-12-27T09:45:59.000Z",
-      "author": "BonneDroite",
-      "author_name": "Une Bonne Droite 🥊",
-      "type": "tweet",
-      "text": "Quand tu dis à ta cousine gauchiste que tu as mis le livre de Mélenchon qu'elle t'a offert au feu :",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/BonneDroite/status/2137122816382120257",
-      "number": 293
-    },
-    {
-      "id": "2137122689525469296",
-      "created_at": "2026-12-27T09:45:29.000Z",
-      "author": "KbgStream",
-      "author_name": "Kroc Blanc",
-      "type": "quote",
-      "text": "PTDR, ce type n’a pas l’ombre d’une demi-couille.\n\nAprès, perso, je garderais les chaînes rentables du service public audiovisuel pour en faire des outils de propagande réac et méritocratique.",
-      "retweeted_author": null,
-      "quoted_author": "Mileistesfr",
-      "quoted_text": "Dramatique.\n\nLisnard renonce à la privatisation de France Télévision et Radio France.\n\nLisnard a remplacé la tronçonneuse par une cuillère en plastique depuis que les médias l'ont adoubé.\n\nÇa sera donc une énième élection avec 100% de candidats étatistes.\n\nPauvre France.",
-      "lang": "fr",
-      "url": "https://x.com/KbgStream/status/2137122689525469296",
-      "number": 292
-    },
-    {
-      "id": "2137122676061704692",
-      "created_at": "2026-12-27T09:45:26.000Z",
-      "author": "alainpaulweber",
-      "author_name": "Alain Weber",
-      "type": "tweet",
-      "text": "Ils cassent, nous payons !\n\nNous n’avons rien brûlé, tien pillé, rien cassé, mais nous allons payer. \n\nNous recevrons la facture.\n\nÀ partir du 1er janvier, 0,8 % de plus est prévu sur les assurances habitation, auto et professionnelles. \n\nQuelques 400 millions d'euros par an pour",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/alainpaulweber/status/2137122676061704692",
-      "number": 291
-    },
-    {
-      "id": "2137122521577111793",
-      "created_at": "2026-12-27T09:44:49.000Z",
-      "author": "TribunePop23",
-      "author_name": "Tribune Populaire🌐",
-      "type": "tweet",
-      "text": "🎙️🇫🇷 Mardi 29 décembre, de 20h à minuit, on se retrouve pour le grand live de fin d'année !\n\nChaque invité viendra raconter l'événement qui l'a le plus marqué en 2026, puis on débattra de cette année hors norme. 4h de direct, en libre antenne.\n\n🔴 En direct sur YouTube, X et",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/TribunePop23/status/2137122521577111793",
-      "number": 290
-    },
-    {
-      "id": "2137122073080209845",
-      "created_at": "2026-12-27T09:43:02.000Z",
-      "author": "leJDD",
-      "author_name": "Le JDD",
-      "type": "tweet",
-      "text": "Faure ne croit plus en Glucksmann, le vertige de David Lisnard... Les indiscrets du JDD https://ow.ly/vzxB106LWnA",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/leJDD/status/2137122073080209845",
-      "number": 289
-    },
-    {
-      "id": "2137121868704256004",
-      "created_at": "2026-12-27T09:42:13.000Z",
-      "author": "le_Parisien",
-      "author_name": "Le Parisien",
-      "type": "tweet",
-      "text": "🔵INFO LE PARISIEN | Légitime défense pour le parquet de Nanterre, le geste de l’agent qui a provoqué la chute d’un jeune homme de 19 ans sous le RER est volontaire, d’après la juge d’instruction\n\n➡️ https://l.leparisien.fr/kKld",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/le_Parisien/status/2137121868704256004",
-      "number": 288
     }
   ],
   "links": {
-    "https://l.lepoint.fr/YF8": {
+    "https://l.lefigaro.fr/hG0G": {
       "attempts": 1,
+      "done": false,
+      "article": null
+    },
+    "https://mrf.lu/Gc2_c": {
+      "attempts": 1,
+      "done": true,
+      "article": {
+        "url": "https://www.cnews.fr/france/2026-12-28/impots-doit-declarer-largent-recu-noel-1979743",
+        "media": "CNEWS",
+        "title": "Impôts : doit-on déclarer l’argent reçu à Noël ?",
+        "description": "A Noël, de nombreuses personnes reçoivent de l’argent en guide de cadeau. Mais cette somme doit-elle être déclarée aux autorités fiscales ? On fait le point.",
+        "published_at": "2026-12-28T08:42:36+01:00"
+      }
+    },
+    "https://l.leparisien.fr/7WGN": {
+      "attempts": 1,
+      "done": false,
+      "article": null
+    },
+    "https://SudRadio.fr": {
+      "attempts": 1,
+      "done": true,
+      "article": null
+    },
+    "https://l.leparisien.fr/Gg0p": {
+      "attempts": 1,
+      "done": false,
+      "article": null
+    },
+    "https://u.afp.com/Stwh": {
+      "attempts": 1,
+      "done": false,
+      "article": null
+    },
+    "https://ow.ly/xc49106LXE1": {
+      "attempts": 1,
+      "done": true,
+      "article": {
+        "url": "https://www.lejdd.fr/International/frappe-sur-cuba-donald-trump-menace-dune-attaque-bien-plus-puissante-en-cas-de-represailles-192387",
+        "media": "lejdd.fr",
+        "title": "",
+        "description": "",
+        "published_at": null
+      }
+    },
+    "https://ow.ly/Qnrm106LXE0": {
+      "attempts": 1,
+      "done": true,
+      "article": {
+        "url": "https://www.lejdd.fr/politique/nos-impots-nont-pas-vocation-a-financer-la-propagande-lisnard-precise-son-projet-pour-laudiovisuel-public-192381",
+        "media": "lejdd.fr",
+        "title": "",
+        "description": "",
+        "published_at": null
+      }
+    },
+    "https://ow.ly/qtze106LXCY": {
+      "attempts": 1,
+      "done": true,
+      "article": {
+        "url": "https://www.lejdd.fr/Societe/guerre-civile-pourquoi-deux-specialistes-de-la-securite-redoutent-un-embrasement-de-la-france-192237",
+        "media": "lejdd.fr",
+        "title": "",
+        "description": "",
+        "published_at": null
+      }
+    },
+    "https://l.lepoint.fr/Zas": {
+      "attempts": 1,
+      "done": false,
+      "article": null
+    },
+    "https://ow.ly/7a8p106LXCU": {
+      "attempts": 1,
+      "done": true,
+      "article": {
+        "url": "https://www.europe1.fr/societe/disparition-de-joy-les-plongeurs-reprennent-leurs-recherches-1264486",
+        "media": "europe1.fr",
+        "title": "",
+        "description": "",
+        "published_at": null
+      }
+    },
+    "https://www.sudradio.fr/sud-radio/en-crise-le-batiment-redoute-50-000-emplois-detruits-dici-2027": {
+      "attempts": 1,
+      "done": true,
+      "article": {
+        "url": "https://www.sudradio.fr/sud-radio/en-crise-le-batiment-redoute-50-000-emplois-detruits-dici-2027",
+        "media": "Sud Radio",
+        "title": "En crise, le bâtiment redoute 50 000 emplois détruits d'ici ...",
+        "description": "Crise du BTP : la FFB prévoit 50 000 emplois perdus entre 2026 et 2027 et réclame un plan quinquennal pour le logement.",
+        "published_at": "2026-12-28T09:49:20+00:00"
+      }
+    },
+    "https://youtu.be/jKCfnl3phpU": {
+      "attempts": 1,
+      "done": true,
+      "article": null
+    },
+    "https://l.lepoint.fr/pzU": {
+      "attempts": 1,
+      "done": false,
+      "article": null
+    },
+    "https://youtu.be/yI0-XL42Yl8": {
+      "attempts": 1,
+      "done": true,
+      "article": null
+    },
+    "https://nice-provence.info/2026/12/28/bce-recommande-ouvertement-toujours-garder-argent-especes/": {
+      "attempts": 1,
+      "done": true,
+      "article": {
+        "url": "https://nice-provence.info/2026/12/28/bce-recommande-ouvertement-toujours-garder-argent-especes/",
+        "media": "Nice Provence Info",
+        "title": "L'Euro numérique : la nouvelle chimère européenne vouée à l'échec - Nice Provence Info",
+        "description": "Finalement ces pirates font une bonne action",
+        "published_at": "2026-12-28T10:29:25+01:00"
+      }
+    },
+    "https://cnews.fr": {
+      "attempts": 3,
+      "done": true,
+      "article": null
+    },
+    "https://l.lepoint.fr/YF8": {
+      "attempts": 2,
       "done": false,
       "article": null
     },
@@ -13853,7 +14218,7 @@
       "article": null
     },
     "https://l.leparisien.fr/2lHc": {
-      "attempts": 1,
+      "attempts": 2,
       "done": false,
       "article": null
     },
@@ -13869,8 +14234,8 @@
       }
     },
     "https://l.lefigaro.fr/QUeK": {
-      "attempts": 2,
-      "done": false,
+      "attempts": 3,
+      "done": true,
       "article": null
     },
     "https://mrf.lu/Gc2hL": {
@@ -13885,8 +14250,8 @@
       }
     },
     "https://l.lexpress.fr/YT0": {
-      "attempts": 2,
-      "done": false,
+      "attempts": 3,
+      "done": true,
       "article": null
     },
     "https://l.leparisien.fr/quWq": {
@@ -13899,11 +14264,6 @@
         "description": "",
         "published_at": null
       }
-    },
-    "https://SudRadio.fr": {
-      "attempts": 1,
-      "done": true,
-      "article": null
     },
     "https://www.sudradio.fr/sud-radio/retro-2026-leon-xiv-en-france-quatre-jours-depopee-et-une-parenthese-enchantee": {
       "attempts": 1,
@@ -13926,11 +14286,6 @@
         "description": "",
         "published_at": null
       }
-    },
-    "https://cnews.fr": {
-      "attempts": 3,
-      "done": true,
-      "article": null
     },
     "https://ow.ly/70VH106LXBB": {
       "attempts": 1,
@@ -13955,8 +14310,8 @@
       }
     },
     "https://l.valeursactuelles.com/eJb": {
-      "attempts": 2,
-      "done": false,
+      "attempts": 3,
+      "done": true,
       "article": null
     },
     "https://www.bvoltaire.fr/dix-films-de-noel-a-voir-ou-a-revoir/": {
@@ -18707,44 +19062,6 @@
         "title": "Younès, poussé sur les rails du RER à Nanterre : la juge écarte la légitime défense de l’agent RATP et le renvoie devant le tribunal",
         "description": "INFO LE PARISIEN. Légitime défense pour le parquet de Nanterre, le geste de l’agent qui a provoqué la chute d’un jeune homme de 19 ans sous",
         "published_at": "2026-12-27T10:14:59+01:00"
-      }
-    },
-    "https://go.rfi.fr/MWS": {
-      "attempts": 3,
-      "done": true,
-      "article": null
-    },
-    "https://ow.ly/hFwj106LWnw": {
-      "attempts": 1,
-      "done": true,
-      "article": {
-        "url": "https://www.europe1.fr/international/liban-israel-mene-de-nouvelles-frappes-dans-lest-du-pays-joseph-aoun-denonce-une-dangereuse-escalade-1264225",
-        "media": "europe1.fr",
-        "title": "",
-        "description": "",
-        "published_at": null
-      }
-    },
-    "https://ow.ly/Reh0106LWnl": {
-      "attempts": 1,
-      "done": true,
-      "article": {
-        "url": "https://www.europe1.fr/societe/epargne-retraite-ce-qui-change-des-lundi-pour-les-parents-denfants-handicapes-1264222",
-        "media": "Europe 1",
-        "title": "Épargne retraite : ce qui change dès lundi pour les parents d'enfants handicapés",
-        "description": "À partir de lundi, les parents d'un enfant à charge atteint d'une affection grave, d'un handicap ou victime d'un accident particulièrement grave pourront débloquer",
-        "published_at": "2026-12-27T10:31:24+01:00"
-      }
-    },
-    "https://ow.ly/zzVt106LWng": {
-      "attempts": 1,
-      "done": true,
-      "article": {
-        "url": "https://www.lejdd.fr/economie/moins-chere-et-made-in-france-comment-la-truite-fumee-fait-de-lombre-au-saumon-192219",
-        "media": "lejdd.fr",
-        "title": "",
-        "description": "",
-        "published_at": null
       }
     }
   }

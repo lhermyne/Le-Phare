@@ -3,9 +3,9 @@
   "edition": 20,
   "period_start": "2026-12-27T19:00:00.000Z",
   "period_end": "2026-12-28T19:00:00.000Z",
-  "generated_at": "2026-12-28T09:41:09.871Z",
-  "coverage": "Publications non couvertes du 28/12 de 10 h 41 à 20 h 00. Trous possibles : du 27/12 de 19 h 24 à 20 h 28.",
-  "post_count": 472,
+  "generated_at": "2026-12-28T10:01:01.616Z",
+  "coverage": "Publications non couvertes du 28/12 de 11 h 01 à 20 h 00. Trous possibles : du 27/12 de 19 h 24 à 20 h 28.",
+  "post_count": 510,
   "entries": [
     {
       "number": 969,
@@ -17,7 +17,7 @@
         969,
         210
       ],
-      "source_count": 7,
+      "source_count": 8,
       "story": 969,
       "posts": [
         {
@@ -73,7 +73,7 @@
         146,
         194
       ],
-      "source_count": 7,
+      "source_count": 8,
       "story": 969,
       "posts": [
         {
@@ -107,11 +107,43 @@
       ]
     },
     {
+      "number": 1015,
+      "aliases": [
+        215,
+        1015
+      ],
+      "source_count": 8,
+      "story": 969,
+      "posts": [
+        {
+          "account": "Boulevard Voltaire",
+          "published_at": "2026-12-28 09:39",
+          "url": "https://x.com/BVoltaire/status/2137468359570522239",
+          "role": "publication"
+        },
+        {
+          "account": "Agence France-Presse",
+          "published_at": "2026-12-28 10:53",
+          "url": "https://x.com/afpfr/status/2137487048068022407",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.bvoltaire.fr/breve-les-etats-unis-ont-bombarde-cuba/",
+          "media": "Boulevard Voltaire",
+          "title": "[BRÈVE] Les États-Unis ont bombardé Cuba - Boulevard Voltaire",
+          "description": "Donald Trump a annoncé une frappe contre le « programme de drones et de missiles » cubains.",
+          "published_at": "2026-12-28T08:22:19+00:00"
+        }
+      ]
+    },
+    {
       "number": 221,
       "aliases": [
         221
       ],
-      "source_count": 7,
+      "source_count": 8,
       "story": 969,
       "posts": [
         {
@@ -122,6 +154,137 @@
         }
       ],
       "articles": []
+    },
+    {
+      "number": 85,
+      "aliases": [
+        85,
+        133
+      ],
+      "source_count": 5,
+      "story": 85,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-28 07:04",
+          "url": "https://x.com/CNEWS/status/2137429391135191447",
+          "role": "publication"
+        },
+        {
+          "account": "Le Figaro",
+          "published_at": "2026-12-28 08:19",
+          "url": "https://x.com/Le_Figaro/status/2137448256032346563",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.cnews.fr/monde/2026-12-28/crise-entre-cuba-et-les-etats-unis-la-havane-clame-son-droit-legitime-se-defendre",
+          "media": "cnews.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 935,
+      "aliases": [
+        935,
+        99,
+        101
+      ],
+      "source_count": 5,
+      "story": 85,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-28 07:25",
+          "url": "https://x.com/le_Parisien/status/2137434762830627231",
+          "role": "publication"
+        },
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-28 07:34",
+          "url": "https://x.com/Europe1/status/2137436898377261132",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2026-12-28 07:37",
+          "url": "https://x.com/leparisien_pol/status/2137437831006175418",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/international/cuba-souligne-son-droit-legitime-a-se-defendre-et-dement-menacer-les-etats-unis-1264414",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        },
+        {
+          "url": "https://www.leparisien.fr/international/etats-unis/vers-une-incursion-americaine-a-cuba-la-havane-souligne-son-droit-legitime-a-se-defendre-et-dement-menacer-washington-28-12-2026-23JHIGOYHZHPBDXA63WDGLLNCQ.php",
+          "media": "leparisien.fr",
+          "title": "Vers une incursion américaine à Cuba ? La Havane souligne son « droit légitime » à se défendre et dément menacer Washington",
+          "description": "Les États-Unis se prépareraient à une incursion à Cuba, selon plusieurs médias américains. Le chef de la diplomatie cubaine Bruno Rodriguez",
+          "published_at": "2026-12-28T06:23:13+01:00"
+        }
+      ]
+    },
+    {
+      "number": 974,
+      "aliases": [
+        156,
+        962,
+        974,
+        1013
+      ],
+      "source_count": 5,
+      "story": 85,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-28 08:38",
+          "url": "https://x.com/le_Parisien/status/2137453108070375612",
+          "role": "publication"
+        },
+        {
+          "account": "Le Figaro",
+          "published_at": "2026-12-28 09:00",
+          "url": "https://x.com/Le_Figaro/status/2137458664990773746",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2026-12-28 09:30",
+          "url": "https://x.com/leparisien_pol/status/2137466095351263313",
+          "role": "publication"
+        },
+        {
+          "account": "Le JDD",
+          "published_at": "2026-12-28 10:53",
+          "url": "https://x.com/leJDD/status/2137486992698986807",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/international/direct-frappe-americaine-a-cuba-trump-menace-lile-dune-attaque-bien-plus-puissante-en-cas-de-riposte-28-12-2026-3DTHKD52JZGETL3S57VM3NYMQY.php",
+          "media": "leparisien.fr",
+          "title": "DIRECT. Frappe des États-Unis à Cuba : pas de nouvelle attaque prévue, indique Donald Trump au Wall Street Journal",
+          "description": "Face aux menaces de frappes des États-Unis, La Havane avait revendiqué dimanche le «droit légitime» à se défendre face à une éventuelle inte",
+          "published_at": "2026-12-28T08:33:28+01:00"
+        },
+        {
+          "url": "https://www.lejdd.fr/International/frappe-sur-cuba-donald-trump-menace-dune-attaque-bien-plus-puissante-en-cas-de-represailles-192387",
+          "media": "lejdd.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
     },
     {
       "number": 875,
@@ -208,123 +371,6 @@
           "title": "Radomir Saičić, le nationaliste orthodoxe porté à la présidence par les étudiants serbes",
           "description": "PORTRAIT - Le premier tour du scrutin a eu lieu ce dimanche en Serbie. Ce professeur d’université, fervent orthodoxe et nationaliste, a remporté la présidentielle dès le premier tour.",
           "published_at": "2026-12-27T22:19:04+01:00"
-        }
-      ]
-    },
-    {
-      "number": 85,
-      "aliases": [
-        85,
-        133
-      ],
-      "source_count": 4,
-      "story": 85,
-      "posts": [
-        {
-          "account": "CNEWS",
-          "published_at": "2026-12-28 07:04",
-          "url": "https://x.com/CNEWS/status/2137429391135191447",
-          "role": "publication"
-        },
-        {
-          "account": "Le Figaro",
-          "published_at": "2026-12-28 08:19",
-          "url": "https://x.com/Le_Figaro/status/2137448256032346563",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.cnews.fr/monde/2026-12-28/crise-entre-cuba-et-les-etats-unis-la-havane-clame-son-droit-legitime-se-defendre",
-          "media": "cnews.fr",
-          "title": "",
-          "description": "",
-          "published_at": null
-        }
-      ]
-    },
-    {
-      "number": 935,
-      "aliases": [
-        935,
-        99,
-        101
-      ],
-      "source_count": 4,
-      "story": 85,
-      "posts": [
-        {
-          "account": "Le Parisien",
-          "published_at": "2026-12-28 07:25",
-          "url": "https://x.com/le_Parisien/status/2137434762830627231",
-          "role": "publication"
-        },
-        {
-          "account": "Europe 1",
-          "published_at": "2026-12-28 07:34",
-          "url": "https://x.com/Europe1/status/2137436898377261132",
-          "role": "publication"
-        },
-        {
-          "account": "Le Parisien | politique",
-          "published_at": "2026-12-28 07:37",
-          "url": "https://x.com/leparisien_pol/status/2137437831006175418",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.europe1.fr/international/cuba-souligne-son-droit-legitime-a-se-defendre-et-dement-menacer-les-etats-unis-1264414",
-          "media": "europe1.fr",
-          "title": "",
-          "description": "",
-          "published_at": null
-        },
-        {
-          "url": "https://www.leparisien.fr/international/etats-unis/vers-une-incursion-americaine-a-cuba-la-havane-souligne-son-droit-legitime-a-se-defendre-et-dement-menacer-washington-28-12-2026-23JHIGOYHZHPBDXA63WDGLLNCQ.php",
-          "media": "leparisien.fr",
-          "title": "Vers une incursion américaine à Cuba ? La Havane souligne son « droit légitime » à se défendre et dément menacer Washington",
-          "description": "Les États-Unis se prépareraient à une incursion à Cuba, selon plusieurs médias américains. Le chef de la diplomatie cubaine Bruno Rodriguez",
-          "published_at": "2026-12-28T06:23:13+01:00"
-        }
-      ]
-    },
-    {
-      "number": 974,
-      "aliases": [
-        156,
-        962,
-        974
-      ],
-      "source_count": 4,
-      "story": 85,
-      "posts": [
-        {
-          "account": "Le Parisien",
-          "published_at": "2026-12-28 08:38",
-          "url": "https://x.com/le_Parisien/status/2137453108070375612",
-          "role": "publication"
-        },
-        {
-          "account": "Le Figaro",
-          "published_at": "2026-12-28 09:00",
-          "url": "https://x.com/Le_Figaro/status/2137458664990773746",
-          "role": "publication"
-        },
-        {
-          "account": "Le Parisien | politique",
-          "published_at": "2026-12-28 09:30",
-          "url": "https://x.com/leparisien_pol/status/2137466095351263313",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.leparisien.fr/international/direct-frappe-americaine-a-cuba-trump-menace-lile-dune-attaque-bien-plus-puissante-en-cas-de-riposte-28-12-2026-3DTHKD52JZGETL3S57VM3NYMQY.php",
-          "media": "leparisien.fr",
-          "title": "DIRECT. Frappe des États-Unis à Cuba : pas de nouvelle attaque prévue, indique Donald Trump au Wall Street Journal",
-          "description": "Face aux menaces de frappes des États-Unis, La Havane avait revendiqué dimanche le «droit légitime» à se défendre face à une éventuelle inte",
-          "published_at": "2026-12-28T08:33:28+01:00"
         }
       ]
     },
@@ -1225,6 +1271,82 @@
       "articles": []
     },
     {
+      "number": 203,
+      "aliases": [
+        203
+      ],
+      "source_count": 2,
+      "story": 203,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-28 09:22",
+          "url": "https://x.com/Europe1/status/2137464160644444531",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 267,
+      "aliases": [
+        267
+      ],
+      "source_count": 2,
+      "story": 203,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-28 10:43",
+          "url": "https://x.com/CNEWS/status/2137484687803072747",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 214,
+      "aliases": [
+        214
+      ],
+      "source_count": 2,
+      "story": 214,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-28 09:37",
+          "url": "https://x.com/CNEWS/status/2137468003864236528",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.cnews.fr/france/2026-12-28/presidentielle-2027-septennat-ordonnances-comment-david-lisnard-compte-gouverner",
+          "media": "CNEWS",
+          "title": "Présidentielle 2027 : septennat, ordonnances... Comment David Lisnard compte gouverner la France",
+          "description": "David Lisnard a détaillé ce lundi quelques-unes de ses méthodes pour gouverner la France en cas de victoire le 25 avril prochain.",
+          "published_at": "2026-12-28T09:19:11+01:00"
+        }
+      ]
+    },
+    {
+      "number": 1021,
+      "aliases": [
+        1021
+      ],
+      "source_count": 2,
+      "story": 214,
+      "posts": [
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2026-12-28 10:58",
+          "url": "https://x.com/leparisien_pol/status/2137488384843210962",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
       "number": 228,
       "aliases": [
         228
@@ -1253,6 +1375,40 @@
           "account": "Europe 1",
           "published_at": "2026-12-28 10:26",
           "url": "https://x.com/Europe1/status/2137480294659686742",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 239,
+      "aliases": [
+        239
+      ],
+      "source_count": 2,
+      "story": 239,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-28 10:10",
+          "url": "https://x.com/CNEWS/status/2137476179590353310",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1010,
+      "aliases": [
+        1010
+      ],
+      "source_count": 2,
+      "story": 239,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-28 10:53",
+          "url": "https://x.com/Europe1/status/2137486980342522344",
           "role": "publication"
         }
       ],
@@ -5475,23 +5631,6 @@
       ]
     },
     {
-      "number": 203,
-      "aliases": [
-        203
-      ],
-      "source_count": 1,
-      "story": 203,
-      "posts": [
-        {
-          "account": "Europe 1",
-          "published_at": "2026-12-28 09:22",
-          "url": "https://x.com/Europe1/status/2137464160644444531",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
       "number": 963,
       "aliases": [
         963
@@ -5672,56 +5811,6 @@
           "title": "",
           "description": "",
           "published_at": null
-        }
-      ]
-    },
-    {
-      "number": 214,
-      "aliases": [
-        214
-      ],
-      "source_count": 1,
-      "story": 214,
-      "posts": [
-        {
-          "account": "CNEWS",
-          "published_at": "2026-12-28 09:37",
-          "url": "https://x.com/CNEWS/status/2137468003864236528",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.cnews.fr/france/2026-12-28/presidentielle-2027-septennat-ordonnances-comment-david-lisnard-compte-gouverner",
-          "media": "CNEWS",
-          "title": "Présidentielle 2027 : septennat, ordonnances... Comment David Lisnard compte gouverner la France",
-          "description": "David Lisnard a détaillé ce lundi quelques-unes de ses méthodes pour gouverner la France en cas de victoire le 25 avril prochain.",
-          "published_at": "2026-12-28T09:19:11+01:00"
-        }
-      ]
-    },
-    {
-      "number": 215,
-      "aliases": [
-        215
-      ],
-      "source_count": 1,
-      "story": 215,
-      "posts": [
-        {
-          "account": "Boulevard Voltaire",
-          "published_at": "2026-12-28 09:39",
-          "url": "https://x.com/BVoltaire/status/2137468359570522239",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.bvoltaire.fr/breve-les-etats-unis-ont-bombarde-cuba/",
-          "media": "Boulevard Voltaire",
-          "title": "[BRÈVE] Les États-Unis ont bombardé Cuba - Boulevard Voltaire",
-          "description": "Donald Trump a annoncé une frappe contre le « programme de drones et de missiles » cubains.",
-          "published_at": "2026-12-28T08:22:19+00:00"
         }
       ]
     },
@@ -6050,23 +6139,6 @@
           "published_at": null
         }
       ]
-    },
-    {
-      "number": 239,
-      "aliases": [
-        239
-      ],
-      "source_count": 1,
-      "story": 239,
-      "posts": [
-        {
-          "account": "CNEWS",
-          "published_at": "2026-12-28 10:10",
-          "url": "https://x.com/CNEWS/status/2137476179590353310",
-          "role": "publication"
-        }
-      ],
-      "articles": []
     },
     {
       "number": 250,
@@ -6517,6 +6589,352 @@
           "account": "Le JDD",
           "published_at": "2026-12-28 10:41",
           "url": "https://x.com/leJDD/status/2137484105910518137",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 268,
+      "aliases": [
+        268
+      ],
+      "source_count": 1,
+      "story": 268,
+      "posts": [
+        {
+          "account": "Sud Radio",
+          "published_at": "2026-12-28 10:44",
+          "url": "https://x.com/SudRadio/status/2137484726172610703",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 269,
+      "aliases": [
+        269
+      ],
+      "source_count": 1,
+      "story": 269,
+      "posts": [
+        {
+          "account": "Frontières",
+          "published_at": "2026-12-28 10:44",
+          "url": "https://x.com/Frontieresmedia/status/2137484888878338498",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 276,
+      "aliases": [
+        276
+      ],
+      "source_count": 1,
+      "story": 276,
+      "posts": [
+        {
+          "account": "Le Point",
+          "published_at": "2026-12-28 10:46",
+          "url": "https://x.com/LePoint/status/2137485422615797972",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 277,
+      "aliases": [
+        277
+      ],
+      "source_count": 1,
+      "story": 277,
+      "posts": [
+        {
+          "account": "ThinkerView",
+          "published_at": "2026-12-28 10:46",
+          "url": "https://x.com/Thinker_View/status/2137485423782092898",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 284,
+      "aliases": [
+        284
+      ],
+      "source_count": 1,
+      "story": 284,
+      "posts": [
+        {
+          "account": "Cercle Aristote",
+          "published_at": "2026-12-28 10:50",
+          "url": "https://x.com/Cercle_Aristote/status/2137486246507114783",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 286,
+      "aliases": [
+        286
+      ],
+      "source_count": 1,
+      "story": 286,
+      "posts": [
+        {
+          "account": "Sud Radio",
+          "published_at": "2026-12-28 10:50",
+          "url": "https://x.com/SudRadio/status/2137486461351997767",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.sudradio.fr/sud-radio/en-crise-le-batiment-redoute-50-000-emplois-detruits-dici-2027",
+          "media": "Sud Radio",
+          "title": "En crise, le bâtiment redoute 50 000 emplois détruits d'ici ...",
+          "description": "Crise du BTP : la FFB prévoit 50 000 emplois perdus entre 2026 et 2027 et réclame un plan quinquennal pour le logement.",
+          "published_at": "2026-12-28T09:49:20+00:00"
+        }
+      ]
+    },
+    {
+      "number": 287,
+      "aliases": [
+        287
+      ],
+      "source_count": 1,
+      "story": 287,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-28 10:52",
+          "url": "https://x.com/Europe1/status/2137486809110020545",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/societe/disparition-de-joy-les-plongeurs-reprennent-leurs-recherches-1264486",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 1009,
+      "aliases": [
+        1009
+      ],
+      "source_count": 1,
+      "story": 1009,
+      "posts": [
+        {
+          "account": "Le Point",
+          "published_at": "2026-12-28 10:53",
+          "url": "https://x.com/LePoint/status/2137486966769758564",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1011,
+      "aliases": [
+        1011
+      ],
+      "source_count": 1,
+      "story": 1011,
+      "posts": [
+        {
+          "account": "Le JDD",
+          "published_at": "2026-12-28 10:53",
+          "url": "https://x.com/leJDD/status/2137486984314536321",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.lejdd.fr/Societe/guerre-civile-pourquoi-deux-specialistes-de-la-securite-redoutent-un-embrasement-de-la-france-192237",
+          "media": "lejdd.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 1012,
+      "aliases": [
+        1012
+      ],
+      "source_count": 1,
+      "story": 1012,
+      "posts": [
+        {
+          "account": "Le JDD",
+          "published_at": "2026-12-28 10:53",
+          "url": "https://x.com/leJDD/status/2137486990043943003",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.lejdd.fr/politique/nos-impots-nont-pas-vocation-a-financer-la-propagande-lisnard-precise-son-projet-pour-laudiovisuel-public-192381",
+          "media": "lejdd.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 1014,
+      "aliases": [
+        1014
+      ],
+      "source_count": 1,
+      "story": 1014,
+      "posts": [
+        {
+          "account": "Alain Weber",
+          "published_at": "2026-12-28 10:53",
+          "url": "https://x.com/alainpaulweber/status/2137487041545863522",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1016,
+      "aliases": [
+        1016
+      ],
+      "source_count": 1,
+      "story": 1016,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-28 10:53",
+          "url": "https://x.com/le_Parisien/status/2137487146290151531",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1017,
+      "aliases": [
+        1017
+      ],
+      "source_count": 1,
+      "story": 1017,
+      "posts": [
+        {
+          "account": "Sud Radio",
+          "published_at": "2026-12-28 10:54",
+          "url": "https://x.com/SudRadio/status/2137487250602762392",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1018,
+      "aliases": [
+        1018
+      ],
+      "source_count": 1,
+      "story": 1018,
+      "posts": [
+        {
+          "account": "Occidentis",
+          "published_at": "2026-12-28 10:55",
+          "url": "https://x.com/OccidentisMedia/status/2137487517653860587",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1019,
+      "aliases": [
+        1019
+      ],
+      "source_count": 1,
+      "story": 1019,
+      "posts": [
+        {
+          "account": "ThinkerView",
+          "published_at": "2026-12-28 10:57",
+          "url": "https://x.com/Thinker_View/status/2137488071595561195",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1022,
+      "aliases": [
+        1022
+      ],
+      "source_count": 1,
+      "story": 1022,
+      "posts": [
+        {
+          "account": "Une Bonne Droite 🥊",
+          "published_at": "2026-12-28 10:58",
+          "url": "https://x.com/BonneDroite/status/2137488417873137898",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1023,
+      "aliases": [
+        1023
+      ],
+      "source_count": 1,
+      "story": 1023,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-28 10:59",
+          "url": "https://x.com/CNEWS/status/2137488667107111127",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.cnews.fr/france/2026-12-28/impots-doit-declarer-largent-recu-noel-1979743",
+          "media": "CNEWS",
+          "title": "Impôts : doit-on déclarer l’argent reçu à Noël ?",
+          "description": "A Noël, de nombreuses personnes reçoivent de l’argent en guide de cadeau. Mais cette somme doit-elle être déclarée aux autorités fiscales ? On fait le point.",
+          "published_at": "2026-12-28T08:42:36+01:00"
+        }
+      ]
+    },
+    {
+      "number": 1024,
+      "aliases": [
+        1024
+      ],
+      "source_count": 1,
+      "story": 1024,
+      "posts": [
+        {
+          "account": "Le Figaro",
+          "published_at": "2026-12-28 11:00",
+          "url": "https://x.com/Le_Figaro/status/2137488895285805468",
           "role": "publication"
         }
       ],
@@ -8416,6 +8834,252 @@
           "account": "Ni Oubli Ni Pardon",
           "published_at": "2026-12-28 10:40",
           "url": "https://x.com/NiONiPardon/status/2137483925404414008",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 270,
+      "aliases": [
+        270
+      ],
+      "source_count": 1,
+      "story": 270,
+      "posts": [
+        {
+          "account": "Nice Provence Info",
+          "published_at": "2026-12-28 10:45",
+          "url": "https://x.com/NiceProvenceInf/status/2137485043362619828",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://nice-provence.info/2026/12/28/bce-recommande-ouvertement-toujours-garder-argent-especes/",
+          "media": "Nice Provence Info",
+          "title": "L'Euro numérique : la nouvelle chimère européenne vouée à l'échec - Nice Provence Info",
+          "description": "Finalement ces pirates font une bonne action",
+          "published_at": "2026-12-28T10:29:25+01:00"
+        }
+      ]
+    },
+    {
+      "number": 271,
+      "aliases": [
+        271
+      ],
+      "source_count": 1,
+      "story": 271,
+      "posts": [
+        {
+          "account": "Les Patriotes",
+          "published_at": "2026-12-28 10:45",
+          "url": "https://x.com/_LesPatriotes/status/2137485082981957633",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 272,
+      "aliases": [
+        272
+      ],
+      "source_count": 1,
+      "story": 272,
+      "posts": [
+        {
+          "account": "Les Patriotes",
+          "published_at": "2026-12-28 10:45",
+          "url": "https://x.com/_LesPatriotes/status/2137485114707976548",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 273,
+      "aliases": [
+        273
+      ],
+      "source_count": 1,
+      "story": 273,
+      "posts": [
+        {
+          "account": "Les Patriotes",
+          "published_at": "2026-12-28 10:45",
+          "url": "https://x.com/_LesPatriotes/status/2137485137743126967",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 274,
+      "aliases": [
+        274
+      ],
+      "source_count": 1,
+      "story": 274,
+      "posts": [
+        {
+          "account": "Les Patriotes",
+          "published_at": "2026-12-28 10:45",
+          "url": "https://x.com/_LesPatriotes/status/2137485152909676980",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 275,
+      "aliases": [
+        275
+      ],
+      "source_count": 1,
+      "story": 275,
+      "posts": [
+        {
+          "account": "Les Patriotes",
+          "published_at": "2026-12-28 10:45",
+          "url": "https://x.com/_LesPatriotes/status/2137485172270305722",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 278,
+      "aliases": [
+        278
+      ],
+      "source_count": 1,
+      "story": 278,
+      "posts": [
+        {
+          "account": "Gouvernement",
+          "published_at": "2026-12-28 10:47",
+          "url": "https://x.com/gouvernementFR/status/2137485466190434525",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 279,
+      "aliases": [
+        279
+      ],
+      "source_count": 1,
+      "story": 279,
+      "posts": [
+        {
+          "account": "Gouvernement",
+          "published_at": "2026-12-28 10:47",
+          "url": "https://x.com/gouvernementFR/status/2137485476546113685",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 280,
+      "aliases": [
+        280
+      ],
+      "source_count": 1,
+      "story": 280,
+      "posts": [
+        {
+          "account": "Gouvernement",
+          "published_at": "2026-12-28 10:47",
+          "url": "https://x.com/gouvernementFR/status/2137485487031885873",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 281,
+      "aliases": [
+        281
+      ],
+      "source_count": 1,
+      "story": 281,
+      "posts": [
+        {
+          "account": "Gouvernement",
+          "published_at": "2026-12-28 10:47",
+          "url": "https://x.com/gouvernementFR/status/2137485497622839418",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 282,
+      "aliases": [
+        282
+      ],
+      "source_count": 1,
+      "story": 282,
+      "posts": [
+        {
+          "account": "Kroc Blanc",
+          "published_at": "2026-12-28 10:48",
+          "url": "https://x.com/KbgStream/status/2137485715516608765",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 283,
+      "aliases": [
+        283
+      ],
+      "source_count": 1,
+      "story": 283,
+      "posts": [
+        {
+          "account": "Psyhodelik",
+          "published_at": "2026-12-28 10:49",
+          "url": "https://x.com/Psyhodelikus/status/2137486036309541219",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 285,
+      "aliases": [
+        285
+      ],
+      "source_count": 1,
+      "story": 285,
+      "posts": [
+        {
+          "account": "Damien Rieu",
+          "published_at": "2026-12-28 10:50",
+          "url": "https://x.com/DamienRieu/status/2137486429353836634",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1008,
+      "aliases": [
+        1008
+      ],
+      "source_count": 1,
+      "story": 1008,
+      "posts": [
+        {
+          "account": "Jon De Lorraine",
+          "published_at": "2026-12-28 10:53",
+          "url": "https://x.com/jon_delorraine/status/2137486966904000931",
           "role": "publication"
         }
       ],
