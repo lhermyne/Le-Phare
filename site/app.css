@@ -585,3 +585,21 @@ body main article .actions .read-toggle[aria-expanded] + details:last-child > su
   text-transform:none;
 }
 #essentiel .essentials-toggle b {font-size:17px}
+
+/* Retrait du filet horizontal uniquement, sans déplacer les colonnes. */
+section .columns article {
+  border-image:linear-gradient(to right, transparent 3%, var(--filet) 3% 97%, transparent 97%) 1;
+}
+#date-label,.compact-date,#signature-date,.meta .reading-times {
+  font-variant-numeric:oldstyle-nums proportional-nums;
+}
+.meta .reading-full,.meta .reading-compact {
+  font-family:Georgia,'Times New Roman',serif;
+  font-size:1.08em;
+}
+#essentiel .essentials-toggle b .essential-star {
+  display:inline;
+  margin:0 .38em 0 0;
+  color:inherit;
+  font:inherit;
+}

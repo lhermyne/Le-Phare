@@ -615,7 +615,7 @@ let refreshNavigation;
       const photo=leadPhoto(view,lead);
       const leadHtml='<div class="grid"><div class="lead" style="'+tone(mainSection.mark)+'"><div class="row"><div class="category" style="'+tone(mainSection.mark)+'">'+icons[mainSection.mark]+esc(mainSection.title)+'</div><span class="sub">À la une</span></div>'+
         article(lead,photo)+(feature?'<a class="focus" href="'+anchor(feature)+'"><b>À voir aussi</b>'+esc(feature.text)+'</a>':'')+
-        '</div>'+(essentialHtml?'<aside id="essentiel"><details class="essentials-panel"'+(!phoneLayout.matches||mobileEssentialsOpen?' open':'')+'><summary class="essentials-toggle"><b>L’essentiel</b><span>'+String(selectedEssentials.morning.length+selectedEssentials.evening.length)+' sujets</span>'+arrow+'</summary><div class="essentials-content" role="region" aria-label="Sommaire des essentiels" tabindex="0">'+essentialHtml+'</div></details></aside>':'')+'</div>';
+        '</div>'+(essentialHtml?'<aside id="essentiel"><details class="essentials-panel"'+(!phoneLayout.matches||mobileEssentialsOpen?' open':'')+'><summary class="essentials-toggle"><b><span aria-hidden="true" class="essential-star">✦</span>L’essentiel</b><span>'+String(selectedEssentials.morning.length+selectedEssentials.evening.length)+' sujets</span>'+arrow+'</summary><div class="essentials-content" role="region" aria-label="Sommaire des essentiels" tabindex="0">'+essentialHtml+'</div></details></aside>':'')+'</div>';
       // Le classement du menu ne doit pas changer la une choisie par la rédaction.
       const orderedSections = [...view.sections].sort((a,b)=>a.mark-b.mark);
       orderedSections.forEach(s=>{
