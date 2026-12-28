@@ -19,6 +19,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 12
     outputs:
+      redeploy: ${{ steps.composition.outputs.redeploy }}
       site_file: ${{ steps.version.outputs.file }}
       site_sha256: ${{ steps.version.outputs.sha256 }}
     steps:
@@ -61,6 +62,10 @@ jobs:
           exit 1
       # Un envoi avec GITHUB_TOKEN ne déclenche pas un second workflow push.
       - uses: actions/configure-pages@v5
+      - name: Configurer les abonnements web
+        env:
+          APP_ID: ${{ vars.ONESIGNAL_APP_ID }}
+        run: node -e "require('fs').writeFileSync('site/push-config.json', JSON.stringify({appId: process.env.APP_ID || ''}))"
       - uses: actions/upload-pages-artifact@v4
         with:
           path: site
@@ -85,3 +90,9 @@ jobs:
           SITE_FILE: ${{ needs.edition.outputs.site_file }}
           SITE_SHA256: ${{ needs.edition.outputs.site_sha256 }}
         run: node scripts/journal/verifier-site.mjs
+      - name: Prévenir les abonnés après vérification
+        if: needs.edition.outputs.redeploy != 'true' && vars.ONESIGNAL_APP_ID != ''
+        env:
+          ONESIGNAL_APP_ID: ${{ vars.ONESIGNAL_APP_ID }}
+          ONESIGNAL_REST_API_KEY: ${{ secrets.ONESIGNAL_REST_API_KEY }}
+        run: node scripts/journal/notifier.mjs
