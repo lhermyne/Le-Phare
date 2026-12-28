@@ -25,9 +25,6 @@
 <meta name="twitter:image:alt" content="Le Phare, l’actualité en deux éditions, sur papier journal ivoire.">
 <link rel="preload" href="papier/interface.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="app.css?v=lecture-5">
-<link rel="manifest" href="./app.webmanifest">
-<link rel="stylesheet" href="./application.css">
-<script type="module" src="./application.js"></script>
 </head><body id="haut">
 <svg class="print-filters" xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true"><defs><filter id="photo-newsprint" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
 <feColorMatrix in="SourceGraphic" type="saturate" values="0" result="photo-light"/>
@@ -39,7 +36,7 @@
 <feComposite in="print-photo" in2="SourceGraphic" operator="in"/>
 </filter></defs></svg>
 
-<header><div class="top"><span><button id="preferences" aria-haspopup="dialog" aria-label="Alertes et installation"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 17q2-3 2-8a6 6 0 0 1 12 0q0 5 4 8ZM10 20q2 3 4 0"/></svg> Alertes</button></span><b id="date-label"></b><span>Liste X · Presse française <button class="switch" aria-pressed="false" aria-label="Mode sombre"><svg class="moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 13A9 9 0 0 1 11 3A9 9 0 1 0 21 13Z"/></svg><svg class="sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 12a5 5 0 1 1-10 0 5 5 0 1 1 10 0M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></svg><span>Sombre</span></button></span></div>
+<header><div class="top"><span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h17v15H4a2 2 0 0 1-2-2V8h2m2-3v13M9 9h4v4H9zM16 9h2m-2 4h2m-9 3h9"/></svg> &nbsp; Revue de presse</span><b id="date-label"></b><span>Liste X · Presse française <button class="switch" aria-pressed="false" aria-label="Mode sombre"><svg class="moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 13A9 9 0 0 1 11 3A9 9 0 1 0 21 13Z"/></svg><svg class="sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 12a5 5 0 1 1-10 0 5 5 0 1 1 10 0M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></svg><span>Sombre</span></button></span></div>
 <div class="brand"><svg viewBox="0 0 220 148" class="logo" fill="currentColor" aria-hidden="true"><defs><pattern id="engrave" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 1H4" stroke="currentColor" stroke-width="1.25"/></pattern><path id="bird" d="M0 3 Q2 -1 8 1 Q11 -4 18 -4 Q11 -2 8 4 Q4 1 0 3"/></defs>
 <g class="sunset"><circle cx="101" cy="76" r="37" fill="#984d38"/><g class="light-beam"><path class="beam-body" d="M73 17 213 35 213 57 73 26Z"/><path class="beam-edge" d="M73 17 213 35M73 26 213 57"/><path class="beam-center" d="M74 22 209 46"/></g></g><g class="sunrise"><path class="sun-disc" d="M125 94a24 24 0 0 1 48 0Z"/><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M149 62v-7m-20 13-5-5m45 5 5-5m-55 23h-6m65 0h6M136 99h25m-19 5h14"/></g></g>
 <path d="M7 104L18 101 26 95 33 97 43 86 53 85 61 76 77 79 80 86 93 89 104 100 114 100 131 112 155 115 119 118 98 115 66 119 40 113 13 115Z"/>
@@ -71,15 +68,4 @@
 <div class="sticky-host"><div class="sticky-shell"><div class="compact-brand" inert aria-hidden="true"><a class="compact-home" href="#haut" aria-label="Le Phare, revenir en haut"></a><div class="compact-meta"><time class="compact-date"></time><span class="compact-edition-label"></span></div><div class="compact-stamp"></div><button class="switch compact-switch" type="button" aria-pressed="false" aria-label="Passer au papier sombre"><svg class="moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 13A9 9 0 0 1 11 3A9 9 0 1 0 21 13Z"/></svg><svg class="sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 12a5 5 0 1 1-10 0 5 5 0 1 1 10 0M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></svg><span>Sombre</span></button></div><nav aria-label="Rubriques du Phare"><div></div></nav></div></div><div class="reading-line" aria-hidden="true"></div>
 <div class="info"><p class="note" id="stale-note" role="status" hidden></p><div id="edition-info"></div></div>
 <main id="app"><p class="status">Chargement de la revue de presse…</p></main>
-<footer><a href="#haut">Retour en haut ↑</a></footer><a href="#haut" class="toTop" aria-label="Remonter en haut"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l7-7 7 7M12 5v15"/></svg></a><script type="module" src="app.js?v=sources"></script><dialog id="application" aria-labelledby="app-title">
-  <form method="dialog"><button aria-label="Fermer">×</button></form>
-  <h2 id="app-title">Le Phare</h2>
-  <p>Une notification par nouvelle édition, dès sa mise en ligne.</p>
-  <button id="alerts" disabled>Activer les alertes</button>
-  <p id="status-alert" role="status"></p>
-  <div id="installation">
-    <button id="install" hidden>Installer Le Phare</button>
-    <p id="guide">Pour installer Le Phare, ouvre le menu du navigateur puis « Installer l’application » ou « Ajouter à l’écran d’accueil ». Sur iPhone, utilise le menu Partager de Safari.</p>
-  </div>
-</dialog>
-</body></html>
+<footer><a href="#haut">Retour en haut ↑</a></footer><a href="#haut" class="toTop" aria-label="Remonter en haut"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l7-7 7 7M12 5v15"/></svg></a><script type="module" src="app.js?v=sources"></script></body></html>
