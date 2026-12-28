@@ -517,6 +517,26 @@ let refreshNavigation;
       }
       return best;
     }
+    const shareButton='<button type="button" class="tools-share" aria-label="Partager cet article" title="Partager cet article" aria-haspopup="dialog"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 15V2m-5 5 5-5 5 5M5 10H3v11h18V10h-2"/></svg><span>Partager</span></button>';
+
+    document.getElementById('app').addEventListener('click',async event=>{
+      const button=event.target.closest('.tools-share');
+      if(!button||button.disabled)return;
+      const article=button.closest('article');
+      button.disabled=true;
+      try{
+        const {openCard}=await import('./partage.mjs');
+        openCard(article);
+      }catch(error){
+        console.warn('Partage indisponible',error);
+        const link=new URL(location.href);
+        link.hash=article.id;
+        window.prompt('Copier le lien de cet article',link.href);
+      }finally{
+        button.disabled=false;
+      }
+    });
+
     function article(t, picture=''){
       const id=topicDomId(t.id);
       const sources = t.sources.map(source => link(source.url, source.label));
@@ -531,7 +551,7 @@ let refreshNavigation;
         const label = item.kind === 'correction' ? 'Correction du matin' : 'Mise à jour';
         return '<p class="summary"><strong><em>'+label+' —</em></strong> '+esc(item.text)+'</p>';
       }).join('');
-      return '<article id="'+id+'">'+'<h3>'+(t.isNew?'<span class="morning-stamp">Nouveauté</span>':'')+esc(t.title)+'</h3>'+picture+'<p class="summary">'+esc(t.summary)+'</p>'+additions+'<div class="actions">'+details+references+'</div></article>';
+      return '<article id="'+id+'">'+'<h3>'+(t.isNew?'<span class="morning-stamp">Nouveauté</span>':'')+esc(t.title)+'</h3>'+picture+'<p class="summary">'+esc(t.summary)+'</p>'+additions+'<div class="actions">'+details+shareButton+references+'</div></article>';
     }
 
     const phoneLayout=matchMedia('(max-width:740px)');

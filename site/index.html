@@ -24,7 +24,7 @@
 <meta name="twitter:image" content="https://lhermyne.github.io/Le-Phare/partage.png?v=phare">
 <meta name="twitter:image:alt" content="Le Phare, l’actualité en deux éditions, sur papier journal ivoire.">
 <link rel="preload" href="papier/interface.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="app.css?v=essentiel-fin">
+<link rel="stylesheet" href="app.css?v=tirages">
 <link rel="manifest" href="./app.webmanifest">
 </head><body id="haut">
 <svg width="0" height="0" aria-hidden="true" style="position:absolute">
@@ -40,7 +40,14 @@
 
 
 <header><div class="top"><span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h17v15H4a2 2 0 0 1-2-2V8h2m2-3v13M9 9h4v4H9zM16 9h2m-2 4h2m-9 3h9"/></svg> &nbsp; Revue de presse</span><b id="date-label"></b><span>Liste X · Presse française <button class="switch" aria-pressed="false" aria-label="Mode sombre"><svg class="moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 13A9 9 0 0 1 11 3A9 9 0 1 0 21 13Z"/></svg><svg class="sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 12a5 5 0 1 1-10 0 5 5 0 1 1 10 0M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></svg><span>Sombre</span></button></span></div>
-<div class="brand"><svg viewBox="0 0 220 148" class="logo" fill="currentColor" aria-hidden="true"><defs><pattern id="engrave" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 1H4" stroke="currentColor" stroke-width="1.25"/></pattern><path id="bird" d="M0 3 Q2 -1 8 1 Q11 -4 18 -4 Q11 -2 8 4 Q4 1 0 3"/></defs>
+<div class="brand"><svg viewBox="-5 -6 230 158" class="logo" fill="currentColor" aria-hidden="true"><defs><pattern id="engrave" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 1H4" stroke="currentColor" stroke-width="1.25"/></pattern><path id="bird" d="M0 3 Q2 -1 8 1 Q11 -4 18 -4 Q11 -2 8 4 Q4 1 0 3"/></defs>
+<g class="outline-ink" stroke="#fff5dd" fill="#fff5dd" stroke-linejoin="round" stroke-linecap="round">
+<g stroke="#fff5dd" fill="none" stroke-linecap="round" stroke-width="3.4" opacity=".94"><path d="M112 93h96m-71 3h60m-75 4h25m9-1h21m6 2h28m-80 4h33m12-1h22m-53 4h27m8 1h22M15 122q22-5 45-1t41 0 43 1 47-2m-152 7 40-1m8 2 30-2 40 1 28-4m-125 9 43-1m5 1 45-1m-69 5h51" /><path d="M15 86h21m-13-4h21m53-29h24m-30 4h34m-46 4h27m-19 4h44M9 118h23m133-5h30m-38 3h44m-61 3h35M29 118l17-1m6-3 21-1m4 5h12m34 7h18m-24-15h16"/></g>
+<g stroke-width="5.6"><path d="M7 104L18 101 26 95 33 97 43 86 53 85 61 76 77 79 80 86 93 89 104 100 114 100 131 112 155 115 119 118 98 115 66 119 40 113 13 115Z"/>
+<path d="M43 91V76L40 75L49 66H58L60 33L52 29V24H57V17H54L65 9V4V9L76 17H73V24H78V29L71 33L77 82L80 86L70 95Z"/></g>
+<g stroke-width="2.2"><use href="#bird" x="144" y="48"/><use href="#bird" transform="translate(117 27) scale(.72)"/><use href="#bird" transform="translate(166 32) scale(.53)"/></g>
+</g>
+
 <g class="sunset"><circle cx="101" cy="76" r="37" fill="#984d38"/><g class="light-beam"><path class="beam-body" d="M73 17 213 35 213 57 73 26Z"/><path class="beam-edge" d="M73 17 213 35M73 26 213 57"/><path class="beam-center" d="M74 22 209 46"/></g></g><g class="sunrise"><path class="sun-disc" d="M125 94a24 24 0 0 1 48 0Z"/><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M149 62v-7m-20 13-5-5m45 5 5-5m-55 23h-6m65 0h6M136 99h25m-19 5h14"/></g></g>
 <path d="M7 104L18 101 26 95 33 97 43 86 53 85 61 76 77 79 80 86 93 89 104 100 114 100 131 112 155 115 119 118 98 115 66 119 40 113 13 115Z"/>
 <g stroke="currentColor" stroke-width="1.7"><path d="M54 83L60 31H71L77 84Z" fill="#fcf2df"/><path d="M65 32H71L77 84H66Z" fill="url(#engrave)"/><path d="M69 32L74 84H78L71 32Z"/><path d="M54 29H76L72 33H58Z"/><path d="M57 26V17H73V26Z" fill="#fff3dd"/><path d="M65 17V26M69 17V26M54 17L65 9L76 17ZM65 9V4M52 29V24H78V29" fill="none"/><path d="M56 15L65 9L74 15Z"/><path d="M60 79V70H63V79M62 57V54M63 40V37"/><path d="M43 87V74L50 68L57 74V85Z" fill="#fff4de"/><path d="M40 75L49 66H59L65 75H57L50 69L43 75Z"/></g>
@@ -77,4 +84,19 @@
 <g stroke="currentColor" stroke-width="1.7"><path d="M54 83L60 31H71L77 84Z" fill="#fcf2df"/><path d="M65 32H71L77 84H66Z" fill="url(#signature-engrave)"/><path d="M69 32L74 84H78L71 32Z"/><path d="M54 29H76L72 33H58Z"/><path d="M57 26V17H73V26Z" fill="#fff3dd"/><path d="M65 17V26M69 17V26M54 17L65 9L76 17ZM65 9V4M52 29V24H78V29" fill="none"/><path d="M56 15L65 9L74 15Z"/><path d="M60 79V70H63V79M62 57V54M63 40V37"/><path d="M43 87V74L50 68L57 74V85Z" fill="#fff4de"/><path d="M40 75L49 66H59L65 75H57L50 69L43 75Z"/></g>
 <use href="#signature-bird" x="144" y="48"/><use href="#signature-bird" transform="translate(117 27) scale(.72)"/><use href="#signature-bird" transform="translate(166 32) scale(.53)"/>
 <path d="M19 102L42 94L53 92L31 101L42 99L22 106ZM55 91L66 82L58 95L51 98ZM68 98L77 88L97 101L81 94L74 99Z" fill="#f6e9d1"/>
-<g stroke="currentColor" fill="none" stroke-linecap="round"><path d="M112 93h96m-71 3h60m-75 4h25m9-1h21m6 2h28m-80 4h33m12-1h22m-53 4h27m8 1h22M15 122q22-5 45-1t41 0 43 1 47-2m-152 7 40-1m8 2 30-2 40 1 28-4m-125 9 43-1m5 1 45-1m-69 5h51" stroke-width="1.65"/><path d="M15 86h21m-13-4h21m53-29h24m-30 4h34m-46 4h27m-19 4h44M9 118h23m133-5h30m-38 3h44m-61 3h35M29 118l17-1m6-3 21-1m4 5h12m34 7h18m-24-15h16"/></g></svg></div><span id="signature-date"></span><a class="return-link" href="#haut">Retour en haut ↑</a></footer><a href="#haut" class="toTop" aria-label="Remonter en haut"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l7-7 7 7M12 5v15"/></svg></a><script type="module" src="app.js?v=filets"></script></body></html>
+<g stroke="currentColor" fill="none" stroke-linecap="round"><path d="M112 93h96m-71 3h60m-75 4h25m9-1h21m6 2h28m-80 4h33m12-1h22m-53 4h27m8 1h22M15 122q22-5 45-1t41 0 43 1 47-2m-152 7 40-1m8 2 30-2 40 1 28-4m-125 9 43-1m5 1 45-1m-69 5h51" stroke-width="1.65"/><path d="M15 86h21m-13-4h21m53-29h24m-30 4h34m-46 4h27m-19 4h44M9 118h23m133-5h30m-38 3h44m-61 3h35M29 118l17-1m6-3 21-1m4 5h12m34 7h18m-24-15h16"/></g></svg></div><span id="signature-date"></span><a class="return-link" href="#haut">Retour en haut ↑</a></footer><a href="#haut" class="toTop" aria-label="Remonter en haut"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l7-7 7 7M12 5v15"/></svg></a><dialog id="sharebox" aria-labelledby="sharetitle">
+<div class="cap"><strong id="sharetitle">Partager l’article</strong><button id="dismiss" aria-label="Fermer">×</button></div>
+<div class="sharelayout">
+<div><canvas id="card" width="1080" height="1350" aria-label="Aperçu du tirage"></canvas></div>
+<div class="menu-tools">
+<div id="formats" role="group" aria-label="Format de l’image">
+<button data-height="1080" aria-pressed="false">Carré</button>
+<button data-height="1350" aria-pressed="true">Portrait</button>
+<button data-height="1920" aria-pressed="false">Story</button>
+</div>
+<label id="pickPhoto" class="file" hidden>Importer une photo<input id="share-photo" type="file" accept="image/jpeg,image/webp,image/png"></label>
+<div class="sendrow"><button id="share-native" class="primary">Partager</button><button id="others" hidden aria-controls="direct" aria-expanded="false" aria-label="Autres options">•••</button></div>
+<div id="direct"><button id="share-copy">Copier le lien</button><button id="share-save" disabled>Enregistrer l’image</button></div>
+<p id="share-state" role="status"></p><p id="share-url" hidden></p>
+</div></div></dialog>
+<script type="module" src="app.js?v=tirages"></script></body></html>

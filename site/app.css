@@ -374,8 +374,6 @@ html{scroll-padding-top:122px}
 }
 @media(prefers-reduced-motion:reduce){.compact-brand{transition:none!important}}
 
-
-
 /* La barre est imprimée en négatif par rapport au papier. */
 body .sticky-shell nav a[style] .sign,
 body .sticky-shell nav a[style]:is(:hover,[aria-current]) {
@@ -603,3 +601,148 @@ section .columns article {
   color:inherit;
   font:inherit;
 }
+
+/* Encre d'origine et filet ivoire détouré sur le papier de nuit. */
+.outline-ink {display:none}
+body.night .logo .outline-ink {display:inline}
+body.night .brand .logo,body.night .sticky-shell .logo {
+  --logo-ink:#29251f;
+  --logo-paper:#fcf2df;
+  --brick:#984d38;
+  --morning-sun:#b3813f;
+  --beam:#b68d48;
+  color:#29251f;
+}
+body.night .logo .beam-body {opacity:.22}
+body.night .logo .sunset circle {fill:#984d38!important}
+body.night .compact-home .outline-ink>g:nth-child(2) {stroke-width:7}
+body.night .compact-home .outline-ink>g:first-child {stroke-width:4.3}
+
+body article .tools-share{
+ border:0;display:inline-flex;align-items:center;gap:5px;font:700 11px/1 'Libre Franklin',Arial;
+ text-transform:uppercase;letter-spacing:.65px;color:inherit;padding:0 4px;min-height:44px;
+ margin:0;background:transparent;cursor:pointer
+}
+
+body article .tools-share:hover{color:var(--red)}
+body main article .actions {
+  display:flex;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:0 8px;
+}
+body main article .actions .read-toggle[aria-expanded] {float:none;margin:0}
+body main article .actions details:last-child {width:auto;margin-left:auto}
+body main article .actions details:last-child[open] {width:100%;order:3}
+body main article .actions:has(.read-toggle) .tools-share {margin-inline:auto}
+body main article .actions:has(.read-toggle) details:last-child:not([open]) {margin-left:0}
+body main article .actions:has(.read-toggle) .tools-share span {display:none}
+body main article .actions .tools-share:focus-visible {outline:2px solid currentColor}
+@media(max-width:410px){
+  body main article .actions .tools-share span {display:none}
+  body main article .actions {gap:0 4px}
+}
+#sharebox [hidden]{display:none!important}
+#sharebox{box-sizing:border-box;margin:auto;padding:0;width:min(94vw,780px);max-height:94dvh;background:#faf0db url(papier/clair.webp) center/740px;color:#29221b;border:1px solid #392e21;box-shadow:0 16px 72px #1f160a55;overscroll-behavior:contain}
+
+#sharebox::backdrop{background:rgba(25,20,14,.67)}
+
+#sharebox .cap{display:flex;align-items:center;justify-content:space-between;margin:0 20px;border-bottom:3px double;padding:12px 0}
+
+#sharebox .cap strong{font:900 25px/1 Play,Georgia;letter-spacing:-.8px}
+
+#sharebox button,#sharebox select,#sharebox .file{font:700 12px/1.35 'Libre Franklin',Arial;letter-spacing:0;text-transform:none;padding:10px;border:1px solid #857660;color:#312a22!important;background:#fff8ec88;cursor:pointer;border-radius:2px;display:block;text-align:center}
+
+#sharebox .cap button{font-size:24px;border:0;padding:0 6px;background:none}
+
+#sharebox .sharelayout{display:grid;grid-template-columns:1.16fr 1fr;gap:20px;padding:20px}
+
+#sharebox canvas{display:block;width:100%;height:auto;box-shadow:0 2px 9px #45301e35}
+
+#sharebox .menu-tools{display:flex;flex-direction:column;gap:10px;min-width:0}
+
+#sharebox label{font:bold 11px/1.4 Arial;letter-spacing:1px;text-transform:uppercase}
+
+#sharebox select{width:100%;margin-top:4px}
+
+#sharebox .file{position:relative;overflow:hidden}
+
+#sharebox input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}
+
+#sharebox .file:focus-within{outline:2px solid}
+
+#sharebox .primary{background:#8a3c2b;color:white!important;border-color:#8a3c2b}
+
+#sharebox button:disabled{opacity:.55}
+
+#sharebox p{font:14px/1.4 Georgia;margin:0;text-align:left}
+
+#sharebox #share-state{font:bold 12px/1.35 Arial;color:#733322}
+
+#sharebox #share-url{font:11px/1.3 Arial;overflow-wrap:anywhere;user-select:all}
+
+body:has(#sharebox[open]){overflow:hidden}
+
+body .actions .tools-share svg{transform:none!important}
+
+body #sharebox .menu-tools #share-state{min-height:17px}
+
+body #sharebox .menu-tools .file:hover,body #sharebox button:hover{box-shadow:inset 0 0 0 1px currentColor}
+
+body .tools-share:focus-visible{outline:2px solid var(--red)}
+#sharebox{width:min(94vw,636px);max-height:94dvh}
+
+#sharebox .sharelayout{grid-template-columns:1.25fr 1fr;padding:16px;gap:16px;align-items:center}
+
+#sharebox .cap strong{font-size:22px}
+
+#sharebox .menu-tools{display:flex;flex-direction:column;gap:10px}
+
+#sharebox #formats,#sharebox .sendrow,#sharebox #direct{display:flex;gap:4px;width:100%}
+
+#sharebox #formats button,#sharebox #direct button{flex:1;font-size:11px;padding:9px 4px;min-height:38px}
+
+#sharebox #formats button[aria-pressed=true]{background:#342b22;color:#fff3dc!important}
+
+#sharebox #share-native{flex:1;font-size:14px;min-height:44px}
+
+#sharebox #others{width:44px}
+
+#sharebox #share-state:empty,#sharebox .sendrow:has(#share-native[hidden]){display:none}
+
+#sharebox #share-state{min-height:0;text-align:center}
+
+#sharebox .file{font-size:12px;padding:8px}
+
+#sharebox #card{max-height:69dvh;object-fit:contain}
+@media(max-width:740px){
+
+ #sharebox .sharelayout{display:flex;flex-direction:column;gap:12px;padding:12px}
+
+ #sharebox canvas{width:auto;height:auto;max-height:42dvh;max-width:100%;margin:auto}
+
+ #sharebox .menu-tools{display:grid;grid-template-columns:1fr 1fr;gap:7px}
+
+ #sharebox .menu-tools>*{grid-column:1/-1}
+
+ #sharebox .menu-tools :is(#share-copy,#share-native,.file,#share-save){grid-column:auto}
+
+ #sharebox .cap{padding:9px 0;margin:0 12px}
+
+ #sharebox p{font-size:13px}
+
+ #sharebox .sharelayout{gap:12px;padding:12px;align-items:stretch}
+
+ #sharebox #card{max-height:50dvh}
+
+ #sharebox .menu-tools{gap:7px}
+ #sharebox .menu-tools{display:flex;flex-direction:column;gap:7px}
+ #sharebox #card{max-height:46dvh}
+}
+#sharebox{line-height:1.35}
+#sharebox .menu-tools button,#sharebox .file{min-height:41px}
+#sharebox .file{display:grid;place-items:center}
+#sharebox #share-url{word-break:break-all}
+#sharebox #share-state{font:600 12px/1.4 Arial;color:#75362c}
+#sharebox .menu-tools:has(#direct:not([hidden])) .sendrow:has(#share-native[hidden]){display:none}
+body main article .actions .tools-share {min-width:36px;justify-content:center}
