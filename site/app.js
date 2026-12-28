@@ -568,6 +568,7 @@ let refreshNavigation;
       stamp.querySelector('text:last-of-type').firstChild.nodeValue=String(view.editionNumber);
       stamp.setAttribute('aria-label',(morning?'Édition du matin, ':'Édition du soir, ')+view.editionNumber+' h');
       syncCompactHeader(view);
+      document.querySelector('#signature-date').textContent=day[0].toUpperCase()+day.slice(1)+' · '+(morning?'Édition du matin':'Édition du soir');
       document.title='Le Phare · '+day+' · '+view.editionNumber+' h';
       const briefs = view.brief.filter(item => !topics.has(item.ref));
       const visible = selectedEssentials.morning.concat(selectedEssentials.evening, view.changed, briefs);

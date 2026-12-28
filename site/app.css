@@ -515,3 +515,38 @@ article > .summary:first-of-type::first-letter {
     padding:0 .09em 0 0;
   }
 }
+
+/* Filet, tampon et titre : un espacement indépendant du nombre de lignes. */
+.columns {row-gap:15px}
+.columns article {padding-top:0}
+.columns article h3 {margin-top:0}
+.columns article:has(.morning-stamp),.lead article:has(.morning-stamp) {padding-top:17px}
+article h3 .morning-stamp {top:-8px}
+@media(max-width:740px){
+  .columns article {margin-bottom:12px}
+}
+.top #date-label,.sticky-shell .compact-date {
+  font-family:Georgia,'Times New Roman',serif;
+  font-weight:700;
+}
+footer {
+  flex-direction:column;
+  justify-content:center;
+  gap:3px;
+  text-align:center;
+  padding:15px 0 27px;
+  font:700 12px/1.45 Georgia,'Times New Roman',serif;
+  letter-spacing:1px;
+  text-transform:none;
+}
+footer .signature {font:900 25px/1 Play,Georgia,serif;letter-spacing:-.8px}
+footer .colophon {display:flex;align-items:center;gap:10px}
+footer .colophon::before,footer .colophon::after {
+  content:"";
+  width:72px;
+  height:1px;
+  background:currentColor;
+}
+footer .beacon {display:block;width:40px;height:auto}
+footer .return-link {font:italic 12px/1.5 Georgia,serif;letter-spacing:0;margin:4px auto 0}
+@media(max-width:420px){footer {font-size:11px;letter-spacing:.35px}}
