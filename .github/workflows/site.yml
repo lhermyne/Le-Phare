@@ -29,7 +29,8 @@ jobs:
       - name: Configurer les abonnements web
         env:
           APP_ID: ${{ vars.ONESIGNAL_APP_ID }}
-        run: node -e "require('fs').writeFileSync('site/push-config.json', JSON.stringify({appId: process.env.APP_ID || ''}))"
+        run: |
+          node -e "require('fs').writeFileSync('site/push-config.json', JSON.stringify({appId: process.env.APP_ID || ''}))"
       - uses: actions/upload-pages-artifact@v4
         with:
           path: site
