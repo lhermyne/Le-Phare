@@ -1,9 +1,9 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2026-12-28T03:31:03.580Z",
+  "updated_at": "2026-12-28T04:01:01.656Z",
   "window_hours": 24,
-  "window_start": "2026-12-27T03:31:03.580Z",
+  "window_start": "2026-12-27T04:01:01.656Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": false,
   "possible_gaps": [
@@ -18,8 +18,36 @@
       "minutes": 64
     }
   ],
-  "count": 908,
+  "count": 910,
   "tweets": [
+    {
+      "number": 45,
+      "id": "2137398141573898273",
+      "created_at": "2026-12-28T04:00:02.000Z",
+      "author": "SudRadio",
+      "author_name": "Sud Radio",
+      "type": "tweet",
+      "text": "🇫🇷 #Présidentielle2027 : un rapprochement entre Sarah Knafo et David Lisnard serait-il logique ?\n\n💬Votre avis nous intéresse dans le #GrandMatin avec @JFAchilli. Réagissez en commentaires ! \n\n📻https://www.sudradio.fr/",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/SudRadio/status/2137398141573898273"
+    },
+    {
+      "number": 44,
+      "id": "2137392993514492190",
+      "created_at": "2026-12-28T03:39:35.000Z",
+      "author": "leparisien_pol",
+      "author_name": "Le Parisien | politique",
+      "type": "tweet",
+      "text": "À New York, psychose autour de la présence d’un serial killer autour des clubs techno de la ville, après le décès de quatre hommes\n➡️ https://l.leparisien.fr/EJwe",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/leparisien_pol/status/2137392993514492190"
+    },
     {
       "number": 43,
       "id": "2137384854656561370",
@@ -12734,13 +12762,23 @@
     }
   ],
   "links": {
-    "https://l.leparisien.fr/1RaH": {
+    "https://www.sudradio.fr/": {
+      "attempts": 1,
+      "done": true,
+      "article": null
+    },
+    "https://l.leparisien.fr/EJwe": {
       "attempts": 1,
       "done": false,
       "article": null
     },
+    "https://l.leparisien.fr/1RaH": {
+      "attempts": 2,
+      "done": false,
+      "article": null
+    },
     "https://l.leparisien.fr/Gg0F": {
-      "attempts": 1,
+      "attempts": 2,
       "done": false,
       "article": null
     },
@@ -17592,17 +17630,6 @@
         "title": "Sondage présidentielle 2027 : Marine Le Pen, Jordan Bardella, Jean-Luc Mélenchon… ces politiques parmi les personnalités préférées des Français",
         "description": "Le palmarès CSA des personnalités préférées des Français, publié ce samedi par Le Journal du Dimanche, révèle une forte poussée des figures",
         "published_at": "2026-12-27T05:30:00+01:00"
-      }
-    },
-    "https://l.leparisien.fr/2lH7": {
-      "attempts": 1,
-      "done": true,
-      "article": {
-        "url": "https://www.leparisien.fr/culture-loisirs/series/serie-harry-potter-sur-hbo-max-cette-fois-on-a-fait-les-choses-bien-lache-jk-rowling-26-12-2026-CIDJLKB6HBCPLJJ253YOWFJCPQ.php",
-        "media": "leparisien.fr",
-        "title": "Série « Harry Potter » sur HBO Max : « Cette fois, on a fait les choses bien », lâche J.K. Rowling",
-        "description": "Productrice exécutive de la nouvelle adaptation de ses romans, J.K. Rowling a applaudi les performances de Dominic McLaughlin (Harry Poter),",
-        "published_at": "2026-12-26T17:06:11+01:00"
       }
     }
   }
