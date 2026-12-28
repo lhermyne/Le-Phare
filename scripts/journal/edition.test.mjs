@@ -245,3 +245,30 @@ test('Le soir écrit la base et retire le complément, un créneau incohérent n
     rmSync(dir, {recursive: true, force: true});
   }
 });
+
+test('Le classement conserve la une et fusionne les variantes sans titre fourni', () => {
+  const draft = submission();
+  draft.essential[0].ref = 'article-0';
+  const original = draft.sections[0].topics[0];
+  draft.sections = ['IMMIGRATIONS', 'Élection', 'Sécurité', 'élections', 'Diplomaties', 'Énergies', 'Union européenne']
+    .map((id, index) => ({id, topics: [{...original, id: 'article-' + index}]}));
+  const {sections} = assemble(snapshot(), draft);
+  assert.deepEqual(sections.map(group => group.title),
+    ['Sécurité', 'Élections', 'International', 'Économie', 'Europe']);
+  assert.deepEqual(sections[0].topics.map(topic => topic.id), ['article-0', 'article-2']);
+  assert.equal(sections[1].topics.length, 2);
+});
+
+test('Un titre connu rattrape un code inconnu et le reste rejoint Société', () => {
+  const draft = submission();
+  draft.essential[0].ref = 'article-0';
+  const original = draft.sections[0].topics[0];
+  draft.sections = ['inattendu', 'inventé', 'autre', 'societe'].map((id, index) => ({
+    id,
+    title: index === 0 ? 'PÊCHES' : undefined,
+    topics: [{...original, id: 'article-' + index}]
+  }));
+  const {sections} = assemble(snapshot(), draft);
+  assert.deepEqual(sections.map(group => group.id), ['ruralite', 'societe']);
+  assert.equal(sections[1].topics.length, 3);
+});

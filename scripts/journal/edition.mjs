@@ -1,3 +1,4 @@
+import {regrouper} from '../../site/rubriques.mjs';
 import assert from 'node:assert/strict';
 import {indexPosts, metadata} from './flux.mjs';
 
@@ -9,7 +10,7 @@ import {indexPosts, metadata} from './flux.mjs';
  * @typedef {object} Draft
  * @property {string} date
  * @property {8|20} edition
- * @property {{id:string, title:string, topics:object[]}[]} sections
+ * @property {{id:string, title?:string, topics:object[]}[]} sections
  * @property {(References & {ref:string, kind:string, text:string})[]} updates
  * @property {{ref:string, text:string}[]} essential
  */
@@ -146,7 +147,7 @@ export function assemble(input, draft, base) {
   }
 
   const catalogue = new Catalogue(input.entries);
-  const sectionIds = new Set();
+
   const ids = new Set(previous.keys());
   const refs = new Set();
 
@@ -167,10 +168,17 @@ export function assemble(input, draft, base) {
     };
   }
 
-  const sections = (draft.sections ?? []).map(section => {
-    assert(Array.isArray(section.topics) && section.topics.length, 'Rubrique sans sujet');
+  const groups = draft.sections ?? [];
+  for (const group of groups) {
+    assert(Array.isArray(group.topics) && group.topics.length, 'Rubrique sans sujet');
+  }
+  const sections = regrouper(groups, section => {
+    const name = JSON.stringify([section.id, section.title]);
+    console.warn('Rubrique inconnue ' + name + ' classée dans Société (' + section.topics.length + ' sujets).');
+  }).map(section => {
+    // Contrôle des identifiants et des sources de chaque sujet après fusion.
     return {
-      id: identifier(section.id, sectionIds),
+      id: section.id,
       title: valid(section.title),
       topics: section.topics.map(topic)
     };

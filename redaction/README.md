@@ -8,10 +8,14 @@ Une fiche par événement. Privilégie les faits majeurs même isolés et les re
 
 Repères souples, sans répétition ni remplissage. Résumé autonome de 60 à 80 mots. Détails facultatifs de 30 à 120 mots supplémentaires au total. Complément du matin limité aux nouveautés ou corrections, jusqu’à 120 mots par sujet. Page entière, veille comprise, à 220 mots/min : 8 à 16 min visibles, 32 min maximum avec détails. Préserve les faits importants même très courts.
 
+## Rubriques
+
+Classe chaque sujet une seule fois selon son angle principal. Utilise seulement ces `id` : politique, elections, europe (UE et pays européens), international (dont diplomatie et défense), justice, securite (dont immigration), economie (dont industrie et énergie), ruralite (dont agriculture et pêche), environnement, societe, sante, education, culture, sciences (dont numérique). Omettre les rubriques vides. Seul l’identifiant est requis pour nommer une rubrique. Place la une en premier.
+
 ## Envoi
 
 ```json
-{"date":"2026-12-28","edition":20,"essential":[{"ref":"sujet","text":"Fait clé"}],"sections":[{"id":"france","title":"France","topics":[{"id":"sujet","title":"Titre concret","summary":"Résumé","detail":[],"posts":[12,57],"articles":[{"media":"Média","title":"Titre","url":"https://example.org/article"}]}]}],"updates":[],"brief":[],"changed":[],"watch":[]}
+{"date":"2026-12-28","edition":20,"essential":[{"ref":"sujet","text":"Fait clé"}],"sections":[{"id":"politique","topics":[{"id":"sujet","title":"Titre concret","summary":"Résumé","detail":[],"posts":[12,57],"articles":[{"media":"Média","title":"Titre","url":"https://example.org/article"}]}]}],"updates":[],"brief":[],"changed":[],"watch":[]}
 ```
 
 Identifiants uniques en minuscules ASCII, chiffres et tirets, première lettre obligatoire. Renvois par `ref` et `text`. Dix essentiels au plus hors une. À 8 h, seuls les sujets nouveaux vont dans `sections`. Pour une suite, utilise `updates` avec `{"ref":"sujet-de-la-veille","kind":"ajout","text":"Fait nouveau","posts":[31],"articles":[]}` ou le type `correction`. Sans nouveauté vérifiée le matin, ajoute `rienDeNouveau:true` et laisse les listes vides.

@@ -385,3 +385,17 @@ html{scroll-padding-top:122px}
 #edition-info .coverage-note summary svg{width:13px;height:13px}
 
 #edition-info .coverage-note p{white-space:nowrap;overflow-x:auto;max-width:100%}
+
+/* La barre est imprimée en négatif par rapport au papier. */
+body .sticky-shell nav a[style] .sign,
+body .sticky-shell nav a[style]:is(:hover,[aria-current]) {
+  color: var(--pale) !important;
+}
+body.night .sticky-shell nav a[style] .sign,
+body.night .sticky-shell nav a[style]:is(:hover,[aria-current]) {
+  color: var(--tone) !important;
+}
+main section .columns article:only-child {
+  padding-bottom: 0;
+  margin-bottom: 0;
+}
