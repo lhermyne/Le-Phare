@@ -3,9 +3,9 @@
   "edition": 8,
   "period_start": "2026-12-27T19:00:00.000Z",
   "period_end": "2026-12-28T07:00:00.000Z",
-  "generated_at": "2026-12-28T06:01:01.595Z",
-  "coverage": "Publications non couvertes du 28/12 de 07 h 01 à 08 h 00. Trous possibles : du 27/12 de 19 h 24 à 20 h 28.",
-  "post_count": 212,
+  "generated_at": "2026-12-28T06:31:01.570Z",
+  "coverage": "Publications non couvertes du 28/12 de 07 h 31 à 08 h 00. Trous possibles : du 27/12 de 19 h 24 à 20 h 28.",
+  "post_count": 235,
   "entries": [
     {
       "number": 875,
@@ -307,6 +307,48 @@
           "account": "CNEWS",
           "published_at": "2026-12-28 06:51",
           "url": "https://x.com/CNEWS/status/2137426257243488577",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 85,
+      "aliases": [
+        85
+      ],
+      "source_count": 2,
+      "story": 85,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-28 07:04",
+          "url": "https://x.com/CNEWS/status/2137429391135191447",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.cnews.fr/monde/2026-12-28/crise-entre-cuba-et-les-etats-unis-la-havane-clame-son-droit-legitime-se-defendre",
+          "media": "cnews.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 935,
+      "aliases": [
+        935
+      ],
+      "source_count": 2,
+      "story": 85,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-28 07:25",
+          "url": "https://x.com/le_Parisien/status/2137434762830627231",
           "role": "publication"
         }
       ],
@@ -2032,31 +2074,6 @@
       ]
     },
     {
-      "number": 17,
-      "aliases": [
-        17
-      ],
-      "source_count": 1,
-      "story": 17,
-      "posts": [
-        {
-          "account": "Fdesouche.com",
-          "published_at": "2026-12-27 23:58",
-          "url": "https://x.com/F_Desouche/status/2137322140026183734",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.fdesouche.com/2026/12/27/paussac-et-saint-vivien-pierre-aux-sacrifices-peyre-dermale-brisee/",
-          "media": "Fdesouche",
-          "title": "Paussac-et-Saint-Vivien (24) – La « pierre aux sacrifices », inscrite aux monuments historiques depuis 1960, retrouvée brisée à Noël",
-          "description": "La Peyre d’Ermale a été retrouvée brisée à Noël. Raymond Hautier, copropriétaire du terrain, dit avoir trouvé un burin et l’avoir remis à la commune. La gendarmerie a ouvert une…",
-          "published_at": "2026-12-27T22:52:39+00:00"
-        }
-      ]
-    },
-    {
       "number": 19,
       "aliases": [
         19
@@ -2114,6 +2131,38 @@
         }
       ],
       "articles": []
+    },
+    {
+      "number": 17,
+      "aliases": [
+        17,
+        84
+      ],
+      "source_count": 1,
+      "story": 17,
+      "posts": [
+        {
+          "account": "Fdesouche.com",
+          "published_at": "2026-12-27 23:58",
+          "url": "https://x.com/F_Desouche/status/2137322140026183734",
+          "role": "publication"
+        },
+        {
+          "account": "Pierre Sautarel",
+          "published_at": "2026-12-28 00:00",
+          "url": "https://x.com/FrDesouche/status/2137322721159585987",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.fdesouche.com/2026/12/27/paussac-et-saint-vivien-pierre-aux-sacrifices-peyre-dermale-brisee/",
+          "media": "Fdesouche",
+          "title": "Paussac-et-Saint-Vivien (24) – La « pierre aux sacrifices », inscrite aux monuments historiques depuis 1960, retrouvée brisée à Noël",
+          "description": "La Peyre d’Ermale a été retrouvée brisée à Noël. Raymond Hautier, copropriétaire du terrain, dit avoir trouvé un burin et l’avoir remis à la commune. La gendarmerie a ouvert une…",
+          "published_at": "2026-12-27T22:52:39+00:00"
+        }
+      ]
     },
     {
       "number": 22,
@@ -2675,7 +2724,15 @@
           "role": "publication"
         }
       ],
-      "articles": []
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/international/etats-unis/pourquoi-se-preparent-ils-a-une-apocalypse-la-construction-dun-abri-sous-la-maison-de-sam-altman-cree-le-trouble-aux-etats-unis-28-12-2026-NMF2MDY6DVCOZNAZOTYORDMC5U.php",
+          "media": "leparisien.fr",
+          "title": "« Pourquoi se préparent-ils à une apocalypse ? » : la construction d’un abri sous la maison de Sam Altman crée le trouble aux États-Unis",
+          "description": "Le patron d’OpenAI fait actuellement réaliser d’importants travaux dans sa maison de Californie, au nord de San Francisco. Certains y voient",
+          "published_at": "2026-12-28T05:02:00+01:00"
+        }
+      ]
     },
     {
       "number": 62,
@@ -3056,6 +3113,342 @@
           "account": "Le Figaro",
           "published_at": "2026-12-28 07:00",
           "url": "https://x.com/Le_Figaro/status/2137428460427530594",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 86,
+      "aliases": [
+        86
+      ],
+      "source_count": 1,
+      "story": 86,
+      "posts": [
+        {
+          "account": "Fdesouche.com",
+          "published_at": "2026-12-28 07:04",
+          "url": "https://x.com/F_Desouche/status/2137429403294482496",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 87,
+      "aliases": [
+        87
+      ],
+      "source_count": 1,
+      "story": 87,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-28 07:06",
+          "url": "https://x.com/Europe1/status/2137430047766237629",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 88,
+      "aliases": [
+        88
+      ],
+      "source_count": 1,
+      "story": 88,
+      "posts": [
+        {
+          "account": "Le JDD",
+          "published_at": "2026-12-28 07:07",
+          "url": "https://x.com/leJDD/status/2137430107060879661",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.lejdd.fr/Societe/christine-kelly-2027-a-nous-decrire-la-suite-192294",
+          "media": "lejdd.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 89,
+      "aliases": [
+        89
+      ],
+      "source_count": 1,
+      "story": 89,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-28 07:07",
+          "url": "https://x.com/CNEWS/status/2137430137477980474",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 90,
+      "aliases": [
+        90
+      ],
+      "source_count": 1,
+      "story": 90,
+      "posts": [
+        {
+          "account": "Le Point",
+          "published_at": "2026-12-28 07:10",
+          "url": "https://x.com/LePoint/status/2137431040834634069",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 93,
+      "aliases": [
+        93
+      ],
+      "source_count": 1,
+      "story": 93,
+      "posts": [
+        {
+          "account": "Fdesouche.com",
+          "published_at": "2026-12-28 07:13",
+          "url": "https://x.com/F_Desouche/status/2137431681556431337",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 94,
+      "aliases": [
+        94
+      ],
+      "source_count": 1,
+      "story": 94,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-28 07:14",
+          "url": "https://x.com/Europe1/status/2137431930006118772",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/international/tout-sest-passe-a-une-vitesse-folle-pres-dun-an-apres-un-survivant-de-la-tragedie-de-crans-montana-raconte-ce-quil-a-vecu-1264324",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 95,
+      "aliases": [
+        95
+      ],
+      "source_count": 1,
+      "story": 95,
+      "posts": [
+        {
+          "account": "Sud Radio",
+          "published_at": "2026-12-28 07:14",
+          "url": "https://x.com/SudRadio/status/2137432011136770514",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.sudradio.fr/sud-radio/la-meteo-du-lundi-28-decembre-2026-gris-et-calme-sur-une-grande-partie-du-pays-pluie-sur-la-facade-ouest",
+          "media": "Sud Radio",
+          "title": "La météo du lundi 28 décembre 2026",
+          "description": "La semaine de fin d'année démarre dans un registre mitigé. Après le week-end, le temps reste relativement calme, mais souvent gris.",
+          "published_at": "2026-12-28T05:15:00+00:00"
+        }
+      ]
+    },
+    {
+      "number": 92,
+      "aliases": [
+        92,
+        97
+      ],
+      "source_count": 1,
+      "story": 92,
+      "posts": [
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2026-12-28 07:12",
+          "url": "https://x.com/leparisien_pol/status/2137431446075978175",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-28 07:15",
+          "url": "https://x.com/le_Parisien/status/2137432214422073634",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/international/une-menace-mondiale-des-confins-de-lasie-a-la-france-lempire-grandissant-des-mafias-de-larnaque-en-ligne-28-12-2026-KFUXHEBFG5GULLX764RJDH5ABI.php",
+          "media": "leparisien.fr",
+          "title": "« Une menace mondiale » : des confins de l’Asie à la France, l’empire grandissant des mafias de l’arnaque en ligne",
+          "description": "Derrière les fausses histoires d’amour et les promesses de placements miraculeux prospère une industrie criminelle qui brasse des dizaines d",
+          "published_at": "2026-12-28T06:30:00+01:00"
+        }
+      ]
+    },
+    {
+      "number": 98,
+      "aliases": [
+        98
+      ],
+      "source_count": 1,
+      "story": 98,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-28 07:20",
+          "url": "https://x.com/Europe1/status/2137433409823596963",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 933,
+      "aliases": [
+        933
+      ],
+      "source_count": 1,
+      "story": 98,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-28 07:24",
+          "url": "https://x.com/Europe1/status/2137434472265945561",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 931,
+      "aliases": [
+        931
+      ],
+      "source_count": 1,
+      "story": 931,
+      "posts": [
+        {
+          "account": "Le Point",
+          "published_at": "2026-12-28 07:20",
+          "url": "https://x.com/LePoint/status/2137433433240723535",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 932,
+      "aliases": [
+        932
+      ],
+      "source_count": 1,
+      "story": 932,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-28 07:20",
+          "url": "https://x.com/CNEWS/status/2137433501406290014",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.cnews.fr/france/2026-12-28/vents-violents-voici-les-4-departements-places-en-vigilance-jaune-ce-lundi",
+          "media": "CNEWS",
+          "title": "Vents violents : voici les 4 départements placés en vigilance jaune ce lundi",
+          "description": "Les météorologistes de Météo-France ont placé quatre départements en vigilance jaune pour vents violents pour la journée du lundi 28 décembre.",
+          "published_at": "2026-12-28T06:14:47+01:00"
+        }
+      ]
+    },
+    {
+      "number": 934,
+      "aliases": [
+        934
+      ],
+      "source_count": 1,
+      "story": 934,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-28 07:24",
+          "url": "https://x.com/Europe1/status/2137434510501236887",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 936,
+      "aliases": [
+        936
+      ],
+      "source_count": 1,
+      "story": 936,
+      "posts": [
+        {
+          "account": "Sud Radio",
+          "published_at": "2026-12-28 07:28",
+          "url": "https://x.com/SudRadio/status/2137435435055923373",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 937,
+      "aliases": [
+        937
+      ],
+      "source_count": 1,
+      "story": 937,
+      "posts": [
+        {
+          "account": "Le Figaro",
+          "published_at": "2026-12-28 07:30",
+          "url": "https://x.com/Le_Figaro/status/2137436023642607622",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 938,
+      "aliases": [
+        938
+      ],
+      "source_count": 1,
+      "story": 938,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-28 07:30",
+          "url": "https://x.com/Europe1/status/2137436027623034916",
           "role": "publication"
         }
       ],
@@ -3981,6 +4374,40 @@
           "account": "Ni Oubli Ni Pardon",
           "published_at": "2026-12-28 06:30",
           "url": "https://x.com/NiONiPardon/status/2137420946147254604",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 91,
+      "aliases": [
+        91
+      ],
+      "source_count": 1,
+      "story": 91,
+      "posts": [
+        {
+          "account": "Les Patriotes",
+          "published_at": "2026-12-28 07:11",
+          "url": "https://x.com/_LesPatriotes/status/2137431149261492633",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 96,
+      "aliases": [
+        96
+      ],
+      "source_count": 1,
+      "story": 96,
+      "posts": [
+        {
+          "account": "Ni Oubli Ni Pardon",
+          "published_at": "2026-12-28 07:15",
+          "url": "https://x.com/NiONiPardon/status/2137432201729835254",
           "role": "publication"
         }
       ],
