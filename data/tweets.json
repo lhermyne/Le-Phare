@@ -1,9 +1,9 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2026-12-28T03:01:01.533Z",
+  "updated_at": "2026-12-28T03:31:03.580Z",
   "window_hours": 24,
-  "window_start": "2026-12-27T03:01:01.533Z",
+  "window_start": "2026-12-27T03:31:03.580Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": false,
   "possible_gaps": [
@@ -18,8 +18,36 @@
       "minutes": 64
     }
   ],
-  "count": 907,
+  "count": 908,
   "tweets": [
+    {
+      "number": 43,
+      "id": "2137384854656561370",
+      "created_at": "2026-12-28T03:07:14.000Z",
+      "author": "le_Parisien",
+      "author_name": "Le Parisien",
+      "type": "tweet",
+      "text": "« Ni frappes aériennes, ni assassinats » : grosse frayeur et confusion à Beyrouth après des explosions chimiques dans une usine de chaussures\n➡️ https://l.leparisien.fr/1RaH",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/le_Parisien/status/2137384854656561370"
+    },
+    {
+      "number": 42,
+      "id": "2137384823459070103",
+      "created_at": "2026-12-28T03:07:07.000Z",
+      "author": "leparisien_pol",
+      "author_name": "Le Parisien | politique",
+      "type": "tweet",
+      "text": "« Ni frappes aériennes, ni assassinats » : grosse frayeur et confusion à Beyrouth après des explosions chimiques dans une usine de chaussures\n➡️ https://l.leparisien.fr/Gg0F",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/leparisien_pol/status/2137384823459070103"
+    },
     {
       "number": 41,
       "id": "2137374769339134199",
@@ -12703,26 +12731,22 @@
       "lang": "fr",
       "url": "https://x.com/NiONiPardon/status/2137039607824896427",
       "number": 66
-    },
-    {
-      "id": "2137027832136036522",
-      "created_at": "2026-12-27T03:28:33.000Z",
-      "author": "le_Parisien",
-      "author_name": "Le Parisien",
-      "type": "tweet",
-      "text": "Série « Harry Potter » sur HBO Max : « Cette fois, on a fait les choses bien », lâche J.K. Rowling\n➡️ https://l.leparisien.fr/2lH7",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/le_Parisien/status/2137027832136036522",
-      "number": 65
     }
   ],
   "links": {
-    "https://l.lepoint.fr/X4C": {
-      "attempts": 2,
+    "https://l.leparisien.fr/1RaH": {
+      "attempts": 1,
       "done": false,
+      "article": null
+    },
+    "https://l.leparisien.fr/Gg0F": {
+      "attempts": 1,
+      "done": false,
+      "article": null
+    },
+    "https://l.lepoint.fr/X4C": {
+      "attempts": 3,
+      "done": true,
       "article": null
     },
     "https://l.leparisien.fr/jTQI": {
