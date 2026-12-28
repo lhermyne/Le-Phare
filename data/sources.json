@@ -3,9 +3,9 @@
   "edition": 8,
   "period_start": "2026-12-28T19:00:00.000Z",
   "period_end": "2026-12-29T07:00:00.000Z",
-  "generated_at": "2026-12-28T21:01:01.574Z",
-  "coverage": "Publications non couvertes du 28/12 de 22 h 01 à 29/12 à 08 h 00.",
-  "post_count": 110,
+  "generated_at": "2026-12-28T21:31:01.571Z",
+  "coverage": "Publications non couvertes du 28/12 de 22 h 31 à 29/12 à 08 h 00.",
+  "post_count": 133,
   "entries": [
     {
       "number": 1358,
@@ -733,6 +733,23 @@
       "articles": []
     },
     {
+      "number": 867,
+      "aliases": [
+        867
+      ],
+      "source_count": 1,
+      "story": 803,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-28 22:24",
+          "url": "https://x.com/CNEWS/status/2137661059825598702",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
       "number": 804,
       "aliases": [
         804
@@ -1161,31 +1178,6 @@
       ]
     },
     {
-      "number": 820,
-      "aliases": [
-        820
-      ],
-      "source_count": 1,
-      "story": 820,
-      "posts": [
-        {
-          "account": "Le Parisien",
-          "published_at": "2026-12-28 21:20",
-          "url": "https://x.com/le_Parisien/status/2137644846999343614",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.leparisien.fr/international/cuba/cuba-nattaquera-jamais-les-etats-unis-assure-le-president-cubain-apres-les-frappes-americaines-sur-lile-28-12-2026-TUNYWIKIUFHWJLJG4QZBBKPSUY.php",
-          "media": "leparisien.fr",
-          "title": "",
-          "description": "",
-          "published_at": null
-        }
-      ]
-    },
-    {
       "number": 821,
       "aliases": [
         821
@@ -1542,6 +1534,12 @@
           "published_at": "2026-12-28 21:54",
           "url": "https://x.com/TribunePop23/status/2137653560880017657",
           "role": "publication"
+        },
+        {
+          "account": "Tribune Populaire🌐",
+          "published_at": "2026-12-28 22:09",
+          "url": "https://x.com/TribunePop23/status/2137657164454072586",
+          "role": "relais"
         }
       ],
       "articles": []
@@ -1625,6 +1623,341 @@
           "account": "Le Point",
           "published_at": "2026-12-28 21:59",
           "url": "https://x.com/LePoint/status/2137654734563725417",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 820,
+      "aliases": [
+        820,
+        853
+      ],
+      "source_count": 1,
+      "story": 820,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-28 21:20",
+          "url": "https://x.com/le_Parisien/status/2137644846999343614",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2026-12-28 22:02",
+          "url": "https://x.com/leparisien_pol/status/2137655470064095465",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/international/cuba/cuba-nattaquera-jamais-les-etats-unis-assure-le-president-cubain-apres-les-frappes-americaines-sur-lile-28-12-2026-TUNYWIKIUFHWJLJG4QZBBKPSUY.php",
+          "media": "leparisien.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 854,
+      "aliases": [
+        854
+      ],
+      "source_count": 1,
+      "story": 854,
+      "posts": [
+        {
+          "account": "Fdesouche.com",
+          "published_at": "2026-12-28 22:02",
+          "url": "https://x.com/F_Desouche/status/2137655550473019530",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.fdesouche.com/2026/12/28/brigitte-bardot-francaise-de-souche-lointaine-et-fiere-de-letre/",
+          "media": "Fdesouche",
+          "title": "Il y a un an jour pour jour, s’éteignait Brigitte Bardot – « Je suis française “de souche lointaine” et fière de l’être »",
+          "description": "Un an après la mort de Brigitte Bardot, ses confidences sur son père et son grand-père, son amour de la France, ses racines chrétiennes et son refus d’Hollywood.",
+          "published_at": "2026-12-28T11:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "number": 855,
+      "aliases": [
+        855
+      ],
+      "source_count": 1,
+      "story": 855,
+      "posts": [
+        {
+          "account": "Institut ILIADE",
+          "published_at": "2026-12-28 22:04",
+          "url": "https://x.com/InstitutILIADE/status/2137655949351346192",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 857,
+      "aliases": [
+        857
+      ],
+      "source_count": 1,
+      "story": 857,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-28 22:09",
+          "url": "https://x.com/le_Parisien/status/2137657110817062932",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/paris-75/on-ne-maura-rien-epargne-elle-na-rien-touche-de-lheritage-de-ses-parents-mais-doit-pourtant-payer-90-000-euros-28-12-2026-6ISFM6KRDFH5VBVDOWA3QCEVNA.php",
+          "media": "leparisien.fr",
+          "title": "« On ne m’aura rien épargné » : Annie n’a rien touché de l’héritage de ses parents, mais doit pourtant payer 90 000 euros",
+          "description": "Depuis la mort de ses parents en 2014, Annie, professeure à Paris, serait privée de son héritage par son frère. Elle doit pourtant 90 000 eu",
+          "published_at": "2026-12-28T21:07:01+01:00"
+        }
+      ]
+    },
+    {
+      "number": 858,
+      "aliases": [
+        858
+      ],
+      "source_count": 1,
+      "story": 858,
+      "posts": [
+        {
+          "account": "Tribune Populaire🌐",
+          "published_at": "2026-12-28 22:09",
+          "url": "https://x.com/TribunePop23/status/2137657164454072586",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 859,
+      "aliases": [
+        859
+      ],
+      "source_count": 1,
+      "story": 859,
+      "posts": [
+        {
+          "account": "Le Point",
+          "published_at": "2026-12-28 22:10",
+          "url": "https://x.com/LePoint/status/2137657578641629246",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 860,
+      "aliases": [
+        860
+      ],
+      "source_count": 1,
+      "story": 860,
+      "posts": [
+        {
+          "account": "Gabrielle Cluzel",
+          "published_at": "2026-12-28 22:11",
+          "url": "https://x.com/gabriellecluzel/status/2137657662393463287",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.bvoltaire.fr/en-cas-de-victoire-du-rn-t-guenole-enjoint-toutes-les-francaises-a-se-voiler/",
+          "media": "Boulevard Voltaire",
+          "title": "En cas de victoire du RN, Thomas Guénolé enjoint toutes les Françaises à se voiler... - Boulevard Voltaire",
+          "description": "Les islamistes de tout poil en ont rêvé, l'extrême-gauche le fait (ou tente de le faire). Comme toujours.",
+          "published_at": "2026-12-28T18:29:01+00:00"
+        }
+      ]
+    },
+    {
+      "number": 862,
+      "aliases": [
+        862
+      ],
+      "source_count": 1,
+      "story": 862,
+      "posts": [
+        {
+          "account": "ThinkerView",
+          "published_at": "2026-12-28 22:17",
+          "url": "https://x.com/Thinker_View/status/2137659261648031946",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 863,
+      "aliases": [
+        863
+      ],
+      "source_count": 1,
+      "story": 863,
+      "posts": [
+        {
+          "account": "ThinkerView",
+          "published_at": "2026-12-28 22:17",
+          "url": "https://x.com/Thinker_View/status/2137659346972467261",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 864,
+      "aliases": [
+        864
+      ],
+      "source_count": 1,
+      "story": 864,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-28 22:19",
+          "url": "https://x.com/le_Parisien/status/2137659701282144453",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 865,
+      "aliases": [
+        865
+      ],
+      "source_count": 1,
+      "story": 865,
+      "posts": [
+        {
+          "account": "ThinkerView",
+          "published_at": "2026-12-28 22:23",
+          "url": "https://x.com/Thinker_View/status/2137660799535698082",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 866,
+      "aliases": [
+        866
+      ],
+      "source_count": 1,
+      "story": 866,
+      "posts": [
+        {
+          "account": "Tribune Populaire🌐",
+          "published_at": "2026-12-28 22:24",
+          "url": "https://x.com/TribunePop23/status/2137660997892812941",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 868,
+      "aliases": [
+        868
+      ],
+      "source_count": 1,
+      "story": 868,
+      "posts": [
+        {
+          "account": "Alain Weber",
+          "published_at": "2026-12-28 22:25",
+          "url": "https://x.com/alainpaulweber/status/2137661246518505680",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 869,
+      "aliases": [
+        869
+      ],
+      "source_count": 1,
+      "story": 869,
+      "posts": [
+        {
+          "account": "Tribune Populaire🌐",
+          "published_at": "2026-12-28 22:26",
+          "url": "https://x.com/TribunePop23/status/2137661391867896151",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 871,
+      "aliases": [
+        871
+      ],
+      "source_count": 1,
+      "story": 871,
+      "posts": [
+        {
+          "account": "ThinkerView",
+          "published_at": "2026-12-28 22:28",
+          "url": "https://x.com/Thinker_View/status/2137662060133593146",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 870,
+      "aliases": [
+        870,
+        873
+      ],
+      "source_count": 1,
+      "story": 870,
+      "posts": [
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2026-12-28 22:28",
+          "url": "https://x.com/leparisien_pol/status/2137661945730003131",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-28 22:29",
+          "url": "https://x.com/le_Parisien/status/2137662263100158400",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1393,
+      "aliases": [
+        1393
+      ],
+      "source_count": 1,
+      "story": 1393,
+      "posts": [
+        {
+          "account": "ThinkerView",
+          "published_at": "2026-12-28 22:30",
+          "url": "https://x.com/Thinker_View/status/2137662449465917661",
           "role": "publication"
         }
       ],
@@ -2118,6 +2451,57 @@
           "published_at": "2026-12-28T18:35:34+01:00"
         }
       ]
+    },
+    {
+      "number": 852,
+      "aliases": [
+        852
+      ],
+      "source_count": 1,
+      "story": 852,
+      "posts": [
+        {
+          "account": "Florian Philippot",
+          "published_at": "2026-12-28 22:02",
+          "url": "https://x.com/f_philippot/status/2137655439386878030",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 856,
+      "aliases": [
+        856
+      ],
+      "source_count": 1,
+      "story": 856,
+      "posts": [
+        {
+          "account": "Jon De Lorraine",
+          "published_at": "2026-12-28 22:06",
+          "url": "https://x.com/jon_delorraine/status/2137656514630332767",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 872,
+      "aliases": [
+        872
+      ],
+      "source_count": 1,
+      "story": 872,
+      "posts": [
+        {
+          "account": "Jon De Lorraine",
+          "published_at": "2026-12-28 22:29",
+          "url": "https://x.com/jon_delorraine/status/2137662265025310892",
+          "role": "publication"
+        }
+      ],
+      "articles": []
     }
   ]
 }
