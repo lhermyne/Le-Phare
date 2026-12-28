@@ -62,7 +62,7 @@ adresse, avec un titre vide. Seules les métadonnées des pages sont enregistré
 
 Sans connexion, X ne fournit que **les ~100 derniers tweets de la liste** (endpoint public
 d'intégration `syndication.twitter.com`), soit 25 à 50 min d'activité en journée. Le script doit
-donc tourner régulièrement, **toutes les 15 min** par défaut : chaque lancement ajoute les nouveaux
+donc tourner régulièrement, **toutes les 30 min** par défaut : chaque lancement ajoute les nouveaux
 tweets à `tweets.json` et supprime ceux de plus de 24 h.
 
 **Trou possible** : si tous les tweets récupérés sont plus récents que le dernier tweet déjà
@@ -121,8 +121,8 @@ https://raw.githubusercontent.com/lhermyne/Le-Phare/main/data/a-lire.txt
 
 ### Lanceur local (principal)
 
-`watch-and-push.mjs` lance un cycle toutes les 15 min tant que le terminal reste ouvert, une minute
-après chaque quart d'heure, donc à 8 h 01 et 20 h 01 :
+`watch-and-push.mjs` lance un cycle toutes les 30 min tant que le terminal reste ouvert, une minute
+après chaque demi-heure, donc à 8 h 01 et 20 h 01 :
 
 ```bash
 node watch-and-push.mjs
@@ -130,7 +130,7 @@ node watch-and-push.mjs
 
 | Option        | Défaut                         | Rôle                             |
 |---------------|--------------------------------|----------------------------------|
-| `--interval`  | `15`                           | Minutes entre deux cycles (diviseur de 60) |
+| `--interval`  | `30`                           | Minutes entre deux cycles (diviseur de 60) |
 | `--once`      | désactivé                      | Un seul cycle, puis arrêt        |
 | `--remote`    | `Le-Phare` sur GitHub    | Dépôt à alimenter                |
 | `--clone-dir` | `~/.l-hermyne-actu`            | Clone réservé au lanceur         |
@@ -139,7 +139,7 @@ Chaque cycle aligne le clone sur la version en ligne, fusionne les tweets sans d
 `commit` et `push`. Si le push est refusé, il recommence depuis la version en ligne (3 essais).
 Le clone est réinitialisé à chaque cycle : n'y modifiez rien à la main.
 
-Un cycle qui échoue est retenté 4 min plus tard. Chaque résultat est noté dans
+Un cycle qui échoue est retenté 10 min plus tard. Chaque résultat est noté dans
 `~/.l-hermyne-actu.log`, hors du dépôt : la cause d'un trou y est lisible.
 
 Le lanceur utilise les programmes de son propre dossier, pas ceux du clone : après une modification

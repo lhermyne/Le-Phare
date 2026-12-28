@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
  * Récupère les derniers tweets d'une liste X (Twitter) et les accumule sur une
- * fenêtre glissante (24 h par défaut). À lancer régulièrement (toutes les 15 min),
+ * fenêtre glissante (24 h par défaut). À lancer régulièrement (toutes les 30 min),
  * car X ne fournit sans connexion que les ~100 derniers tweets.
  *
  * Tous les fichiers sont écrasés à chaque lancement : aucun n'est daté ni archivé.

@@ -3,7 +3,7 @@
  * Lanceur local : récupère les tweets à intervalle régulier et publie le résultat
  * sur GitHub, en complément de l'action GitHub dont le cron est peu ponctuel.
  *
- * Les cycles sont calés sur l'horloge, une minute après chaque quart d'heure : un relevé
+ * Les cycles sont calés sur l'horloge, une minute après chaque demi-heure : un relevé
  * a donc lieu à 8 h 01 et à 20 h 01, juste après chaque bouclage. Un cycle qui échoue est
  * retenté sans attendre le suivant, et sa cause est notée dans un journal local.
  *
@@ -14,7 +14,7 @@
  * Repartir de la version en ligne évite tout conflit Git sur les fichiers JSON.
  *
  * Usage :
- *   node watch-and-push.mjs [--interval 15] [--once] [--remote <url>] [--clone-dir <dossier>]
+ *   node watch-and-push.mjs [--interval 30] [--once] [--remote <url>] [--clone-dir <dossier>]
  */
 
 import { execFile } from "node:child_process";
@@ -30,14 +30,15 @@ import { formatParis } from "./lib/paris-time.mjs";
 // Le nom d'utilisateur dans l'URL fait utiliser le compte lhermyne pour ce dépôt seulement.
 const DEFAULT_REMOTE = "https://lhermyne@github.com/lhermyne/Le-Phare.git";
 const DEFAULT_CLONE_DIR = join(homedir(), ".l-hermyne-actu");
-const DEFAULT_INTERVAL_MINUTES = "15";
+const DEFAULT_INTERVAL_MINUTES = "30";
 const BRANCH = "main";
 const MAX_PUSH_ATTEMPTS = 3;
 const PUSH_RETRY_DELAY_MS = 5_000;
 const MINUTE_MS = 60_000;
 /** Décalage après l'heure ronde, pour que le relevé contienne tout ce qui précède le bouclage. */
 const CYCLE_OFFSET_MS = MINUTE_MS;
-const RETRY_DELAY_MS = 4 * MINUTE_MS;
+/** Assez long pour ne pas aggraver une limitation de X. */
+const RETRY_DELAY_MS = 10 * MINUTE_MS;
 /** Sans limite de durée, une commande réseau bloquée arrêterait la collecte. */
 const GIT_TIMEOUT_MS = 5 * MINUTE_MS;
 const COLLECTOR_TIMEOUT_MS = 12 * MINUTE_MS;
