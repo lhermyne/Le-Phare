@@ -519,7 +519,7 @@ let refreshNavigation;
         const label = item.kind === 'correction' ? 'Correction du matin' : 'Mise à jour';
         return '<p class="summary"><strong><em>'+label+' —</em></strong> '+esc(item.text)+'</p>';
       }).join('');
-      return '<article id="'+id+'">'+(t.isNew?'<div class="morning-stamp">Nouveau ce matin</div>':'')+'<h3>'+esc(t.title)+'</h3>'+picture+'<p class="summary">'+esc(t.summary)+'</p>'+additions+'<div class="actions">'+details+references+'</div></article>';
+      return '<article id="'+id+'">'+'<h3>'+(t.isNew?'<span class="morning-stamp">Nouveau ce matin</span>':'')+esc(t.title)+'</h3>'+picture+'<p class="summary">'+esc(t.summary)+'</p>'+additions+'<div class="actions">'+details+references+'</div></article>';
     }
 
     const phoneLayout=matchMedia('(max-width:740px)');
