@@ -3,9 +3,9 @@
   "edition": 20,
   "period_start": "2026-12-28T19:00:00.000Z",
   "period_end": "2026-12-29T19:00:00.000Z",
-  "generated_at": "2026-12-29T13:01:01.543Z",
-  "coverage": "Publications non couvertes du 29/12 de 14 h 01 à 20 h 00.",
-  "post_count": 813,
+  "generated_at": "2026-12-29T13:31:01.506Z",
+  "coverage": "Publications non couvertes du 29/12 de 14 h 31 à 20 h 00.",
+  "post_count": 835,
   "entries": [
     {
       "number": 1047,
@@ -533,23 +533,6 @@
           "account": "CNEWS",
           "published_at": "2026-12-28 22:24",
           "url": "https://x.com/CNEWS/status/2137661059825598702",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
-      "number": 875,
-      "aliases": [
-        875
-      ],
-      "source_count": 2,
-      "story": 803,
-      "posts": [
-        {
-          "account": "CNEWS",
-          "published_at": "2026-12-28 22:32",
-          "url": "https://x.com/CNEWS/status/2137663094356644050",
           "role": "publication"
         }
       ],
@@ -1666,6 +1649,56 @@
       ]
     },
     {
+      "number": 1007,
+      "aliases": [
+        1007
+      ],
+      "source_count": 2,
+      "story": 1007,
+      "posts": [
+        {
+          "account": "Boulevard Voltaire",
+          "published_at": "2026-12-29 11:24",
+          "url": "https://x.com/BVoltaire/status/2137857170314002608",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.bvoltaire.fr/breve-profanation-dune-eglise-dans-les-cotes-darmor/",
+          "media": "Boulevard Voltaire",
+          "title": "[BRÈVE] Profanation d’une église dans les Côtes-d'Armor - Boulevard Voltaire",
+          "description": "Les auteurs ont été mis en fuite par des employés des pompes funèbres.",
+          "published_at": "2026-12-29T10:07:08+00:00"
+        }
+      ]
+    },
+    {
+      "number": 427,
+      "aliases": [
+        427
+      ],
+      "source_count": 2,
+      "story": 1007,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-29 14:06",
+          "url": "https://x.com/Europe1/status/2137897970263609431",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/police-justice/deux-hommes-interpelles-apres-la-profanation-dune-eglise-et-dun-cimetiere-dans-les-cotes-darmor-1265251",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
       "number": 1015,
       "aliases": [
         1015,
@@ -2060,6 +2093,30 @@
           "published_at": null
         }
       ]
+    },
+    {
+      "number": 1037,
+      "aliases": [
+        1037,
+        437
+      ],
+      "source_count": 2,
+      "story": 1037,
+      "posts": [
+        {
+          "account": "Reprenons le contrôle !",
+          "published_at": "2026-12-29 12:19",
+          "url": "https://x.com/RLC_officiel/status/2137871128194699699",
+          "role": "publication"
+        },
+        {
+          "account": "Alain Weber",
+          "published_at": "2026-12-29 14:21",
+          "url": "https://x.com/alainpaulweber/status/2137901733879919083",
+          "role": "publication"
+        }
+      ],
+      "articles": []
     },
     {
       "number": 913,
@@ -3781,6 +3838,23 @@
       "articles": []
     },
     {
+      "number": 875,
+      "aliases": [
+        875
+      ],
+      "source_count": 1,
+      "story": 875,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-28 22:32",
+          "url": "https://x.com/CNEWS/status/2137663094356644050",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
       "number": 877,
       "aliases": [
         877
@@ -5441,6 +5515,31 @@
       ]
     },
     {
+      "number": 439,
+      "aliases": [
+        439
+      ],
+      "source_count": 1,
+      "story": 79,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-29 14:22",
+          "url": "https://x.com/Europe1/status/2137901964381827300",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/politique/cuba-cette-extreme-gauche-fascinee-par-le-regime-castriste-1265320",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
       "number": 83,
       "aliases": [
         83
@@ -6380,23 +6479,6 @@
           "account": "Sud Radio",
           "published_at": "2026-12-29 09:02",
           "url": "https://x.com/SudRadio/status/2137821435829608584",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
-      "number": 134,
-      "aliases": [
-        134
-      ],
-      "source_count": 1,
-      "story": 134,
-      "posts": [
-        {
-          "account": "Le Parisien",
-          "published_at": "2026-12-29 08:44",
-          "url": "https://x.com/le_Parisien/status/2137817001313845587",
           "role": "publication"
         }
       ],
@@ -8574,31 +8656,6 @@
       "articles": []
     },
     {
-      "number": 1007,
-      "aliases": [
-        1007
-      ],
-      "source_count": 1,
-      "story": 1007,
-      "posts": [
-        {
-          "account": "Boulevard Voltaire",
-          "published_at": "2026-12-29 11:24",
-          "url": "https://x.com/BVoltaire/status/2137857170314002608",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.bvoltaire.fr/breve-profanation-dune-eglise-dans-les-cotes-darmor/",
-          "media": "Boulevard Voltaire",
-          "title": "[BRÈVE] Profanation d’une église dans les Côtes-d'Armor - Boulevard Voltaire",
-          "description": "Les auteurs ont été mis en fuite par des employés des pompes funèbres.",
-          "published_at": "2026-12-29T10:07:08+00:00"
-        }
-      ]
-    },
-    {
       "number": 1008,
       "aliases": [
         1008
@@ -9182,6 +9239,23 @@
           "published_at": "2026-12-29T06:45:23+01:00"
         }
       ]
+    },
+    {
+      "number": 443,
+      "aliases": [
+        443
+      ],
+      "source_count": 1,
+      "story": 312,
+      "posts": [
+        {
+          "account": "Le Figaro",
+          "published_at": "2026-12-29 14:30",
+          "url": "https://x.com/Le_Figaro/status/2137904051853414507",
+          "role": "publication"
+        }
+      ],
+      "articles": []
     },
     {
       "number": 316,
@@ -9778,6 +9852,48 @@
           "account": "CNEWS",
           "published_at": "2026-12-29 12:42",
           "url": "https://x.com/CNEWS/status/2137876843503943882",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 428,
+      "aliases": [
+        428
+      ],
+      "source_count": 1,
+      "story": 354,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-29 14:06",
+          "url": "https://x.com/CNEWS/status/2137898073753801101",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.cnews.fr/france/2026-12-29/calais-aurore-berge-saisit-le-procureur-de-la-republique-pour-des-tags",
+          "media": "CNEWS",
+          "title": "Calais : Aurore Bergé saisit le procureur de la République pour des tags antisémites visant la maire",
+          "description": "Aurore Bergé a annoncé ce mardi la saisie du procureur de la République après la découverte de 33 tags sur les cabanons d’une plage de Calais.",
+          "published_at": "2026-12-29T13:48:29+01:00"
+        }
+      ]
+    },
+    {
+      "number": 431,
+      "aliases": [
+        431
+      ],
+      "source_count": 1,
+      "story": 354,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-29 14:09",
+          "url": "https://x.com/CNEWS/status/2137898866347233718",
           "role": "publication"
         }
       ],
@@ -10621,6 +10737,23 @@
       "articles": []
     },
     {
+      "number": 435,
+      "aliases": [
+        435
+      ],
+      "source_count": 1,
+      "story": 1063,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-29 14:19",
+          "url": "https://x.com/CNEWS/status/2137901356438425637",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
       "number": 1065,
       "aliases": [
         1065
@@ -10823,6 +10956,199 @@
           "account": "Causeur.fr",
           "published_at": "2026-12-29 14:00",
           "url": "https://x.com/Causeur/status/2137896634621075524",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 134,
+      "aliases": [
+        134,
+        423
+      ],
+      "source_count": 1,
+      "story": 134,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-29 08:44",
+          "url": "https://x.com/le_Parisien/status/2137817001313845587",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-29 14:01",
+          "url": "https://x.com/le_Parisien/status/2137896789596365244",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 424,
+      "aliases": [
+        424
+      ],
+      "source_count": 1,
+      "story": 424,
+      "posts": [
+        {
+          "account": "Le Point",
+          "published_at": "2026-12-29 14:01",
+          "url": "https://x.com/LePoint/status/2137896834505068645",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 425,
+      "aliases": [
+        425
+      ],
+      "source_count": 1,
+      "story": 425,
+      "posts": [
+        {
+          "account": "Le Média en 4⃣-4⃣-2⃣",
+          "published_at": "2026-12-29 14:03",
+          "url": "https://x.com/LeMediaEn442/status/2137897241050271814",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://lemediaen442.fr/la-disparition-du-cheque-saccelere-quatre-communes-francaises-decident-de-ne-plus-laccepter-des-janvier/",
+          "media": "lemediaen442.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 426,
+      "aliases": [
+        426
+      ],
+      "source_count": 1,
+      "story": 426,
+      "posts": [
+        {
+          "account": "TVL",
+          "published_at": "2026-12-29 14:03",
+          "url": "https://x.com/tvlofficiel/status/2137897329730400386",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 430,
+      "aliases": [
+        430
+      ],
+      "source_count": 1,
+      "story": 430,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-29 14:09",
+          "url": "https://x.com/CNEWS/status/2137898829223456803",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 434,
+      "aliases": [
+        434
+      ],
+      "source_count": 1,
+      "story": 434,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-29 14:15",
+          "url": "https://x.com/le_Parisien/status/2137900422308512178",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 436,
+      "aliases": [
+        436
+      ],
+      "source_count": 1,
+      "story": 436,
+      "posts": [
+        {
+          "account": "Alain Weber",
+          "published_at": "2026-12-29 14:20",
+          "url": "https://x.com/alainpaulweber/status/2137901598701421011",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 438,
+      "aliases": [
+        438
+      ],
+      "source_count": 1,
+      "story": 438,
+      "posts": [
+        {
+          "account": "Le JDD",
+          "published_at": "2026-12-29 14:21",
+          "url": "https://x.com/leJDD/status/2137901759993360493",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 441,
+      "aliases": [
+        441
+      ],
+      "source_count": 1,
+      "story": 441,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-29 14:27",
+          "url": "https://x.com/Europe1/status/2137903219149849007",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/police-justice/info-europe-1-trois-personnes-interpellees-plus-dun-an-apres-le-cambriolage-de-lhotel-particulier-parisien-de-lenny-kravitz-1265332",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 442,
+      "aliases": [
+        442
+      ],
+      "source_count": 1,
+      "story": 442,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-29 14:29",
+          "url": "https://x.com/le_Parisien/status/2137903960446976432",
           "role": "publication"
         }
       ],
@@ -13746,23 +14072,6 @@
       "articles": []
     },
     {
-      "number": 1037,
-      "aliases": [
-        1037
-      ],
-      "source_count": 1,
-      "story": 1037,
-      "posts": [
-        {
-          "account": "Reprenons le contrôle !",
-          "published_at": "2026-12-29 12:19",
-          "url": "https://x.com/RLC_officiel/status/2137871128194699699",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
       "number": 1040,
       "aliases": [
         1040
@@ -14366,6 +14675,57 @@
           "account": "Gilbert Collard",
           "published_at": "2026-12-29 13:55",
           "url": "https://x.com/GilbertCollard/status/2137895356658491531",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 429,
+      "aliases": [
+        429
+      ],
+      "source_count": 1,
+      "story": 429,
+      "posts": [
+        {
+          "account": "Le Rempart",
+          "published_at": "2026-12-29 14:07",
+          "url": "https://x.com/rempart_media/status/2137898380999168429",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 432,
+      "aliases": [
+        432
+      ],
+      "source_count": 1,
+      "story": 432,
+      "posts": [
+        {
+          "account": "Eric Ciotti",
+          "published_at": "2026-12-29 14:14",
+          "url": "https://x.com/eciotti/status/2137900070787842168",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 440,
+      "aliases": [
+        440
+      ],
+      "source_count": 1,
+      "story": 440,
+      "posts": [
+        {
+          "account": "Jon De Lorraine",
+          "published_at": "2026-12-29 14:25",
+          "url": "https://x.com/jon_delorraine/status/2137902823455015392",
           "role": "publication"
         }
       ],
