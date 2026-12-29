@@ -3,9 +3,9 @@
   "edition": 8,
   "period_start": "2026-12-28T19:00:00.000Z",
   "period_end": "2026-12-29T07:00:00.000Z",
-  "generated_at": "2026-12-29T05:01:01.604Z",
-  "coverage": "Publications non couvertes du 29/12 de 06 h 01 à 08 h 00.",
-  "post_count": 224,
+  "generated_at": "2026-12-29T05:31:01.511Z",
+  "coverage": "Publications non couvertes du 29/12 de 06 h 31 à 08 h 00.",
+  "post_count": 242,
   "entries": [
     {
       "number": 1358,
@@ -717,6 +717,40 @@
           "account": "CNEWS",
           "published_at": "2026-12-28 20:32",
           "url": "https://x.com/CNEWS/status/2137632901424464236",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 867,
+      "aliases": [
+        867
+      ],
+      "source_count": 1,
+      "story": 803,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-28 22:24",
+          "url": "https://x.com/CNEWS/status/2137661059825598702",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 875,
+      "aliases": [
+        875
+      ],
+      "source_count": 1,
+      "story": 803,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-28 22:32",
+          "url": "https://x.com/CNEWS/status/2137663094356644050",
           "role": "publication"
         }
       ],
@@ -1810,40 +1844,6 @@
           "account": "Tribune Populaire🌐",
           "published_at": "2026-12-28 22:24",
           "url": "https://x.com/TribunePop23/status/2137660997892812941",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
-      "number": 867,
-      "aliases": [
-        867
-      ],
-      "source_count": 1,
-      "story": 867,
-      "posts": [
-        {
-          "account": "CNEWS",
-          "published_at": "2026-12-28 22:24",
-          "url": "https://x.com/CNEWS/status/2137661059825598702",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
-      "number": 875,
-      "aliases": [
-        875
-      ],
-      "source_count": 1,
-      "story": 867,
-      "posts": [
-        {
-          "account": "CNEWS",
-          "published_at": "2026-12-28 22:32",
-          "url": "https://x.com/CNEWS/status/2137663094356644050",
           "role": "publication"
         }
       ],
@@ -3130,7 +3130,15 @@
           "role": "publication"
         }
       ],
-      "articles": []
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/international/etats-unis/son-frere-setait-fait-passer-pour-lui-un-new-yorkais-disculpe-dun-viol-se-tue-en-voiture-avec-son-frere-et-ses-parents-apres-sa-liberation-29-12-2026-XWVHC4SQ4ZEYJBJGJUCUNDBKOA.php",
+          "media": "leparisien.fr",
+          "title": "Un New-Yorkais, disculpé d’un viol, se tue en voiture après sa libération, son frère, tué avec lui, était le vrai suspect",
+          "description": "Une adolescente de 13 ans a été violée au nord de New-Yorkais par un homme soupçonné d’avoir développé une habitude de création de faux comp",
+          "published_at": "2026-12-29T04:35:00+01:00"
+        }
+      ]
     },
     {
       "number": 44,
@@ -3197,6 +3205,106 @@
         }
       ],
       "articles": []
+    },
+    {
+      "number": 47,
+      "aliases": [
+        47
+      ],
+      "source_count": 1,
+      "story": 47,
+      "posts": [
+        {
+          "account": "Le Figaro",
+          "published_at": "2026-12-29 06:01",
+          "url": "https://x.com/Le_Figaro/status/2137775871176184123",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.lefigaro.fr/secteur/high-tech/que-savent-ils-que-nous-ignorons-le-mysterieux-refuge-anti-apocalypse-de-sam-altman-intrigue-aux-etats-unis-20261228",
+          "media": "Le Figaro",
+          "title": "«Que savent-ils que nous ignorons ?» : le mystérieux refuge anti-apocalypse de Sam Altman intrigue aux États-Unis",
+          "description": "Complexes souterrains, microcentrale solaire, réservoirs d’eau géants… Le PDG d’OpenAI, figure centrale du développement de l’IA, aurait déboursé plus de 22,5 millions de dollars pour transformer son ranch californien en un abri autosuffisant.",
+          "published_at": "2026-12-28T19:01:00+01:00"
+        }
+      ]
+    },
+    {
+      "number": 49,
+      "aliases": [
+        49
+      ],
+      "source_count": 1,
+      "story": 49,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-29 06:03",
+          "url": "https://x.com/Europe1/status/2137776381756952611",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/societe/gaz-assurances-transports-timbres-voici-tout-ce-qui-va-augmenter-au-1er-janvier-2027-1264816",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 919,
+      "aliases": [
+        919
+      ],
+      "source_count": 1,
+      "story": 919,
+      "posts": [
+        {
+          "account": "Sud Radio",
+          "published_at": "2026-12-29 06:19",
+          "url": "https://x.com/SudRadio/status/2137780632038072475",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.sudradio.fr/societe/cuba-des-milliers-de-manifestants-dans-les-capitales-europeennes-contre-lagression-yankee",
+          "media": "Sud Radio",
+          "title": "Attaque de Cuba : Manifestations en Europe pour soutenir",
+          "description": "À Paris et dans d’autres capitales, des milliers de personnes ont défilé lors de manifestations en Europe pour Cuba.",
+          "published_at": "2026-12-28T19:40:35+00:00"
+        }
+      ]
+    },
+    {
+      "number": 921,
+      "aliases": [
+        921
+      ],
+      "source_count": 1,
+      "story": 921,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-29 06:23",
+          "url": "https://x.com/Europe1/status/2137781415353712946",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/politique/presidentielle-2027-francois-hollande-toujours-en-embuscade-dans-cette-campagne-1264867",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
     },
     {
       "number": 1333,
@@ -4089,6 +4197,133 @@
           "account": "Ni Oubli Ni Pardon",
           "published_at": "2026-12-29 05:49",
           "url": "https://x.com/NiONiPardon/status/2137772926363394226",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 50,
+      "aliases": [
+        50
+      ],
+      "source_count": 1,
+      "story": 50,
+      "posts": [
+        {
+          "account": "Régis Le Sommier",
+          "published_at": "2026-12-29 06:07",
+          "url": "https://x.com/LeSommierRgis/status/2137777486985626029",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 51,
+      "aliases": [
+        51
+      ],
+      "source_count": 1,
+      "story": 51,
+      "posts": [
+        {
+          "account": "Régis Le Sommier",
+          "published_at": "2026-12-29 06:09",
+          "url": "https://x.com/LeSommierRgis/status/2137777906680275371",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 52,
+      "aliases": [
+        52
+      ],
+      "source_count": 1,
+      "story": 52,
+      "posts": [
+        {
+          "account": "Régis Le Sommier",
+          "published_at": "2026-12-29 06:10",
+          "url": "https://x.com/LeSommierRgis/status/2137778151874793580",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.zerohedge.com/geopolitical/unemployment-22-debt-17-gdp-russias-collapse-never-came-and-now-its-cashing-iran-war",
+          "media": "ZeroHedge",
+          "title": "Unemployment 2.2%, Debt 17% Of GDP: Russia's Collapse Never Came, And Now It's Cashing In On The Iran War | ZeroHedge",
+          "description": "...the 'gas station' bought the trucks...",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 920,
+      "aliases": [
+        920
+      ],
+      "source_count": 1,
+      "story": 920,
+      "posts": [
+        {
+          "account": "Les Patriotes",
+          "published_at": "2026-12-29 06:21",
+          "url": "https://x.com/_LesPatriotes/status/2137781060767187036",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 922,
+      "aliases": [
+        922
+      ],
+      "source_count": 1,
+      "story": 922,
+      "posts": [
+        {
+          "account": "Jean MESSIHA",
+          "published_at": "2026-12-29 06:25",
+          "url": "https://x.com/JeanMessiha/status/2137781971178684922",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 923,
+      "aliases": [
+        923
+      ],
+      "source_count": 1,
+      "story": 923,
+      "posts": [
+        {
+          "account": "Les Patriotes",
+          "published_at": "2026-12-29 06:25",
+          "url": "https://x.com/_LesPatriotes/status/2137782100292231192",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 929,
+      "aliases": [
+        929
+      ],
+      "source_count": 1,
+      "story": 929,
+      "posts": [
+        {
+          "account": "Jean MESSIHA",
+          "published_at": "2026-12-29 06:30",
+          "url": "https://x.com/JeanMessiha/status/2137783398404096062",
           "role": "publication"
         }
       ],
