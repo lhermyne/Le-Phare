@@ -1,14 +1,42 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2026-12-29T03:01:01.520Z",
+  "updated_at": "2026-12-29T03:31:01.506Z",
   "window_hours": 24,
-  "window_start": "2026-12-28T03:01:01.520Z",
+  "window_start": "2026-12-28T03:31:01.506Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": true,
   "possible_gaps": [],
   "count": 1370,
   "tweets": [
+    {
+      "number": 33,
+      "id": "2137750760645447972",
+      "created_at": "2026-12-29T03:21:13.000Z",
+      "author": "leparisien_pol",
+      "author_name": "Le Parisien | politique",
+      "type": "tweet",
+      "text": "« La Havane est loin de disposer des mêmes ressources que Téhéran » : le secteur pétrolier doute des justifications de Donald Trump\n➡️ https://l.leparisien.fr/EJ88",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/leparisien_pol/status/2137750760645447972"
+    },
+    {
+      "number": 32,
+      "id": "2137749535099125811",
+      "created_at": "2026-12-29T03:16:21.000Z",
+      "author": "alainpaulweber",
+      "author_name": "Alain Weber",
+      "type": "tweet",
+      "text": "CIA en Ukraine : douze bases secrètes face à la Russie !\n\nBien avant l’invasion de 2022, les services américains disposaient en Ukraine de bases d’écoute de  la Russie. \n\nIngérence pour les uns, aide demandée par Kiev pour les plus malhonnêtes… \n\nLe 25 février 2024, le New York",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/alainpaulweber/status/2137749535099125811"
+    },
     {
       "number": 31,
       "id": "2137746025645297842",
@@ -19160,45 +19188,22 @@
       "quoted_text": null,
       "lang": "fr",
       "url": "https://x.com/leparisien_pol/status/2137392993514492190"
-    },
-    {
-      "number": 43,
-      "id": "2137384854656561370",
-      "created_at": "2026-12-28T03:07:14.000Z",
-      "author": "le_Parisien",
-      "author_name": "Le Parisien",
-      "type": "tweet",
-      "text": "« Ni frappes aériennes, ni assassinats » : grosse frayeur et confusion à Beyrouth après des explosions chimiques dans une usine de chaussures\n➡️ https://l.leparisien.fr/1RaH",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/le_Parisien/status/2137384854656561370"
-    },
-    {
-      "number": 42,
-      "id": "2137384823459070103",
-      "created_at": "2026-12-28T03:07:07.000Z",
-      "author": "leparisien_pol",
-      "author_name": "Le Parisien | politique",
-      "type": "tweet",
-      "text": "« Ni frappes aériennes, ni assassinats » : grosse frayeur et confusion à Beyrouth après des explosions chimiques dans une usine de chaussures\n➡️ https://l.leparisien.fr/Gg0F",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/leparisien_pol/status/2137384823459070103"
     }
   ],
   "links": {
-    "https://l.leparisien.fr/43HF": {
+    "https://l.leparisien.fr/EJ88": {
       "attempts": 1,
       "done": false,
       "article": null
     },
-    "https://l.lepoint.fr/73g": {
+    "https://l.leparisien.fr/43HF": {
       "attempts": 2,
       "done": false,
+      "article": null
+    },
+    "https://l.lepoint.fr/73g": {
+      "attempts": 3,
+      "done": true,
       "article": null
     },
     "https://l.leparisien.fr/N0TH": {
