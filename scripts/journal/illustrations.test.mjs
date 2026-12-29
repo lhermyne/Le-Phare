@@ -1,3 +1,4 @@
+import {searchEdition, frontImages} from './recherche-photos.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {choosePhoto, newsImages} from './illustrer.mjs';
@@ -81,4 +82,101 @@ test('Une page refusée peut être illustrée par son plan public exact, lu une 
   assert.equal((await choosePhoto(article+'?utm_source=presse',img=>img)).src,host+'/couverture.jpg');
   await assert.rejects(choosePhoto(article+'-autre',img=>img),/403/);
   assert.equal(reads,1);
+});
+
+
+function topic(id, ...urls) {
+  return {id, sources: urls.map(url => ({url, label:'Presse', kind:'article'}))};
+}
+
+function searchOptions(overrides = {}) {
+  return {
+    prepare: async photo => ({name:photo.src, photo}),
+    save: async saved => saved,
+    recover: async () => null,
+    publish: () => {},
+    deadline: Date.now() + 5000,
+    ...overrides
+  };
+}
+
+test('Exécuter une passe complète avant la suivante, sans réinterroger les articles illustrés',async () => {
+  const calls = [];
+  const published = [];
+  const a = host+'/un', b = host+'/deux', c = host+'/trois';
+  const result = await searchEdition([topic('a',a),topic('b',b),topic('c',c),topic('d',c)], searchOptions({
+    concurrency: 1,
+    page:async url => {
+      calls.push('html '+url);
+      return {url,html:'<meta property="og:image" content="'+url+'.jpg"><meta name="twitter:image" content="'+url+'-deux.jpg">'};
+    },
+    prepare:async photo => {
+      calls.push('img '+photo.src);
+      if (photo.src === b+'.jpg' || photo.src.startsWith(c)) throw Error('404');
+      return {name:photo.src};
+    },
+    index:async url => {
+      calls.push('xml '+url);
+      return {src:host+'/secours.jpg'};
+    },
+    publish:item => published.push(item.id)
+  }));
+  assert.deepEqual(published,['a','b','c','d']);
+  assert.equal(result.missing.length,0);
+  assert.equal(calls.filter(s=>s==='html '+c).length,1);
+  assert.equal(calls.filter(s=>s==='img '+host+'/secours.jpg').length,1);
+  assert.ok(calls.indexOf('html '+c)<calls.indexOf('img '+b+'-deux.jpg'));
+  assert.ok(calls.indexOf('img '+b+'-deux.jpg')<calls.indexOf('xml '+c));
+  assert(!calls.includes('xml '+b));
+  assert(!calls.includes('img '+a+'-deux.jpg'));
+});
+
+test('Pas de répétition des refus HTTP, une relance au plus pour une panne temporaire',async () => {
+  const first=host+'/refuse', second=host+'/incident';
+  const calls=[];
+  const result=await searchEdition([topic('refus',first),topic('panne',second)],searchOptions({
+    page:async url => {
+      calls.push(url);
+      if(url===second&&calls.filter(x=>x===second).length===2) {
+        return {url,html:'<meta property="og:image" content="/image.jpg">'};
+      }
+      throw Object.assign(Error('HTTP'),{status:url===first?403:503});
+    },
+    index:async()=>null
+  }));
+  assert.equal(calls.filter(x=>x===first).length,1);
+  assert.equal(calls.filter(x=>x===second).length,2);
+  assert.deepEqual(result.missing.map(t=>t.id),['refus']);
+});
+
+test('Accueil de presse : une seule lecture et aucune attribution au sujet voisin',async () => {
+  const pub='https://www.leparisien.fr';
+  const asset='https://cdn.images.arcpublishing.com/leparisien/reportage.jpg';
+  const entries=[
+    {canonical_url:'/departement/actualite',promo_items:{basic:{url:asset,width:880}}},
+    {canonical_url:'/petite',promo_items:{basic:{url:asset,width:80}}},
+    {canonical_url:'https://tiers.example/article',promo_items:{basic:{url:asset}}},
+    {canonical_url:'/autre',promo_items:{basic:{url:'https://tiers.example/visuel.jpg'}}}
+  ];
+  const html='<script>Fusion.contentCache='+JSON.stringify({list:entries})+';Fusion.layout="home";</script>';
+  assert.equal(frontImages(html).size,1);
+  let hits=0;
+  const result=await searchEdition([topic('bon',pub+'/departement/actualite'),topic('voisin',pub+'/departement/actualite-bis')],searchOptions({
+    index:async()=>null,
+    page:async url=>{
+      if(url!==pub+'/') throw Object.assign(Error('Refus'),{status:403});
+      hits++;
+      return {html,url};
+    }
+  }));
+  assert.equal(hits,1);
+  assert.deepEqual(result.missing.map(t=>t.id),['voisin']);
+});
+
+test('Le budget écoulé interdit toute requête et les publications sociales sont ignorées',async () => {
+  let requests=0;
+  const opts=searchOptions({page:async()=>{requests++},index:async()=>{requests++},recover:async()=>{requests++}});
+  await searchEdition([topic('a',article)],{...opts,deadline:Date.now()-1});
+  await searchEdition([{id:'b',sources:[{kind:'post',url:article}]}],opts);
+  assert.equal(requests,0);
 });

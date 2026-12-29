@@ -14,16 +14,18 @@ export function leadForEdition(base, update) {
   return {topic, date: morning ? update.date : base.date, edition: morning ? 8 : base.edition};
 }
 
-export async function articleHtml(url, accept = 'text/html', limit = 2_000_000) {
+export async function articleHtml(url, accept = 'text/html', limit = 2_000_000, signal) {
   const response = await fetch(url, {
-    signal: AbortSignal.timeout(8000),
+    signal: signal ? AbortSignal.any([signal, AbortSignal.timeout(8000)]) : AbortSignal.timeout(8000),
     headers: {'User-Agent':'LeBrief/1.0 (+https://lhermyne.github.io/Le-Phare/)', Accept:accept}
   });
   const mime = response.headers.get('content-type') || '';
   if (!response.ok || !httpsUrl(response.url) ||
       (accept === 'text/html' ? !mime.includes('text/html') : !/xml|text\/plain/i.test(mime))) {
     await response.body?.cancel();
-    throw new Error('Article indisponible (HTTP ' + response.status + ')');
+    const error = new Error('Article indisponible (HTTP ' + response.status + ')');
+    error.status = response.status;
+    throw error;
   }
   const chunks = [];
   let length = 0;
@@ -47,15 +49,17 @@ export function directPhoto(response) {
   return allowed === '*' || allowed === origin;
 }
 
-export async function downloadPhoto(url) {
+export async function downloadPhoto(url, signal) {
   const response = await fetch(url, {
-    signal: AbortSignal.timeout(10000),
+    signal: signal ? AbortSignal.any([signal, AbortSignal.timeout(10000)]) : AbortSignal.timeout(10000),
     headers: {Origin: origin, Accept: 'image/jpeg,image/png,image/webp,image/gif'}
   });
   if (!response.ok || !httpsUrl(response.url) ||
       !/^image\/(jpeg|png|webp|avif|gif)(?:;|$)/i.test(response.headers.get('content-type') || '')) {
     await response.body?.cancel();
-    throw new Error('Photo indisponible (HTTP ' + response.status + ')');
+    const error = new Error('Photo indisponible (HTTP ' + response.status + ')');
+    error.status = response.status;
+    throw error;
   }
 
   const chunks = [];
@@ -75,7 +79,7 @@ function xmlText(value) {
   return value.trim().replace(/^<!\[CDATA\[([\s\S]*?)\]\]>$/, '$1').replaceAll('&amp;', '&');
 }
 
-function articleKey(address) {
+export function articleKey(address) {
   const url = new URL(address);
   url.hash = '';
   for (const key of [...url.searchParams.keys()]) {
@@ -101,22 +105,25 @@ export function newsImages(xml, publisher) {
   return photos;
 }
 
-async function publicIndex(publisher) {
-  const robots = await articleHtml(publisher + '/robots.txt', 'text/plain', 256_000);
+async function publicIndex(publisher, signal) {
+  const robots = await articleHtml(publisher + '/robots.txt', 'text/plain', 256_000, signal);
   if (new URL(robots.url).origin !== publisher) return new Map();
   const urls = [...robots.html.matchAll(/^\s*Sitemap:[ \t]*(https:\/\/[^\s]+)/gim)].map(m => m[1]);
   const plan = urls.find(url => httpsUrl(url) && new URL(url).origin === publisher &&
     /news|actu(?:alite)?s?/i.test(new URL(url).pathname) && !/index/i.test(new URL(url).pathname));
   if (!plan) return new Map();
-  const xml = await articleHtml(plan, 'application/xml,text/xml', 3_000_000);
+  const xml = await articleHtml(plan, 'application/xml,text/xml', 3_000_000, signal);
   if (new URL(xml.url).origin !== publisher) return new Map();
   return newsImages(xml.html, publisher);
 }
 
-export async function indexPhoto(url) {
+export async function indexPhoto(url, signal) {
   const publisher = new URL(url).origin;
   if (!indexes.has(publisher)) {
-    indexes.set(publisher, publicIndex(publisher).catch(() => new Map()));
+    indexes.set(publisher, publicIndex(publisher, signal).catch(error => {
+      console.warn('Plan public', new URL(url).hostname, error.message);
+      return new Map();
+    }));
   }
   return (await indexes.get(publisher)).get(articleKey(url));
 }

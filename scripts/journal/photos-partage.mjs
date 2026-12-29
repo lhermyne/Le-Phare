@@ -1,11 +1,11 @@
+import {searchEdition} from './recherche-photos.mjs';
 import {appendFileSync, mkdirSync, readdirSync, unlinkSync, readFileSync, writeFileSync} from 'node:fs';
 import {createHash} from 'node:crypto';
-import {leadForEdition, choosePhoto, downloadPhoto, origin} from './illustrer.mjs';
+import {leadForEdition, downloadPhoto, origin} from './illustrer.mjs';
 import {develop} from './similigravure.mjs';
 
 const folder = 'site/photos';
 const catalog = new Map();
-const attempts = new Map();
 const written = new Map();
 const deadline = Date.now() + 115000;
 
@@ -23,8 +23,8 @@ async function previousCatalog() {
 
 let previous;
 
-async function prepare(photo) {
-  const {bytes, direct} = await downloadPhoto(photo.src);
+async function prepare(photo, signal) {
+  const {bytes, direct} = await downloadPhoto(photo.src, signal);
   const {default: sharp} = await import('sharp');
   const meta = await sharp(bytes, {limitInputPixels:32_000_000}).metadata();
   if (meta.width < 320 || meta.height < 100 || meta.pages > 1) {
@@ -43,54 +43,17 @@ async function fallback({bytes, photo, source}) {
   return {name, photo, source};
 }
 
-async function recover(url) {
+async function recover(url, signal) {
   previous ??= previousCatalog().catch(() => ({}));
   const name = (await previous)?.[url];
   // Le secours reste lié à la même adresse d’article et doit encore être lisible.
   if (typeof name === 'string' && name.startsWith('https://')) {
-    return prepare({src:name});
+    return prepare({src:name}, signal);
   }
   if (!/^[a-f0-9]{24}\.webp$/.test(name)) return null;
-  const {bytes} = await downloadPhoto(origin + '/Le-Phare/photos/' + name);
+  const {bytes} = await downloadPhoto(origin + '/Le-Phare/photos/' + name, signal);
   writeFileSync(folder + '/' + name, bytes);
   return {name};
-}
-
-/** Essaie les médias cités dans leur ordre de présentation. */
-async function illustrate(topic) {
-  let spare = null;
-  for (const source of topic.sources || []) {
-    if (Date.now() >= deadline) break;
-    if (source.kind !== 'article' || !source.url?.startsWith('https://')) continue;
-
-    if (!attempts.has(source.url)) {
-      attempts.set(source.url, choosePhoto(source.url, prepare).catch(error => {
-        console.warn(topic.id, source.url.split('/')[2], error.message);
-        return null;
-      }));
-    }
-    const result = await attempts.get(source.url);
-    if (result?.name) return {...result, source};
-    if (result && !spare) spare = {...result, source};
-  }
-
-  if (spare) {
-    try {
-      return await fallback(spare);
-    } catch (error) {
-      console.warn(topic.id, error.message);
-    }
-  }
-  for (const source of topic.sources || []) {
-    if (source.kind !== 'article') continue;
-    const saved = await recover(source.url).catch(() => null);
-    if (saved?.name) return {...saved, source};
-    if (saved?.bytes) {
-      const print = await fallback({...saved, source}).catch(() => null);
-      if (print) return print;
-    }
-  }
-  return false;
 }
 
 const base = read('brief');
@@ -129,34 +92,16 @@ for (const name of readdirSync(folder)) {
 }
 writeFileSync(folder + '/index.json', '{}');
 
-const missing = [];
-async function worker(retry) {
-  while (queue.length) {
-    const topic = queue.shift();
-    const result = await illustrate(topic);
-    if (!result) {
-      if (!retry) missing.push(topic);
-      continue;
-    }
-
+const {missing} = await searchEdition(queue, {
+  prepare, save: fallback, recover, deadline,
+  publish(topic, result) {
     catalog.set(result.source.url, result.name);
     writeFileSync(folder + '/index.json', JSON.stringify(Object.fromEntries(catalog)));
     found++;
     if (topic.id === lead.topic?.id) completeLead(result);
   }
-}
-
-await Promise.all(Array.from({length: 5}, () => worker(false)));
-if (missing.length && Date.now() < deadline) {
-  attempts.clear();
-  queue.push(...missing);
-  await Promise.all(Array.from({length: 2}, () => worker(true)));
-}
-const unmatched = sections.flatMap(section => section.topics)
-  .filter(t => !t.sources.some(s => catalog.has(s.url)));
-if (!expired && unmatched.length) {
-  console.log('Sujets sans photo :', unmatched.map(t => t.id).join(', '));
-}
+});
+if (missing.length) console.log('Sujets sans photo :', missing.map(t => t.id).join(', '));
 const remote = [...catalog.values()].filter(name => name.startsWith('https://')).length;
 console.log('Photos de partage :', found, 'sur', total, 'sujets,', remote, 'liens directs et',
   catalog.size - remote, 'liens avec secours temporaire.');

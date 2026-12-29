@@ -1,0 +1,159 @@
+import {articleHtml, articleKey, indexPhoto} from './illustrer.mjs';
+import {imageCandidates, articleImageUrl, httpsUrl} from '../../site/photo-article.mjs';
+
+const publisher = 'https://www.leparisien.fr';
+
+/** Lire les fiches publiques du média, sans exécuter le JavaScript de la page. */
+export function frontImages(html) {
+  const photos = new Map();
+  const block = html.match(/\bFusion\.contentCache\s*=\s*(\{[\s\S]*?\})\s*;\s*Fusion\./);
+  if (!block) return photos;
+
+  const queue = [JSON.parse(block[1])];
+  let limit = 80000;
+  while (queue.length && --limit > 0) {
+    const record = queue.pop();
+    if (!record || typeof record !== 'object') continue;
+    const image = record.promo_items?.basic;
+    if (typeof record.canonical_url === 'string' && image?.url && !(image.width < 320)) {
+      const article = httpsUrl(record.canonical_url, publisher);
+      const src = articleImageUrl(image.url);
+      if (article && src && new URL(article).origin === publisher &&
+          new URL(src).hostname.endsWith('.images.arcpublishing.com') &&
+          new URL(src).pathname.startsWith('/leparisien/')) {
+        photos.set(articleKey(article), {src, alt: image.caption || ''});
+      }
+    }
+    for (const value of Object.values(record)) {
+      if (value && typeof value === 'object') queue.push(value);
+    }
+  }
+  return photos;
+}
+
+/** Une requête par adresse et par édition, y compris en cas de demandes simultanées. */
+function memoize(load) {
+  const responses = new Map();
+  return key => {
+    if (!responses.has(key)) responses.set(key, load(key));
+    return responses.get(key);
+  };
+}
+
+/** Les passes sont partagées entre tous les sujets. Le tirage est fourni par l'appelant. */
+export async function searchEdition(topics, {prepare, save, recover, publish, deadline,
+  page = articleHtml, index = indexPhoto, concurrency = 5}) {
+  const signal = AbortSignal.timeout(Math.max(1, deadline - Date.now()));
+  const active = () => !signal.aborted && Date.now() < deadline;
+  const missing = new Set(topics);
+  const articles = new Map();
+  const choices = new Map();
+  const retry = new Set();
+  const counts = {};
+
+  for (const topic of topics) {
+    const links = new Map();
+    for (const source of topic.sources || []) {
+      if (source.kind === 'article' && httpsUrl(source.url)) links.set(source.url, source);
+    }
+    articles.set(topic, [...links.values()]);
+  }
+
+  const used = new Map();
+  const attempt = memoize(async url => {
+    try {
+      const article = await page(url, 'text/html', 2_000_000, signal);
+      return imageCandidates(article.html, article.url).slice(0, 4);
+    } catch (error) {
+      // Une interdiction permanente ne justifie pas de solliciter de nouveau la page.
+      if (!error.status || error.status >= 500 || error.status === 408) retry.add(url);
+      console.warn('Article', new URL(url).hostname, error.message);
+      return [];
+    }
+  });
+  const archive = memoize(url => recover(url, signal).catch(() => null));
+  const front = memoize(async host => {
+    try {
+      const result = await page(host + '/', 'text/html', 3_000_000, signal);
+      if (new URL(result.url).origin !== host) return new Map();
+      return frontImages(result.html);
+    } catch (error) {
+      console.warn('Accueil public', new URL(host).hostname, error.message);
+      return new Map();
+    }
+  });
+
+  async function processTopic(topic, candidates, cacheOnly) {
+    let spare;
+    for (const source of articles.get(topic)) {
+      if (!active()) break;
+      if (cacheOnly) {
+        const previous = await archive(source.url);
+        if (previous?.name) return {...previous, source};
+        if (previous?.bytes && !spare) spare = {...previous, source};
+        continue;
+      }
+      const options = await candidates(source.url);
+      for (const photo of options) {
+        if (!active() || !photo?.src) break;
+        if (!used.has(photo.src)) {
+          used.set(photo.src, prepare(photo, signal).catch(error => {
+            console.warn('Visuel', new URL(photo.src).hostname, error.message);
+            return null;
+          }));
+        }
+        const result = await used.get(photo.src);
+        if (!result) continue;
+        if (result.name) return {...result, source};
+        if (!spare) spare = {...result, source};
+        break;
+      }
+    }
+    if (spare && active()) return save(spare);
+    return null;
+  }
+
+  async function pass(label, candidates, cacheOnly = false) {
+    if (!missing.size || !active()) return;
+    const queue = [...missing];
+    const initial = queue.length;
+    async function worker() {
+      while (queue.length && active()) {
+        const item = queue.shift();
+        let result;
+        try {
+          result = await processTopic(item, candidates, cacheOnly);
+        } catch (error) {
+          console.warn(label, item.id, error.message);
+        }
+        if (!result?.name) continue;
+        publish(item, result);
+        missing.delete(item);
+      }
+    }
+    await Promise.all(Array.from({length: Math.min(concurrency,initial)},worker));
+    counts[label] = initial - missing.size;
+    console.log(label, ':', counts[label], 'sur', initial, 'sujets à illustrer.');
+  }
+
+  await pass('Article', async url => {
+    const photos = await attempt(url);
+    choices.set(url, photos.slice(1));
+    return photos.slice(0, 1);
+  });
+  await pass('Autres visuels de la page', url => choices.get(url) || []);
+  await pass('Plan des actualités', async url => [await index(url, signal)]);
+  await pass('Accueil du média', async url => {
+    if (new URL(url).origin !== publisher) return [];
+    return [(await front(publisher)).get(articleKey(url))];
+  });
+  await pass('Catalogue précédent', null, true);
+  if (retry.size) {
+    const retryPage = memoize(async url => {
+      const result = await page(url, 'text/html', 2_000_000, signal);
+      return imageCandidates(result.html, result.url).slice(0, 2);
+    });
+    await pass('Nouvel essai réseau', url => retry.has(url) ? retryPage(url).catch(() => []) : []);
+  }
+  return {missing: [...missing], counts};
+}
