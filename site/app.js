@@ -544,8 +544,11 @@ let refreshNavigation;
       // Les anciennes éditions ne fournissent que la liste de liens.
       const count = new Set(t.sources.map(sourceIdentity)).size;
       const label = count === 1 ? '1 source' : count + ' sources';
+      const newspaper = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true">'
+        + '<path d="M5 20h15a2 2 0 0 0 2-2V8h-4M2 4h16v14a2 2 0 0 0 2 2H5a3 3 0 0 1-3-3Z"/>'
+        + '<path d="M5 8h10M5 12h4v4H5zM11 12h4m-4 4h4"/></svg>';
       const references = sources.length
-        ? '<details><summary>' + label + ' ' + arrow + '</summary><div class="links">' + sources.join('') + '</div></details>'
+        ? '<details><summary aria-label="' + label + '">' + newspaper + count + arrow + '</summary><div class="links">' + sources.join('') + '</div></details>'
         : '';
       const additions = t.additions.map(item => {
         const label = item.kind === 'correction' ? 'Correction du matin' : 'Mise à jour';
