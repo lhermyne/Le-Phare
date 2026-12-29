@@ -3,9 +3,9 @@
   "edition": 8,
   "period_start": "2026-12-28T19:00:00.000Z",
   "period_end": "2026-12-29T07:00:00.000Z",
-  "generated_at": "2026-12-29T00:01:02.841Z",
-  "coverage": "Publications non couvertes du 29/12 de 01 h 01 à 08 h 00.",
-  "post_count": 197,
+  "generated_at": "2026-12-29T00:31:01.557Z",
+  "coverage": "Publications non couvertes du 29/12 de 01 h 31 à 08 h 00.",
+  "post_count": 201,
   "entries": [
     {
       "number": 1358,
@@ -237,31 +237,6 @@
       "articles": []
     },
     {
-      "number": 1334,
-      "aliases": [
-        1334
-      ],
-      "source_count": 1,
-      "story": 1334,
-      "posts": [
-        {
-          "account": "Le Parisien | politique",
-          "published_at": "2026-12-28 20:00",
-          "url": "https://x.com/leparisien_pol/status/2137624744283328707",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-raphael-glucksmann-depasse-les-1-000-promesses-de-parrainages-delus-28-12-2026-BOW4ICOSTZAU7BE5XHQACYSOTE.php",
-          "media": "leparisien.fr",
-          "title": "Présidentielle 2027 : Raphaël Glucksmann dépasse les 1 000 promesses de parrainages d’élus",
-          "description": "INFO LE PARISIEN. Selon le pôle chargé de les récolter, le candidat PS/Place publique à la présidentielle a déjà enregistré mille intentions",
-          "published_at": "2026-12-28T19:30:27+01:00"
-        }
-      ]
-    },
-    {
       "number": 1335,
       "aliases": [
         1335
@@ -453,31 +428,6 @@
         }
       ],
       "articles": []
-    },
-    {
-      "number": 1348,
-      "aliases": [
-        1348
-      ],
-      "source_count": 1,
-      "story": 1348,
-      "posts": [
-        {
-          "account": "Le Parisien",
-          "published_at": "2026-12-28 20:09",
-          "url": "https://x.com/le_Parisien/status/2137627104846233881",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.leparisien.fr/voyage/un-certain-nombre-de-plaintes-de-passagers-ryanair-change-les-regles-sur-lattribution-aleatoire-des-sieges-28-12-2026-ENL4RIDVFZE7LFYWVQHW3Y2ER4.php",
-          "media": "leparisien.fr",
-          "title": "« Un certain nombre de plaintes de passagers » : Ryanair change les règles sur l’attribution aléatoire des sièges",
-          "description": "La première compagnie européenne modifie les règles d’attribution des places pour les passagers n’ayant pas payé de supplément.",
-          "published_at": "2026-12-28T19:18:25+01:00"
-        }
-      ]
     },
     {
       "number": 1350,
@@ -2864,6 +2814,112 @@
           "published_at": "2026-12-28T15:18:16+00:00"
         }
       ]
+    },
+    {
+      "number": 1334,
+      "aliases": [
+        1334,
+        20
+      ],
+      "source_count": 1,
+      "story": 1334,
+      "posts": [
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2026-12-28 20:00",
+          "url": "https://x.com/leparisien_pol/status/2137624744283328707",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2026-12-29 01:24",
+          "url": "https://x.com/leparisien_pol/status/2137706341246636370",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-raphael-glucksmann-depasse-les-1-000-promesses-de-parrainages-delus-28-12-2026-BOW4ICOSTZAU7BE5XHQACYSOTE.php",
+          "media": "leparisien.fr",
+          "title": "Présidentielle 2027 : Raphaël Glucksmann dépasse les 1 000 promesses de parrainages d’élus",
+          "description": "INFO LE PARISIEN. Selon le pôle chargé de les récolter, le candidat PS/Place publique à la présidentielle a déjà enregistré mille intentions",
+          "published_at": "2026-12-28T19:30:27+01:00"
+        }
+      ]
+    },
+    {
+      "number": 1348,
+      "aliases": [
+        1348,
+        21
+      ],
+      "source_count": 1,
+      "story": 1348,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-28 20:09",
+          "url": "https://x.com/le_Parisien/status/2137627104846233881",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-29 01:26",
+          "url": "https://x.com/le_Parisien/status/2137706740929974682",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/voyage/un-certain-nombre-de-plaintes-de-passagers-ryanair-change-les-regles-sur-lattribution-aleatoire-des-sieges-28-12-2026-ENL4RIDVFZE7LFYWVQHW3Y2ER4.php",
+          "media": "leparisien.fr",
+          "title": "« Un certain nombre de plaintes de passagers » : Ryanair change les règles sur l’attribution aléatoire des sièges",
+          "description": "La première compagnie européenne modifie les règles d’attribution des places pour les passagers n’ayant pas payé de supplément.",
+          "published_at": "2026-12-28T19:18:25+01:00"
+        }
+      ]
+    },
+    {
+      "number": 22,
+      "aliases": [
+        22
+      ],
+      "source_count": 1,
+      "story": 22,
+      "posts": [
+        {
+          "account": "ThinkerView",
+          "published_at": "2026-12-29 01:29",
+          "url": "https://x.com/Thinker_View/status/2137707446873588089",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.lejdd.fr/Societe/info-jdd-libere-a-la-suite-dune-erreur-des-magistrats-le-narcotrafiquant-mouez-kattoursi-a-disparu-dans-la-nature-192429",
+          "media": "lejdd.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 23,
+      "aliases": [
+        23
+      ],
+      "source_count": 1,
+      "story": 23,
+      "posts": [
+        {
+          "account": "ThinkerView",
+          "published_at": "2026-12-29 01:31",
+          "url": "https://x.com/Thinker_View/status/2137708130947445019",
+          "role": "publication"
+        }
+      ],
+      "articles": []
     },
     {
       "number": 1333,

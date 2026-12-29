@@ -1,14 +1,70 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2026-12-29T00:01:02.841Z",
+  "updated_at": "2026-12-29T00:31:01.557Z",
   "window_hours": 24,
-  "window_start": "2026-12-28T00:01:02.841Z",
+  "window_start": "2026-12-28T00:31:01.557Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": true,
   "possible_gaps": [],
-  "count": 1370,
+  "count": 1374,
   "tweets": [
+    {
+      "number": 23,
+      "id": "2137708130947445019",
+      "created_at": "2026-12-29T00:31:49.000Z",
+      "author": "Thinker_View",
+      "author_name": "ThinkerView",
+      "type": "retweet",
+      "text": "Moscou menace la Pologne et la Roumanie de frappes contre leurs futurs radars\n➡️ https://l.euronews.com/MyLt",
+      "retweeted_author": "euronewsfr",
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/Thinker_View/status/2137708130947445019"
+    },
+    {
+      "number": 22,
+      "id": "2137707446873588089",
+      "created_at": "2026-12-29T00:29:06.000Z",
+      "author": "Thinker_View",
+      "author_name": "ThinkerView",
+      "type": "quote",
+      "text": "",
+      "retweeted_author": null,
+      "quoted_author": "leJDD",
+      "quoted_text": "INFO JDD. Libéré à la suite d’une erreur des magistrats, le narcotrafiquant Mouez Kattoursi a disparu dans la nature https://ow.ly/uF8t106LY2B",
+      "lang": "zxx",
+      "url": "https://x.com/Thinker_View/status/2137707446873588089"
+    },
+    {
+      "number": 21,
+      "id": "2137706740929974682",
+      "created_at": "2026-12-29T00:26:18.000Z",
+      "author": "le_Parisien",
+      "author_name": "Le Parisien",
+      "type": "tweet",
+      "text": "« Un certain nombre de plaintes de passagers » : Ryanair change les règles sur l’attribution aléatoire des sièges\n➡️ https://l.leparisien.fr/7W7l",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/le_Parisien/status/2137706740929974682"
+    },
+    {
+      "number": 20,
+      "id": "2137706341246636370",
+      "created_at": "2026-12-29T00:24:43.000Z",
+      "author": "leparisien_pol",
+      "author_name": "Le Parisien | politique",
+      "type": "tweet",
+      "text": "Présidentielle 2027 : Raphaël Glucksmann dépasse les 1 000 promesses de parrainages d’élus https://l.leparisien.fr/iLfd",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/leparisien_pol/status/2137706341246636370"
+    },
     {
       "number": 19,
       "id": "2137700264094089494",
@@ -19191,6 +19247,32 @@
     }
   ],
   "links": {
+    "https://l.euronews.com/MyLt": {
+      "attempts": 1,
+      "done": false,
+      "article": null
+    },
+    "https://ow.ly/uF8t106LY2B": {
+      "attempts": 1,
+      "done": true,
+      "article": {
+        "url": "https://www.lejdd.fr/Societe/info-jdd-libere-a-la-suite-dune-erreur-des-magistrats-le-narcotrafiquant-mouez-kattoursi-a-disparu-dans-la-nature-192429",
+        "media": "lejdd.fr",
+        "title": "",
+        "description": "",
+        "published_at": null
+      }
+    },
+    "https://l.leparisien.fr/7W7l": {
+      "attempts": 1,
+      "done": false,
+      "article": null
+    },
+    "https://l.leparisien.fr/iLfd": {
+      "attempts": 1,
+      "done": false,
+      "article": null
+    },
     "https://www.01net.com/actualites/le-ministere-de-linterieur-victime-dune-cyberattaque-la-dgsi-enquete-sur-une-possible-ingerence-etrangere.html": {
       "attempts": 1,
       "done": true,
@@ -19203,7 +19285,7 @@
       }
     },
     "https://l.leparisien.fr/8mPk": {
-      "attempts": 1,
+      "attempts": 2,
       "done": false,
       "article": null
     },
@@ -19235,9 +19317,15 @@
       }
     },
     "https://l.leparisien.fr/fq9a": {
-      "attempts": 2,
-      "done": false,
-      "article": null
+      "attempts": 3,
+      "done": true,
+      "article": {
+        "url": "https://www.leparisien.fr/international/cuba/en-reponse-a-emmanuel-macron-le-premier-ministre-slovene-compare-lattaque-americaine-sur-cuba-a-la-liberation-de-la-france-28-12-2026-D2NWOESO7NEL5GQX2VGUAJM3CY.php",
+        "media": "leparisien.fr",
+        "title": "En réponse à Emmanuel Macron, le Premier ministre slovène compare l’attaque américaine sur Cuba à la Libération de la France",
+        "description": "En réponse à la condamnation d’Emmanuel Macron des frappes à Cuba, le pro-Trump Janez Jansa a fait le parallèle avec l’intervention des trou",
+        "published_at": "2026-12-28T23:23:01+01:00"
+      }
     },
     "https://l.leparisien.fr/IHEh": {
       "attempts": 2,
@@ -21417,17 +21505,6 @@
         "title": "Après la mort d’une fillette à La Grande-Motte, comment les manèges sont-ils contrôlés ?",
         "description": "Une fillette de 6 ans est morte dimanche 27 décembre après un accident de manège à La Grande-Motte, dans l’Hérault. En France, les attractions sont soumises à des",
         "published_at": "2026-12-28T15:44:15+01:00"
-      }
-    },
-    "https://ow.ly/uF8t106LY2B": {
-      "attempts": 1,
-      "done": true,
-      "article": {
-        "url": "https://www.lejdd.fr/Societe/info-jdd-libere-a-la-suite-dune-erreur-des-magistrats-le-narcotrafiquant-mouez-kattoursi-a-disparu-dans-la-nature-192429",
-        "media": "lejdd.fr",
-        "title": "",
-        "description": "",
-        "published_at": null
       }
     },
     "https://l.valeursactuelles.com/9xi": {
@@ -25014,49 +25091,6 @@
       "attempts": 3,
       "done": true,
       "article": null
-    },
-    "https://l.leparisien.fr/EJwp": {
-      "attempts": 3,
-      "done": true,
-      "article": null
-    },
-    "https://l.leparisien.fr/5vkd": {
-      "attempts": 1,
-      "done": true,
-      "article": {
-        "url": "https://www.leparisien.fr/international/etats-unis/cuba-alors-que-trump-promet-une-decision-dans-les-prochaines-semaines-les-democrates-et-certains-republicains-salarment-27-12-2026-I35FDYVB5FDRFD273P5FMOGQRU.php",
-        "media": "leparisien.fr",
-        "title": "Cuba : alors que Trump promet une décision « dans les prochaines semaines », les démocrates et certains républicains s’alarment",
-        "description": "Alors que Donald Trump évoque une décision « dans les prochaines semaines », les démocrates et certains républicains dénoncent les préparati",
-        "published_at": "2026-12-27T23:46:00+01:00"
-      }
-    },
-    "https://l.leparisien.fr/tQRs": {
-      "attempts": 3,
-      "done": true,
-      "article": null
-    },
-    "https://l.leparisien.fr/xXMr": {
-      "attempts": 2,
-      "done": true,
-      "article": {
-        "url": "https://www.leparisien.fr/faits-divers/nogent-le-roi-des-voisins-se-plaignent-du-bruit-les-gendarmes-decouvrent-un-laboratoire-clandestin-de-drogue-27-12-2026-NYJ77Q7UYNHLFN5EMBKMABL5VM.php",
-        "media": "leparisien.fr",
-        "title": "Nogent-le-Roi : des voisins se plaignent du bruit, les gendarmes découvrent un laboratoire clandestin de drogue",
-        "description": "Plus de 420 kilos de cannabis et d’héroïne ont été saisis dans un pavillon de la commune de 4 000 habitants. Deux suspects ont été placés en",
-        "published_at": "2026-12-27T23:16:54+01:00"
-      }
-    },
-    "https://www.fdesouche.com/2026/12/27/danemark-immigration-culture-danoise-enquete-electorale-2026/": {
-      "attempts": 1,
-      "done": true,
-      "article": {
-        "url": "https://www.fdesouche.com/2026/12/27/danemark-immigration-culture-danoise-enquete-electorale-2026/",
-        "media": "Fdesouche",
-        "title": "Danemark – 45 % des sondés jugent que l’immigration menace gravement la culture danoise, contre 34 % en 2022",
-        "description": "Selon les premiers résultats de l’enquête électorale danoise, 45 % des sondés partagent cet avis et 31 % le rejettent. En 2022, ils étaient respectivement 34 % et 46 %.",
-        "published_at": "2026-12-27T09:44:00+00:00"
-      }
     }
   }
 }
