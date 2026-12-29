@@ -3,9 +3,9 @@
   "edition": 8,
   "period_start": "2026-12-28T19:00:00.000Z",
   "period_end": "2026-12-29T07:00:00.000Z",
-  "generated_at": "2026-12-29T05:31:01.511Z",
-  "coverage": "Publications non couvertes du 29/12 de 06 h 31 à 08 h 00.",
-  "post_count": 242,
+  "generated_at": "2026-12-29T06:01:01.507Z",
+  "coverage": "Publications non couvertes du 29/12 de 07 h 01 à 08 h 00.",
+  "post_count": 253,
   "entries": [
     {
       "number": 1358,
@@ -104,48 +104,6 @@
         }
       ],
       "articles": []
-    },
-    {
-      "number": 1373,
-      "aliases": [
-        1373
-      ],
-      "source_count": 2,
-      "story": 1373,
-      "posts": [
-        {
-          "account": "Le Figaro",
-          "published_at": "2026-12-28 20:36",
-          "url": "https://x.com/Le_Figaro/status/2137633856530321913",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
-      "number": 902,
-      "aliases": [
-        902
-      ],
-      "source_count": 2,
-      "story": 1373,
-      "posts": [
-        {
-          "account": "Europe 1",
-          "published_at": "2026-12-28 23:12",
-          "url": "https://x.com/Europe1/status/2137672950643933588",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.europe1.fr/international/nous-serons-tous-libres-a-miami-les-exiles-cubains-celebrent-les-frappes-americaines-contre-le-regime-de-la-havane-1264939",
-          "media": "europe1.fr",
-          "title": "",
-          "description": "",
-          "published_at": null
-        }
-      ]
     },
     {
       "number": 1387,
@@ -512,6 +470,23 @@
       ]
     },
     {
+      "number": 60,
+      "aliases": [
+        60
+      ],
+      "source_count": 1,
+      "story": 1353,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-29 06:53",
+          "url": "https://x.com/le_Parisien/status/2137789020117598619",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
       "number": 1354,
       "aliases": [
         1354
@@ -860,6 +835,23 @@
           "account": "Valeurs actuelles",
           "published_at": "2026-12-28 20:36",
           "url": "https://x.com/Valeurs/status/2137633805859209487",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1373,
+      "aliases": [
+        1373
+      ],
+      "source_count": 1,
+      "story": 1373,
+      "posts": [
+        {
+          "account": "Le Figaro",
+          "published_at": "2026-12-28 20:36",
+          "url": "https://x.com/Le_Figaro/status/2137633856530321913",
           "role": "publication"
         }
       ],
@@ -2337,6 +2329,31 @@
       "articles": []
     },
     {
+      "number": 902,
+      "aliases": [
+        902
+      ],
+      "source_count": 1,
+      "story": 902,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-28 23:12",
+          "url": "https://x.com/Europe1/status/2137672950643933588",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/international/nous-serons-tous-libres-a-miami-les-exiles-cubains-celebrent-les-frappes-americaines-contre-le-regime-de-la-havane-1264939",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
       "number": 886,
       "aliases": [
         886,
@@ -3305,6 +3322,183 @@
           "published_at": null
         }
       ]
+    },
+    {
+      "number": 53,
+      "aliases": [
+        53
+      ],
+      "source_count": 1,
+      "story": 53,
+      "posts": [
+        {
+          "account": "Le Point",
+          "published_at": "2026-12-29 06:31",
+          "url": "https://x.com/LePoint/status/2137783610841120874",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 54,
+      "aliases": [
+        54
+      ],
+      "source_count": 1,
+      "story": 54,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-29 06:34",
+          "url": "https://x.com/le_Parisien/status/2137784189810286936",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 55,
+      "aliases": [
+        55
+      ],
+      "source_count": 1,
+      "story": 55,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-29 06:39",
+          "url": "https://x.com/CNEWS/status/2137785515210420560",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 56,
+      "aliases": [
+        56
+      ],
+      "source_count": 1,
+      "story": 56,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-29 06:43",
+          "url": "https://x.com/Europe1/status/2137786449525150110",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/societe/ce-drame-a-ete-une-bombe-a-fragmentation-un-an-apres-le-drame-de-crans-montana-que-deviennent-les-jeunes-brules-1264858",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 58,
+      "aliases": [
+        58
+      ],
+      "source_count": 1,
+      "story": 58,
+      "posts": [
+        {
+          "account": "Sud Radio",
+          "published_at": "2026-12-29 06:51",
+          "url": "https://x.com/SudRadio/status/2137788683067805948",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.sudradio.fr/sud-radio/attaque-de-cuba-reunion-durgence-du-conseil-de-securite-de-lonu-prevu-ce-mardi",
+          "media": "Sud Radio",
+          "title": "Cuba : le Conseil de sécurité de l'ONU convoqué en urgence",
+          "description": "Après le bombardement américain du port de La Havane à Cuba, le Conseil de sécurité de l'ONU se réunit en urgence ce mardi.",
+          "published_at": "2026-12-29T05:49:16+00:00"
+        }
+      ]
+    },
+    {
+      "number": 59,
+      "aliases": [
+        59
+      ],
+      "source_count": 1,
+      "story": 59,
+      "posts": [
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2026-12-29 06:52",
+          "url": "https://x.com/leparisien_pol/status/2137788761278972161",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 61,
+      "aliases": [
+        61
+      ],
+      "source_count": 1,
+      "story": 61,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-29 06:54",
+          "url": "https://x.com/Europe1/status/2137789219640680840",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/police-justice/serie-europe-1-le-nouveau-visage-du-banditisme-les-vols-a-main-armee-3-5-1264849",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 62,
+      "aliases": [
+        62
+      ],
+      "source_count": 1,
+      "story": 62,
+      "posts": [
+        {
+          "account": "Le Point",
+          "published_at": "2026-12-29 06:54",
+          "url": "https://x.com/LePoint/status/2137789381444571439",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 63,
+      "aliases": [
+        63
+      ],
+      "source_count": 1,
+      "story": 63,
+      "posts": [
+        {
+          "account": "Le Figaro",
+          "published_at": "2026-12-29 07:00",
+          "url": "https://x.com/Le_Figaro/status/2137790935224160596",
+          "role": "publication"
+        }
+      ],
+      "articles": []
     },
     {
       "number": 1333,
@@ -4324,6 +4518,23 @@
           "account": "Jean MESSIHA",
           "published_at": "2026-12-29 06:30",
           "url": "https://x.com/JeanMessiha/status/2137783398404096062",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 57,
+      "aliases": [
+        57
+      ],
+      "source_count": 1,
+      "story": 57,
+      "posts": [
+        {
+          "account": "Régis Le Sommier",
+          "published_at": "2026-12-29 06:43",
+          "url": "https://x.com/LeSommierRgis/status/2137786563199172904",
           "role": "publication"
         }
       ],
