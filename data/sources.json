@@ -3,9 +3,9 @@
   "edition": 8,
   "period_start": "2026-12-28T19:00:00.000Z",
   "period_end": "2026-12-29T07:00:00.000Z",
-  "generated_at": "2026-12-29T04:01:01.636Z",
-  "coverage": "Publications non couvertes du 29/12 de 05 h 01 à 08 h 00.",
-  "post_count": 214,
+  "generated_at": "2026-12-29T04:31:01.565Z",
+  "coverage": "Publications non couvertes du 29/12 de 05 h 31 à 08 h 00.",
+  "post_count": 219,
   "entries": [
     {
       "number": 1358,
@@ -3078,6 +3078,53 @@
       "articles": []
     },
     {
+      "number": 37,
+      "aliases": [
+        37
+      ],
+      "source_count": 1,
+      "story": 37,
+      "posts": [
+        {
+          "account": "Cercle Aristote",
+          "published_at": "2026-12-29 05:02",
+          "url": "https://x.com/Cercle_Aristote/status/2137761060606157093",
+          "role": "publication"
+        },
+        {
+          "account": "Cercle Aristote",
+          "published_at": "2026-12-29 05:02",
+          "url": "https://x.com/Cercle_Aristote/status/2137761179762098473",
+          "role": "relais"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 40,
+      "aliases": [
+        40,
+        41
+      ],
+      "source_count": 1,
+      "story": 40,
+      "posts": [
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2026-12-29 05:20",
+          "url": "https://x.com/leparisien_pol/status/2137765777478725962",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-29 05:23",
+          "url": "https://x.com/le_Parisien/status/2137766438379384899",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
       "number": 1333,
       "aliases": [
         1333
@@ -3934,6 +3981,23 @@
           "account": "Régis Le Sommier",
           "published_at": "2026-12-29 04:02",
           "url": "https://x.com/LeSommierRgis/status/2137746025645297842",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 39,
+      "aliases": [
+        39
+      ],
+      "source_count": 1,
+      "story": 39,
+      "posts": [
+        {
+          "account": "Ni Oubli Ni Pardon",
+          "published_at": "2026-12-29 05:15",
+          "url": "https://x.com/NiONiPardon/status/2137764307559416010",
           "role": "publication"
         }
       ],
