@@ -1,9 +1,9 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2026-12-29T03:31:01.506Z",
+  "updated_at": "2026-12-29T03:37:56.255Z",
   "window_hours": 24,
-  "window_start": "2026-12-28T03:31:01.506Z",
+  "window_start": "2026-12-28T03:37:56.255Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": true,
   "possible_gaps": [],
@@ -19192,13 +19192,13 @@
   ],
   "links": {
     "https://l.leparisien.fr/EJ88": {
-      "attempts": 1,
+      "attempts": 2,
       "done": false,
       "article": null
     },
     "https://l.leparisien.fr/43HF": {
-      "attempts": 2,
-      "done": false,
+      "attempts": 3,
+      "done": true,
       "article": null
     },
     "https://l.lepoint.fr/73g": {
@@ -25019,28 +25019,6 @@
       "attempts": 3,
       "done": true,
       "article": null
-    },
-    "https://l.leparisien.fr/1RaH": {
-      "attempts": 3,
-      "done": true,
-      "article": {
-        "url": "https://www.leparisien.fr/international/ni-frappes-aeriennes-ni-assassinats-grosse-frayeur-et-confusion-a-beyrouth-apres-des-explosions-chimiques-dans-une-usine-de-chaussures-28-12-2026-HCRLOQWKOZBVNLKNDMQLL4SFRM.php",
-        "media": "leparisien.fr",
-        "title": "« Ni frappes aériennes, ni assassinats » : grosse frayeur et confusion à Beyrouth après des explosions chimiques dans une usine de chaussures",
-        "description": "Dans la capitale libanaise, des explosions ont retenti au beau milieu de la nuit. Le Hezbollah a fait savoir qu’il s’agissait d’une réaction",
-        "published_at": "2026-12-28T03:12:16+01:00"
-      }
-    },
-    "https://l.leparisien.fr/Gg0F": {
-      "attempts": 3,
-      "done": true,
-      "article": {
-        "url": "https://www.leparisien.fr/international/ni-frappes-aeriennes-ni-assassinats-grosse-frayeur-et-confusion-a-beyrouth-apres-des-explosions-chimiques-dans-une-usine-de-chaussures-28-12-2026-HCRLOQWKOZBVNLKNDMQLL4SFRM.php",
-        "media": "leparisien.fr",
-        "title": "« Ni frappes aériennes, ni assassinats » : grosse frayeur et confusion à Beyrouth après des explosions chimiques dans une usine de chaussures",
-        "description": "Dans la capitale libanaise, des explosions ont retenti au beau milieu de la nuit. Le Hezbollah a fait savoir qu’il s’agissait d’une réaction",
-        "published_at": "2026-12-28T03:12:16+01:00"
-      }
     }
   }
 }
