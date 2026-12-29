@@ -1,14 +1,42 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2026-12-29T01:01:01.525Z",
+  "updated_at": "2026-12-29T01:31:01.560Z",
   "window_hours": 24,
-  "window_start": "2026-12-28T01:01:01.525Z",
+  "window_start": "2026-12-28T01:31:01.560Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": true,
   "possible_gaps": [],
-  "count": 1370,
+  "count": 1371,
   "tweets": [
+    {
+      "number": 27,
+      "id": "2137721659888902335",
+      "created_at": "2026-12-29T01:25:35.000Z",
+      "author": "leparisien_pol",
+      "author_name": "Le Parisien | politique",
+      "type": "tweet",
+      "text": "En Israël, Benyamin Netanyahou ne relâche pas la pression sur le gouvernement de Gadi Eisenkot et appelle à poursuivre les manifestations\n➡️ https://l.leparisien.fr/cGLm",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/leparisien_pol/status/2137721659888902335"
+    },
+    {
+      "number": 26,
+      "id": "2137721196632474086",
+      "created_at": "2026-12-29T01:23:44.000Z",
+      "author": "le_Parisien",
+      "author_name": "Le Parisien",
+      "type": "tweet",
+      "text": "En Israël, Benyamin Netanyahou ne relâche pas la pression sur le gouvernement de Gadi Eisenkot et appelle à poursuivre les manifestations\n➡️ https://l.leparisien.fr/Le4o",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/le_Parisien/status/2137721196632474086"
+    },
     {
       "number": 25,
       "id": "2137709024959222117",
@@ -19174,23 +19202,19 @@
       "quoted_text": null,
       "lang": "fr",
       "url": "https://x.com/le_Parisien/status/2137364742616256657"
-    },
-    {
-      "number": 36,
-      "id": "2137358778899087814",
-      "created_at": "2026-12-28T01:23:37.000Z",
-      "author": "F_Desouche",
-      "author_name": "Fdesouche.com",
-      "type": "tweet",
-      "text": "Colombey-les-Deux-Églises (52) : La Boisserie, demeure du général de Gaulle, classée monument historique, restera dans sa famille\nhttps://www.fdesouche.com/2026/05/04/colombey-les-deux-eglises-52-la-boisserie-coeur-intime-du-general-de-gaulle-au-bord-dune-vente-sous-tensions-familiales-et-intervention-de-letat/",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/F_Desouche/status/2137358778899087814"
     }
   ],
   "links": {
+    "https://l.leparisien.fr/cGLm": {
+      "attempts": 1,
+      "done": false,
+      "article": null
+    },
+    "https://l.leparisien.fr/Le4o": {
+      "attempts": 1,
+      "done": false,
+      "article": null
+    },
     "https://www.medias-presse.info/mardi-29-decembre-mardi-dans-loctave-de-noel-saint-thomas-becket-dit-de-cantorbery-eveque-et-marty-bienheureux-gerard-cagnoli-de-valence-frere-lai-premier-ordre-franciscain/254628/": {
       "attempts": 1,
       "done": true,
@@ -19203,8 +19227,8 @@
       }
     },
     "https://l.euronews.com/MyLt": {
-      "attempts": 2,
-      "done": false,
+      "attempts": 3,
+      "done": true,
       "article": null
     },
     "https://ow.ly/uF8t106LY2B": {
@@ -19219,14 +19243,20 @@
       }
     },
     "https://l.leparisien.fr/7W7l": {
-      "attempts": 2,
-      "done": false,
+      "attempts": 3,
+      "done": true,
       "article": null
     },
     "https://l.leparisien.fr/iLfd": {
-      "attempts": 2,
-      "done": false,
-      "article": null
+      "attempts": 3,
+      "done": true,
+      "article": {
+        "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-raphael-glucksmann-depasse-les-1-000-promesses-de-parrainages-delus-28-12-2026-BOW4ICOSTZAU7BE5XHQACYSOTE.php",
+        "media": "leparisien.fr",
+        "title": "Présidentielle 2027 : Raphaël Glucksmann dépasse les 1 000 promesses de parrainages d’élus",
+        "description": "INFO LE PARISIEN. Selon le pôle chargé de les récolter, le candidat PS/Place publique à la présidentielle a déjà enregistré mille intentions",
+        "published_at": "2026-12-28T19:30:27+01:00"
+      }
     },
     "https://www.01net.com/actualites/le-ministere-de-linterieur-victime-dune-cyberattaque-la-dgsi-enquete-sur-une-possible-ingerence-etrangere.html": {
       "attempts": 1,
@@ -25031,27 +25061,6 @@
         "description": "Mise à jour du 28 décembre 2026 La Boisserie restera la propriété des descendants de Charles de Gaulle. La ministre de la Culture, Catherine Pégard, a annoncé le dimanche 27…",
         "published_at": "2026-12-28T01:06:03+00:00"
       }
-    },
-    "https://www.medias-presse.info/lundi-28-decembre-les-saints-innocents-martyrs-2/254626/": {
-      "attempts": 1,
-      "done": true,
-      "article": {
-        "url": "https://www.medias-presse.info/lundi-28-decembre-les-saints-innocents-martyrs-2/254626/",
-        "media": "medias-presse.info",
-        "title": "Lundi 28 décembre - Les saints Innocents, Martyrs",
-        "description": "Histoire des saints Innocents, martyrs et petits enfants massacrés par Hérode, célébrés le 28 décembre dans le sanctoral chrétien.",
-        "published_at": "2026-12-28T00:30:26+00:00"
-      }
-    },
-    "https://l.leparisien.fr/kKlu": {
-      "attempts": 3,
-      "done": true,
-      "article": null
-    },
-    "https://l.leparisien.fr/MPOh": {
-      "attempts": 3,
-      "done": true,
-      "article": null
     }
   }
 }

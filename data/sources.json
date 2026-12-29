@@ -3,9 +3,9 @@
   "edition": 8,
   "period_start": "2026-12-28T19:00:00.000Z",
   "period_end": "2026-12-29T07:00:00.000Z",
-  "generated_at": "2026-12-29T01:01:01.525Z",
-  "coverage": "Publications non couvertes du 29/12 de 02 h 01 à 08 h 00.",
-  "post_count": 203,
+  "generated_at": "2026-12-29T01:31:01.560Z",
+  "coverage": "Publications non couvertes du 29/12 de 02 h 31 à 08 h 00.",
+  "post_count": 205,
   "entries": [
     {
       "number": 1358,
@@ -2924,6 +2924,30 @@
           "account": "ThinkerView",
           "published_at": "2026-12-29 01:31",
           "url": "https://x.com/Thinker_View/status/2137708130947445019",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 26,
+      "aliases": [
+        26,
+        27
+      ],
+      "source_count": 1,
+      "story": 26,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-29 02:23",
+          "url": "https://x.com/le_Parisien/status/2137721196632474086",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2026-12-29 02:25",
+          "url": "https://x.com/leparisien_pol/status/2137721659888902335",
           "role": "publication"
         }
       ],
