@@ -3,9 +3,9 @@
   "edition": 20,
   "period_start": "2026-12-28T19:00:00.000Z",
   "period_end": "2026-12-29T19:00:00.000Z",
-  "generated_at": "2026-12-29T12:01:01.503Z",
-  "coverage": "Publications non couvertes du 29/12 de 13 h 01 à 20 h 00.",
-  "post_count": 739,
+  "generated_at": "2026-12-29T12:21:17.112Z",
+  "coverage": "Publications non couvertes du 29/12 de 13 h 21 à 20 h 00.",
+  "post_count": 771,
   "entries": [
     {
       "number": 1047,
@@ -349,6 +349,70 @@
       ]
     },
     {
+      "number": 359,
+      "aliases": [
+        1030,
+        359
+      ],
+      "source_count": 4,
+      "story": 359,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-29 11:56",
+          "url": "https://x.com/Europe1/status/2137865222106784183",
+          "role": "publication"
+        },
+        {
+          "account": "Agence France-Presse",
+          "published_at": "2026-12-29 12:45",
+          "url": "https://x.com/afpfr/status/2137877562457989420",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/politique/plan-vigipirate-sebastien-lecornu-maintient-les-niveaux-dalerte-jusqua-la-presidentielle-1265182",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 388,
+      "aliases": [
+        379,
+        388
+      ],
+      "source_count": 4,
+      "story": 359,
+      "posts": [
+        {
+          "account": "Le Figaro",
+          "published_at": "2026-12-29 13:00",
+          "url": "https://x.com/Le_Figaro/status/2137881460220870663",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-29 13:05",
+          "url": "https://x.com/le_Parisien/status/2137882638899884344",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/societe/securite-vigipirate-plan-de-defense-les-niveaux-dalerte-actuels-restent-adaptes-et-sont-maintenus-jusqua-la-prochaine-presidentielle-29-12-2026-XMMSSI4C6ZDLVLQFJOIFVAUOIQ.php",
+          "media": "leparisien.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
       "number": 860,
       "aliases": [
         860,
@@ -416,55 +480,6 @@
           "published_at": null
         }
       ]
-    },
-    {
-      "number": 359,
-      "aliases": [
-        1030,
-        359
-      ],
-      "source_count": 3,
-      "story": 359,
-      "posts": [
-        {
-          "account": "Europe 1",
-          "published_at": "2026-12-29 11:56",
-          "url": "https://x.com/Europe1/status/2137865222106784183",
-          "role": "publication"
-        },
-        {
-          "account": "Agence France-Presse",
-          "published_at": "2026-12-29 12:45",
-          "url": "https://x.com/afpfr/status/2137877562457989420",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.europe1.fr/politique/plan-vigipirate-sebastien-lecornu-maintient-les-niveaux-dalerte-jusqua-la-presidentielle-1265182",
-          "media": "europe1.fr",
-          "title": "",
-          "description": "",
-          "published_at": null
-        }
-      ]
-    },
-    {
-      "number": 379,
-      "aliases": [
-        379
-      ],
-      "source_count": 3,
-      "story": 359,
-      "posts": [
-        {
-          "account": "Le Figaro",
-          "published_at": "2026-12-29 13:00",
-          "url": "https://x.com/Le_Figaro/status/2137881460220870663",
-          "role": "publication"
-        }
-      ],
-      "articles": []
     },
     {
       "number": 1349,
@@ -767,6 +782,37 @@
           "title": "À la source · De la fourche à la fourchette",
           "description": "Annuaire des producteurs français qui vendent en direct : trouvez ceux près de chez vous.",
           "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 899,
+      "aliases": [
+        899
+      ],
+      "source_count": 2,
+      "story": 899,
+      "posts": [
+        {
+          "account": "Fdesouche.com",
+          "published_at": "2026-12-28 23:05",
+          "url": "https://x.com/F_Desouche/status/2137671263275393239",
+          "role": "publication"
+        },
+        {
+          "account": "Objectif Remigration",
+          "published_at": "2026-12-29 13:14",
+          "url": "https://x.com/ObjectifRemi/status/2137884843304435729",
+          "role": "relais"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.fdesouche.com/2026/09/11/asile-la-france-devient-le-1er-pays-de-lue-avec-69-000-demandes-au-premier-semestre-2026-devant-litalie-et-lallemagne/",
+          "media": "Fdesouche",
+          "title": "France – Les demandes d’asile de ressortissants soudanais ont augmenté de 53 % en un an, à 8 800 selon l’EUAA (MàJ)",
+          "description": "D’octobre 2025 à septembre 2026, la France a enregistré environ 8 800 demandes d’asile de Soudanais, contre 5 700 au cours des douze mois précédents.",
+          "published_at": "2026-12-28T21:54:32+00:00"
         }
       ]
     },
@@ -1339,6 +1385,7 @@
     {
       "number": 340,
       "aliases": [
+        321,
         340
       ],
       "source_count": 2,
@@ -1346,46 +1393,26 @@
       "posts": [
         {
           "account": "Le Point",
+          "published_at": "2026-12-29 12:05",
+          "url": "https://x.com/LePoint/status/2137867549195047197",
+          "role": "publication"
+        },
+        {
+          "account": "Le Point",
           "published_at": "2026-12-29 12:16",
           "url": "https://x.com/LePoint/status/2137870346850390292",
           "role": "publication"
         }
       ],
-      "articles": []
-    },
-    {
-      "number": 195,
-      "aliases": [
-        195
-      ],
-      "source_count": 2,
-      "story": 195,
-      "posts": [
+      "articles": [
         {
-          "account": "CNEWS",
-          "published_at": "2026-12-29 09:48",
-          "url": "https://x.com/CNEWS/status/2137833130337677570",
-          "role": "publication"
+          "url": "https://www.lepoint.fr/politique/test-entreprises-une-solution-de-simplification-pour-les-entreprises-prevue-des-janvier-2027-AXMRRXM5J5CYNNNZJVRBD3LJQQ/",
+          "media": "lepoint.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
         }
-      ],
-      "articles": []
-    },
-    {
-      "number": 321,
-      "aliases": [
-        321
-      ],
-      "source_count": 2,
-      "story": 195,
-      "posts": [
-        {
-          "account": "Le Point",
-          "published_at": "2026-12-29 12:05",
-          "url": "https://x.com/LePoint/status/2137867549195047197",
-          "role": "publication"
-        }
-      ],
-      "articles": []
+      ]
     },
     {
       "number": 217,
@@ -1437,6 +1464,37 @@
         }
       ],
       "articles": []
+    },
+    {
+      "number": 971,
+      "aliases": [
+        971
+      ],
+      "source_count": 2,
+      "story": 971,
+      "posts": [
+        {
+          "account": "Le JDD",
+          "published_at": "2026-12-29 10:27",
+          "url": "https://x.com/leJDD/status/2137842820253622749",
+          "role": "publication"
+        },
+        {
+          "account": "Objectif Remigration",
+          "published_at": "2026-12-29 13:14",
+          "url": "https://x.com/ObjectifRemi/status/2137884929761378723",
+          "role": "relais"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.lejdd.fr/International/la-suisse-craint-lessor-dune-uberisation-du-crime-en-provenance-de-france-192453",
+          "media": "lejdd.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
     },
     {
       "number": 975,
@@ -1545,6 +1603,55 @@
       "articles": []
     },
     {
+      "number": 1015,
+      "aliases": [
+        1015,
+        1016
+      ],
+      "source_count": 2,
+      "story": 1015,
+      "posts": [
+        {
+          "account": "Le Figaro",
+          "published_at": "2026-12-29 11:30",
+          "url": "https://x.com/Le_Figaro/status/2137858798194757714",
+          "role": "publication"
+        },
+        {
+          "account": "Le Figaro Culture",
+          "published_at": "2026-12-29 11:30",
+          "url": "https://x.com/Figaro_Culture/status/2137858804259668018",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 389,
+      "aliases": [
+        389
+      ],
+      "source_count": 2,
+      "story": 1015,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-29 13:06",
+          "url": "https://x.com/Europe1/status/2137882832601051223",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/culture/harry-potter-un-lancement-magique-pour-la-serie-avec-468-millions-de-telespectateurs-en-seulement-trois-jours-1265245",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
       "number": 199,
       "aliases": [
         199,
@@ -1626,6 +1733,48 @@
       "articles": []
     },
     {
+      "number": 311,
+      "aliases": [
+        311
+      ],
+      "source_count": 2,
+      "story": 311,
+      "posts": [
+        {
+          "account": "Le Point",
+          "published_at": "2026-12-29 12:01",
+          "url": "https://x.com/LePoint/status/2137866566461001849",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1057,
+      "aliases": [
+        1057
+      ],
+      "source_count": 2,
+      "story": 311,
+      "posts": [
+        {
+          "account": "Le JDD",
+          "published_at": "2026-12-29 13:20",
+          "url": "https://x.com/leJDD/status/2137886495566348747",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.lejdd.fr/culture/documentaire-you-can-see-everything-le-vertigineux-jeu-de-dupes-delizabeth-holmes-192396",
+          "media": "lejdd.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
       "number": 348,
       "aliases": [
         239,
@@ -1661,6 +1810,13 @@
           "title": "",
           "description": "",
           "published_at": null
+        },
+        {
+          "url": "https://www.leparisien.fr/international/cuba/frappes-americaines-a-cuba-le-gouvernement-britannique-ne-peut-pas-soutenir-laction-militaire-des-etats-unis-et-appelle-a-la-desescalade-29-12-2026-HXL6AFGFA5FPNIO3DJDXW34Y3Q.php",
+          "media": "leparisien.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
         }
       ]
     },
@@ -1686,7 +1842,15 @@
           "role": "publication"
         }
       ],
-      "articles": []
+      "articles": [
+        {
+          "url": "https://www.lepoint.fr/debats/islam-immigration-et-integration-niall-ferguson-revient-sur-sa-these-de-leurabia-3ZD7ZYQHQZEX5KUSYHYBVZME34/",
+          "media": "lepoint.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
     },
     {
       "number": 207,
@@ -1710,6 +1874,38 @@
           "title": "En 2004, l'historien britannique Niall Ferguson annonçait l'islamisation progressive de l'Europe. Il confronte aujourd'hui son pronostic avec les chiffres de la démographie.",
           "description": "Il y a vingt-deux ans, en avril 2004, je publiais un long article intitulé « Eurabia ? ». Qu’il ait pu paraître dans le New York Times en dit long…",
           "published_at": "2026-12-29T08:59:42+00:00"
+        }
+      ]
+    },
+    {
+      "number": 1056,
+      "aliases": [
+        910,
+        1056
+      ],
+      "source_count": 2,
+      "story": 1056,
+      "posts": [
+        {
+          "account": "Fdesouche.com",
+          "published_at": "2026-12-28 23:47",
+          "url": "https://x.com/F_Desouche/status/2137681772309627022",
+          "role": "publication"
+        },
+        {
+          "account": "TVL",
+          "published_at": "2026-12-29 13:20",
+          "url": "https://x.com/tvlofficiel/status/2137886468886474819",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.fdesouche.com/2026/10/20/securite-musees-louvre-vols-aucun-credit-supplementaire-canard-enchaine/",
+          "media": "Fdesouche",
+          "title": "Près de 120 millions d’euros d’objets volés en deux ans dans les musées français, selon RMC (MàJ)",
+          "description": "Le fonds de sûreté de 30 millions d’euros a soutenu 482 opérations en 2026. À Langres, le maire explique ce qu’a coûté la protection de son musée après le vol du trésor.",
+          "published_at": "2026-12-28T22:42:15+00:00"
         }
       ]
     },
@@ -2508,31 +2704,6 @@
         }
       ],
       "articles": []
-    },
-    {
-      "number": 1377,
-      "aliases": [
-        1377
-      ],
-      "source_count": 1,
-      "story": 1377,
-      "posts": [
-        {
-          "account": "Le Point",
-          "published_at": "2026-12-28 20:42",
-          "url": "https://x.com/LePoint/status/2137635215459623210",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.lepoint.fr/sante/je-suis-psychologue-et-voici-les-10-signes-que-vos-enfants-prennent-leurs-distances-avec-vous-6TLXBSEINJBCPN4EA4S3MTGJTI/",
-          "media": "lepoint.fr",
-          "title": "",
-          "description": "",
-          "published_at": null
-        }
-      ]
     },
     {
       "number": 1378,
@@ -3719,31 +3890,6 @@
       "articles": []
     },
     {
-      "number": 899,
-      "aliases": [
-        899
-      ],
-      "source_count": 1,
-      "story": 899,
-      "posts": [
-        {
-          "account": "Fdesouche.com",
-          "published_at": "2026-12-28 23:05",
-          "url": "https://x.com/F_Desouche/status/2137671263275393239",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.fdesouche.com/2026/09/11/asile-la-france-devient-le-1er-pays-de-lue-avec-69-000-demandes-au-premier-semestre-2026-devant-litalie-et-lallemagne/",
-          "media": "Fdesouche",
-          "title": "France – Les demandes d’asile de ressortissants soudanais ont augmenté de 53 % en un an, à 8 800 selon l’EUAA (MàJ)",
-          "description": "D’octobre 2025 à septembre 2026, la France a enregistré environ 8 800 demandes d’asile de Soudanais, contre 5 700 au cours des douze mois précédents.",
-          "published_at": "2026-12-28T21:54:32+00:00"
-        }
-      ]
-    },
-    {
       "number": 900,
       "aliases": [
         900
@@ -3864,31 +4010,6 @@
         }
       ],
       "articles": []
-    },
-    {
-      "number": 910,
-      "aliases": [
-        910
-      ],
-      "source_count": 1,
-      "story": 910,
-      "posts": [
-        {
-          "account": "Fdesouche.com",
-          "published_at": "2026-12-28 23:47",
-          "url": "https://x.com/F_Desouche/status/2137681772309627022",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.fdesouche.com/2026/10/20/securite-musees-louvre-vols-aucun-credit-supplementaire-canard-enchaine/",
-          "media": "Fdesouche",
-          "title": "Près de 120 millions d’euros d’objets volés en deux ans dans les musées français, selon RMC (MàJ)",
-          "description": "Le fonds de sûreté de 30 millions d’euros a soutenu 482 opérations en 2026. À Langres, le maire explique ce qu’a coûté la protection de son musée après le vol du trésor.",
-          "published_at": "2026-12-28T22:42:15+00:00"
-        }
-      ]
     },
     {
       "number": 911,
@@ -6738,6 +6859,23 @@
       "articles": []
     },
     {
+      "number": 195,
+      "aliases": [
+        195
+      ],
+      "source_count": 1,
+      "story": 195,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-29 09:48",
+          "url": "https://x.com/CNEWS/status/2137833130337677570",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
       "number": 196,
       "aliases": [
         168,
@@ -7268,31 +7406,6 @@
         }
       ],
       "articles": []
-    },
-    {
-      "number": 971,
-      "aliases": [
-        971
-      ],
-      "source_count": 1,
-      "story": 971,
-      "posts": [
-        {
-          "account": "Le JDD",
-          "published_at": "2026-12-29 10:27",
-          "url": "https://x.com/leJDD/status/2137842820253622749",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.lejdd.fr/International/la-suisse-craint-lessor-dune-uberisation-du-crime-en-provenance-de-france-192453",
-          "media": "lejdd.fr",
-          "title": "",
-          "description": "",
-          "published_at": null
-        }
-      ]
     },
     {
       "number": 972,
@@ -8450,30 +8563,6 @@
       ]
     },
     {
-      "number": 1015,
-      "aliases": [
-        1015,
-        1016
-      ],
-      "source_count": 1,
-      "story": 1015,
-      "posts": [
-        {
-          "account": "Le Figaro",
-          "published_at": "2026-12-29 11:30",
-          "url": "https://x.com/Le_Figaro/status/2137858798194757714",
-          "role": "publication"
-        },
-        {
-          "account": "Le Figaro Culture",
-          "published_at": "2026-12-29 11:30",
-          "url": "https://x.com/Figaro_Culture/status/2137858804259668018",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
       "number": 40,
       "aliases": [
         40,
@@ -8737,7 +8826,15 @@
           "role": "publication"
         }
       ],
-      "articles": []
+      "articles": [
+        {
+          "url": "https://www.lepoint.fr/societe/on-setait-promis-de-ne-pas-en-parler-ces-parents-racontent-leur-reveillon-de-noel-avec-leurs-enfants-XB7OHFDA5NCK3C7ULQIY76JA7E/",
+          "media": "lepoint.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
     },
     {
       "number": 307,
@@ -8942,23 +9039,6 @@
       ]
     },
     {
-      "number": 311,
-      "aliases": [
-        311
-      ],
-      "source_count": 1,
-      "story": 311,
-      "posts": [
-        {
-          "account": "Le Point",
-          "published_at": "2026-12-29 12:01",
-          "url": "https://x.com/LePoint/status/2137866566461001849",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
       "number": 312,
       "aliases": [
         312
@@ -8973,7 +9053,15 @@
           "role": "publication"
         }
       ],
-      "articles": []
+      "articles": [
+        {
+          "url": "https://www.lefigaro.fr/international/en-direct-frappes-americaines-a-cuba-l-ile-communiste-sous-la-menace-de-nouvelles-attaques-20261229",
+          "media": "Le Figaro",
+          "title": "EN DIRECT - Frappes américaines sur Cuba : Manuel Cuesta, figure de la dissidence, emprisonnée après l’attaque",
+          "description": "Manuel Cuesta, âgé de 63 ans, a été interpellé par des agents de la sécurité d’État à son domicile d’Alamar, à l’est de la capitale.",
+          "published_at": "2026-12-29T06:45:23+01:00"
+        }
+      ]
     },
     {
       "number": 316,
@@ -9022,7 +9110,15 @@
           "role": "publication"
         }
       ],
-      "articles": []
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/international/cuba/cuba-raul-castro-aurait-ordonne-a-sa-famille-de-le-tuer-si-les-etats-unis-voulaient-le-capturer-29-12-2026-7PWYKP7JLNDMDBR7QFJY3DW4Q4.php",
+          "media": "leparisien.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
     },
     {
       "number": 322,
@@ -9132,7 +9228,15 @@
           "role": "publication"
         }
       ],
-      "articles": []
+      "articles": [
+        {
+          "url": "https://www.lepoint.fr/culture/les-eternels-le-marvel-qui-voulait-ressembler-a-un-film-de-terrence-malick-YEZPITR2SNFBTHANWBSM3VPO6E/",
+          "media": "lepoint.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
     },
     {
       "number": 334,
@@ -9217,7 +9321,15 @@
           "role": "publication"
         }
       ],
-      "articles": []
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/culture-loisirs/musique/francis-lai-cest-un-peu-lhomme-de-ma-vie-le-compositeur-des-films-de-claude-lelouch-a-enfin-son-anthologie-29-12-2026-WA56Z2BG7BGQLBRC3FVQN4LUAU.php",
+          "media": "leparisien.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
     },
     {
       "number": 342,
@@ -9424,7 +9536,15 @@
           "role": "publication"
         }
       ],
-      "articles": []
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/faits-divers/disparition-de-luka-gaugein-accuse-de-mal-cooperer-avec-les-allemands-le-parquet-de-strasbourg-assure-echanger-quasi-quotidiennement-avec-eux-29-12-2026-QJ3YQODRV5GXVMHNPRVOEWXKZA.php",
+          "media": "leparisien.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
     },
     {
       "number": 1042,
@@ -9448,7 +9568,15 @@
           "role": "publication"
         }
       ],
-      "articles": []
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-vers-un-rapprochement-entre-lisnard-et-knafo-il-y-a-une-ligne-rouge-assure-guillaume-kasbarian-29-12-2026-LMCKTVWIAZGSJFB5U33E7GCTHI.php",
+          "media": "leparisien.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
     },
     {
       "number": 1435,
@@ -9490,7 +9618,15 @@
           "role": "publication"
         }
       ],
-      "articles": []
+      "articles": [
+        {
+          "url": "https://www.lefigaro.fr/conjoncture/salaire-mirobolant-achats-d-electromenager-la-chambre-regionale-des-comptes-epingle-une-ancienne-fonctionnaire-corse-20261228",
+          "media": "Le Figaro",
+          "title": "Salaire mirobolant, achats d’électroménager : la chambre régionale des comptes épingle une ancienne fonctionnaire corse",
+          "description": "Un contrôle des comptes du centre de gestion de la fonction publique territoriale en Corse-du-Sud a mis au jour la situation très particulière de l’ancienne directrice générale des services. Partie à la retraite fin 2024, elle a été remplacée par son fils.",
+          "published_at": "2026-12-28T18:30:03+01:00"
+        }
+      ]
     },
     {
       "number": 345,
@@ -9532,7 +9668,15 @@
           "role": "publication"
         }
       ],
-      "articles": []
+      "articles": [
+        {
+          "url": "https://www.lepoint.fr/societe/peut-on-etre-de-droite-et-aimer-le-rap-la-polemique-qui-agite-la-fachosphere-4FOPSVEKWRDMTEHTHCUDMY4K2Y/",
+          "media": "lepoint.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
     },
     {
       "number": 349,
@@ -9616,7 +9760,15 @@
           "role": "publication"
         }
       ],
-      "articles": []
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/aube-10/un-miracle-avant-le-reveillon-a-troyes-250-colis-de-noel-sauves-en-un-temps-record-par-les-policiers-aubois-29-12-2026-XRECU6BJ5JDGPCXVWEL23QWXGU.php",
+          "media": "leparisien.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
     },
     {
       "number": 1013,
@@ -9665,7 +9817,15 @@
           "role": "publication"
         }
       ],
-      "articles": []
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/charente-maritime-17/pas-question-de-jouer-aux-sherifs-des-volontaires-payes-pour-eviter-les-debordements-le-31-decembre-a-la-rochelle-29-12-2026-GHI4MJBHNJHZBH354QG3WUYXQA.php",
+          "media": "leparisien.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
     },
     {
       "number": 364,
@@ -9724,7 +9884,15 @@
           "role": "publication"
         }
       ],
-      "articles": []
+      "articles": [
+        {
+          "url": "https://www.lepoint.fr/video/c/luxe-la-seconde-vie-des-marques-de-createurs-IOBA4VIM2ZCBZEJCXQKWOAIX6M/",
+          "media": "lepoint.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
     },
     {
       "number": 371,
@@ -9790,6 +9958,12 @@
           "published_at": "2026-12-29 12:53",
           "url": "https://x.com/TribunePop23/status/2137879762395595107",
           "role": "publication"
+        },
+        {
+          "account": "Tribune Populaire🌐",
+          "published_at": "2026-12-29 13:01",
+          "url": "https://x.com/TribunePop23/status/2137881633692717066",
+          "role": "relais"
         }
       ],
       "articles": []
@@ -9850,6 +10024,323 @@
           "published_at": "2026-12-29T12:00:00+00:00"
         }
       ]
+    },
+    {
+      "number": 382,
+      "aliases": [
+        382
+      ],
+      "source_count": 1,
+      "story": 382,
+      "posts": [
+        {
+          "account": "Tribune Populaire🌐",
+          "published_at": "2026-12-29 13:01",
+          "url": "https://x.com/TribunePop23/status/2137881633692717066",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 383,
+      "aliases": [
+        383
+      ],
+      "source_count": 1,
+      "story": 383,
+      "posts": [
+        {
+          "account": "Sud Radio",
+          "published_at": "2026-12-29 13:01",
+          "url": "https://x.com/SudRadio/status/2137881808469475593",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 384,
+      "aliases": [
+        1377,
+        384
+      ],
+      "source_count": 1,
+      "story": 384,
+      "posts": [
+        {
+          "account": "Le Point",
+          "published_at": "2026-12-28 20:42",
+          "url": "https://x.com/LePoint/status/2137635215459623210",
+          "role": "publication"
+        },
+        {
+          "account": "Le Point",
+          "published_at": "2026-12-29 13:02",
+          "url": "https://x.com/LePoint/status/2137881939663269990",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.lepoint.fr/sante/je-suis-psychologue-et-voici-les-10-signes-que-vos-enfants-prennent-leurs-distances-avec-vous-6TLXBSEINJBCPN4EA4S3MTGJTI/",
+          "media": "lepoint.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 385,
+      "aliases": [
+        385
+      ],
+      "source_count": 1,
+      "story": 385,
+      "posts": [
+        {
+          "account": "Cercle Aristote",
+          "published_at": "2026-12-29 13:03",
+          "url": "https://x.com/Cercle_Aristote/status/2137882199517016509",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 386,
+      "aliases": [
+        386
+      ],
+      "source_count": 1,
+      "story": 386,
+      "posts": [
+        {
+          "account": "Boulevard Voltaire",
+          "published_at": "2026-12-29 13:04",
+          "url": "https://x.com/BVoltaire/status/2137882390559175104",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.bvoltaire.fr/a-carcassonne-le-rn-prefere-investir-dans-des-fleurs-que-dans-les-panneaux-qui-les-annoncent/",
+          "media": "Boulevard Voltaire",
+          "title": "À Carcassonne, le RN préfère investir dans des fleurs que dans les panneaux qui les annoncent - Boulevard Voltaire",
+          "description": "Label « villes et villages fleuris » inutile, péniche-musée coûteuse, vélos sans pistes cyclables. Le maire dit stop.",
+          "published_at": "2026-12-28T17:57:53+00:00"
+        }
+      ]
+    },
+    {
+      "number": 381,
+      "aliases": [
+        381,
+        387
+      ],
+      "source_count": 1,
+      "story": 381,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-29 13:01",
+          "url": "https://x.com/le_Parisien/status/2137881585466663056",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2026-12-29 13:04",
+          "url": "https://x.com/leparisien_pol/status/2137882393092788655",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/international/ukraine/guerre-en-ukraine-une-victime-toutes-les-dix-minutes-50-000-russes-touches-le-terrifiant-bilan-des-oiseaux-de-magyar-en-2026-29-12-2026-YQD34EGHGJCVLHKXM4XP53RWCY.php",
+          "media": "leparisien.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 390,
+      "aliases": [
+        390
+      ],
+      "source_count": 1,
+      "story": 390,
+      "posts": [
+        {
+          "account": "TVL",
+          "published_at": "2026-12-29 13:06",
+          "url": "https://x.com/tvlofficiel/status/2137882908320801201",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 393,
+      "aliases": [
+        393
+      ],
+      "source_count": 1,
+      "story": 393,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-29 13:13",
+          "url": "https://x.com/le_Parisien/status/2137884592703217901",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 394,
+      "aliases": [
+        394
+      ],
+      "source_count": 1,
+      "story": 394,
+      "posts": [
+        {
+          "account": "Objectif Remigration",
+          "published_at": "2026-12-29 13:14",
+          "url": "https://x.com/ObjectifRemi/status/2137884843304435729",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.fdesouche.com/2026/09/11/asile-la-france-devient-le-1er-pays-de-lue-avec-69-000-demandes-au-premier-semestre-2026-devant-litalie-et-lallemagne/",
+          "media": "Fdesouche",
+          "title": "France – Les demandes d’asile de ressortissants soudanais ont augmenté de 53 % en un an, à 8 800 selon l’EUAA (MàJ)",
+          "description": "D’octobre 2025 à septembre 2026, la France a enregistré environ 8 800 demandes d’asile de Soudanais, contre 5 700 au cours des douze mois précédents.",
+          "published_at": "2026-12-28T21:54:32+00:00"
+        }
+      ]
+    },
+    {
+      "number": 398,
+      "aliases": [
+        398
+      ],
+      "source_count": 1,
+      "story": 398,
+      "posts": [
+        {
+          "account": "Sud Radio",
+          "published_at": "2026-12-29 13:15",
+          "url": "https://x.com/SudRadio/status/2137885136591172053",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.sudradio.fr/societe/macron-dans-le-deni-sur-lapres-elysee-caressant-lespoir-dun-retour",
+          "media": "Sud Radio",
+          "title": "Macron laisse la porte ouverte à un retour à l'Élysée en 2032",
+          "description": "À quelques mois de la fin de son second quinquennat, Macron laisse clairement entendre qu'il n'exclut pas un retour à l'Élysée.",
+          "published_at": "2026-12-29T10:33:35+00:00"
+        }
+      ]
+    },
+    {
+      "number": 399,
+      "aliases": [
+        399
+      ],
+      "source_count": 1,
+      "story": 399,
+      "posts": [
+        {
+          "account": "Le Point",
+          "published_at": "2026-12-29 13:15",
+          "url": "https://x.com/LePoint/status/2137885261061034053",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 405,
+      "aliases": [
+        405
+      ],
+      "source_count": 1,
+      "story": 405,
+      "posts": [
+        {
+          "account": "Sud Radio",
+          "published_at": "2026-12-29 13:16",
+          "url": "https://x.com/SudRadio/status/2137885539533808116",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 406,
+      "aliases": [
+        406
+      ],
+      "source_count": 1,
+      "story": 406,
+      "posts": [
+        {
+          "account": "Sud Radio",
+          "published_at": "2026-12-29 13:17",
+          "url": "https://x.com/SudRadio/status/2137885605950537733",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.sudradio.fr/sud-radio/les-agriculteurs-pointent-du-doigt-une-sorte-de-mafia-des-pays-de-lest",
+          "media": "Sud Radio",
+          "title": "Les agriculteurs pointent du doigt « une mafia » des pays de ...",
+          "description": "GPS, tracteurs, carburant, câbles électriques, animaux… Les exploitations agricoles sont régulièrement la cible de vols.",
+          "published_at": "2026-12-29T12:15:28+00:00"
+        }
+      ]
+    },
+    {
+      "number": 407,
+      "aliases": [
+        407
+      ],
+      "source_count": 1,
+      "story": 407,
+      "posts": [
+        {
+          "account": "Occidentis",
+          "published_at": "2026-12-29 13:18",
+          "url": "https://x.com/OccidentisMedia/status/2137885954748887516",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 410,
+      "aliases": [
+        410
+      ],
+      "source_count": 1,
+      "story": 410,
+      "posts": [
+        {
+          "account": "Le Point",
+          "published_at": "2026-12-29 13:20",
+          "url": "https://x.com/LePoint/status/2137886427858042910",
+          "role": "publication"
+        }
+      ],
+      "articles": []
     },
     {
       "number": 1333,
@@ -12724,7 +13215,15 @@
           "role": "publication"
         }
       ],
-      "articles": []
+      "articles": [
+        {
+          "url": "https://www.lexpress.fr/economie/emploi/management/faire-revenir-les-salaries-pour-les-controler-nest-pas-une-solution-les-pieges-du-teletravail-selon-DUBTCSM6ORDNZEM3HJBMIACE24/",
+          "media": "L'Express",
+          "title": "\"Faire revenir les salariés pour les contrôler n’est pas une solution\" : les pièges du télétravail selon Caroline Diard, professeure en management",
+          "description": "Plébiscité par les cadres, le travail hybride soulève des questions encore trop souvent ignorées des salariés comme des employeurs. Caroline Diard, professeure en management, décrypte les risques juridiques et managériaux et les moyens de les prévenir.",
+          "published_at": "2026-12-29T11:00:00Z"
+        }
+      ]
     },
     {
       "number": 344,
@@ -12991,6 +13490,150 @@
           "account": "Ni Oubli Ni Pardon",
           "published_at": "2026-12-29 12:50",
           "url": "https://x.com/NiONiPardon/status/2137878971576357139",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 391,
+      "aliases": [
+        391
+      ],
+      "source_count": 1,
+      "story": 391,
+      "posts": [
+        {
+          "account": "Daniel Conversano ⏩ e/acc 🚀",
+          "published_at": "2026-12-29 13:12",
+          "url": "https://x.com/dannyconversano/status/2137884529155055706",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 392,
+      "aliases": [
+        392
+      ],
+      "source_count": 1,
+      "story": 392,
+      "posts": [
+        {
+          "account": "LCP",
+          "published_at": "2026-12-29 13:12",
+          "url": "https://x.com/LCP/status/2137884570846634006",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://lcp.fr/actualites/fiscalite-sur-les-indemnites-de-licenciement-energie-solaire-taxe-lapin-le-conseil",
+          "media": "LCP - Assemblée Nationale",
+          "title": "Fiscalité sur les indemnités de licenciement, énergie solaire, \"taxe lapin\"... Le Conseil constitutionnel se prononcera ce mercredi sur le budget | LCP - Assemblée nationale",
+          "description": "Le Conseil constitutionnel doit rendre ce mercredi ses décisions sur le budget de l'État et celui de la Sécurité sociale, afin que les textes puissent être promulgués d'ici à la fin de l'année. Certaines mesures sont particulièrement ciblées par les auteurs des saisines.",
+          "published_at": "2026-12-29T13:09:14+01:00"
+        }
+      ]
+    },
+    {
+      "number": 397,
+      "aliases": [
+        397
+      ],
+      "source_count": 1,
+      "story": 397,
+      "posts": [
+        {
+          "account": "Les Patriotes",
+          "published_at": "2026-12-29 13:15",
+          "url": "https://x.com/_LesPatriotes/status/2137885131545223651",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 400,
+      "aliases": [
+        400
+      ],
+      "source_count": 1,
+      "story": 400,
+      "posts": [
+        {
+          "account": "Les Patriotes",
+          "published_at": "2026-12-29 13:15",
+          "url": "https://x.com/_LesPatriotes/status/2137885295001690135",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 403,
+      "aliases": [
+        403
+      ],
+      "source_count": 1,
+      "story": 403,
+      "posts": [
+        {
+          "account": "Les Patriotes",
+          "published_at": "2026-12-29 13:16",
+          "url": "https://x.com/_LesPatriotes/status/2137885414061174970",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 404,
+      "aliases": [
+        404
+      ],
+      "source_count": 1,
+      "story": 404,
+      "posts": [
+        {
+          "account": "Les Patriotes",
+          "published_at": "2026-12-29 13:16",
+          "url": "https://x.com/_LesPatriotes/status/2137885429282279895",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 408,
+      "aliases": [
+        408
+      ],
+      "source_count": 1,
+      "story": 408,
+      "posts": [
+        {
+          "account": "Jon De Lorraine",
+          "published_at": "2026-12-29 13:19",
+          "url": "https://x.com/jon_delorraine/status/2137886250119975175",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 409,
+      "aliases": [
+        409
+      ],
+      "source_count": 1,
+      "story": 409,
+      "posts": [
+        {
+          "account": "Le Crapaud",
+          "published_at": "2026-12-29 13:20",
+          "url": "https://x.com/Le_Crapaud47/status/2137886389630808567",
           "role": "publication"
         }
       ],
