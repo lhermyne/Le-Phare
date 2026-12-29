@@ -1,6 +1,6 @@
 import {appendFileSync, mkdirSync, readdirSync, unlinkSync, readFileSync, writeFileSync} from 'node:fs';
 import {createHash} from 'node:crypto';
-import {leadForEdition, articleHtml, imageMetadata, downloadPhoto, origin} from './illustrer.mjs';
+import {leadForEdition, choosePhoto, downloadPhoto, origin} from './illustrer.mjs';
 import {develop} from './similigravure.mjs';
 
 const folder = 'site/photos';
@@ -23,15 +23,14 @@ async function previousCatalog() {
 
 let previous;
 
-async function prepare(url) {
-  const page = await articleHtml(url);
-  const photo = imageMetadata(page.html, page.url);
-  if (!photo) throw new Error('Aucune photo exploitable dans les métadonnées');
-
+async function prepare(photo) {
   const {bytes, direct} = await downloadPhoto(photo.src);
+  const {default: sharp} = await import('sharp');
+  const meta = await sharp(bytes, {limitInputPixels:32_000_000}).metadata();
+  if (meta.width < 320 || meta.height < 100 || meta.pages > 1) {
+    throw new Error('Photo trop petite ou animée');
+  }
   if (direct) return {name: photo.src, photo};
-
-  // Ne faire le tirage qu'après épuisement des liens utilisables.
   return {bytes, photo};
 }
 
@@ -47,6 +46,10 @@ async function fallback({bytes, photo, source}) {
 async function recover(url) {
   previous ??= previousCatalog().catch(() => ({}));
   const name = (await previous)?.[url];
+  // Le secours reste lié à la même adresse d’article et doit encore être lisible.
+  if (typeof name === 'string' && name.startsWith('https://')) {
+    return prepare({src:name});
+  }
   if (!/^[a-f0-9]{24}\.webp$/.test(name)) return null;
   const {bytes} = await downloadPhoto(origin + '/Le-Phare/photos/' + name);
   writeFileSync(folder + '/' + name, bytes);
@@ -61,7 +64,7 @@ async function illustrate(topic) {
     if (source.kind !== 'article' || !source.url?.startsWith('https://')) continue;
 
     if (!attempts.has(source.url)) {
-      attempts.set(source.url, prepare(source.url).catch(error => {
+      attempts.set(source.url, choosePhoto(source.url, prepare).catch(error => {
         console.warn(topic.id, source.url.split('/')[2], error.message);
         return null;
       }));
@@ -81,7 +84,11 @@ async function illustrate(topic) {
   for (const source of topic.sources || []) {
     if (source.kind !== 'article') continue;
     const saved = await recover(source.url).catch(() => null);
-    if (saved) return {...saved, source};
+    if (saved?.name) return {...saved, source};
+    if (saved?.bytes) {
+      const print = await fallback({...saved, source}).catch(() => null);
+      if (print) return print;
+    }
   }
   return false;
 }
@@ -144,6 +151,11 @@ if (missing.length && Date.now() < deadline) {
   attempts.clear();
   queue.push(...missing);
   await Promise.all(Array.from({length: 2}, () => worker(true)));
+}
+const unmatched = sections.flatMap(section => section.topics)
+  .filter(t => !t.sources.some(s => catalog.has(s.url)));
+if (!expired && unmatched.length) {
+  console.log('Sujets sans photo :', unmatched.map(t => t.id).join(', '));
 }
 const remote = [...catalog.values()].filter(name => name.startsWith('https://')).length;
 console.log('Photos de partage :', found, 'sur', total, 'sujets,', remote, 'liens directs et',

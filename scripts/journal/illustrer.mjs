@@ -1,4 +1,4 @@
-import {httpsUrl, imageMetadata} from '../../site/photo-article.mjs';
+import {httpsUrl, imageMetadata, imageCandidates, articleImageUrl} from '../../site/photo-article.mjs';
 export {imageMetadata};
 import {existsSync, readFileSync, writeFileSync} from 'node:fs';
 import {pathToFileURL} from 'node:url';
@@ -14,12 +14,14 @@ export function leadForEdition(base, update) {
   return {topic, date: morning ? update.date : base.date, edition: morning ? 8 : base.edition};
 }
 
-export async function articleHtml(url) {
+export async function articleHtml(url, accept = 'text/html', limit = 2_000_000) {
   const response = await fetch(url, {
     signal: AbortSignal.timeout(8000),
-    headers: {'User-Agent':'LeBrief/1.0 (+https://lhermyne.github.io/Le-Phare/)', Accept:'text/html'}
+    headers: {'User-Agent':'LeBrief/1.0 (+https://lhermyne.github.io/Le-Phare/)', Accept:accept}
   });
-  if (!response.ok || !response.headers.get('content-type')?.includes('text/html')) {
+  const mime = response.headers.get('content-type') || '';
+  if (!response.ok || !httpsUrl(response.url) ||
+      (accept === 'text/html' ? !mime.includes('text/html') : !/xml|text\/plain/i.test(mime))) {
     await response.body?.cancel();
     throw new Error('Article indisponible (HTTP ' + response.status + ')');
   }
@@ -27,7 +29,11 @@ export async function articleHtml(url) {
   let length = 0;
   for await (const chunk of response.body) {
     length += chunk.length;
-    if (length > 2_000_000) throw new Error('Page trop volumineuse');
+    if (length > limit) {
+      // Sur une page lourde, la tête HTML peut déjà suffire.
+      if (accept === 'text/html' && /<\/head\s*>/i.test(Buffer.concat(chunks).toString('utf8'))) break;
+      throw new Error('Page trop volumineuse');
+    }
     chunks.push(chunk);
   }
   return {html: Buffer.concat(chunks).toString('utf8'), url: response.url};
@@ -62,6 +68,86 @@ export async function downloadPhoto(url) {
   return {bytes: Buffer.concat(chunks), direct: directPhoto(response)};
 }
 
+// Les plans d’actualités publics sont mutualisés par média pour toute l’édition.
+const indexes = new Map();
+
+function xmlText(value) {
+  return value.trim().replace(/^<!\[CDATA\[([\s\S]*?)\]\]>$/, '$1').replaceAll('&amp;', '&');
+}
+
+function articleKey(address) {
+  const url = new URL(address);
+  url.hash = '';
+  for (const key of [...url.searchParams.keys()]) {
+    if (/^utm_|^(fbclid|gclid)$/i.test(key)) url.searchParams.delete(key);
+  }
+  return url.href;
+}
+
+/** Correspondance exacte entre une page et la photo indiquée par son éditeur. */
+export function newsImages(xml, publisher) {
+  const photos = new Map();
+  for (const entry of xml.split(/<url(?:\s[^>]*)?>/i).slice(1)) {
+    const block = entry.split(/<\/url\s*>/i, 1)[0];
+    const loc = block.match(/<loc>([\s\S]*?)<\/loc>/i)?.[1];
+    const picture = block.match(/<image:loc>([\s\S]*?)<\/image:loc>/i)?.[1];
+    if (!loc || !picture) continue;
+    const href = httpsUrl(xmlText(loc));
+    const src = articleImageUrl(xmlText(picture));
+    if (!href || !src || new URL(href).origin !== publisher || new URL(src).origin !== publisher) continue;
+    const alt = block.match(/<image:caption>([\s\S]*?)<\/image:caption>/i)?.[1];
+    photos.set(articleKey(href), {src, alt:alt ? xmlText(alt) : ''});
+  }
+  return photos;
+}
+
+async function publicIndex(publisher) {
+  const robots = await articleHtml(publisher + '/robots.txt', 'text/plain', 256_000);
+  if (new URL(robots.url).origin !== publisher) return new Map();
+  const urls = [...robots.html.matchAll(/^\s*Sitemap:[ \t]*(https:\/\/[^\s]+)/gim)].map(m => m[1]);
+  const plan = urls.find(url => httpsUrl(url) && new URL(url).origin === publisher &&
+    /news|actu(?:alite)?s?/i.test(new URL(url).pathname) && !/index/i.test(new URL(url).pathname));
+  if (!plan) return new Map();
+  const xml = await articleHtml(plan, 'application/xml,text/xml', 3_000_000);
+  if (new URL(xml.url).origin !== publisher) return new Map();
+  return newsImages(xml.html, publisher);
+}
+
+export async function indexPhoto(url) {
+  const publisher = new URL(url).origin;
+  if (!indexes.has(publisher)) {
+    indexes.set(publisher, publicIndex(publisher).catch(() => new Map()));
+  }
+  return (await indexes.get(publisher)).get(articleKey(url));
+}
+
+/** On passe au candidat suivant si le média a publié un lien mort ou un faux visuel. */
+export async function choosePhoto(url, load) {
+  let failure;
+  const tried = new Set();
+  try {
+    const page = await articleHtml(url);
+    const choices = imageCandidates(page.html, page.url);
+    for (const photo of choices.slice(0, 4)) {
+      tried.add(photo.src);
+      try {
+        return await load(photo);
+      } catch (error) {
+        failure = error;
+      }
+    }
+  } catch (error) {
+    failure = error;
+  }
+  const spare = await indexPhoto(url);
+  if (spare && !tried.has(spare.src)) {
+    const result = await load(spare);
+    console.log('Illustration du plan public :', new URL(url).hostname);
+    return result;
+  }
+  throw failure || new Error('Aucune illustration déclarée pour cet article');
+}
+
 export async function updateImage() {
   const {topic, date, edition} = leadForEdition(read('site/brief.json'), read('site/update.json'));
   const result = {date, edition, topicId:topic?.id || '', image:null};
@@ -75,9 +161,10 @@ export async function updateImage() {
     }
     for (const source of topic.sources.filter(item => item.kind === 'article').slice(0, 3)) {
       try {
-        const page = await articleHtml(source.url);
-        const image = imageMetadata(page.html, page.url);
-        if (!image) continue;
+        const image = await choosePhoto(source.url, async candidate => {
+          await downloadPhoto(candidate.src);
+          return candidate;
+        });
         result.image = {...image, alt:image.alt || topic.title, sourceUrl:source.url, source:source.label};
         console.log('Illustration distante trouvée pour', topic.id, 'dans', source.label);
         break;

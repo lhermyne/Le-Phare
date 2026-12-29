@@ -1,4 +1,4 @@
-import {findPhoto, photoPath, linkedPhoto} from './photo-article.mjs?v=liens2';
+import {findPhoto, photoPath, linkedPhoto} from './photo-article.mjs?v=presse3';
 
 // Préparation locale des cartes de presse. Ce module ne se charge qu’au premier partage.
 const $=s=>document.querySelector(s);
