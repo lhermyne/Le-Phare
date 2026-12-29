@@ -646,6 +646,7 @@ body main article .actions .read-toggle[aria-expanded] {
 }
 body main article .actions .tools-share {
   grid-area:2/2;
+  display:inline-flex!important;
   place-self:center;
   justify-content:center;
   width:36px;
