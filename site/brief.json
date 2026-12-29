@@ -1,44 +1,44 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "edition": 20,
-  "generatedAt": "2026-12-28T19:00:00.000Z",
+  "generatedAt": "2026-12-29T19:00:00.000Z",
   "windowHours": 24,
-  "postsAnalysed": 1331,
+  "postsAnalysed": 1278,
   "period": "Les dernières 24 heures",
-  "alert": "Trous possibles : du 27/12 de 19 h 24 à 20 h 28.",
-  "lastCollection": "2026-12-28 20:01",
+  "alert": "",
+  "lastCollection": "2026-12-29 20:01",
   "essential": [
     {
-      "ref": "cuba-frappes",
-      "text": "Cuba annonce rompre ses relations diplomatiques avec Washington après les frappes américaines sur La Havane."
+      "ref": "cuba-onu",
+      "text": "Au Conseil de sécurité de l’ONU, Washington justifie ses frappes à Cuba par une menace militaire."
+    },
+    {
+      "ref": "kattoursi-fuite",
+      "text": "Un condamné pour trafic de stupéfiants est recherché après sa libération pour dépassement d’un délai judiciaire."
+    },
+    {
+      "ref": "menconi-cannes",
+      "text": "Joseph Menconi a été tué à Cannes. Le tireur présumé a été interpellé."
+    },
+    {
+      "ref": "vigipirate",
+      "text": "Matignon maintient les niveaux de vigilance jusqu’à la présidentielle, sous réserve d’une évolution de la menace."
     },
     {
       "ref": "joy-valentin",
-      "text": "Un corps retrouvé à Bauzemont est très probablement celui de Joy Valentin, selon le parquet."
-    },
-    {
-      "ref": "finlande-missile",
-      "text": "Poutine reconnaît l’origine russe du missile entré en Finlande et invoque une défaillance technique."
-    },
-    {
-      "ref": "serbie-presidentielle",
-      "text": "Le candidat soutenu par les étudiants remporte largement la présidentielle serbe selon les résultats provisoires."
-    },
-    {
-      "ref": "leverkusen-effondrement",
-      "text": "Deux morts dans l’effondrement d’un immeuble à Leverkusen, selon les autorités."
-    },
-    {
-      "ref": "lisnard-institutions",
-      "text": "David Lisnard propose le retour au septennat et un recours important aux ordonnances."
+      "text": "Le parquet privilégie une mort accidentelle après l’autopsie de la jeune fille retrouvée dans un canal."
     },
     {
       "ref": "budget-2027",
-      "text": "Le Conseil constitutionnel doit se prononcer mercredi sur les budgets de 2027 après onze saisines."
+      "text": "Le Conseil constitutionnel doit rendre ses décisions sur les budgets de 2027 mercredi."
     },
     {
-      "ref": "paracetamol-france",
-      "text": "Le paracétamol produit en France est attendu en pharmacie en juillet 2027."
+      "ref": "finlande-missile",
+      "text": "Les gardes-frontières russe et finlandais ont reconnu une violation de la frontière aérienne."
+    },
+    {
+      "ref": "apl-etudiants",
+      "text": "Des étudiants devront choisir entre aide au logement et avantage fiscal familial à la rentrée 2027."
     }
   ],
   "sections": [
@@ -47,183 +47,392 @@
       "title": "International",
       "topics": [
         {
-          "id": "cuba-frappes",
-          "title": "Washington frappe Cuba, La Havane annonce la rupture diplomatique",
-          "summary": "Les États-Unis ont frappé des installations militaires dans le port de La Havane lundi 28 décembre, selon Donald Trump. Le président américain affirme avoir visé un programme cubain de drones et de missiles et menace d’une réponse plus forte en cas de riposte. Le ministre cubain des Affaires étrangères Bruno Rodriguez a annoncé la rupture des relations diplomatiques avec Washington. La réalité de la menace invoquée reste à établir.",
+          "id": "cuba-onu",
+          "title": "À l’ONU, Washington défend ses frappes contre Cuba",
+          "summary": "Réuni en urgence mardi à la demande de la Russie et de la Chine, le Conseil de sécurité de l’ONU a débattu des frappes américaines contre Cuba. L’ambassadeur des États-Unis, Mike Waltz, a invoqué une menace militaire croissante pour son pays. Cuba a demandé à l’organisation d’empêcher de nouvelles attaques. Pékin et Moscou ont condamné l’intervention, dont La Havane conteste la justification.",
           "detail": [
-            "Emmanuel Macron a dénoncé une action contraire au droit international et appelé Washington à la retenue. Plusieurs candidats à la présidentielle française ont également condamné le recours à la force. Donald Trump a évoqué la possibilité de négociations pendant une courte période."
+            "Le président cubain Miguel Díaz-Canel avait exclu de négocier sous la pression. Le secrétaire général de l’ONU a appelé à la retenue et dénoncé une violation du droit international. L’administration américaine affirme avoir visé des équipements militaires. La réalité et l’ampleur de la menace invoquée restent à établir."
           ],
-          "sourceCount": 8,
+          "sourceCount": 4,
           "sources": [
             {
               "kind": "article",
-              "label": "Le Parisien / AFP",
-              "url": "https://www.leparisien.fr/international/etats-unis/cuba-donald-trump-annonce-que-les-etats-unis-ont-lance-une-frappe-de-precision-et-detruit-une-installation-militaire-a-la-havane-28-12-2026-OQXKPEIW65F4FLKQEUET2NPKAI.php"
+              "label": "Sud Radio",
+              "url": "https://www.sudradio.fr/sud-radio/attaque-de-cuba-reunion-durgence-du-conseil-de-securite-de-lonu-prevu-ce-mardi"
+            },
+            {
+              "kind": "article",
+              "label": "ONU",
+              "url": "https://press.un.org/fr/blog/cs16560"
             },
             {
               "kind": "article",
               "label": "Le Figaro",
-              "url": "https://www.lefigaro.fr/international/en-direct-cuba-les-etats-unis-lance-une-premiere-frappe-a-la-havane-et-menacent-d-une-attaque-plus-puissante-20261228"
+              "url": "https://www.lefigaro.fr/international/frappes-a-cuba-washington-invoque-une-menace-militaire-pour-justifier-l-intervention-americaine-a-l-onu-20261229"
             },
             {
               "kind": "article",
-              "label": "Europe 1 / AFP",
-              "url": "https://www.europe1.fr/politique/frappes-americaines-a-cuba-macron-deplore-une-action-menee-en-violation-du-droit-international-appelle-a-la-retenue-1264579"
+              "label": "Le Parisien",
+              "url": "https://www.leparisien.fr/international/cuba/direct-frappes-americaines-a-cuba-le-conseil-de-securite-de-lonu-se-reunit-en-urgence-ce-mardi-la-chine-condamne-un-usage-arbitraire-de-la-force-29-12-2026-WXR7RLHHWJHL7KA6DVEETE3RUU.php"
+            },
+            {
+              "kind": "post",
+              "label": "Sud Radio · 06:51",
+              "url": "https://x.com/SudRadio/status/2137788683067805948"
+            },
+            {
+              "kind": "post",
+              "label": "Le Parisien · 07:36",
+              "url": "https://x.com/le_Parisien/status/2137799859742580889"
+            },
+            {
+              "kind": "post",
+              "label": "Le Parisien · 18:26",
+              "url": "https://x.com/le_Parisien/status/2137963421484421407"
+            },
+            {
+              "kind": "post",
+              "label": "Agence France-Presse · 18:39",
+              "url": "https://x.com/afpfr/status/2137966833349103876"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "securite",
+      "title": "Sécurité",
+      "topics": [
+        {
+          "id": "kattoursi-fuite",
+          "title": "Mouez Kattoursi recherché après sa remise en liberté",
+          "summary": "Mouez Kattoursi, condamné en juillet à douze ans de prison pour trafic de stupéfiants et ayant fait appel, est recherché après avoir manqué à son contrôle judiciaire, selon une source judiciaire citée par l’AFP. Sa détention était devenue illégale après le dépassement du délai laissé à la cour d’appel pour statuer sur sa demande de libération. Un mandat d’arrêt a été délivré.",
+          "detail": [
+            "La demande de mise en liberté avait été déposée le 8 octobre. L’audience s’est tenue le 3 décembre, mais la décision a été rendue le 10, deux jours après l’échéance. L’intéressé ne s’est pas présenté au commissariat le jour de Noël, selon la source judiciaire. Une inspection avait été demandée par le ministère de la Justice."
+          ],
+          "sourceCount": 7,
+          "sources": [
+            {
+              "kind": "article",
+              "label": "Europe 1",
+              "url": "https://www.europe1.fr/police-justice/le-narcotrafiquant-mouez-kattoursi-libere-suite-a-une-erreur-des-magistrats-a-pris-la-fuite-1265158"
             },
             {
               "kind": "article",
-              "label": "leparisien.fr",
-              "url": "https://www.leparisien.fr/international/cuba-emmanuel-macron-deplore-une-action-americaine-menee-en-violation-du-droit-international-les-condamnations-internationales-se-multiplient-28-12-2026-PEKX7GUFIVEUVLKWGRXV2XSA5I.php"
+              "label": "Fdesouche",
+              "url": "https://www.fdesouche.com/2026/12/16/conde-sur-sarthe-mouez-kattoursi-libere-delai-depasse/"
             },
             {
               "kind": "article",
-              "label": "LCP - Assemblée Nationale",
-              "url": "https://lcp.fr/actualites/cuba-emmanuel-macron-deplore-une-attaque-americaine-menee-en-violation-du-droit"
+              "label": "Sud Radio",
+              "url": "https://www.sudradio.fr/societe/libere-apres-une-erreur-de-juges-un-important-narcotrafiquant-en-fuite"
             },
             {
               "kind": "article",
-              "label": "Le Figaro",
-              "url": "https://www.lefigaro.fr/international/attaques-a-cuba-la-havane-annonce-la-rupture-de-ses-relations-diplomatiques-avec-les-etats-unis-20261228"
+              "label": "AFP",
+              "url": "https://www.afp.com/en/french-drug-trafficker-run-after-court-blunder"
             },
             {
               "kind": "post",
-              "label": "Le Figaro · 08:30",
-              "url": "https://x.com/Le_Figaro/status/2137451217533944179"
+              "label": "Le Parisien · 09:40",
+              "url": "https://x.com/le_Parisien/status/2137831154329776231"
             },
             {
               "kind": "post",
-              "label": "Le Parisien | politique · 08:55",
-              "url": "https://x.com/leparisien_pol/status/2137457289673965700"
+              "label": "Occidentis · 12:23",
+              "url": "https://x.com/OccidentisMedia/status/2137872022738813383"
             },
             {
               "kind": "post",
-              "label": "Le Point · 09:01",
-              "url": "https://x.com/LePoint/status/2137458943521907031"
+              "label": "Europe 1 · 10:56",
+              "url": "https://x.com/Europe1/status/2137850176240771468"
             },
             {
               "kind": "post",
-              "label": "Le Parisien · 09:23",
-              "url": "https://x.com/le_Parisien/status/2137464350780866982"
+              "label": "Le Figaro · 11:00",
+              "url": "https://x.com/Le_Figaro/status/2137851272048881758"
             },
             {
               "kind": "post",
-              "label": "Agence France-Presse · 09:28",
-              "url": "https://x.com/afpfr/status/2137465734561251583"
+              "label": "Fdesouche.com · 15:48",
+              "url": "https://x.com/F_Desouche/status/2137923695850983699"
             },
             {
               "kind": "post",
-              "label": "Agence France-Presse · 09:34",
-              "url": "https://x.com/afpfr/status/2137467248398782506"
-            },
-            {
-              "kind": "post",
-              "label": "Occidentis · 11:10",
-              "url": "https://x.com/OccidentisMedia/status/2137491339155759303"
-            },
-            {
-              "kind": "post",
-              "label": "Le Figaro · 15:14",
-              "url": "https://x.com/Le_Figaro/status/2137552667320987820"
-            },
-            {
-              "kind": "post",
-              "label": "Le Figaro · 13:00",
-              "url": "https://x.com/Le_Figaro/status/2137519046828683578"
-            },
-            {
-              "kind": "post",
-              "label": "Europe 1 · 13:12",
-              "url": "https://x.com/Europe1/status/2137521964491186435"
-            },
-            {
-              "kind": "post",
-              "label": "LCP · 13:23",
-              "url": "https://x.com/LCP/status/2137524825837216135"
-            },
-            {
-              "kind": "post",
-              "label": "Le Parisien · 15:05",
-              "url": "https://x.com/le_Parisien/status/2137550585067196468"
-            },
-            {
-              "kind": "post",
-              "label": "Le Parisien | politique · 15:29",
-              "url": "https://x.com/leparisien_pol/status/2137556511727784222"
-            },
-            {
-              "kind": "post",
-              "label": "CNEWS · 16:00",
-              "url": "https://x.com/CNEWS/status/2137564393705513423"
-            },
-            {
-              "kind": "post",
-              "label": "CNEWS · 16:29",
-              "url": "https://x.com/CNEWS/status/2137571620818387418"
+              "label": "Sud Radio · 17:51",
+              "url": "https://x.com/SudRadio/status/2137954626196603234"
             }
           ]
         },
         {
-          "id": "mozambique-manlia",
-          "title": "Au Mozambique, une attaque contre une communauté chrétienne fait de nombreuses victimes",
-          "summary": "Dans le nord du Mozambique, une attaque armée contre une chapelle de Manlia le 20 décembre a entraîné l’enlèvement de fidèles, selon des responsables catholiques locaux. L’évêque António Juliasse a annoncé que 34 hommes avaient été retrouvés décapités. Le sort d’autres personnes enlevées reste inconnu. La police mozambicaine a confirmé l’attaque, dans une région confrontée depuis plusieurs années à des violences djihadistes.",
+          "id": "menconi-cannes",
+          "title": "Joseph Menconi abattu au volant de sa voiture à Cannes",
+          "summary": "Joseph Menconi, figure du grand banditisme corse âgée de 61 ans, a été tué par balles mardi en fin d’après-midi dans le centre de Cannes, a confirmé le procureur de Grasse. Son passager, Yohan Carta, a été blessé. Le tireur présumé a été interpellé. Les circonstances et le mobile de l’attaque restent à déterminer par les enquêteurs.",
+          "detail": [],
+          "sourceCount": 6,
+          "sources": [
+            {
+              "kind": "article",
+              "label": "Le Figaro",
+              "url": "https://www.lefigaro.fr/nice/la-figure-du-grand-banditisme-corse-joseph-menconi-abattu-a-cannes-20261229"
+            },
+            {
+              "kind": "article",
+              "label": "Europe 1",
+              "url": "https://www.europe1.fr/faits-divers/joseph-menconi-figure-du-grand-banditisme-corse-abattu-au-volant-de-sa-voiture-1265521"
+            },
+            {
+              "kind": "article",
+              "label": "Le Parisien",
+              "url": "https://www.leparisien.fr/faits-divers/joseph-menconi-figure-du-grand-banditisme-corse-abattu-a-cannes-29-12-2026-HDVDUSACMNCDHBHC6VPPM7FRGI.php"
+            },
+            {
+              "kind": "post",
+              "label": "Le Figaro · 18:19",
+              "url": "https://x.com/Le_Figaro/status/2137961669300977889"
+            },
+            {
+              "kind": "post",
+              "label": "Le Figaro · 18:35",
+              "url": "https://x.com/Le_Figaro/status/2137965753793937421"
+            },
+            {
+              "kind": "post",
+              "label": "Occidentis · 18:29",
+              "url": "https://x.com/OccidentisMedia/status/2137964176408809806"
+            },
+            {
+              "kind": "post",
+              "label": "Le Point · 19:10",
+              "url": "https://x.com/LePoint/status/2137974650047176974"
+            },
+            {
+              "kind": "post",
+              "label": "Europe 1 · 19:48",
+              "url": "https://x.com/Europe1/status/2137984038778331545"
+            },
+            {
+              "kind": "post",
+              "label": "Le Parisien · 18:34",
+              "url": "https://x.com/le_Parisien/status/2137965495764836567"
+            },
+            {
+              "kind": "post",
+              "label": "Le Crayon · 19:03",
+              "url": "https://x.com/lecrayonmedia/status/2137972910912335975"
+            }
+          ]
+        },
+        {
+          "id": "joy-valentin",
+          "title": "Joy Valentin : l’autopsie privilégie une mort accidentelle",
+          "summary": "Les constatations de l’autopsie du corps retrouvé lundi dans le canal de la Marne au Rhin sont compatibles avec une noyade, selon le parquet de Nancy. Aucune lésion traumatique suspecte n’a été constatée, ce qui conduit les enquêteurs à exclure l’intervention d’un tiers à ce stade. Des analyses biologiques se poursuivent pour confirmer formellement l’identité de l’adolescente disparue le 24 décembre.",
+          "detail": [],
+          "sourceCount": 5,
+          "sources": [
+            {
+              "kind": "article",
+              "label": "Europe 1",
+              "url": "https://www.europe1.fr/police-justice/disparition-de-joy-valentin-lautopsie-confirme-lorigine-accidentelle-de-sa-mort-1265350"
+            },
+            {
+              "kind": "article",
+              "label": "Le Parisien",
+              "url": "https://www.leparisien.fr/faits-divers/disparition-de-joy-valentin-lautopsie-du-corps-de-ladolescente-confirme-une-mort-accidentelle-29-12-2026-Q64DDQ2SWFB3HNJ2D2L6EYBIP4.php"
+            },
+            {
+              "kind": "post",
+              "label": "Le Figaro · 15:08",
+              "url": "https://x.com/Le_Figaro/status/2137913538895052918"
+            },
+            {
+              "kind": "post",
+              "label": "Europe 1 · 15:12",
+              "url": "https://x.com/Europe1/status/2137914602071400641"
+            },
+            {
+              "kind": "post",
+              "label": "Le Parisien · 15:24",
+              "url": "https://x.com/le_Parisien/status/2137917718317715704"
+            },
+            {
+              "kind": "post",
+              "label": "CNEWS · 15:34",
+              "url": "https://x.com/CNEWS/status/2137920099210154000"
+            },
+            {
+              "kind": "post",
+              "label": "Le Point · 15:16",
+              "url": "https://x.com/LePoint/status/2137915787604345104"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "politique",
+      "title": "Politique",
+      "topics": [
+        {
+          "id": "vigipirate",
+          "title": "Vigipirate reste en vigilance renforcée jusqu’à la présidentielle",
+          "summary": "Le gouvernement maintient le plan Vigipirate au niveau « vigilance renforcée » pour l’hiver et le printemps 2027. Le plan de défense et de sécurité nationale reste au niveau 4 sur une échelle de cinq niveaux. Matignon estime que la menace actuelle ne justifie pas de relèvement, tout en se réservant la possibilité d’adapter les mesures si elle évolue.",
+          "detail": [
+            "Le gouvernement souligne la protection des infrastructures critiques et la détection des ingérences étrangères pendant les échéances présidentielle et législatives. La sécurisation des grandes fêtes religieuses figure aussi parmi les priorités annoncées."
+          ],
+          "sourceCount": 4,
+          "sources": [
+            {
+              "kind": "article",
+              "label": "europe1.fr",
+              "url": "https://www.europe1.fr/politique/plan-vigipirate-sebastien-lecornu-maintient-les-niveaux-dalerte-jusqua-la-presidentielle-1265182"
+            },
+            {
+              "kind": "article",
+              "label": "Le Parisien",
+              "url": "https://www.leparisien.fr/societe/securite-vigipirate-plan-de-defense-les-niveaux-dalerte-actuels-restent-adaptes-et-sont-maintenus-jusqua-la-prochaine-presidentielle-29-12-2026-XMMSSI4C6ZDLVLQFJOIFVAUOIQ.php"
+            },
+            {
+              "kind": "post",
+              "label": "Europe 1 · 11:56",
+              "url": "https://x.com/Europe1/status/2137865222106784183"
+            },
+            {
+              "kind": "post",
+              "label": "Agence France-Presse · 12:45",
+              "url": "https://x.com/afpfr/status/2137877562457989420"
+            },
+            {
+              "kind": "post",
+              "label": "Le Figaro · 13:00",
+              "url": "https://x.com/Le_Figaro/status/2137881460220870663"
+            },
+            {
+              "kind": "post",
+              "label": "Le Parisien · 13:05",
+              "url": "https://x.com/le_Parisien/status/2137882638899884344"
+            },
+            {
+              "kind": "post",
+              "label": "Gouvernement · 12:03",
+              "url": "https://x.com/gouvernementFR/status/2137867139805540686"
+            }
+          ]
+        },
+        {
+          "id": "lisnard-institutions",
+          "title": "David Lisnard défend le retour au septennat",
+          "summary": "David Lisnard souhaite rétablir un mandat présidentiel de sept ans, renouvelable une fois. Dans un entretien au Grand Continent publié lundi, le candidat de Nouvelle Énergie critique la place prise par le chef de l’État depuis le quinquennat. Il envisage un recours important aux ordonnances dès l’été 2027 s’il est élu et entend tirer les conséquences d’une absence de majorité parlementaire.",
           "detail": [],
           "sourceCount": 1,
           "sources": [
             {
               "kind": "article",
-              "label": "Fdesouche",
-              "url": "https://www.fdesouche.com/2026/12/28/manlia-mozambique-34-chretiens-enleves-retrouves-decapites-selon-leglise-locale/"
+              "label": "Sud Radio",
+              "url": "https://www.sudradio.fr/politique/securite-sociale-septennat-knafo-la-mise-au-point-du-staff-de-lisnard"
             },
             {
               "kind": "article",
-              "label": "Vatican News",
-              "url": "https://www.vaticannews.va/fr/eglise/news/2026-12/mozambique-attaque-djihadiste-contre-la-communaute-manlia.html"
+              "label": "Sud Radio",
+              "url": "https://www.sudradio.fr/politique/presidentielle-2027-lisnard-cest-macron-2016-ou-zemmour-2021"
             },
             {
               "kind": "article",
-              "label": "AIM",
-              "url": "https://aimnews.org/2026/12/27/34-dead-after-armed-raid-on-church-in-niassa/"
+              "label": "Le Figaro",
+              "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-david-lisnard-veut-retablir-le-septennat-renouvelable-une-fois-20261228"
             },
             {
               "kind": "post",
-              "label": "Fdesouche.com · 18:37",
-              "url": "https://x.com/F_Desouche/status/2137603770599022936"
+              "label": "Sud Radio · 17:10",
+              "url": "https://x.com/SudRadio/status/2137944254865703336"
+            },
+            {
+              "kind": "post",
+              "label": "Valeurs actuelles · 13:32",
+              "url": "https://x.com/Valeurs/status/2137889498251870430"
+            },
+            {
+              "kind": "post",
+              "label": "Sud Radio · 12:19",
+              "url": "https://x.com/SudRadio/status/2137871242585632988"
+            },
+            {
+              "kind": "post",
+              "label": "Sud Radio · 10:14",
+              "url": "https://x.com/SudRadio/status/2137839609518215584"
             }
           ]
         },
         {
-          "id": "yaounde-concert",
-          "title": "Une bousculade avant un concert de Tiakola fait 21 morts à Yaoundé",
-          "summary": "Les autorités camerounaises ont annoncé 21 morts et 31 blessés après un mouvement de foule survenu samedi devant le stade militaire de Yaoundé, avant un concert du rappeur français Tiakola. Les organisateurs ont été interpellés pour les besoins de l’enquête, selon le gouvernement. L’artiste a annoncé l’arrêt de sa tournée africaine. Les circonstances précises du drame font encore l’objet d’investigations.",
-          "detail": [
-            "Des témoins cités par Franceinfo disent avoir dû payer un supplément à des agents chargés de la sécurité malgré la possession d’un billet. Ces témoignages doivent être vérifiés par les enquêteurs."
-          ],
+          "id": "hollande-campagne",
+          "title": "François Hollande veut prendre part à la présidentielle",
+          "summary": "François Hollande a affirmé vouloir prendre part à la campagne présidentielle de 2027. L’ancien président de la République, aujourd’hui député de Corrèze, entretient ainsi les interrogations sur son rôle dans le scrutin. Ses déclarations ne constituent pas à elles seules une annonce de candidature. Il reste à préciser sous quelle forme il entend intervenir dans la compétition.",
+          "detail": [],
           "sourceCount": 2,
           "sources": [
             {
               "kind": "article",
-              "label": "Fdesouche",
-              "url": "https://www.fdesouche.com/2026/12/28/yaounde-21-morts-avant-le-concert-du-rappeur-francais-tiakola-les-organisateurs-interpelles-le-gouvernement-evoque-une-billetterie-parallele/"
+              "label": "leparisien.fr",
+              "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-lelection-est-trop-importante-pour-que-jen-sois-un-spectateur-affirme-francois-hollande-29-12-2026-K22KJS2DIBF5DLSZFUBI4YBFEI.php"
             },
             {
               "kind": "article",
-              "label": "Franceinfo",
-              "url": "https://www.franceinfo.fr/monde/afrique/cameroun/faux-billets-argent-reclame-par-des-militaires-charges-de-la-securite-les-premiers-elements-de-l-enquete-apres-la-bousculade-mortelle-au-concert-de-tiakola-au-cameroun_8346686.html"
+              "label": "Europe 1",
+              "url": "https://www.europe1.fr/politique/presidentielle-2027-francois-hollande-toujours-en-embuscade-dans-cette-campagne-1264867"
             },
+            {
+              "kind": "post",
+              "label": "Le Parisien · 14:51",
+              "url": "https://x.com/le_Parisien/status/2137909474296045630"
+            },
+            {
+              "kind": "post",
+              "label": "Le Parisien | politique · 14:54",
+              "url": "https://x.com/leparisien_pol/status/2137910056825848078"
+            },
+            {
+              "kind": "post",
+              "label": "Le Parisien | politique · 19:38",
+              "url": "https://x.com/leparisien_pol/status/2137981645462671539"
+            },
+            {
+              "kind": "post",
+              "label": "Europe 1 · 06:23",
+              "url": "https://x.com/Europe1/status/2137781415353712946"
+            },
+            {
+              "kind": "post",
+              "label": "Le Point · 11:38",
+              "url": "https://x.com/LePoint/status/2137860827713835431"
+            }
+          ]
+        },
+        {
+          "id": "glucksmann-parrainages",
+          "title": "L’équipe de Glucksmann annonce mille promesses de parrainage",
+          "summary": "L’équipe de Raphaël Glucksmann affirme avoir recueilli plus de mille intentions de parrainage d’élus pour la présidentielle de 2027, selon Le Parisien. Le candidat soutenu par le Parti socialiste et Place publique disposerait ainsi de promesses représentant deux fois le minimum requis. Ces engagements annoncés par son équipe restent distincts des parrainages effectivement déposés et validés par le Conseil constitutionnel.",
+          "detail": [],
+          "sourceCount": 1,
+          "sources": [
             {
               "kind": "article",
               "label": "Le Parisien",
-              "url": "https://www.leparisien.fr/culture-loisirs/concert-de-tiakola-au-cameroun-le-bilan-du-mouvement-de-foule-salourdit-a-21-morts-et-31-blesses-27-12-2026-JULPD4LQHJECBGBCBIWOQK3VIA.php"
+              "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-raphael-glucksmann-depasse-les-1-000-promesses-de-parrainages-delus-28-12-2026-BOW4ICOSTZAU7BE5XHQACYSOTE.php"
             },
             {
               "kind": "post",
-              "label": "Agence France-Presse · 15:45",
-              "url": "https://x.com/afpfr/status/2137560606181847223"
+              "label": "Le Parisien | politique · 20:00",
+              "url": "https://x.com/leparisien_pol/status/2137624744283328707"
             },
             {
               "kind": "post",
-              "label": "Fdesouche.com · 12:22",
-              "url": "https://x.com/F_Desouche/status/2137509406250012929"
+              "label": "Le Parisien | politique · 01:24",
+              "url": "https://x.com/leparisien_pol/status/2137706341246636370"
+            },
+            {
+              "kind": "post",
+              "label": "Le Rempart · 17:08",
+              "url": "https://x.com/rempart_media/status/2137943911150559254"
             }
           ]
         }
@@ -235,403 +444,117 @@
       "topics": [
         {
           "id": "finlande-missile",
-          "title": "Poutine invoque une panne après l’incursion d’un missile russe en Finlande",
-          "summary": "Vladimir Poutine a reconnu auprès du président finlandais Alexander Stubb qu’un missile russe avait pénétré dans l’espace aérien finlandais le 23 décembre, selon Helsinki. Le chef du Kremlin a invoqué une défaillance technique. La police finlandaise a identifié l’engin comme un missile de croisière Kh-101. Le président finlandais a demandé qu’un tel incident ne se reproduise pas.",
-          "detail": [
-            "Les enquêteurs examinent les composants récupérés sur le site d’impact pour déterminer la destination initiale du missile et la nature des explosifs qu’il transportait."
-          ],
-          "sourceCount": 4,
-          "sources": [
-            {
-              "kind": "article",
-              "label": "CNEWS",
-              "url": "https://www.cnews.fr/monde/2026-12-27/missile-russe-intercepte-en-finlande-ce-que-revele-lenquete-1979647"
-            },
-            {
-              "kind": "article",
-              "label": "franceinfo",
-              "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/l-engin-volant-abattu-en-finlande-etait-bien-un-missile-russe-kh-101-confirme-l-enquete-technique_8346299.html"
-            },
-            {
-              "kind": "article",
-              "label": "Franceinfo",
-              "url": "https://www.franceinfo.fr/monde/russie/vladimir-poutine-reconnait-qu-un-missile-russe-a-bien-viole-l-espace-aerien-de-la-finlande-avant-d-etre-abattu-et-defend-la-these-d-une-defaillance-technique_8347328.html"
-            },
-            {
-              "kind": "article",
-              "label": "Le Parisien / AFP",
-              "url": "https://www.europe1.fr/international/allemagne-effondrement-dun-immeuble-onze-personnes-portees-disparues-1264477"
-            },
-            {
-              "kind": "post",
-              "label": "CNEWS · 21:49",
-              "url": "https://x.com/CNEWS/status/2137289819545837975"
-            },
-            {
-              "kind": "post",
-              "label": "ThinkerView · 22:59",
-              "url": "https://x.com/Thinker_View/status/2137307448209719544"
-            },
-            {
-              "kind": "post",
-              "label": "Le Figaro · 17:30",
-              "url": "https://x.com/Le_Figaro/status/2137586997422166387"
-            },
-            {
-              "kind": "post",
-              "label": "ThinkerView · 18:12",
-              "url": "https://x.com/Thinker_View/status/2137597475599065501"
-            }
-          ]
-        },
-        {
-          "id": "serbie-presidentielle",
-          "title": "Les résultats provisoires donnent une large victoire à Radomir Saičić en Serbie",
-          "summary": "Le professeur de chimie Radomir Saičić, soutenu par le mouvement étudiant, a remporté l’élection présidentielle serbe avec 84,75 % des voix dans les bureaux déjà dépouillés, selon les résultats communiqués lundi. La commission électorale avait traité 8 195 des 8 307 bureaux. La participation demeure faible, autour d’un tiers des inscrits, dans un scrutin boycotté par le parti du président sortant Aleksandar Vučić.",
-          "detail": [],
-          "sourceCount": 5,
-          "sources": [
-            {
-              "kind": "article",
-              "label": "Le Figaro",
-              "url": "https://www.europe1.fr/international/serbie-le-candidat-des-etudiants-radomir-saicic-elu-president-1264342"
-            },
-            {
-              "kind": "article",
-              "label": "leparisien.fr",
-              "url": "https://www.leparisien.fr/international/serbie-radomir-saicic-professeur-de-chimie-porte-par-les-etudiants-elu-president-apres-la-catastrophe-de-baric-27-12-2026-JCEFJ5EEFBASNARUVGEVLDYPVU.php"
-            },
-            {
-              "kind": "article",
-              "label": "Le Figaro",
-              "url": "https://www.lefigaro.fr/international/radomir-saicic-le-nationaliste-orthodoxe-porte-a-la-presidence-par-les-etudiants-serbes-20261227"
-            },
-            {
-              "kind": "article",
-              "label": "Gouvernement serbe / RIK",
-              "url": "https://www.srbija.gov.rs/vest/en/292587/rik-releases-voting-results-from-8195-polling-stations-processed.php"
-            },
-            {
-              "kind": "post",
-              "label": "Europe 1 · 21:42",
-              "url": "https://x.com/Europe1/status/2137287914056716561"
-            },
-            {
-              "kind": "post",
-              "label": "Le Parisien | politique · 22:07",
-              "url": "https://x.com/leparisien_pol/status/2137294369359028479"
-            },
-            {
-              "kind": "post",
-              "label": "Le Parisien · 22:56",
-              "url": "https://x.com/le_Parisien/status/2137306737770401971"
-            },
-            {
-              "kind": "post",
-              "label": "TVL · 15:31",
-              "url": "https://x.com/tvlofficiel/status/2137557051882475998"
-            },
-            {
-              "kind": "post",
-              "label": "Le Figaro · 10:00",
-              "url": "https://x.com/Le_Figaro/status/2137473793387798949"
-            }
-          ]
-        },
-        {
-          "id": "leverkusen-effondrement",
-          "title": "Deux morts dans l’effondrement d’un immeuble à Leverkusen",
-          "summary": "Deux personnes sont mortes et trois ont été blessées après l’effondrement d’un immeuble résidentiel lundi à Leverkusen, dans l’ouest de l’Allemagne, selon les autorités locales. Les secours poursuivent leurs recherches sous les décombres. L’immeuble de quatre étages s’est effondré dans la nuit après un incendie et une explosion. Les autorités n’ont pas encore établi la cause de l’explosion.",
-          "detail": [],
-          "sourceCount": 4,
-          "sources": [
-            {
-              "kind": "article",
-              "label": "europe1.fr",
-              "url": "https://www.europe1.fr/international/allemagne-effondrement-dun-immeuble-onze-personnes-portees-disparues-1264477"
-            },
-            {
-              "kind": "article",
-              "label": "Ville de Leverkusen",
-              "url": "https://www.leverkusen.de/pressemodul/pressemitteilungen/dezember/einsturz-gebaeude-alkenrath"
-            },
-            {
-              "kind": "article",
-              "label": "RTS",
-              "url": "https://www.rts.ch/info/monde/2026/article/effondrement-d-un-immeuble-a-leverkusen-au-moins-deux-morts-29460724.html"
-            },
-            {
-              "kind": "post",
-              "label": "Europe 1 · 09:15",
-              "url": "https://x.com/Europe1/status/2137462454917484829"
-            },
-            {
-              "kind": "post",
-              "label": "Le Figaro · 12:30",
-              "url": "https://x.com/Le_Figaro/status/2137511508842098804"
-            },
-            {
-              "kind": "post",
-              "label": "Agence France-Presse · 13:15",
-              "url": "https://x.com/afpfr/status/2137522722565509191"
-            },
-            {
-              "kind": "post",
-              "label": "Agence France-Presse · 18:01",
-              "url": "https://x.com/afpfr/status/2137594768544731638"
-            }
-          ]
-        },
-        {
-          "id": "ukraine-zaporijjia",
-          "title": "Trois morts annoncés après une frappe russe à Zaporijjia",
-          "summary": "Les autorités ukrainiennes ont annoncé la mort de trois personnes dans une frappe russe survenue dans la nuit de dimanche à lundi à Zaporijjia, dans le sud de l’Ukraine. Une maison du quartier de Dniprovsky a été détruite et plusieurs bâtiments ont été endommagés. Les secours ont retrouvé deux corps sous les décombres après la découverte d’une première victime, selon le gouverneur par intérim.",
-          "detail": [],
-          "sourceCount": 2,
-          "sources": [
-            {
-              "kind": "article",
-              "label": "cnews.fr",
-              "url": "https://www.cnews.fr/monde/2026-12-28/guerre-en-ukraine-trois-morts-dans-une-frappe-russe-zaporijjia-1979707"
-            },
-            {
-              "kind": "article",
-              "label": "Le Figaro",
-              "url": "https://www.lefigaro.fr/international/guerre-en-ukraine-trois-morts-dans-une-frappe-russe-a-zaporijjia-20261228"
-            },
-            {
-              "kind": "article",
-              "label": "Franceinfo",
-              "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/en-ukraine-trois-morts-dans-une-frappe-russe-a-zaporijjia_8346758.html"
-            },
-            {
-              "kind": "post",
-              "label": "Le Parisien · 07:42",
-              "url": "https://x.com/le_Parisien/status/2137439108876447751"
-            },
-            {
-              "kind": "post",
-              "label": "Le Parisien | politique · 07:58",
-              "url": "https://x.com/leparisien_pol/status/2137443090172387386"
-            },
-            {
-              "kind": "post",
-              "label": "CNEWS · 08:55",
-              "url": "https://x.com/CNEWS/status/2137457387430703273"
-            }
-          ]
-        },
-        {
-          "id": "ukraine-fp7",
-          "title": "Kiev revendique une frappe en Russie avec son missile FP-7",
-          "summary": "Volodymyr Zelensky a affirmé dimanche que l’Ukraine avait frappé une usine en Russie avec un missile balistique FP-7 de fabrication ukrainienne. Le président ukrainien a présenté cette opération comme une première utilisant exclusivement des missiles produits dans son pays pour une telle cible. Kiev cherche à développer ses capacités nationales de frappe. Les effets précis de l’attaque n’ont pas été établis indépendamment.",
-          "detail": [],
-          "sourceCount": 1,
-          "sources": [
-            {
-              "kind": "article",
-              "label": "Le Figaro",
-              "url": "https://www.lefigaro.fr/international/en-ukraine-une-personne-a-ete-tuee-en-plein-jour-dans-une-attaque-russe-20261227"
-            },
-            {
-              "kind": "article",
-              "label": "Le Parisien",
-              "url": "https://www.leparisien.fr/international/ukraine/guerre-en-ukraine-une-operation-cruciale-zelensky-revendique-une-attaque-inedite-en-russie-avec-exclusivement-des-missiles-ukrainiens-28-12-2026-2S23FVJZ5FEY3FWPB63Q2I3FJA.php"
-            },
-            {
-              "kind": "article",
-              "label": "Franceinfo",
-              "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/volodymyr-zelensky-affirme-que-l-ukraine-a-frappe-une-usine-en-russie-pour-la-premiere-fois-avec-son-missile-balistique-fp-7_8346053.html"
-            },
-            {
-              "kind": "post",
-              "label": "Le Figaro · 20:30",
-              "url": "https://x.com/Le_Figaro/status/2137269893552898460"
-            },
-            {
-              "kind": "post",
-              "label": "Le Parisien · 10:53",
-              "url": "https://x.com/le_Parisien/status/2137487146290151531"
-            },
-            {
-              "kind": "post",
-              "label": "Le Parisien | politique · 11:17",
-              "url": "https://x.com/leparisien_pol/status/2137493067427151990"
-            }
-          ]
-        },
-        {
-          "id": "italie-arrivees",
-          "title": "Les débarquements de migrants en Italie ont baissé de 52 %",
-          "summary": "Les arrivées de migrants par mer en Italie ont atteint 31 570 personnes au 24 décembre, contre 65 906 à la même date en 2025, selon le ministère italien de l’Intérieur. Le ministre Matteo Piantedosi a souligné cette baisse d’environ 52 %. Le bilan maritime national ne couvre pas les arrivées terrestres, qui font notamment l’objet de préoccupations à Trieste, sur la route des Balkans.",
+          "title": "Moscou présente ses excuses après l’incursion d’un missile en Finlande",
+          "summary": "Les gardes-frontières russes et finlandais ont reconnu mardi que l’engin abattu le 23 décembre avait franchi illégalement la frontière finlandaise. Les représentants russes ont présenté leurs excuses lors d’une réunion à Nuijamaa, selon les gardes-frontières finlandais. Vladimir Poutine avait déjà invoqué une défaillance technique lors d’un échange avec son homologue Alexander Stubb.",
           "detail": [],
           "sourceCount": 1,
           "sources": [
             {
               "kind": "article",
               "label": "Fdesouche",
-              "url": "https://www.fdesouche.com/2026/12/27/italie-piantedosi-arrivees-mer-baisse-52-immigration/"
+              "url": "https://www.fdesouche.com/2026/12/28/versailles-bolero-ravel-benois-decorateur-coauteur-appel/"
             },
             {
               "kind": "article",
               "label": "Le Figaro",
-              "url": "https://www.lefigaro.fr/international/italie-a-trieste-l-afflux-d-exiles-tempere-le-bilan-migratoire-du-gouvernement-meloni-20261228"
-            },
-            {
-              "kind": "article",
-              "label": "AgenSIR",
-              "url": "https://www.agensir.it/quotidiano/2026/12/24/migranti-da-inizio-anno-sbarcate-31-570-persone-sulle-nostre-coste-quasi-2-300-a-dicembre/"
+              "url": "https://www.lefigaro.fr/international/missile-russe-abattu-en-finlande-une-violation-de-l-accord-frontalier-selon-les-deux-pays-20261229"
             },
             {
               "kind": "post",
-              "label": "Fdesouche.com · 23:07",
-              "url": "https://x.com/F_Desouche/status/2137309536771788823"
+              "label": "Tribune Populaire🌐 · 22:24",
+              "url": "https://x.com/TribunePop23/status/2137660997892812941"
             },
             {
               "kind": "post",
-              "label": "Le Figaro · 17:49",
-              "url": "https://x.com/Le_Figaro/status/2137591657222873564"
+              "label": "Fdesouche.com · 23:54",
+              "url": "https://x.com/F_Desouche/status/2137683534059798778"
+            },
+            {
+              "kind": "post",
+              "label": "ThinkerView · 22:17",
+              "url": "https://x.com/Thinker_View/status/2137659261648031946"
+            },
+            {
+              "kind": "post",
+              "label": "ThinkerView · 22:17",
+              "url": "https://x.com/Thinker_View/status/2137659346972467261"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "politique",
-      "title": "Politique",
-      "topics": [
+        },
         {
-          "id": "lisnard-institutions",
-          "title": "David Lisnard propose le septennat et envisage une démission sans majorité",
-          "summary": "David Lisnard veut rétablir un septennat renouvelable une fois et recourir largement aux ordonnances dès l’été 2027 s’il est élu président. Interrogé sur une éventuelle défaite aux législatives, le candidat de Nouvelle Énergie a dit qu’il en tirerait les conséquences dans un esprit gaullien. Il souhaite aussi interdire le Syndicat de la magistrature, tout en défendant le droit syndical des magistrats.",
-          "detail": [
-            "Sur le voile, il écarte une interdiction générale dans la rue mais souhaite la prévoir pour les petites filles dans l’espace public. Il envisage aussi une possibilité d’interdire certaines tenues manifestement politiques."
-          ],
-          "sourceCount": 2,
+          "id": "fico-moscou",
+          "title": "Robert Fico propose des trêves temporaires en Ukraine",
+          "summary": "Le Premier ministre slovaque Robert Fico a rencontré Vladimir Poutine lundi à Moscou. Il a notamment proposé de multiplier les trêves temporaires en Ukraine et les échanges de prisonniers entre les deux parties. La rencontre intervient alors que Bratislava défend une approche diplomatique du conflit et entretient des relations avec le pouvoir russe. Aucun accord de cessez-le-feu général n’a été annoncé.",
+          "detail": [],
+          "sourceCount": 1,
           "sources": [
             {
               "kind": "article",
-              "label": "Le JDD",
-              "url": "https://www.cnews.fr/france/2026-12-28/presidentielle-2027-septennat-ordonnances-comment-david-lisnard-compte-gouverner"
+              "label": "Le Figaro",
+              "url": "https://www.lefigaro.fr/international/vladimir-poutine-recoit-le-premier-ministre-slovaque-la-guerre-en-ukraine-parmi-les-sujets-de-discussions-20261228"
             },
             {
-              "kind": "article",
-              "label": "lejdd.fr",
-              "url": "https://www.lejdd.fr/politique/septennat-ordonnances-voile-david-lisnard-etoffe-son-programme-pour-2027-192402"
-            },
+              "kind": "post",
+              "label": "TVL · 13:40",
+              "url": "https://x.com/tvlofficiel/status/2137891486096146495"
+            }
+          ]
+        },
+        {
+          "id": "grece-reseaux",
+          "title": "La Grèce prépare l’interdiction des réseaux sociaux aux moins de 15 ans",
+          "summary": "La Grèce doit appliquer à partir du 1er janvier 2027 une interdiction d’accès aux réseaux sociaux pour les enfants de moins de 15 ans. Le dispositif GEN FREE confie aux plateformes la responsabilité d’identifier et de désactiver les comptes manifestement détenus par des enfants sous cet âge. Le gouvernement grec souhaite aussi faire de cette mesure un exemple pour les discussions européennes.",
+          "detail": [],
+          "sourceCount": 1,
+          "sources": [
             {
               "kind": "article",
               "label": "leparisien.fr",
-              "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-david-lisnard-se-dit-pour-retablir-le-septennat-et-promet-de-recourir-largement-aux-ordonnances-28-12-2026-YNLXBFLQNBGNRJTP4O3VVPZM7Y.php"
+              "url": "https://www.leparisien.fr/international/tiktok-instagram-youtube-la-grece-interdit-les-reseaux-sociaux-aux-moins-de-15-ans-a-partir-du-1er-janvier-29-12-2026-FWJG7UTERJAOZJMCMZN7PCEP3A.php"
             },
             {
               "kind": "article",
-              "label": "LCP - Assemblée Nationale",
-              "url": "https://lcp.fr/actualites/moins-de-lois-recours-large-aux-ordonnances-david-lisnard-precise-sa-vision-de-l"
-            },
-            {
-              "kind": "article",
-              "label": "CNEWS",
-              "url": "https://www.lefigaro.fr/international/radomir-saicic-le-nationaliste-orthodoxe-porte-a-la-presidence-par-les-etudiants-serbes-20261227"
+              "label": "Euronews",
+              "url": "https://fr.euronews.com/2026/12/29/la-grece-appliquera-des-janvier-2027-linterdiction-des-reseaux-sociaux-pour-les-moins-de-1"
             },
             {
               "kind": "post",
-              "label": "CNEWS · 09:37",
-              "url": "https://x.com/CNEWS/status/2137468003864236528"
+              "label": "Le Parisien | politique · 18:36",
+              "url": "https://x.com/leparisien_pol/status/2137965918479401235"
             },
             {
               "kind": "post",
-              "label": "Le JDD · 12:43",
-              "url": "https://x.com/leJDD/status/2137514833138291124"
-            },
-            {
-              "kind": "post",
-              "label": "Le Parisien | politique · 10:58",
-              "url": "https://x.com/leparisien_pol/status/2137488384843210962"
-            },
-            {
-              "kind": "post",
-              "label": "Le Parisien · 11:04",
-              "url": "https://x.com/le_Parisien/status/2137489955148509572"
-            },
-            {
-              "kind": "post",
-              "label": "LCP · 17:03",
-              "url": "https://x.com/LCP/status/2137580253170057635"
+              "label": "Le Parisien · 18:36",
+              "url": "https://x.com/le_Parisien/status/2137965950640992597"
             }
           ]
         },
         {
-          "id": "lisnard-immigration",
-          "title": "David Lisnard défend des quotas d’immigration inspirés du Canada",
-          "summary": "Le candidat de Nouvelle Énergie souhaite inscrire une charte de l’immigration dans le préambule de la Constitution et mettre en place des quotas. David Lisnard a déjà fixé pour objectif de diviser par huit le nombre de titres de séjour délivrés, en s’inspirant du modèle canadien. Il souhaite également modifier les règles du regroupement familial. Ces propositions restent à traduire en dispositions juridiques précises.",
+          "id": "gnl-russe",
+          "title": "L’Union européenne ferme son marché au GNL russe de long terme",
+          "summary": "À compter du 1er janvier, l’Union européenne doit cesser les importations de gaz naturel liquéfié russe encore couvertes par des contrats de long terme. Les contrats courts sont déjà concernés par une interdiction entrée en vigueur au printemps 2026. Le calendrier applicable au gaz acheminé par gazoduc est distinct. Le remplacement des cargaisons pose la question du coût des autres approvisionnements.",
           "detail": [],
           "sourceCount": 1,
           "sources": [
             {
               "kind": "article",
-              "label": "Fdesouche",
-              "url": "https://www.fdesouche.com/2026/12/28/david-lisnard-charte-immigration-quotas-regroupement-familial-constitution/"
+              "label": "frontpopulaire.fr",
+              "url": "https://frontpopulaire.fr/international/contents/vers-la-fin-du-gaz-russe-en-europe_tco_32022133"
             },
             {
               "kind": "article",
-              "label": "Le Figaro",
-              "url": "https://www.lefigaro.fr/social/immigration-comment-fonctionne-le-modele-canadien-dont-david-lisnard-veut-s-inspirer-pour-la-france-20261228"
-            },
-            {
-              "kind": "article",
-              "label": "Le JDD",
-              "url": "https://www.cnews.fr/france/2026-12-28/presidentielle-2027-septennat-ordonnances-comment-david-lisnard-compte-gouverner"
+              "label": "Les Echos",
+              "url": "https://www.lesechos.fr/industrie-services/energie-environnement/lunion-europeenne-dit-adieu-au-gnl-russe-a-quel-prix-2269716"
             },
             {
               "kind": "post",
-              "label": "Fdesouche.com · 15:14",
-              "url": "https://x.com/F_Desouche/status/2137552673524056137"
-            }
-          ]
-        },
-        {
-          "id": "riner-campagne",
-          "title": "Teddy Riner présente ses priorités pour les Outre-mer en Guadeloupe",
-          "summary": "Teddy Riner a tenu samedi son premier meeting de campagne présidentielle aux Abymes, en Guadeloupe. Le champion olympique de judo a notamment évoqué l’accès à l’eau, les conséquences du chlordécone et l’éducation. Il a proposé un grand plan pour l’eau dans les territoires ultramarins. Le candidat a aussi défendu la légitimité de son engagement politique en mettant en avant son parcours professionnel et entrepreneurial.",
-          "detail": [],
-          "sourceCount": 1,
-          "sources": [
-            {
-              "kind": "article",
-              "label": "LCP - Assemblée Nationale",
-              "url": "https://lcp.fr/actualites/plan-eau-vie-chere-education-teddy-riner-devoile-de-premieres-mesures-lors-d-un-meeting"
-            },
-            {
-              "kind": "article",
-              "label": "la1ere.franceinfo.fr",
-              "url": "https://la1ere.franceinfo.fr/guadeloupe/presidentielle-2027-teddy-riner-relance-sa-campagne-en-guadeloupeet-fait-de-l-eau-sa-priorite-pour-le-territoire-1770959.html"
+              "label": "Reprenons le contrôle ! · 12:19",
+              "url": "https://x.com/RLC_officiel/status/2137871102999441731"
             },
             {
               "kind": "post",
-              "label": "LCP · 15:44",
-              "url": "https://x.com/LCP/status/2137560273821016160"
-            }
-          ]
-        },
-        {
-          "id": "afd-singa",
-          "title": "L’AFD finance un projet de SINGA consacré aux migrations",
-          "summary": "L’Agence française de développement indique financer à hauteur de 960 000 euros le projet Voix de la Migration, porté par SINGA en France et en Belgique. Prévu de mai 2025 à mai 2028, le programme comprend des rencontres interculturelles et des formations au traitement médiatique des migrations. La fiche de l’AFD prévoit notamment de former 260 étudiants en journalisme.",
-          "detail": [
-            "Le financement global indiqué atteint 2 277 032 euros. Parmi les partenaires du volet médiatique figure Désinfox-Migration. L’AFD fixe comme objectif un changement positif de perception des migrations chez 70 % des participants aux rencontres."
-          ],
-          "sourceCount": 1,
-          "sources": [
-            {
-              "kind": "article",
-              "label": "AFD",
-              "url": "https://www.fdesouche.com/2026/12/27/val-de-marne-oqtf-annulee-viol-en-reunion-titre-sejour-melun/"
-            },
-            {
-              "kind": "post",
-              "label": "Fdesouche.com · 07:04",
-              "url": "https://x.com/F_Desouche/status/2137429403294482496"
+              "label": "Jon De Lorraine · 16:42",
+              "url": "https://x.com/jon_delorraine/status/2137937379709120830"
             }
           ]
         }
@@ -642,293 +565,114 @@
       "title": "Justice",
       "topics": [
         {
-          "id": "melun-oqtf",
-          "title": "Le tribunal de Melun annule l’OQTF d’un homme condamné pour viol en réunion",
-          "summary": "Le tribunal administratif de Melun a annulé le 17 décembre l’arrêté refusant le séjour à un ressortissant marocain et lui imposant de quitter la France. Condamné en 2008 à sept ans de prison pour viol en réunion, l’homme est marié à une Française. Les juges ont estimé que la mesure portait une atteinte disproportionnée à sa vie privée et familiale.",
-          "detail": [
-            "Le tribunal a notamment retenu son emploi en CDI et les renouvellements précédents de son titre de séjour. Le préfet n’avait pas présenté de mémoire en défense. Le jugement ordonne la délivrance d’un titre temporaire « vie privée et familiale »."
-          ],
-          "sourceCount": 2,
-          "sources": [
-            {
-              "kind": "article",
-              "label": "fdesouche.com",
-              "url": "https://www.fdesouche.com/2026/12/27/val-de-marne-oqtf-annulee-viol-en-reunion-titre-sejour-melun/"
-            },
-            {
-              "kind": "article",
-              "label": "Justiweb",
-              "url": "https://www.justiweb.fr/ta/TA77_DTA_2508994_20261217"
-            },
-            {
-              "kind": "post",
-              "label": "Fdesouche.com est une revue de presse · 21:26",
-              "url": "https://x.com/F_Desouche/status/2137284065950605316"
-            },
-            {
-              "kind": "post",
-              "label": "Jean-Yves Le Gallou · 12:14",
-              "url": "https://x.com/jylgallou/status/2137507509053087860"
-            }
-          ]
-        },
-        {
-          "id": "montreuil-oqtf",
-          "title": "À Montreuil, une OQTF annulée au regard de la vie familiale",
-          "summary": "Le tribunal administratif de Montreuil a annulé le 18 décembre un arrêté visant un ressortissant ivoirien, père de deux enfants français. L’intéressé avait été condamné pour non-assistance à un mineur en danger. Le tribunal a examiné sa situation familiale et la menace pour l’ordre public invoquée par la préfecture. Il a ordonné la délivrance d’un titre de séjour, selon le jugement de première instance.",
+          "id": "grande-motte-manege",
+          "title": "Trois mises en examen après la mort d’une enfant dans un manège",
+          "summary": "La gérante d’un manège de La Grande-Motte, son conjoint et une employée mineure ont été mis en examen pour homicide involontaire après la mort d’une fillette dimanche. L’enfant a été éjectée d’une nacelle. Les investigations doivent notamment établir le rôle du dispositif de sécurité et les circonstances de la chute. Les mises en examen ne préjugent pas de la culpabilité des personnes concernées.",
           "detail": [],
           "sourceCount": 1,
           "sources": [
-            {
-              "kind": "article",
-              "label": "fdesouche.com",
-              "url": "https://www.fdesouche.com/2026/12/27/montreuil-oqtf-ivoirien-non-assistance-mineur-titre-sejour/"
-            },
-            {
-              "kind": "article",
-              "label": "opendata.justice-administrative.fr",
-              "url": "https://opendata.justice-administrative.fr/recherche/shareFile/TA93/DTA_2502589_20261218"
-            },
-            {
-              "kind": "post",
-              "label": "Fdesouche.com est une revue de presse · 21:27",
-              "url": "https://x.com/F_Desouche/status/2137284144501555301"
-            }
-          ]
-        },
-        {
-          "id": "japon-executions",
-          "title": "Le Japon exécute deux condamnés à mort",
-          "summary": "Le Japon a procédé lundi à l’exécution par pendaison de deux hommes condamnés à mort, sur décision du ministère de la Justice. Parmi eux figurait Satoshi Uematsu, reconnu coupable du meurtre de 19 résidents d’un établissement accueillant des personnes handicapées en 2016. Les exécutions ont été annoncées par les autorités japonaises.",
-          "detail": [],
-          "sourceCount": 1,
-          "sources": [
-            {
-              "kind": "article",
-              "label": "cnews.fr",
-              "url": "https://www.cnews.fr/monde/2026-12-28/japon-deux-prisonniers-condamnes-mort-executes-par-pendaison-1979689"
-            },
-            {
-              "kind": "article",
-              "label": "Franceinfo",
-              "url": "https://www.franceinfo.fr/monde/japon/le-japon-execute-par-pendaison-deux-condamnes-a-mort_8346638.html"
-            },
             {
               "kind": "article",
               "label": "Le Figaro",
-              "url": "https://www.lefigaro.fr/international/japon-le-meurtrier-de-19-handicapes-mentaux-execute-par-pendaison-20261228"
+              "url": "https://www.lefigaro.fr/marseille/mort-d-une-fillette-dans-un-manege-a-la-grande-motte-trois-personnes-mises-en-examen-des-interrogations-sur-la-ceinture-de-securite-20261229"
+            },
+            {
+              "kind": "article",
+              "label": "Le Parisien",
+              "url": "https://www.leparisien.fr/faits-divers/accident-de-manege-a-la-grande-motte-trois-personnes-mises-en-examen-apres-la-mort-dune-fillette-de-6-ans-29-12-2026-7DVJGP2YLNHJDN6SGHIKEBZE4M.php"
             },
             {
               "kind": "post",
-              "label": "CNEWS · 07:43",
-              "url": "https://x.com/CNEWS/status/2137439295036145869"
-            },
-            {
-              "kind": "post",
-              "label": "Agence France-Presse · 10:00",
-              "url": "https://x.com/afpfr/status/2137473645802836348"
+              "label": "Le Parisien · 19:50",
+              "url": "https://x.com/le_Parisien/status/2137984646147436629"
             }
           ]
         },
         {
-          "id": "pluralisme-arcom",
-          "title": "Le Conseil d’État rejette un recours sur le pluralisme audiovisuel",
-          "summary": "Le Conseil d’État a rejeté le recours d’un syndicat de journalistes qui contestait le refus de l’Arcom d’intervenir auprès de France Télévisions et Radio France. Le syndicat dénonçait une sous-représentation de certains courants politiques. La juridiction a rappelé que l’appréciation du pluralisme doit tenir compte de l’ensemble de la programmation et, sauf circonstances particulières, d’une période suffisamment longue.",
-          "detail": [],
-          "sourceCount": 1,
-          "sources": [
-            {
-              "kind": "article",
-              "label": "fdesouche.com",
-              "url": "https://www.fdesouche.com/2026/12/28/pluralisme-france-televisions-radio-france-conseil-etat-cinq-jours-ecoute/"
-            },
-            {
-              "kind": "article",
-              "label": "Conseil d’État",
-              "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-12-24/505081"
-            },
-            {
-              "kind": "post",
-              "label": "Fdesouche.com · 12:26",
-              "url": "https://x.com/F_Desouche/status/2137510401977762026"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "securite",
-      "title": "Sécurité",
-      "topics": [
-        {
-          "id": "joy-valentin",
-          "title": "Un corps retrouvé à Bauzemont est très probablement celui de Joy Valentin",
-          "summary": "Un corps a été retrouvé lundi dans le canal de la Marne au Rhin à Bauzemont, en Meurthe-et-Moselle, lors des recherches de Joy Valentin, 15 ans, disparue le 24 décembre. Le parquet de Nancy estime qu’il s’agit très probablement de l’adolescente. La piste accidentelle est jugée la plus vraisemblable à ce stade. Une autopsie est prévue mardi pour déterminer les causes du décès.",
-          "detail": [],
-          "sourceCount": 6,
-          "sources": [
-            {
-              "kind": "article",
-              "label": "europe1.fr",
-              "url": "https://www.europe1.fr/faits-divers/disparition-de-joy-en-meurthe-et-moselle-un-corps-a-ete-retrouve-annonce-une-source-proche-de-lenquete-1264576"
-            },
-            {
-              "kind": "article",
-              "label": "Le Parisien / AFP",
-              "url": "https://www.leparisien.fr/faits-divers/disparition-de-joy-valentin-15-ans-en-meurthe-et-moselle-un-corps-a-ete-retrouve-28-12-2026-TOUPAQU2RNGYZN7O3JNZPX6IBM.php"
-            },
-            {
-              "kind": "article",
-              "label": "Sud Radio",
-              "url": "https://www.sudradio.fr/sud-radio/disparition-de-joy-valentin-le-corps-repeche-est-tres-probablement-celui-de-ladolescente"
-            },
-            {
-              "kind": "article",
-              "label": "Fdesouche",
-              "url": "https://www.fdesouche.com/2026/12/26/bauzemont-joy-valentin-15-ans-avis-de-recherche-national/"
-            },
-            {
-              "kind": "post",
-              "label": "Europe 1 · 12:37",
-              "url": "https://x.com/Europe1/status/2137513146986238281"
-            },
-            {
-              "kind": "post",
-              "label": "Le Parisien · 15:11",
-              "url": "https://x.com/le_Parisien/status/2137552079090544744"
-            },
-            {
-              "kind": "post",
-              "label": "CNEWS · 14:58",
-              "url": "https://x.com/CNEWS/status/2137548857655668811"
-            },
-            {
-              "kind": "post",
-              "label": "Sud Radio · 15:03",
-              "url": "https://x.com/SudRadio/status/2137550016189227230"
-            },
-            {
-              "kind": "post",
-              "label": "CNEWS · 15:10",
-              "url": "https://x.com/CNEWS/status/2137551773858672945"
-            },
-            {
-              "kind": "post",
-              "label": "Agence France-Presse · 13:45",
-              "url": "https://x.com/afpfr/status/2137530276821524809"
-            },
-            {
-              "kind": "post",
-              "label": "Fdesouche.com · 14:26",
-              "url": "https://x.com/F_Desouche/status/2137540633648570473"
-            },
-            {
-              "kind": "post",
-              "label": "Fdesouche.com · 18:44",
-              "url": "https://x.com/F_Desouche/status/2137605521385439719"
-            }
-          ]
-        },
-        {
-          "id": "nogent-stupefiants",
-          "title": "Plus de 420 kilos de stupéfiants découverts dans un pavillon de Nogent-le-Roi",
-          "summary": "Une intervention de voisinage a conduit les gendarmes à découvrir le 1er décembre un laboratoire clandestin de stupéfiants dans un pavillon de Nogent-le-Roi, en Eure-et-Loir. Plus de 420 kilos de cannabis et d’héroïne ont été saisis, selon le parquet de Paris. Trois personnes ont été mises en examen le 5 décembre. Deux ont été placées en détention provisoire et la propriétaire sous contrôle judiciaire.",
+          "id": "bhv-justice",
+          "title": "Le président du BHV sera jugé pour travail dissimulé",
+          "summary": "Le président du BHV, Karl-Stéphane Cottendin, et la société doivent comparaître le 20 septembre 2027 devant le tribunal correctionnel de Paris, selon le parquet. Il leur est notamment reproché d’avoir employé des travailleurs sans effectuer les déclarations obligatoires. Le dossier comprend également des soupçons d’entrave au contrôle de l’inspection du travail. Les faits seront examinés lors du procès.",
           "detail": [],
           "sourceCount": 3,
           "sources": [
             {
               "kind": "article",
-              "label": "CNEWS",
-              "url": "https://www.cnews.fr/france/2026-12-27/trafic-de-drogues-un-laboratoire-demantele-en-eure-et-loir-trois-personnes-mises"
+              "label": "Sud Radio",
+              "url": "https://www.sudradio.fr/societe/le-president-du-bhv-qui-vient-de-fermer-sera-juge-en-2027-pour-travail-dissimule"
             },
             {
               "kind": "article",
-              "label": "leparisien.fr",
-              "url": "https://www.leparisien.fr/faits-divers/nogent-le-roi-des-voisins-se-plaignent-du-bruit-les-gendarmes-decouvrent-un-laboratoire-clandestin-de-drogue-27-12-2026-NYJ77Q7UYNHLFN5EMBKMABL5VM.php"
-            },
-            {
-              "kind": "article",
-              "label": "Fdesouche",
-              "url": "https://www.fdesouche.com/2026/12/28/nogent-le-roi-tapage-pavillon-420-kg-drogue-heroine/"
-            },
-            {
-              "kind": "article",
-              "label": "Le Parisien / AFP",
-              "url": "https://www.cnews.fr/france/2026-12-28/un-nouveau-foyer-de-grippe-aviaire-detecte-dans-les-deux-sevres-la-france-perd"
-            },
-            {
-              "kind": "article",
-              "label": "france3-regions.franceinfo.fr",
-              "url": "https://france3-regions.franceinfo.fr/centre-val-de-loire/eure-et-loir/420-kilos-de-drogue-retrouves-dans-un-laboratoire-clandestin-de-fabrication-de-stupefiants-trois-personnes-mises-en-examen-3472433.html"
-            },
-            {
-              "kind": "post",
-              "label": "CNEWS · 22:56",
-              "url": "https://x.com/CNEWS/status/2137306547784978865"
-            },
-            {
-              "kind": "post",
-              "label": "Le Parisien · 00:33",
-              "url": "https://x.com/le_Parisien/status/2137331019095416977"
-            },
-            {
-              "kind": "post",
-              "label": "Fdesouche.com · 12:20",
-              "url": "https://x.com/F_Desouche/status/2137508884587671581"
-            }
-          ]
-        },
-        {
-          "id": "grande-motte-manege",
-          "title": "Une enquête ouverte après la mort d’une enfant dans un manège à La Grande-Motte",
-          "summary": "Une fillette est morte dimanche après être tombée d’une nacelle de manège à La Grande-Motte, dans l’Hérault. Le parquet de Montpellier a ouvert une enquête, notamment pour homicide involontaire. Le propriétaire de l’attraction et un employé ont été placés en garde à vue. Les investigations doivent établir les circonstances de la chute et vérifier les conditions de sécurité de l’installation.",
-          "detail": [],
-          "sourceCount": 2,
-          "sources": [
-            {
-              "kind": "article",
-              "label": "leparisien.fr",
-              "url": "https://www.leparisien.fr/faits-divers/jai-vu-des-mamans-quitter-le-parc-en-pleurs-a-la-grande-motte-le-choc-apres-laccident-de-manege-qui-a-tue-une-enfant-de-six-ans-27-12-2026-2ID6LBEMGFH6DDM3IKCLZWF7BA.php"
-            },
-            {
-              "kind": "article",
-              "label": "CNEWS",
-              "url": "https://www.cnews.fr/france/2026-12-28/mort-dune-fillette-la-grande-motte-comment-les-maneges-sont-ils-controles-1979947"
-            },
-            {
-              "kind": "article",
-              "label": "Le Figaro",
-              "url": "https://www.lefigaro.fr/marseille/a-la-grande-motte-l-effroi-et-les-interrogations-apres-la-mort-tragique-d-une-fillette-de-7-ans-dans-un-manege-20261228"
-            },
-            {
-              "kind": "article",
-              "label": "Le Figaro / AFP",
-              "url": "https://www.lefigaro.fr/faits-divers/herault-une-fillette-de-six-ans-meurt-dans-un-accident-de-manege-a-la-grande-motte-20261227"
+              "label": "Europe 1",
+              "url": "https://www.europe1.fr/police-justice/le-president-du-bhv-qui-vient-de-fermer-sera-juge-en-2027-pour-travail-dissimule-1265452"
             },
             {
               "kind": "article",
               "label": "Le Parisien",
-              "url": "https://www.leparisien.fr/faits-divers/herault-une-petite-fille-de-6-ans-meurt-apres-un-accident-de-manege-au-marche-de-noel-de-la-grande-motte-27-12-2026-AE2D5NYNG5C4HKKXOFL2BZL2BE.php"
+              "url": "https://www.leparisien.fr/paris-75/paris-le-president-du-bhv-karl-stephane-cottendin-sera-juge-le-20-septembre-pour-travail-dissimule-29-12-2026-OTYXQLUO2VHKVNV4FYIUSSLOSE.php"
+            },
+            {
+              "kind": "post",
+              "label": "Le Parisien · 17:53",
+              "url": "https://x.com/le_Parisien/status/2137955280738566322"
+            },
+            {
+              "kind": "post",
+              "label": "Sud Radio · 19:27",
+              "url": "https://x.com/SudRadio/status/2137978860553785728"
+            },
+            {
+              "kind": "post",
+              "label": "Europe 1 · 18:18",
+              "url": "https://x.com/Europe1/status/2137961353859989957"
+            },
+            {
+              "kind": "post",
+              "label": "Valeurs actuelles · 21:52",
+              "url": "https://x.com/Valeurs/status/2137652972028850338"
+            }
+          ]
+        },
+        {
+          "id": "plerin-eglise",
+          "title": "Deux interpellations après des dégradations à Plérin",
+          "summary": "Deux hommes ont été interpellés mardi après des dégradations dans l’église Saint-Pierre et le cimetière voisin de Plérin, près de Saint-Brieuc. Le maire a rapporté la découverte de cierges disposés devant l’autel et d’une nappe en partie brûlée. Des employés des pompes funèbres ont alerté la police après avoir aperçu des personnes dans le cimetière. Les responsabilités individuelles restent à établir.",
+          "detail": [],
+          "sourceCount": 3,
+          "sources": [
+            {
+              "kind": "article",
+              "label": "Boulevard Voltaire",
+              "url": "https://www.bvoltaire.fr/breve-profanation-dune-eglise-dans-les-cotes-darmor/"
             },
             {
               "kind": "article",
-              "label": "France 3",
-              "url": "https://france3-regions.franceinfo.fr/occitanie/herault/grande-motte/mort-d-une-fillette-de-7-ans-apres-un-accident-de-manege-deux-personnes-en-garde-a-vue-la-securite-en-question-3472244.html"
+              "label": "Europe 1",
+              "url": "https://www.europe1.fr/police-justice/deux-hommes-interpelles-apres-la-profanation-dune-eglise-et-dun-cimetiere-dans-les-cotes-darmor-1265251"
+            },
+            {
+              "kind": "article",
+              "label": "lejdd.fr",
+              "url": "https://www.lejdd.fr/Societe/cotes-darmor-une-eglise-profanee-trois-personnes-mises-en-fuite-par-des-employes-des-pompes-funebres-192471"
+            },
+            {
+              "kind": "article",
+              "label": "Ouest-France",
+              "url": "https://www.ouest-france.fr/societe/faits-divers/ca-aurait-pu-tres-mal-finir-leglise-et-une-tombe-dun-cimetiere-dans-les-cotes-darmor-profanees-fa3b1942-036d-11f2-9efb-48a3d252f214"
             },
             {
               "kind": "post",
-              "label": "Le Parisien · 21:46",
-              "url": "https://x.com/le_Parisien/status/2137289081637745010"
+              "label": "Boulevard Voltaire · 11:24",
+              "url": "https://x.com/BVoltaire/status/2137857170314002608"
             },
             {
               "kind": "post",
-              "label": "CNEWS · 16:45",
-              "url": "https://x.com/CNEWS/status/2137575757358461050"
+              "label": "Europe 1 · 14:06",
+              "url": "https://x.com/Europe1/status/2137897970263609431"
             },
             {
               "kind": "post",
-              "label": "Le Figaro · 19:13",
-              "url": "https://x.com/Le_Figaro/status/2137612796204400825"
+              "label": "Le JDD · 14:55",
+              "url": "https://x.com/leJDD/status/2137910294462509330"
             }
           ]
         }
@@ -939,109 +683,310 @@
       "title": "Économie",
       "topics": [
         {
-          "id": "bhv-fermeture",
-          "title": "Le BHV Marais ferme définitivement après 170 ans d’activité",
-          "summary": "Le grand magasin parisien du BHV Marais a fermé définitivement dimanche, faute d’offre de reprise jugée suffisamment solide. La fermeture a été avancée d’environ deux heures après des vols signalés dans les rayons, selon les témoignages recueillis sur place. Les forces de l’ordre sont intervenues pour sécuriser les accès. Le magasin de Parly 2 a également fermé ses portes.",
-          "detail": [],
-          "sourceCount": 3,
-          "sources": [
-            {
-              "kind": "article",
-              "label": "Le Parisien / AFP",
-              "url": "https://www.leparisien.fr/paris-75/les-gens-se-servent-et-sen-vont-sans-payer-le-bhv-contraint-de-fermer-definitivement-plus-tot-que-prevu-pour-des-raisons-de-securite-27-12-2026-AN3TBA2C3JDUNHTPYZPJ4S4PNQ.php"
-            },
-            {
-              "kind": "article",
-              "label": "Fdesouche",
-              "url": "https://www.fdesouche.com/2026/12/27/paris-des-scenes-de-vols-et-de-pillage-ont-eu-lieu-aujourdhui-au-bhv-marais-les-forces-de-lordre-ont-du-intervenir-pour-proteger-les-salaries-le-magasin-contraint-de-fermer-definitive/"
-            },
-            {
-              "kind": "article",
-              "label": "Sud Radio",
-              "url": "https://www.sudradio.fr/societe/cest-terrible-pour-la-vie-du-quartier-le-rideau-se-ferme-sur-le-bhv-emblematique-grand-magasin-parisien"
-            },
-            {
-              "kind": "article",
-              "label": "Le Figaro",
-              "url": "https://www.lefigaro.fr/actualite-france/l-emblematique-bhv-ferme-definitivement-ses-portes-ce-dimanche-20261227"
-            },
-            {
-              "kind": "post",
-              "label": "Le Parisien · 21:31",
-              "url": "https://x.com/le_Parisien/status/2137285292105118160"
-            },
-            {
-              "kind": "post",
-              "label": "Fdesouche.com · 22:13",
-              "url": "https://x.com/F_Desouche/status/2137295786819956762"
-            },
-            {
-              "kind": "post",
-              "label": "Sud Radio · 07:56",
-              "url": "https://x.com/SudRadio/status/2137442504974688592"
-            },
-            {
-              "kind": "post",
-              "label": "Agence France-Presse · 12:05",
-              "url": "https://x.com/afpfr/status/2137505101921058986"
-            },
-            {
-              "kind": "post",
-              "label": "Sud Radio · 19:17",
-              "url": "https://x.com/SudRadio/status/2137613895539761348"
-            }
-          ]
-        },
-        {
           "id": "budget-2027",
-          "title": "Onze saisines du Conseil constitutionnel sur les budgets de 2027",
-          "summary": "Le Conseil constitutionnel doit examiner mercredi 30 décembre les budgets de l’État et de la Sécurité sociale pour 2027, selon une source proche du dossier citée par l’AFP. Onze saisines ont été déposées, dont sept sur le projet de loi de finances et quatre sur celui de la Sécurité sociale. Les règles fiscales applicables aux indemnités de rupture figurent parmi les dispositions contestées.",
-          "detail": [],
+          "title": "Les décisions du Conseil constitutionnel attendues mercredi sur les budgets",
+          "summary": "Le Conseil constitutionnel doit se prononcer mercredi 30 décembre sur les budgets de l’État et de la Sécurité sociale pour 2027, selon une source proche du dossier citée par l’AFP. Onze saisines ont été déposées, sept sur le budget de l’État et quatre sur celui de la Sécurité sociale. La décision doit permettre une promulgation des textes avant la fin de l’année.",
+          "detail": [
+            "Parmi les dispositions contestées figurent les règles fiscales concernant les indemnités de licenciement et de rupture conventionnelle. Le Conseil peut censurer certaines dispositions tout en permettant la promulgation du reste des textes."
+          ],
           "sourceCount": 1,
           "sources": [
+            {
+              "kind": "article",
+              "label": "LCP",
+              "url": "https://lcp.fr/actualites/fiscalite-sur-les-indemnites-de-licenciement-energie-solaire-taxe-lapin-le-conseil"
+            },
             {
               "kind": "article",
               "label": "Le Figaro",
               "url": "https://www.lefigaro.fr/flash-eco/budget-2027-le-conseil-constitutionnel-devrait-rendre-ses-decisions-mercredi-20261228"
             },
             {
-              "kind": "article",
-              "label": "Le Parisien",
-              "url": "https://www.leparisien.fr/politique/budgets-2027-les-deputes-rn-saisissent-a-leur-tour-le-conseil-constitutionnel-23-12-2026-GGTQRELS5ZBB3DDRBJRB4XLZ6I.php"
-            },
-            {
               "kind": "post",
-              "label": "Conseil constit · 18:27",
-              "url": "https://x.com/Conseil_constit/status/2137601384702751210"
+              "label": "LCP · 13:12",
+              "url": "https://x.com/LCP/status/2137884570846634006"
             }
           ]
         },
         {
-          "id": "paracetamol-france",
-          "title": "Les premières boîtes de paracétamol fabriqué en France attendues en juillet",
-          "summary": "Les premières boîtes de paracétamol issues d’une production française doivent arriver en pharmacie en juillet 2027, selon le ministère chargé de l’Industrie. Un accord prévoit une revalorisation de six centimes du prix fabricant par boîte, sans hausse du prix pour le patient. Cette relocalisation doit réduire la dépendance aux importations du principe actif, particulièrement visible pendant la pandémie.",
+          "id": "apl-etudiants",
+          "title": "À la rentrée 2027, certaines familles devront arbitrer entre APL et avantage fiscal",
+          "summary": "À partir de septembre 2027, une mesure budgétaire prévoit que certains étudiants de plus de 20 ans devront choisir entre aide au logement et rattachement fiscal ouvrant un avantage à leurs parents. Selon une estimation gouvernementale, environ 80 000 étudiants pourraient perdre leur APL et les parents de 70 000 autres renoncer à l’avantage fiscal. La mesure vise les foyers les plus aisés.",
+          "detail": [],
+          "sourceCount": 2,
+          "sources": [
+            {
+              "kind": "article",
+              "label": "Sud Radio",
+              "url": "https://www.sudradio.fr/societe/recentrage-des-apl-150-000-etudiants-concernes-par-le-durcissement-des-regles"
+            },
+            {
+              "kind": "article",
+              "label": "LCP - Assemblée Nationale",
+              "url": "https://lcp.fr/actualites/budget-2027-environ-80000-etudiants-ne-devraient-plus-toucher-d-aides-au-logement-447433"
+            },
+            {
+              "kind": "article",
+              "label": "Le Figaro Immobilier",
+              "url": "https://immobilier.lefigaro.fr/article/apl-ou-avantage-fiscal-ce-casse-tete-qui-attend-150-000-etudiants-et-leurs-parents-en-2027-20261229"
+            },
+            {
+              "kind": "article",
+              "label": "Franceinfo",
+              "url": "https://www.franceinfo.fr/societe/education/avec-l-adoption-du-budget-173-000-etudiants-vont-devoir-choisir-entre-les-aides-au-logement-ou-un-avantage-fiscal-pour-leurs-parents-a-la-rentree-2027_8347499.html"
+            },
+            {
+              "kind": "post",
+              "label": "Sud Radio · 18:09",
+              "url": "https://x.com/SudRadio/status/2137959087002566851"
+            },
+            {
+              "kind": "post",
+              "label": "LCP · 18:43",
+              "url": "https://x.com/LCP/status/2137967750639493133"
+            }
+          ]
+        },
+        {
+          "id": "france-travail-postes",
+          "title": "France Travail : 900 suppressions de postes annoncées en 2027",
+          "summary": "Les syndicats de France Travail s’inquiètent de la suppression annoncée de 900 postes en 2027, après plus de 500 en 2026. La subvention de l’État à l’opérateur doit également diminuer. Les représentants des salariés redoutent une dégradation de l’accompagnement des demandeurs d’emploi. Le chiffre correspond aux prévisions du budget, plus élevées que celles initialement envisagées.",
           "detail": [],
           "sourceCount": 1,
           "sources": [
             {
               "kind": "article",
+              "label": "Franceinfo",
+              "url": "https://www.franceinfo.fr/economie/emploi/en-2027-900-suppressions-de-postes-annoncees-a-france-travail-les-syndicats-inquiets_8338844.html"
+            },
+            {
+              "kind": "post",
+              "label": "Valeurs actuelles · 19:45",
+              "url": "https://x.com/Valeurs/status/2137983424959058286"
+            }
+          ]
+        },
+        {
+          "id": "rpass-alsace",
+          "title": "Le R-Pass entre en vigueur pour les poids lourds en Alsace",
+          "summary": "À partir du 1er janvier, les poids lourds d’au moins 3,5 tonnes devront acquitter une redevance sur environ 200 kilomètres de routes alsaciennes concernés par le R-Pass. La Collectivité européenne d’Alsace entend limiter les reports de trafic depuis l’Allemagne, qui taxe déjà les camions. Le montant dépendra notamment du poids et des émissions des véhicules.",
+          "detail": [],
+          "sourceCount": 1,
+          "sources": [
+            {
+              "kind": "article",
+              "label": "Le Figaro",
+              "url": "https://www.lefigaro.fr/conjoncture/face-aux-camions-qui-embolisent-polluent-et-abiment-les-routes-l-alsace-va-taxer-les-poids-lourds-au-1er-janvier-20261228"
+            },
+            {
+              "kind": "post",
+              "label": "Jon De Lorraine · 16:42",
+              "url": "https://x.com/jon_delorraine/status/2137937379709120830"
+            }
+          ]
+        },
+        {
+          "id": "dpe-electricite",
+          "title": "Le calcul du DPE évolue pour les logements chauffés à l’électricité",
+          "summary": "Le calcul du diagnostic de performance énergétique change le 1er janvier pour les logements utilisant de l’électricité. Une modification du coefficient de conversion en énergie primaire peut améliorer leur classement sans travaux. Certains biens pourraient ainsi sortir des catégories considérées comme des passoires thermiques. La réforme ne réduit pas directement la consommation réelle du logement ni la facture de ses occupants.",
+          "detail": [],
+          "sourceCount": 1,
+          "sources": [
+            {
+              "kind": "article",
+              "label": "lejdd.fr",
+              "url": "https://www.lejdd.fr/Societe/passoires-thermiques-votre-logement-va-t-il-gagner-des-lettres-au-dpe-en-2027-grace-a-la-reforme-192486"
+            },
+            {
+              "kind": "article",
+              "label": "Service Public",
+              "url": "https://www.service-public.gouv.fr/particuliers/actualites/A18446"
+            },
+            {
+              "kind": "post",
+              "label": "Valeurs actuelles · 14:48",
+              "url": "https://x.com/Valeurs/status/2137908502517653962"
+            },
+            {
+              "kind": "post",
+              "label": "Le JDD · 16:35",
+              "url": "https://x.com/leJDD/status/2137935508537749969"
+            }
+          ]
+        },
+        {
+          "id": "timbre-2027",
+          "title": "Le timbre vert passe à 1,67 euro en janvier",
+          "summary": "Les tarifs postaux augmenteront au 1er janvier 2027. Le prix du timbre vert passera de 1,52 euro à 1,67 euro, soit près de 10 % de hausse. Selon Service Public, les prix des courriers et colis du service universel progresseront en moyenne de 6,73 %. Ces ajustements s’inscrivent dans le cadre tarifaire pluriannuel fixé par le régulateur des communications.",
+          "detail": [],
+          "sourceCount": 1,
+          "sources": [
+            {
+              "kind": "article",
+              "label": "lemediaen442.fr",
+              "url": "https://lemediaen442.fr/la-poste-augmente-le-prix-du-timbre-de-pres-de-10-pour-vous-aider-a-ne-plus-envoyer-de-courrier/"
+            },
+            {
+              "kind": "article",
+              "label": "Service Public",
+              "url": "https://www.service-public.gouv.fr/particuliers/actualites/A17915"
+            },
+            {
+              "kind": "post",
+              "label": "Le Média en 4⃣-4⃣-2⃣ · 11:14",
+              "url": "https://x.com/LeMediaEn442/status/2137854768399716804"
+            }
+          ]
+        },
+        {
+          "id": "cheques-communes",
+          "title": "Quatre communes du Puy-de-Dôme cessent d’accepter les chèques",
+          "summary": "Viscomtat, Aubière, Billom et Aurières ont décidé de ne plus accepter les chèques dès le 1er janvier, selon un reportage de TF1. Ces communes du Puy-de-Dôme anticipent une évolution plus large des moyens de paiement dans les services publics locaux. Les habitants concernés devront utiliser un autre moyen de règlement accepté par leur mairie. Le calendrier de généralisation reste à suivre.",
+          "detail": [],
+          "sourceCount": 1,
+          "sources": [
+            {
+              "kind": "article",
+              "label": "lemediaen442.fr",
+              "url": "https://lemediaen442.fr/la-disparition-du-cheque-saccelere-quatre-communes-francaises-decident-de-ne-plus-laccepter-des-janvier/"
+            },
+            {
+              "kind": "article",
+              "label": "TF1 Info",
+              "url": "https://www.tf1info.fr/conso-argent/reportage-a-viscomtat-dans-le-puy-de-dome-dans-ces-communes-le-paiement-par-cheque-sera-impossible-des-le-1-janvier-2485403.html"
+            },
+            {
+              "kind": "post",
+              "label": "Le Média en 4⃣-4⃣-2⃣ · 14:03",
+              "url": "https://x.com/LeMediaEn442/status/2137897241050271814"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sciences",
+      "title": "Sciences",
+      "topics": [
+        {
+          "id": "cadastre-cyber",
+          "title": "Une intrusion a permis un vol de données sur le cadastre",
+          "summary": "Bercy a annoncé une intrusion dans le service de consultation du plan cadastral de la Direction générale des finances publiques, dans la nuit du 23 au 24 décembre. Des données ont été volées, selon le ministère, qui n’a pas précisé le nombre de personnes concernées. Le portail a été interrompu le 24 décembre. Bercy appelle à la vigilance face aux tentatives d’hameçonnage.",
+          "detail": [],
+          "sourceCount": 1,
+          "sources": [
+            {
+              "kind": "article",
+              "label": "01net.com",
+              "url": "https://www.01net.com/actualites/le-ministere-de-linterieur-victime-dune-cyberattaque-la-dgsi-enquete-sur-une-possible-ingerence-etrangere.html"
+            },
+            {
+              "kind": "article",
+              "label": "Le Figaro",
+              "url": "https://www.lefigaro.fr/secteur/high-tech/bercy-annonce-un-vol-de-donnees-apres-une-intrusion-sur-le-site-de-consultation-du-cadastre-20261228"
+            },
+            {
+              "kind": "article",
               "label": "Le Parisien",
-              "url": "https://www.leparisien.fr/economie/paracetamol-made-in-france-letat-devoile-la-date-de-la-relocalisation-effective-de-la-production-28-12-2026-4FK3IWEFR5EXJIO7RKY7L7ZHSA.php"
+              "url": "https://www.leparisien.fr/high-tech/la-direction-generale-des-finances-publiques-a-nouveau-ciblee-par-une-cyberattaque-une-plainte-bientot-deposee-28-12-2026-TI6JOOZRYFAGPDGGV6XZ47ABDI.php"
             },
+            {
+              "kind": "post",
+              "label": "ThinkerView · 00:50",
+              "url": "https://x.com/Thinker_View/status/2137697710157210052"
+            },
+            {
+              "kind": "post",
+              "label": "Jon De Lorraine · 08:50",
+              "url": "https://x.com/jon_delorraine/status/2137818473925374026"
+            },
+            {
+              "kind": "post",
+              "label": "Le Parisien · 13:13",
+              "url": "https://x.com/le_Parisien/status/2137884592703217901"
+            }
+          ]
+        },
+        {
+          "id": "canal-donnees",
+          "title": "Canal+ alerte ses abonnés après un incident chez un prestataire",
+          "summary": "Canal+ a informé ses abonnés d’un incident de sécurité chez Isokèle, un prestataire chargé de mettre à jour leurs coordonnées. Des données personnelles ont pu être consultées sans autorisation. La chaîne affirme que les données bancaires, les identifiants et les mots de passe de ses abonnés ne sont pas concernés. L’étendue de la fuite demeure inconnue.",
+          "detail": [],
+          "sourceCount": 1,
+          "sources": [
+            {
+              "kind": "article",
+              "label": "Le Figaro",
+              "url": "https://www.lefigaro.fr/secteur/high-tech/cyberattaque-les-donnees-personnelles-des-abonnes-de-canal-compromises-apres-un-incident-de-securite-visant-un-prestataire-de-la-chaine-20261229"
+            },
+            {
+              "kind": "article",
+              "label": "Le Parisien",
+              "url": "https://www.leparisien.fr/high-tech/canal-annonce-avoir-ete-la-cible-dune-cyberattaque-certaines-donnees-des-utilisateurs-derobees-29-12-2026-NZAU4D3TE5DOFINMD76BKHXY2I.php"
+            },
+            {
+              "kind": "post",
+              "label": "Le Parisien · 18:17",
+              "url": "https://x.com/le_Parisien/status/2137961334243467378"
+            },
+            {
+              "kind": "post",
+              "label": "Le Figaro · 17:42",
+              "url": "https://x.com/Le_Figaro/status/2137952378561458210"
+            }
+          ]
+        },
+        {
+          "id": "iss-reparation",
+          "title": "Une nouvelle sortie spatiale nécessaire pour réparer l’ISS",
+          "summary": "Deux astronautes de la Station spatiale internationale ont dégagé dimanche une pompe de refroidissement défaillante, selon la NASA. Une troisième sortie sera nécessaire pour achever l’installation de la pompe de remplacement. Une première intervention avait déjà eu lieu la veille de Noël. L’équipement défectueux est tombé en panne le 21 décembre.",
+          "detail": [],
+          "sourceCount": 3,
+          "sources": [
+            {
+              "kind": "article",
+              "label": "Europe 1",
+              "url": "https://www.europe1.fr/technologies/panne-sur-liss-une-troisieme-sortie-spatiale-necessaire-pour-achever-les-reparations-1265446"
+            },
+            {
+              "kind": "post",
+              "label": "Agence France-Presse · 16:49",
+              "url": "https://x.com/afpfr/status/2137938979483783236"
+            },
+            {
+              "kind": "post",
+              "label": "Le Parisien · 17:56",
+              "url": "https://x.com/le_Parisien/status/2137955869841387635"
+            },
+            {
+              "kind": "post",
+              "label": "Europe 1 · 17:58",
+              "url": "https://x.com/Europe1/status/2137956420670693413"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sante",
+      "title": "Santé",
+      "topics": [
+        {
+          "id": "paracetamol-france",
+          "title": "Le paracétamol de production française attendu en juillet 2027",
+          "summary": "Les premières boîtes de paracétamol utilisant un principe actif produit en France sont attendues en pharmacie en juillet 2027, selon le ministère chargé de l’Industrie. Un accord engage des laboratoires à s’approvisionner pendant cinq ans auprès de la production nationale. Le prix fabricant sera revalorisé de six centimes par boîte, sans hausse annoncée pour le patient.",
+          "detail": [],
+          "sourceCount": 1,
+          "sources": [
             {
               "kind": "article",
               "label": "Sud Radio",
-              "url": "https://www.sudradio.fr/economie/paracetamol-apres-20-ans-de-dependance-a-lasie-la-france-reprend-la-main"
+              "url": "https://www.sudradio.fr/sud-radio/malgre-le-retour-du-paracetamol-en-france-lasie-reste-leader"
             },
             {
               "kind": "article",
-              "label": "europe1.fr",
-              "url": "https://www.europe1.fr/sante/paracetamol-le-made-in-france-en-pharmacie-des-juillet-sans-hausse-pour-le-patient-1264657"
-            },
-            {
-              "kind": "article",
-              "label": "Sud Radio",
-              "url": "https://www.sudradio.fr/societe/paracetamol-le-made-in-france-en-pharmacie-des-juillet-sans-hausse-pour-le-patient"
+              "label": "Le Figaro",
+              "url": "https://www.lefigaro.fr/societes/paracetamol-made-in-france-les-premieres-boites-arriveront-dans-les-pharmacies-des-juillet-20261228"
             },
             {
               "kind": "article",
@@ -1050,91 +995,23 @@
             },
             {
               "kind": "post",
-              "label": "Le Parisien · 09:16",
-              "url": "https://x.com/le_Parisien/status/2137462759717523690"
+              "label": "Le Point · 11:23",
+              "url": "https://x.com/LePoint/status/2137857120775147997"
             },
             {
               "kind": "post",
-              "label": "Sud Radio · 11:03",
-              "url": "https://x.com/SudRadio/status/2137489507624595512"
+              "label": "TVL · 15:06",
+              "url": "https://x.com/tvlofficiel/status/2137913266416332902"
             },
             {
               "kind": "post",
-              "label": "Europe 1 · 15:08",
-              "url": "https://x.com/Europe1/status/2137551305509855730"
+              "label": "Sud Radio · 12:21",
+              "url": "https://x.com/SudRadio/status/2137871631100117125"
             },
             {
               "kind": "post",
-              "label": "Sud Radio · 17:23",
-              "url": "https://x.com/SudRadio/status/2137585134484545622"
-            }
-          ]
-        },
-        {
-          "id": "impots-decembre",
-          "title": "Le dernier prélèvement fiscal de 2026 intervient ce lundi",
-          "summary": "La Direction générale des finances publiques prévoit son dernier prélèvement de l’année ce lundi 28 décembre. Il concerne notamment les contribuables qui règlent encore un solde d’impôt sur les revenus de 2025 après la déclaration du printemps. Certains paiements en ligne de taxe d’habitation sur les résidences secondaires ou de taxe sur les logements vacants peuvent également être débités à cette date.",
-          "detail": [],
-          "sourceCount": 1,
-          "sources": [
-            {
-              "kind": "article",
-              "label": "CNEWS",
-              "url": "https://www.cnews.fr/france/2026-12-28/impots-etes-vous-concerne-par-le-dernier-prelevement-du-fisc-ce-lundi-1979188"
-            },
-            {
-              "kind": "post",
-              "label": "CNEWS · 06:53",
-              "url": "https://x.com/CNEWS/status/2137426690150134240"
-            },
-            {
-              "kind": "post",
-              "label": "Le Point · 16:07",
-              "url": "https://x.com/LePoint/status/2137566101823160487"
-            }
-          ]
-        },
-        {
-          "id": "alsace-rpass",
-          "title": "L’Alsace doit appliquer le R-Pass aux poids lourds le 1er janvier",
-          "summary": "La Collectivité européenne d’Alsace prévoit de taxer dès le 1er janvier les poids lourds d’au moins 3,5 tonnes sur environ 200 kilomètres de routes, notamment l’A35 et une partie de l’A36. Le tarif dépendra du poids et des émissions des véhicules. La collectivité espère percevoir 50 millions d’euros en 2027, destinés notamment à l’entretien routier et au fret alternatif.",
-          "detail": [],
-          "sourceCount": 2,
-          "sources": [
-            {
-              "kind": "article",
-              "label": "europe1.fr",
-              "url": "https://www.europe1.fr/societe/lalsace-va-taxer-les-poids-lourds-au-1er-janvier-1264489"
-            },
-            {
-              "kind": "article",
-              "label": "europe1.fr",
-              "url": "https://www.europe1.fr/societe/poids-lourds-quest-ce-que-le-r-pass-cette-taxe-qui-risque-de-faire-grincer-les-dents-des-routiers-1264819"
-            },
-            {
-              "kind": "article",
-              "label": "Franceinfo / AFP",
-              "url": "https://www.franceinfo.fr/france/grand-est/bas-rhin/l-alsace-va-taxer-les-poids-lourds-a-partir-du-1er-janvier_8346845.html"
-            },
-            {
-              "kind": "article",
-              "label": "Collectivité européenne d’Alsace",
-              "url": "https://www.alsace.eu/actualites/taxe-poids-lourds-point-sur-mise-en-place-r-pass/"
-            },
-            {
-              "kind": "post",
-              "label": "Europe 1 · 11:17",
-              "url": "https://x.com/Europe1/status/2137493016004685980"
-            },
-            {
-              "kind": "post",
-              "label": "Le Figaro · 19:30",
-              "url": "https://x.com/Le_Figaro/status/2137617228321141150"
-            },
-            {
-              "kind": "post",
-              "label": "Europe 1 · 17:54",
-              "url": "https://x.com/Europe1/status/2137593001530524150"
+              "label": "Sud Radio · 12:54",
+              "url": "https://x.com/SudRadio/status/2137879957711839534"
             }
           ]
         }
@@ -1146,67 +1023,148 @@
       "topics": [
         {
           "id": "grippe-aviaire",
-          "title": "Un nouveau foyer de grippe aviaire fait perdre à la France son statut indemne",
-          "summary": "Un nouveau foyer de grippe aviaire a été confirmé dans un élevage de poules pondeuses des Deux-Sèvres. Environ 20 000 volailles ont été euthanasiées samedi, selon la FNSEA. Cette détection fait perdre à la France son statut indemne, qui suppose l’absence de foyer dans les élevages. Le ministère avait maintenu le niveau de risque élevé en raison de la circulation du virus en Europe.",
+          "title": "Un foyer de grippe aviaire détecté dans les Deux-Sèvres",
+          "summary": "Un nouveau foyer de grippe aviaire a été confirmé dans un élevage de poules pondeuses des Deux-Sèvres. Environ 20 000 volailles ont été euthanasiées, selon la FNSEA. Cette détection fait perdre à la France son statut indemne. Le ministère de l’Agriculture maintient le niveau de risque élevé et recense plusieurs foyers dans les élevages commerciaux depuis le début de la saison.",
           "detail": [],
-          "sourceCount": 3,
+          "sourceCount": 2,
           "sources": [
             {
               "kind": "article",
-              "label": "CNEWS",
-              "url": "https://www.cnews.fr/france/2026-12-28/un-nouveau-foyer-de-grippe-aviaire-detecte-dans-les-deux-sevres-la-france-perd"
+              "label": "Institut de sciences sociales économiques et politiques",
+              "url": "https://issep.com/dons/"
             },
             {
               "kind": "article",
-              "label": "Franceinfo",
-              "url": "https://www.franceinfo.fr/sante/maladie/grippe-aviaire/un-nouveau-foyer-de-grippe-aviaire-detecte-dans-un-elevage-des-deux-sevres_8345996.html"
+              "label": "Le Parisien",
+              "url": "https://www.leparisien.fr/societe/sante/on-espere-quil-ny-aura-pas-dautres-cas-un-nouveau-foyer-de-grippe-aviaire-detecte-la-france-perd-son-statut-indemne-28-12-2026-IDAUTADVOVBGFCLLZG4UYKZNWY.php"
+            },
+            {
+              "kind": "article",
+              "label": "Ministère de l’Agriculture",
+              "url": "https://agriculture.gouv.fr/influenza-aviaire-la-situation-en-france"
             },
             {
               "kind": "post",
-              "label": "CNEWS · 12:13",
-              "url": "https://x.com/CNEWS/status/2137507246875541731"
+              "label": "CNEWS · 12:50",
+              "url": "https://x.com/CNEWS/status/2137879002484441366"
             },
             {
               "kind": "post",
-              "label": "Le Parisien · 14:22",
-              "url": "https://x.com/le_Parisien/status/2137539565162557610"
+              "label": "ISSEP · 16:49",
+              "url": "https://x.com/ISSEP_France/status/2137939103887040658"
+            }
+          ]
+        },
+        {
+          "id": "vols-exploitations",
+          "title": "Les vols de matériel préoccupent les agriculteurs",
+          "summary": "Environ 10 700 vols ont été recensés dans les exploitations agricoles françaises en 2025, selon les chiffres rapportés par Sud Radio. Les agriculteurs évoquent notamment les GPS de tracteurs, le carburant, les câbles et les animaux. Certains estiment que tous les faits ne sont pas déclarés. Les accusations de réseaux organisés avancées par des représentants agricoles restent à étayer par les enquêtes.",
+          "detail": [],
+          "sourceCount": 1,
+          "sources": [
+            {
+              "kind": "article",
+              "label": "Sud Radio",
+              "url": "https://www.sudradio.fr/sud-radio/les-agriculteurs-pointent-du-doigt-une-sorte-de-mafia-des-pays-de-lest"
             },
             {
               "kind": "post",
-              "label": "Agence France-Presse · 16:20",
-              "url": "https://x.com/afpfr/status/2137569269856481529"
+              "label": "Sud Radio · 13:17",
+              "url": "https://x.com/SudRadio/status/2137885605950537733"
             }
           ]
         }
       ]
     },
     {
-      "id": "sciences",
-      "title": "Sciences",
+      "id": "education",
+      "title": "Éducation",
       "topics": [
         {
-          "id": "mistral-incident",
-          "title": "Mistral confirme une intrusion dans certains espaces de travail Vibe",
-          "summary": "Mistral AI a confirmé dimanche une intrusion survenue en novembre dans certains espaces de travail temporaires utilisés par Vibe Code et Vibe Work. L’entreprise affirme avoir contenu l’accès en quelques heures et révoqué les identifiants système dérobés. Les clients concernés ont été avertis par courriel. Le nombre de clients touchés et le volume de données éventuellement compromises restent inconnus.",
-          "detail": [
-            "Dans le courriel consulté par Radio France, Mistral recommande aux utilisateurs concernés de remplacer les secrets éventuellement stockés dans ces espaces et de vérifier les activités inhabituelles sur leur compte."
-          ],
+          "id": "discipline-lycees",
+          "title": "Les académies pourront engager des procédures disciplinaires au lycée",
+          "summary": "Un décret publié mardi permet au directeur académique des services de l’Éducation nationale d’engager de sa propre initiative une procédure disciplinaire contre un élève pour des atteintes aux personnes ou aux biens. Cette possibilité concerne notamment les violences et dégradations dans les établissements. La mesure intervient après les mobilisations et blocages de lycées de l’automne.",
+          "detail": [],
           "sourceCount": 1,
           "sources": [
             {
               "kind": "article",
-              "label": "Sud Radio",
-              "url": "https://www.sudradio.fr/societe/incident-de-securite-en-novembre-chez-mistral-qui-a-depuis-renforce-sa-plateforme"
+              "label": "CNEWS",
+              "url": "https://www.cnews.fr/france/2026-12-29/blocus-des-lycees-attention-ce-qui-va-changer-pour-les-conseils-de-discipline"
             },
             {
               "kind": "article",
-              "label": "Franceinfo",
-              "url": "https://www.afd.fr/fr/projets/voix-de-la-migration"
+              "label": "europe1.fr",
+              "url": "https://www.europe1.fr/societe/au-lycee-les-conseils-de-discipline-peuvent-desormais-etre-engages-par-lacademie-1265164"
+            },
+            {
+              "kind": "article",
+              "label": "Le Figaro",
+              "url": "https://www.lefigaro.fr/actualite-france/les-academies-pourront-desormais-prendre-l-initiative-de-convoquer-des-conseils-de-discipline-dans-les-lycees-20261229"
             },
             {
               "kind": "post",
-              "label": "Sud Radio · 21:54",
-              "url": "https://x.com/SudRadio/status/2137291043389280594"
+              "label": "CNEWS · 12:39",
+              "url": "https://x.com/CNEWS/status/2137876183911911708"
+            },
+            {
+              "kind": "post",
+              "label": "Europe 1 · 11:11",
+              "url": "https://x.com/Europe1/status/2137853942818124074"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "societe",
+      "title": "Société",
+      "topics": [
+        {
+          "id": "cartes-invalidite",
+          "title": "Les anciennes cartes papier d’invalidité seront provisoirement prolongées",
+          "summary": "Le gouvernement a annoncé des mesures pour éviter une interruption des droits des titulaires des anciennes cartes papier d’invalidité, de priorité ou de stationnement. Ces documents devaient perdre leur validité à la fin de 2026. Une tolérance sera appliquée en attendant qu’une prolongation jusqu’en 2032 soit inscrite dans la loi. La carte mobilité inclusion remplace progressivement les anciens titres depuis 2017.",
+          "detail": [],
+          "sourceCount": 1,
+          "sources": [
+            {
+              "kind": "article",
+              "label": "LCP - Assemblée Nationale",
+              "url": "https://lcp.fr/actualites/l-expiration-des-cartes-papier-d-invalidite-finalement-repoussee-a-2032-447432"
+            },
+            {
+              "kind": "article",
+              "label": "Ministère de la Transition écologique",
+              "url": "https://officially.news/p/01a2c26e-48ce-7f59-8fec-08f80d52f536"
+            },
+            {
+              "kind": "post",
+              "label": "LCP · 18:00",
+              "url": "https://x.com/LCP/status/2137956936842916033"
+            }
+          ]
+        },
+        {
+          "id": "morbi-ase",
+          "title": "Dans le Morbihan, un enfant placé est retourné dans son foyer après Noël",
+          "summary": "Le garçon de neuf ans dont le placement avait suscité des blocages dans le Morbihan est retourné dans son lieu d’accueil lundi 28 décembre, selon la procureure de Lorient. Il avait passé Noël chez sa tante. Une audience devant le juge des enfants est prévue mercredi. Les décisions relatives à son placement restent du ressort de l’autorité judiciaire.",
+          "detail": [],
+          "sourceCount": 1,
+          "sources": [
+            {
+              "kind": "article",
+              "label": "Fdesouche",
+              "url": "https://www.fdesouche.com/2026/12/18/baud-morbihan-gendarmerie-prise-pour-cible-un-gendarme-blesse-rn24/"
+            },
+            {
+              "kind": "article",
+              "label": "Ouest-France",
+              "url": "https://www.ouest-france.fr/societe/justice/enfant-de-la-communaute-des-gens-du-voyage-place-dans-le-morbihan-le-garcon-est-revenu-au-foyer-de-lase-apres-noel-passe-chez-sa-tante-6573e90a-02d8-11f2-a58a-82dd8596aa49"
+            },
+            {
+              "kind": "post",
+              "label": "Fdesouche.com · 23:02",
+              "url": "https://x.com/F_Desouche/status/2137670674780954694"
             }
           ]
         }
@@ -1217,41 +1175,26 @@
       "title": "Culture",
       "topics": [
         {
-          "id": "domremy-mairie",
-          "title": "Le maire de Domrémy appelle à sauver le patrimoine de la commune",
-          "summary": "Le maire de Domrémy-la-Pucelle, dans les Vosges, lance un appel aux dons pour préserver le patrimoine de cette commune associée à Jeanne d’Arc. Vincent Claudot alerte notamment sur l’état de la mairie et les difficultés financières de ce village de 102 habitants. Une collecte a été lancée par l’association Les Héritiers de Domrémy pour soutenir la mobilisation locale.",
+          "id": "ile-vierge-lumieres",
+          "title": "Le phare de l’Île Vierge s’illumine à Plouguerneau",
+          "summary": "Le phare de l’Île Vierge, dans les abers du Finistère, est illuminé chaque soir jusqu’au 3 janvier 2027. La mise en lumière, proposée de 18 heures à 22 heures, est visible depuis la pointe du Castel Ac’h à Plouguerneau. Les couleurs changent selon les soirées. L’événement familial est annoncé comme gratuit.",
           "detail": [],
-          "sourceCount": 2,
+          "sourceCount": 1,
           "sources": [
             {
               "kind": "article",
-              "label": "medias-presse.info",
-              "url": "https://www.medias-presse.info/sauver-domremy-lmpi-relaie-exceptionnellement-lappel-du/255832/"
+              "label": "leparisien.fr",
+              "url": "https://www.leparisien.fr/finistere-29/le-plus-haut-phare-deurope-pare-de-lumiere-pour-la-fin-de-lannee-29-12-2026-VI6IHN5VL5CRLBI7K3IOAQDCXI.php"
             },
             {
               "kind": "article",
-              "label": "Le JDD",
-              "url": "https://www.lejdd.fr/Societe/domremy-le-maire-lance-un-appel-pour-sauver-le-village-natal-de-jeanne-darc-192303"
+              "label": "Le Télégramme",
+              "url": "https://www.letelegramme.fr/agenda/spectacles/finistere/plouguerneau-29880/un-noel-extra-a-plouguerneau-illuminations-du-phare-de-l-ile-vierge-3721020.php"
             },
             {
               "kind": "post",
-              "label": "Médias-Presse-Info · 08:35",
-              "url": "https://x.com/InfoMdia/status/2137452253367677172"
-            },
-            {
-              "kind": "post",
-              "label": "Le JDD · 10:06",
-              "url": "https://x.com/leJDD/status/2137475148995310072"
-            },
-            {
-              "kind": "post",
-              "label": "Eric Zemmour · 13:35",
-              "url": "https://x.com/ZemmourEric/status/2137527899888468273"
-            },
-            {
-              "kind": "post",
-              "label": "RECONQUÊTE ! · 17:51",
-              "url": "https://x.com/Reconquete_off/status/2137592174732792120"
+              "label": "Le Parisien · 18:04",
+              "url": "https://x.com/le_Parisien/status/2137957919656173651"
             }
           ]
         }
@@ -1264,339 +1207,194 @@
   "watch": [],
   "sourcesArticles": [
     {
-      "media": "Le Parisien / AFP",
-      "title": "Cuba : Donald Trump annonce que les États-Unis « ont lancé une frappe de précision » et détruit une installation militaire à La Havane",
-      "url": "https://www.leparisien.fr/international/etats-unis/cuba-donald-trump-annonce-que-les-etats-unis-ont-lance-une-frappe-de-precision-et-detruit-une-installation-militaire-a-la-havane-28-12-2026-OQXKPEIW65F4FLKQEUET2NPKAI.php"
+      "media": "Sud Radio",
+      "title": "Cuba : le Conseil de sécurité de l'ONU convoqué en urgence",
+      "url": "https://www.sudradio.fr/sud-radio/attaque-de-cuba-reunion-durgence-du-conseil-de-securite-de-lonu-prevu-ce-mardi"
+    },
+    {
+      "media": "ONU",
+      "title": "Conseil de sécurité sur Cuba (10314e séance)",
+      "url": "https://press.un.org/fr/blog/cs16560"
     },
     {
       "media": "Le Figaro",
-      "title": "EN DIRECT - Attaques à Cuba : La Havane dément tout contact avec Washington «avant, pendant et après» les frappes",
-      "url": "https://www.lefigaro.fr/international/en-direct-cuba-les-etats-unis-lance-une-premiere-frappe-a-la-havane-et-menacent-d-une-attaque-plus-puissante-20261228"
-    },
-    {
-      "media": "Europe 1 / AFP",
-      "title": "Frappes américaines à Cuba : Macron déplore une action « menée en violation du droit international », appelle à la « retenue »",
-      "url": "https://www.europe1.fr/politique/frappes-americaines-a-cuba-macron-deplore-une-action-menee-en-violation-du-droit-international-appelle-a-la-retenue-1264579"
-    },
-    {
-      "media": "leparisien.fr",
-      "title": "Cuba : Emmanuel Macron déplore une action américaine « menée en violation du droit international », les condamnations internationales se multiplient",
-      "url": "https://www.leparisien.fr/international/cuba-emmanuel-macron-deplore-une-action-americaine-menee-en-violation-du-droit-international-les-condamnations-internationales-se-multiplient-28-12-2026-PEKX7GUFIVEUVLKWGRXV2XSA5I.php"
-    },
-    {
-      "media": "LCP - Assemblée Nationale",
-      "title": "Cuba: Emmanuel Macron \"déplore\" une attaque américaine \"menée en violation du droit international\" | LCP - Assemblée nationale",
-      "url": "https://lcp.fr/actualites/cuba-emmanuel-macron-deplore-une-attaque-americaine-menee-en-violation-du-droit"
-    },
-    {
-      "media": "Le Figaro",
-      "title": "Attaques à Cuba : La Havane annonce la rupture de ses relations diplomatiques avec les États-Unis",
-      "url": "https://www.lefigaro.fr/international/attaques-a-cuba-la-havane-annonce-la-rupture-de-ses-relations-diplomatiques-avec-les-etats-unis-20261228"
-    },
-    {
-      "media": "Fdesouche",
-      "title": "Manlia (Mozambique) – La police annonce 34 morts et 16 disparus. L’Église locale rapporte que 34 chrétiens enlevés ont été retrouvés décapités",
-      "url": "https://www.fdesouche.com/2026/12/28/manlia-mozambique-34-chretiens-enleves-retrouves-decapites-selon-leglise-locale/"
-    },
-    {
-      "media": "Vatican News",
-      "title": "Au Mozambique, attaque djihadiste mortelle contre la communauté chrétienne de Manlia - Vatican News",
-      "url": "https://www.vaticannews.va/fr/eglise/news/2026-12/mozambique-attaque-djihadiste-contre-la-communaute-manlia.html"
-    },
-    {
-      "media": "AIM",
-      "title": "34 dead after armed raid on church in Niassa",
-      "url": "https://aimnews.org/2026/12/27/34-dead-after-armed-raid-on-church-in-niassa/"
-    },
-    {
-      "media": "Fdesouche",
-      "title": "Yaoundé – 21 morts avant le concert de Tiakola. Des rescapés disent que des militaires réclamaient jusqu’à 10 000 francs CFA en plus du billet (MàJ)",
-      "url": "https://www.fdesouche.com/2026/12/28/yaounde-21-morts-avant-le-concert-du-rappeur-francais-tiakola-les-organisateurs-interpelles-le-gouvernement-evoque-une-billetterie-parallele/"
-    },
-    {
-      "media": "Franceinfo",
-      "title": "Faux billets, argent réclamé par des militaires chargés de la sécurité… Les premiers éléments de l'enquête après la bousculade mortelle au concert de Tiakola au Cameroun – franceinfo",
-      "url": "https://www.franceinfo.fr/monde/afrique/cameroun/faux-billets-argent-reclame-par-des-militaires-charges-de-la-securite-les-premiers-elements-de-l-enquete-apres-la-bousculade-mortelle-au-concert-de-tiakola-au-cameroun_8346686.html"
+      "title": "Frappes à Cuba : Washington invoque une « menace militaire » pour justifier l’intervention américaine à l’ONU",
+      "url": "https://www.lefigaro.fr/international/frappes-a-cuba-washington-invoque-une-menace-militaire-pour-justifier-l-intervention-americaine-a-l-onu-20261229"
     },
     {
       "media": "Le Parisien",
-      "title": "21 morts et 31 blessés : ce que l’on sait du mouvement de foule en marge du concert de Tiakola au Cameroun - Le Parisien",
-      "url": "https://www.leparisien.fr/culture-loisirs/concert-de-tiakola-au-cameroun-le-bilan-du-mouvement-de-foule-salourdit-a-21-morts-et-31-blesses-27-12-2026-JULPD4LQHJECBGBCBIWOQK3VIA.php"
+      "title": "DIRECT. Frappes américaines à Cuba : le Conseil de sécurité de l’ONU se réunit en urgence",
+      "url": "https://www.leparisien.fr/international/cuba/direct-frappes-americaines-a-cuba-le-conseil-de-securite-de-lonu-se-reunit-en-urgence-ce-mardi-la-chine-condamne-un-usage-arbitraire-de-la-force-29-12-2026-WXR7RLHHWJHL7KA6DVEETE3RUU.php"
     },
     {
-      "media": "CNEWS",
-      "title": "Missile russe intercepté en Finlande : ce que révèle l'enquête",
-      "url": "https://www.cnews.fr/monde/2026-12-27/missile-russe-intercepte-en-finlande-ce-que-revele-lenquete-1979647"
+      "media": "Europe 1",
+      "title": "Le narcotrafiquant Mouez Kattoursi, libéré suite à une erreur des magistrats, a pris la fuite",
+      "url": "https://www.europe1.fr/police-justice/le-narcotrafiquant-mouez-kattoursi-libere-suite-a-une-erreur-des-magistrats-a-pris-la-fuite-1265158"
     },
     {
-      "media": "franceinfo",
-      "title": "L'engin volant abattu en Finlande était bien un missile russe Kh-101, confirme l'enquête technique",
-      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/l-engin-volant-abattu-en-finlande-etait-bien-un-missile-russe-kh-101-confirme-l-enquete-technique_8346299.html"
+      "media": "Fdesouche",
+      "title": "Condé-sur-Sarthe (61) – Libéré sous bracelet après un retard de deux jours de la cour d’appel, Mouez Kattoursi aurait pris la fuite, selon le JDD (MàJ)",
+      "url": "https://www.fdesouche.com/2026/12/16/conde-sur-sarthe-mouez-kattoursi-libere-delai-depasse/"
     },
     {
-      "media": "Franceinfo",
-      "title": "Vladimir Poutine reconnaît qu'un missile russe a bien violé l'espace aérien de la Finlande avant d'être abattu et défend la thèse d'une \"défaillance technique\" – franceinfo",
-      "url": "https://www.franceinfo.fr/monde/russie/vladimir-poutine-reconnait-qu-un-missile-russe-a-bien-viole-l-espace-aerien-de-la-finlande-avant-d-etre-abattu-et-defend-la-these-d-une-defaillance-technique_8347328.html"
+      "media": "Sud Radio",
+      "title": "La cavale du narcotrafiquant Mouez Kattoursi se poursuit",
+      "url": "https://www.sudradio.fr/societe/libere-apres-une-erreur-de-juges-un-important-narcotrafiquant-en-fuite"
+    },
+    {
+      "media": "AFP",
+      "title": "French drug trafficker on the run after court blunder",
+      "url": "https://www.afp.com/en/french-drug-trafficker-run-after-court-blunder"
+    },
+    {
+      "media": "Le Figaro",
+      "title": "La figure du grand banditisme corse Joseph Menconi abattu à Cannes",
+      "url": "https://www.lefigaro.fr/nice/la-figure-du-grand-banditisme-corse-joseph-menconi-abattu-a-cannes-20261229"
+    },
+    {
+      "media": "Europe 1",
+      "title": "Joseph Menconi, figure du grand banditisme corse, abattu au volant de sa voiture",
+      "url": "https://www.europe1.fr/faits-divers/joseph-menconi-figure-du-grand-banditisme-corse-abattu-au-volant-de-sa-voiture-1265521"
+    },
+    {
+      "media": "Le Parisien",
+      "title": "Joseph Menconi, figure du grand banditisme corse, abattu à Cannes",
+      "url": "https://www.leparisien.fr/faits-divers/joseph-menconi-figure-du-grand-banditisme-corse-abattu-a-cannes-29-12-2026-HDVDUSACMNCDHBHC6VPPM7FRGI.php"
+    },
+    {
+      "media": "Europe 1",
+      "title": "Disparition de Joy Valentin : l’autopsie confirme l’origine accidentelle de sa mort",
+      "url": "https://www.europe1.fr/police-justice/disparition-de-joy-valentin-lautopsie-confirme-lorigine-accidentelle-de-sa-mort-1265350"
+    },
+    {
+      "media": "Le Parisien",
+      "title": "Disparition de Joy Valentin : l’autopsie du corps de l’adolescente confirme une mort accidentelle",
+      "url": "https://www.leparisien.fr/faits-divers/disparition-de-joy-valentin-lautopsie-du-corps-de-ladolescente-confirme-une-mort-accidentelle-29-12-2026-Q64DDQ2SWFB3HNJ2D2L6EYBIP4.php"
     },
     {
       "media": "europe1.fr",
-      "title": "Deux morts dans l’effondrement d’un immeuble à Leverkusen",
-      "url": "https://www.europe1.fr/international/allemagne-effondrement-dun-immeuble-onze-personnes-portees-disparues-1264477"
-    },
-    {
-      "media": "Le Figaro",
-      "title": "Radomir Saičić, le nationaliste orthodoxe porté à la présidence par les étudiants serbes",
-      "url": "https://www.europe1.fr/international/serbie-le-candidat-des-etudiants-radomir-saicic-elu-president-1264342"
-    },
-    {
-      "media": "leparisien.fr",
-      "title": "Serbie : Radomir Saicic, professeur de chimie porté par les étudiants, élu président après la catastrophe de Baric",
-      "url": "https://www.leparisien.fr/international/serbie-radomir-saicic-professeur-de-chimie-porte-par-les-etudiants-elu-president-apres-la-catastrophe-de-baric-27-12-2026-JCEFJ5EEFBASNARUVGEVLDYPVU.php"
-    },
-    {
-      "media": "CNEWS",
-      "title": "Présidentielle 2027 : septennat, ordonnances... Comment David Lisnard compte gouverner la France",
-      "url": "https://www.lefigaro.fr/international/radomir-saicic-le-nationaliste-orthodoxe-porte-a-la-presidence-par-les-etudiants-serbes-20261227"
-    },
-    {
-      "media": "Gouvernement serbe / RIK",
-      "title": "RIK releases voting results from 8,195 polling stations processed",
-      "url": "https://www.srbija.gov.rs/vest/en/292587/rik-releases-voting-results-from-8195-polling-stations-processed.php"
-    },
-    {
-      "media": "Ville de Leverkusen",
-      "title": "Update Gebäudeeinsturz im Stadtteil Alkenrath: Zwei Tote geborgen | Stadt Leverkusen",
-      "url": "https://www.leverkusen.de/pressemodul/pressemitteilungen/dezember/einsturz-gebaeude-alkenrath"
-    },
-    {
-      "media": "RTS",
-      "title": "Effondrement d'un immeuble à Leverkusen : au moins deux morts | RTS",
-      "url": "https://www.rts.ch/info/monde/2026/article/effondrement-d-un-immeuble-a-leverkusen-au-moins-deux-morts-29460724.html"
-    },
-    {
-      "media": "cnews.fr",
-      "title": "Trois morts annoncés après une frappe russe à Zaporijjia",
-      "url": "https://www.cnews.fr/monde/2026-12-28/guerre-en-ukraine-trois-morts-dans-une-frappe-russe-zaporijjia-1979707"
-    },
-    {
-      "media": "Le Figaro",
-      "title": "Guerre en Ukraine : trois morts dans une frappe russe à Zaporijjia",
-      "url": "https://www.lefigaro.fr/international/guerre-en-ukraine-trois-morts-dans-une-frappe-russe-a-zaporijjia-20261228"
-    },
-    {
-      "media": "Franceinfo",
-      "title": "En Ukraine, trois morts dans une frappe russe à Zaporijjia – franceinfo",
-      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/en-ukraine-trois-morts-dans-une-frappe-russe-a-zaporijjia_8346758.html"
-    },
-    {
-      "media": "Le Figaro",
-      "title": "En Ukraine, une personne a été tuée en plein jour dans une attaque russe",
-      "url": "https://www.lefigaro.fr/international/en-ukraine-une-personne-a-ete-tuee-en-plein-jour-dans-une-attaque-russe-20261227"
+      "title": "Vigipirate reste en vigilance renforcée jusqu’à la présidentielle",
+      "url": "https://www.europe1.fr/politique/plan-vigipirate-sebastien-lecornu-maintient-les-niveaux-dalerte-jusqua-la-presidentielle-1265182"
     },
     {
       "media": "Le Parisien",
-      "title": "Guerre en Ukraine : « Une opération cruciale », Zelensky revendique une attaque inédite en Russie avec exclusivement des missiles ukrainiens - Le Parisien",
-      "url": "https://www.leparisien.fr/international/ukraine/guerre-en-ukraine-une-operation-cruciale-zelensky-revendique-une-attaque-inedite-en-russie-avec-exclusivement-des-missiles-ukrainiens-28-12-2026-2S23FVJZ5FEY3FWPB63Q2I3FJA.php"
+      "title": "Sécurité : Vigipirate, plan de défense… les niveaux d’alerte actuels « restent adaptés »",
+      "url": "https://www.leparisien.fr/societe/securite-vigipirate-plan-de-defense-les-niveaux-dalerte-actuels-restent-adaptes-et-sont-maintenus-jusqua-la-prochaine-presidentielle-29-12-2026-XMMSSI4C6ZDLVLQFJOIFVAUOIQ.php"
     },
     {
-      "media": "Franceinfo",
-      "title": "Volodymyr Zelensky affirme que l'Ukraine a frappé une usine en Russie pour la première fois avec son missile balistique FP-7 – franceinfo",
-      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/volodymyr-zelensky-affirme-que-l-ukraine-a-frappe-une-usine-en-russie-pour-la-premiere-fois-avec-son-missile-balistique-fp-7_8346053.html"
+      "media": "Sud Radio",
+      "title": "Sécurité sociale, Knafo... la mise au point du staff de Lisnard",
+      "url": "https://www.sudradio.fr/politique/securite-sociale-septennat-knafo-la-mise-au-point-du-staff-de-lisnard"
     },
     {
-      "media": "Fdesouche",
-      "title": "« L’Italie n’est plus le camp de réfugiés de l’Europe », affirme Matteo Piantedosi. Les arrivées par mer ont chuté de 52 % en un an",
-      "url": "https://www.fdesouche.com/2026/12/27/italie-piantedosi-arrivees-mer-baisse-52-immigration/"
+      "media": "Sud Radio",
+      "title": "Présidentielle 2027: \"Lisnard c'est Macron 2016 ou Zemmour 2021\"",
+      "url": "https://www.sudradio.fr/politique/presidentielle-2027-lisnard-cest-macron-2016-ou-zemmour-2021"
     },
     {
       "media": "Le Figaro",
-      "title": "Italie : à Trieste, l’afflux d’exilés tempère le bilan migratoire du gouvernement Meloni",
-      "url": "https://www.lefigaro.fr/international/italie-a-trieste-l-afflux-d-exiles-tempere-le-bilan-migratoire-du-gouvernement-meloni-20261228"
+      "title": "Présidentielle 2027 : David Lisnard veut « rétablir le septennat, renouvelable une fois »",
+      "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-david-lisnard-veut-retablir-le-septennat-renouvelable-une-fois-20261228"
     },
     {
-      "media": "AgenSIR",
-      "title": "Migranti: da inizio anno sbarcate 31.570 persone sulle nostre coste. Quasi 2.300 a dicembre - AgenSIR",
-      "url": "https://www.agensir.it/quotidiano/2026/12/24/migranti-da-inizio-anno-sbarcate-31-570-persone-sulle-nostre-coste-quasi-2-300-a-dicembre/"
+      "media": "leparisien.fr",
+      "title": "Présidentielle 2027 : l’élection « est trop importante pour que j’en sois un spectateur », affirme François Hollande",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-lelection-est-trop-importante-pour-que-jen-sois-un-spectateur-affirme-francois-hollande-29-12-2026-K22KJS2DIBF5DLSZFUBI4YBFEI.php"
     },
     {
-      "media": "Le JDD",
-      "title": "Septennat, ordonnances, voile… David Lisnard étoffe son programme pour 2027",
-      "url": "https://www.cnews.fr/france/2026-12-28/presidentielle-2027-septennat-ordonnances-comment-david-lisnard-compte-gouverner"
+      "media": "Europe 1",
+      "title": "Présidentielle 2027 : François Hollande toujours en embuscade dans cette campagne",
+      "url": "https://www.europe1.fr/politique/presidentielle-2027-francois-hollande-toujours-en-embuscade-dans-cette-campagne-1264867"
+    },
+    {
+      "media": "Le Parisien",
+      "title": "Présidentielle 2027 : Raphaël Glucksmann dépasse les 1 000 promesses de parrainages d’élus",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-raphael-glucksmann-depasse-les-1-000-promesses-de-parrainages-delus-28-12-2026-BOW4ICOSTZAU7BE5XHQACYSOTE.php"
+    },
+    {
+      "media": "Fdesouche",
+      "title": "Versailles (78) – Le décorateur du ballet peut-il être reconnu coauteur du « Boléro » de Maurice Ravel ?",
+      "url": "https://www.fdesouche.com/2026/12/28/versailles-bolero-ravel-benois-decorateur-coauteur-appel/"
+    },
+    {
+      "media": "Le Figaro",
+      "title": "Missile russe abattu en Finlande : une « violation » de l’accord frontalier, selon les deux pays",
+      "url": "https://www.lefigaro.fr/international/missile-russe-abattu-en-finlande-une-violation-de-l-accord-frontalier-selon-les-deux-pays-20261229"
+    },
+    {
+      "media": "Le Figaro",
+      "title": "Vladimir Poutine reçoit le premier ministre slovaque, la guerre en Ukraine parmi les sujets de discussions",
+      "url": "https://www.lefigaro.fr/international/vladimir-poutine-recoit-le-premier-ministre-slovaque-la-guerre-en-ukraine-parmi-les-sujets-de-discussions-20261228"
+    },
+    {
+      "media": "leparisien.fr",
+      "title": "TikTok, Instagram, YouTube… La Grèce interdit les réseaux sociaux aux moins de 15 ans à partir du 1er janvier",
+      "url": "https://www.leparisien.fr/international/tiktok-instagram-youtube-la-grece-interdit-les-reseaux-sociaux-aux-moins-de-15-ans-a-partir-du-1er-janvier-29-12-2026-FWJG7UTERJAOZJMCMZN7PCEP3A.php"
+    },
+    {
+      "media": "Euronews",
+      "title": "La Grèce appliquera dès janvier 2027 l’interdiction des réseaux sociaux pour les moins de 15 ans",
+      "url": "https://fr.euronews.com/2026/12/29/la-grece-appliquera-des-janvier-2027-linterdiction-des-reseaux-sociaux-pour-les-moins-de-1"
+    },
+    {
+      "media": "frontpopulaire.fr",
+      "title": "Vers la fin du gaz russe en Europe ?",
+      "url": "https://frontpopulaire.fr/international/contents/vers-la-fin-du-gaz-russe-en-europe_tco_32022133"
+    },
+    {
+      "media": "Les Echos",
+      "title": "L’Union européenne dit adieu au GNL russe : à quel prix ?",
+      "url": "https://www.lesechos.fr/industrie-services/energie-environnement/lunion-europeenne-dit-adieu-au-gnl-russe-a-quel-prix-2269716"
+    },
+    {
+      "media": "Le Figaro",
+      "title": "Mort d’une fillette dans un manège à La Grande-Motte : trois personnes mises en examen",
+      "url": "https://www.lefigaro.fr/marseille/mort-d-une-fillette-dans-un-manege-a-la-grande-motte-trois-personnes-mises-en-examen-des-interrogations-sur-la-ceinture-de-securite-20261229"
+    },
+    {
+      "media": "Le Parisien",
+      "title": "Accident de manège à la Grande Motte : trois personnes mises en examen pour homicide involontaire",
+      "url": "https://www.leparisien.fr/faits-divers/accident-de-manege-a-la-grande-motte-trois-personnes-mises-en-examen-apres-la-mort-dune-fillette-de-6-ans-29-12-2026-7DVJGP2YLNHJDN6SGHIKEBZE4M.php"
+    },
+    {
+      "media": "Sud Radio",
+      "title": "Le président du BHV jugé en septembre pour travail dissimulé",
+      "url": "https://www.sudradio.fr/societe/le-president-du-bhv-qui-vient-de-fermer-sera-juge-en-2027-pour-travail-dissimule"
+    },
+    {
+      "media": "Europe 1",
+      "title": "Le président du BHV, qui vient de fermer, sera jugé en 2027 pour « travail dissimulé »",
+      "url": "https://www.europe1.fr/police-justice/le-president-du-bhv-qui-vient-de-fermer-sera-juge-en-2027-pour-travail-dissimule-1265452"
+    },
+    {
+      "media": "Le Parisien",
+      "title": "Paris : le président du BHV sera jugé le 20 septembre pour « travail dissimulé »",
+      "url": "https://www.leparisien.fr/paris-75/paris-le-president-du-bhv-karl-stephane-cottendin-sera-juge-le-20-septembre-pour-travail-dissimule-29-12-2026-OTYXQLUO2VHKVNV4FYIUSSLOSE.php"
+    },
+    {
+      "media": "Boulevard Voltaire",
+      "title": "[BRÈVE] Profanation d’une église dans les Côtes-d'Armor - Boulevard Voltaire",
+      "url": "https://www.bvoltaire.fr/breve-profanation-dune-eglise-dans-les-cotes-darmor/"
+    },
+    {
+      "media": "Europe 1",
+      "title": "Deux hommes interpellés après la profanation d’une église et d’un cimetière dans les Côtes-d’Armor",
+      "url": "https://www.europe1.fr/police-justice/deux-hommes-interpelles-apres-la-profanation-dune-eglise-et-dun-cimetiere-dans-les-cotes-darmor-1265251"
     },
     {
       "media": "lejdd.fr",
-      "title": "David Lisnard propose le septennat et envisage une démission sans majorité",
-      "url": "https://www.lejdd.fr/politique/septennat-ordonnances-voile-david-lisnard-etoffe-son-programme-pour-2027-192402"
+      "title": "Deux interpellations après des dégradations à Plérin",
+      "url": "https://www.lejdd.fr/Societe/cotes-darmor-une-eglise-profanee-trois-personnes-mises-en-fuite-par-des-employes-des-pompes-funebres-192471"
     },
     {
-      "media": "leparisien.fr",
-      "title": "Présidentielle 2027 : David Lisnard se dit favorable au rétablissement du septennat, et promet de recourir « largement » aux ordonnances",
-      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-david-lisnard-se-dit-pour-retablir-le-septennat-et-promet-de-recourir-largement-aux-ordonnances-28-12-2026-YNLXBFLQNBGNRJTP4O3VVPZM7Y.php"
+      "media": "Ouest-France",
+      "title": "L’église et une tombe d’un cimetière dans les Côtes-d’Armor profanées",
+      "url": "https://www.ouest-france.fr/societe/faits-divers/ca-aurait-pu-tres-mal-finir-leglise-et-une-tombe-dun-cimetiere-dans-les-cotes-darmor-profanees-fa3b1942-036d-11f2-9efb-48a3d252f214"
     },
     {
-      "media": "LCP - Assemblée Nationale",
-      "title": "\"Moins de lois\", recours \"large\" aux ordonnances: David Lisnard précise sa vision de l'exercice du pouvoir | LCP - Assemblée nationale",
-      "url": "https://lcp.fr/actualites/moins-de-lois-recours-large-aux-ordonnances-david-lisnard-precise-sa-vision-de-l"
-    },
-    {
-      "media": "Fdesouche",
-      "title": "David Lisnard veut inscrire une « charte de l’immigration » dans le préambule de la Constitution pour fixer des quotas et revoir le regroupement familial",
-      "url": "https://www.fdesouche.com/2026/12/28/david-lisnard-charte-immigration-quotas-regroupement-familial-constitution/"
-    },
-    {
-      "media": "Le Figaro",
-      "title": "Immigration : comment fonctionne le «modèle canadien» dont David Lisnard veut s’inspirer pour la France ?",
-      "url": "https://www.lefigaro.fr/social/immigration-comment-fonctionne-le-modele-canadien-dont-david-lisnard-veut-s-inspirer-pour-la-france-20261228"
-    },
-    {
-      "media": "LCP - Assemblée Nationale",
-      "title": "Plan eau, vie chère, éducation: Teddy Riner dévoile de premières mesures lors d'un meeting en Guadeloupe | LCP - Assemblée nationale",
-      "url": "https://lcp.fr/actualites/plan-eau-vie-chere-education-teddy-riner-devoile-de-premieres-mesures-lors-d-un-meeting"
-    },
-    {
-      "media": "la1ere.franceinfo.fr",
-      "title": "Présidentielle 2027 : Teddy Riner relance sa campagne en Guadeloupe et fait de l’eau sa priorité pour le territoire - Outre-mer La 1ère",
-      "url": "https://la1ere.franceinfo.fr/guadeloupe/presidentielle-2027-teddy-riner-relance-sa-campagne-en-guadeloupeet-fait-de-l-eau-sa-priorite-pour-le-territoire-1770959.html"
-    },
-    {
-      "media": "fdesouche.com",
-      "title": "Val-de-Marne (94) – Condamné à sept ans de prison pour viol en réunion en 2008, un Marocain voit son OQTF annulée. Le tribunal ordonne au préfet de lui délivrer un titre de séjour - Fdesouche",
-      "url": "https://www.fdesouche.com/2026/12/27/val-de-marne-oqtf-annulee-viol-en-reunion-titre-sejour-melun/"
-    },
-    {
-      "media": "Justiweb",
-      "title": "Tribunal administratif de MELUN (première instance), jugement, n° 2508994, 17 décembre 2026 — Justiweb",
-      "url": "https://www.justiweb.fr/ta/TA77_DTA_2508994_20261217"
-    },
-    {
-      "media": "fdesouche.com",
-      "title": "Montreuil (93) – La justice annule l’OQTF d’un Ivoirien condamné pour non-assistance à un mineur en danger et ordonne la délivrance d’un titre de séjour - Fdesouche",
-      "url": "https://www.fdesouche.com/2026/12/27/montreuil-oqtf-ivoirien-non-assistance-mineur-titre-sejour/"
-    },
-    {
-      "media": "opendata.justice-administrative.fr",
-      "title": "Données ouvertes (Open Data) | Justice administrative",
-      "url": "https://opendata.justice-administrative.fr/recherche/shareFile/TA93/DTA_2502589_20261218"
-    },
-    {
-      "media": "cnews.fr",
-      "title": "Le Japon exécute deux condamnés à mort",
-      "url": "https://www.cnews.fr/monde/2026-12-28/japon-deux-prisonniers-condamnes-mort-executes-par-pendaison-1979689"
-    },
-    {
-      "media": "Franceinfo",
-      "title": "Le Japon exécute par pendaison deux condamnés à mort – franceinfo",
-      "url": "https://www.franceinfo.fr/monde/japon/le-japon-execute-par-pendaison-deux-condamnes-a-mort_8346638.html"
-    },
-    {
-      "media": "Le Figaro",
-      "title": "Japon: le meurtrier de 19 handicapés mentaux exécuté par pendaison",
-      "url": "https://www.lefigaro.fr/international/japon-le-meurtrier-de-19-handicapes-mentaux-execute-par-pendaison-20261228"
-    },
-    {
-      "media": "fdesouche.com",
-      "title": "Pluralisme sur France Télévisions et Radio France – Pourquoi le Conseil d’État a jugé cinq jours d’écoute insuffisants - Fdesouche",
-      "url": "https://www.fdesouche.com/2026/12/28/pluralisme-france-televisions-radio-france-conseil-etat-cinq-jours-ecoute/"
-    },
-    {
-      "media": "Conseil d’État",
-      "title": "Décision n° 505081 - Conseil d'État",
-      "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-12-24/505081"
-    },
-    {
-      "media": "europe1.fr",
-      "title": "Un corps retrouvé à Bauzemont est très probablement celui de Joy Valentin",
-      "url": "https://www.europe1.fr/faits-divers/disparition-de-joy-en-meurthe-et-moselle-un-corps-a-ete-retrouve-annonce-une-source-proche-de-lenquete-1264576"
-    },
-    {
-      "media": "Le Parisien / AFP",
-      "title": "Disparition de Joy en Meurthe-et-Moselle : le corps retrouvé est « à 99 % » celui de l’adolescente, la thèse accidentelle privilégiée",
-      "url": "https://www.leparisien.fr/faits-divers/disparition-de-joy-valentin-15-ans-en-meurthe-et-moselle-un-corps-a-ete-retrouve-28-12-2026-TOUPAQU2RNGYZN7O3JNZPX6IBM.php"
-    },
-    {
-      "media": "Sud Radio",
-      "title": "Disparition de Joy Valentin : le corps repêché est « très probablement » celui de l’adolescente",
-      "url": "https://www.sudradio.fr/sud-radio/disparition-de-joy-valentin-le-corps-repeche-est-tres-probablement-celui-de-ladolescente"
-    },
-    {
-      "media": "Fdesouche",
-      "title": "Bauzemont (54) – Un corps retrouvé au cours des recherches de Joy Valentin, 15 ans (MàJ)",
-      "url": "https://www.fdesouche.com/2026/12/26/bauzemont-joy-valentin-15-ans-avis-de-recherche-national/"
-    },
-    {
-      "media": "CNEWS",
-      "title": "Trafic de drogues : un laboratoire démantelé en Eure-et-Loir, trois personnes mises en examen",
-      "url": "https://www.cnews.fr/france/2026-12-27/trafic-de-drogues-un-laboratoire-demantele-en-eure-et-loir-trois-personnes-mises"
-    },
-    {
-      "media": "leparisien.fr",
-      "title": "Nogent-le-Roi : des voisins se plaignent du bruit, les gendarmes découvrent un laboratoire clandestin de drogue",
-      "url": "https://www.leparisien.fr/faits-divers/nogent-le-roi-des-voisins-se-plaignent-du-bruit-les-gendarmes-decouvrent-un-laboratoire-clandestin-de-drogue-27-12-2026-NYJ77Q7UYNHLFN5EMBKMABL5VM.php"
-    },
-    {
-      "media": "Fdesouche",
-      "title": "Nogent-le-Roi (28) – Appelés pour du tapage, les gendarmes découvrent plus de 420 kg de drogue dans un pavillon, dont 20 kg d’héroïne",
-      "url": "https://www.fdesouche.com/2026/12/28/nogent-le-roi-tapage-pavillon-420-kg-drogue-heroine/"
-    },
-    {
-      "media": "CNEWS",
-      "title": "Un nouveau foyer de grippe aviaire détecté dans les Deux-Sèvres, la France perd son « statut indemne »",
-      "url": "https://www.cnews.fr/france/2026-12-28/un-nouveau-foyer-de-grippe-aviaire-detecte-dans-les-deux-sevres-la-france-perd"
-    },
-    {
-      "media": "france3-regions.franceinfo.fr",
-      "title": "420 kilos de drogue retrouvés dans un laboratoire clandestin de fabrication de stupéfiants, trois personnes mises en examen",
-      "url": "https://france3-regions.franceinfo.fr/centre-val-de-loire/eure-et-loir/420-kilos-de-drogue-retrouves-dans-un-laboratoire-clandestin-de-fabrication-de-stupefiants-trois-personnes-mises-en-examen-3472433.html"
-    },
-    {
-      "media": "leparisien.fr",
-      "title": "« J’ai vu des mamans quitter le parc en pleurs » : à La Grande-Motte, le choc après l’accident de manège qui a tué une enfant de 6 ans",
-      "url": "https://www.leparisien.fr/faits-divers/jai-vu-des-mamans-quitter-le-parc-en-pleurs-a-la-grande-motte-le-choc-apres-laccident-de-manege-qui-a-tue-une-enfant-de-six-ans-27-12-2026-2ID6LBEMGFH6DDM3IKCLZWF7BA.php"
-    },
-    {
-      "media": "CNEWS",
-      "title": "Après la mort d’une fillette à La Grande-Motte, comment les manèges sont-ils contrôlés ?",
-      "url": "https://www.cnews.fr/france/2026-12-28/mort-dune-fillette-la-grande-motte-comment-les-maneges-sont-ils-controles-1979947"
-    },
-    {
-      "media": "Le Figaro",
-      "title": "À La Grande-Motte, l’effroi et les interrogations après la mort tragique d’une fillette de 7 ans dans un manège",
-      "url": "https://www.lefigaro.fr/marseille/a-la-grande-motte-l-effroi-et-les-interrogations-apres-la-mort-tragique-d-une-fillette-de-7-ans-dans-un-manege-20261228"
-    },
-    {
-      "media": "Le Figaro / AFP",
-      "title": "Hérault : une fillette de six ans meurt dans un accident de manège à La Grande-Motte",
-      "url": "https://www.lefigaro.fr/faits-divers/herault-une-fillette-de-six-ans-meurt-dans-un-accident-de-manege-a-la-grande-motte-20261227"
-    },
-    {
-      "media": "Le Parisien",
-      "title": "Hérault : une petite fille de six ans meurt après un accident de manège au marché de Noël de La Grande-Motte - Le Parisien",
-      "url": "https://www.leparisien.fr/faits-divers/herault-une-petite-fille-de-6-ans-meurt-apres-un-accident-de-manege-au-marche-de-noel-de-la-grande-motte-27-12-2026-AE2D5NYNG5C4HKKXOFL2BZL2BE.php"
-    },
-    {
-      "media": "France 3",
-      "title": "Mort d'une fillette de 7 ans après un accident de manège : deux personnes en garde à vue, la sécurité en question",
-      "url": "https://france3-regions.franceinfo.fr/occitanie/herault/grande-motte/mort-d-une-fillette-de-7-ans-apres-un-accident-de-manege-deux-personnes-en-garde-a-vue-la-securite-en-question-3472244.html"
-    },
-    {
-      "media": "Le Parisien / AFP",
-      "title": "« Les gens se servent et s’en vont sans payer » : le BHV contraint de fermer définitivement plus tôt que prévu pour « raisons de sécurité »",
-      "url": "https://www.leparisien.fr/paris-75/les-gens-se-servent-et-sen-vont-sans-payer-le-bhv-contraint-de-fermer-definitivement-plus-tot-que-prevu-pour-des-raisons-de-securite-27-12-2026-AN3TBA2C3JDUNHTPYZPJ4S4PNQ.php"
-    },
-    {
-      "media": "Fdesouche",
-      "title": "Paris : des scènes de \"vols\" et de \"pillage\" ont eu lieu aujourd'hui au BHV Marais. Les forces de l'ordre ont dû intervenir pour protéger les salariés ; le magasin contraint de fermer définitivement ses portes plus tôt que prévu",
-      "url": "https://www.fdesouche.com/2026/12/27/paris-des-scenes-de-vols-et-de-pillage-ont-eu-lieu-aujourdhui-au-bhv-marais-les-forces-de-lordre-ont-du-intervenir-pour-proteger-les-salaries-le-magasin-contraint-de-fermer-definitive/"
-    },
-    {
-      "media": "Sud Radio",
-      "title": "Le BHV Marais ferme après 170 ans, faute d'offre de reprise ...",
-      "url": "https://www.sudradio.fr/societe/cest-terrible-pour-la-vie-du-quartier-le-rideau-se-ferme-sur-le-bhv-emblematique-grand-magasin-parisien"
-    },
-    {
-      "media": "Le Figaro",
-      "title": "L’emblématique BHV ferme définitivement ses portes ce dimanche",
-      "url": "https://www.lefigaro.fr/actualite-france/l-emblematique-bhv-ferme-definitivement-ses-portes-ce-dimanche-20261227"
+      "media": "LCP",
+      "title": "Fiscalité sur les indemnités de licenciement, énergie solaire, « taxe lapin »…",
+      "url": "https://lcp.fr/actualites/fiscalite-sur-les-indemnites-de-licenciement-energie-solaire-taxe-lapin-le-conseil"
     },
     {
       "media": "Le Figaro",
@@ -1604,98 +1402,180 @@
       "url": "https://www.lefigaro.fr/flash-eco/budget-2027-le-conseil-constitutionnel-devrait-rendre-ses-decisions-mercredi-20261228"
     },
     {
-      "media": "Le Parisien",
-      "title": "Budgets 2027 : les députés RN saisissent à leur tour le Conseil constitutionnel - Le Parisien",
-      "url": "https://www.leparisien.fr/politique/budgets-2027-les-deputes-rn-saisissent-a-leur-tour-le-conseil-constitutionnel-23-12-2026-GGTQRELS5ZBB3DDRBJRB4XLZ6I.php"
+      "media": "Sud Radio",
+      "title": "80.000 étudiants pourraient perdre leurs aides au logement",
+      "url": "https://www.sudradio.fr/societe/recentrage-des-apl-150-000-etudiants-concernes-par-le-durcissement-des-regles"
+    },
+    {
+      "media": "LCP - Assemblée Nationale",
+      "title": "Budget 2027: environ 80.000 étudiants ne devraient plus toucher d'aides au logement | LCP - Assemblée nationale",
+      "url": "https://lcp.fr/actualites/budget-2027-environ-80000-etudiants-ne-devraient-plus-toucher-d-aides-au-logement-447433"
+    },
+    {
+      "media": "Le Figaro Immobilier",
+      "title": "APL ou avantage fiscal : ce casse-tête qui attend 150 000 étudiants et leurs parents en 2027",
+      "url": "https://immobilier.lefigaro.fr/article/apl-ou-avantage-fiscal-ce-casse-tete-qui-attend-150-000-etudiants-et-leurs-parents-en-2027-20261229"
+    },
+    {
+      "media": "Franceinfo",
+      "title": "Avec l’adoption du budget, des étudiants vont devoir choisir entre les aides au logement ou un avantage fiscal",
+      "url": "https://www.franceinfo.fr/societe/education/avec-l-adoption-du-budget-173-000-etudiants-vont-devoir-choisir-entre-les-aides-au-logement-ou-un-avantage-fiscal-pour-leurs-parents-a-la-rentree-2027_8347499.html"
+    },
+    {
+      "media": "Franceinfo",
+      "title": "En 2027, 900 suppressions de postes annoncées à France Travail, les syndicats inquiets",
+      "url": "https://www.franceinfo.fr/economie/emploi/en-2027-900-suppressions-de-postes-annoncees-a-france-travail-les-syndicats-inquiets_8338844.html"
+    },
+    {
+      "media": "Le Figaro",
+      "title": "Face aux camions qui « embolisent, polluent et abîment les routes », l’Alsace va taxer les poids lourds au 1er janvier",
+      "url": "https://www.lefigaro.fr/conjoncture/face-aux-camions-qui-embolisent-polluent-et-abiment-les-routes-l-alsace-va-taxer-les-poids-lourds-au-1er-janvier-20261228"
+    },
+    {
+      "media": "lejdd.fr",
+      "title": "Le calcul du DPE évolue pour les logements chauffés à l’électricité",
+      "url": "https://www.lejdd.fr/Societe/passoires-thermiques-votre-logement-va-t-il-gagner-des-lettres-au-dpe-en-2027-grace-a-la-reforme-192486"
+    },
+    {
+      "media": "Service Public",
+      "title": "Nouveau calcul du DPE : votre logement est-il concerné ?",
+      "url": "https://www.service-public.gouv.fr/particuliers/actualites/A18446"
+    },
+    {
+      "media": "lemediaen442.fr",
+      "title": "Le timbre vert passe à 1,67 euro en janvier",
+      "url": "https://lemediaen442.fr/la-poste-augmente-le-prix-du-timbre-de-pres-de-10-pour-vous-aider-a-ne-plus-envoyer-de-courrier/"
+    },
+    {
+      "media": "Service Public",
+      "title": "Quels tarifs pour les timbres et les colis en 2027 ?",
+      "url": "https://www.service-public.gouv.fr/particuliers/actualites/A17915"
+    },
+    {
+      "media": "lemediaen442.fr",
+      "title": "Quatre communes du Puy-de-Dôme cessent d’accepter les chèques",
+      "url": "https://lemediaen442.fr/la-disparition-du-cheque-saccelere-quatre-communes-francaises-decident-de-ne-plus-laccepter-des-janvier/"
+    },
+    {
+      "media": "TF1 Info",
+      "title": "Dans ces communes, le paiement par chèque sera impossible dès le 1er janvier",
+      "url": "https://www.tf1info.fr/conso-argent/reportage-a-viscomtat-dans-le-puy-de-dome-dans-ces-communes-le-paiement-par-cheque-sera-impossible-des-le-1-janvier-2485403.html"
+    },
+    {
+      "media": "01net.com",
+      "title": "Le ministère de l’Intérieur victime d’une cyberattaque : la DGSI enquête sur une possible ingérence étrangère",
+      "url": "https://www.01net.com/actualites/le-ministere-de-linterieur-victime-dune-cyberattaque-la-dgsi-enquete-sur-une-possible-ingerence-etrangere.html"
+    },
+    {
+      "media": "Le Figaro",
+      "title": "Bercy annonce un « vol de données » après une « intrusion » sur le site de consultation du cadastre",
+      "url": "https://www.lefigaro.fr/secteur/high-tech/bercy-annonce-un-vol-de-donnees-apres-une-intrusion-sur-le-site-de-consultation-du-cadastre-20261228"
     },
     {
       "media": "Le Parisien",
-      "title": "Paracétamol made in France : l’État dévoile la date de la relocalisation effective de la production - Le Parisien",
-      "url": "https://www.leparisien.fr/economie/paracetamol-made-in-france-letat-devoile-la-date-de-la-relocalisation-effective-de-la-production-28-12-2026-4FK3IWEFR5EXJIO7RKY7L7ZHSA.php"
+      "title": "La Direction générale des finances publiques à nouveau ciblée par une cyberattaque",
+      "url": "https://www.leparisien.fr/high-tech/la-direction-generale-des-finances-publiques-a-nouveau-ciblee-par-une-cyberattaque-une-plainte-bientot-deposee-28-12-2026-TI6JOOZRYFAGPDGGV6XZ47ABDI.php"
+    },
+    {
+      "media": "Le Figaro",
+      "title": "Cyberattaque : les données personnelles des abonnés de Canal+ compromises après un « incident de sécurité »",
+      "url": "https://www.lefigaro.fr/secteur/high-tech/cyberattaque-les-donnees-personnelles-des-abonnes-de-canal-compromises-apres-un-incident-de-securite-visant-un-prestataire-de-la-chaine-20261229"
+    },
+    {
+      "media": "Le Parisien",
+      "title": "Canal+ annonce avoir été la cible d’une cyberattaque, certaines données des utilisateurs dérobées",
+      "url": "https://www.leparisien.fr/high-tech/canal-annonce-avoir-ete-la-cible-dune-cyberattaque-certaines-donnees-des-utilisateurs-derobees-29-12-2026-NZAU4D3TE5DOFINMD76BKHXY2I.php"
+    },
+    {
+      "media": "Europe 1",
+      "title": "Panne sur l’ISS : une troisième sortie spatiale nécessaire pour achever les réparations",
+      "url": "https://www.europe1.fr/technologies/panne-sur-liss-une-troisieme-sortie-spatiale-necessaire-pour-achever-les-reparations-1265446"
     },
     {
       "media": "Sud Radio",
-      "title": "Paracétamol : la France reprend la main face à l'Asie",
-      "url": "https://www.sudradio.fr/economie/paracetamol-apres-20-ans-de-dependance-a-lasie-la-france-reprend-la-main"
+      "title": "Le Paracétamol de retour en France mais l'Asie reste leader",
+      "url": "https://www.sudradio.fr/sud-radio/malgre-le-retour-du-paracetamol-en-france-lasie-reste-leader"
     },
     {
-      "media": "europe1.fr",
-      "title": "Les premières boîtes de paracétamol fabriqué en France attendues en juillet",
-      "url": "https://www.europe1.fr/sante/paracetamol-le-made-in-france-en-pharmacie-des-juillet-sans-hausse-pour-le-patient-1264657"
-    },
-    {
-      "media": "Sud Radio",
-      "title": "paracétamol français : les boîtes arrivent en juillet 2027",
-      "url": "https://www.sudradio.fr/societe/paracetamol-le-made-in-france-en-pharmacie-des-juillet-sans-hausse-pour-le-patient"
+      "media": "Le Figaro",
+      "title": "Paracétamol « made in France » : les premières boîtes arriveront dans les pharmacies dès juillet",
+      "url": "https://www.lefigaro.fr/societes/paracetamol-made-in-france-les-premieres-boites-arriveront-dans-les-pharmacies-des-juillet-20261228"
     },
     {
       "media": "Ministère des Finances",
-      "title": "Accord sur le paracétamol : d’ici 2028, 80 % du paracétamol vendu en France contiendra un principe actif produit sur le territoire national – Presse – Ministère des Finances",
+      "title": "Accord sur le paracétamol : d’ici 2028, 80 % du paracétamol vendu en France contiendra un principe actif produit sur le territoire national",
       "url": "https://presse.economie.gouv.fr/accord-sur-le-paracetamol-dici-2028-80-du-paracetamol-vendu-en-france-contiendra-un-principe-actif-produit-sur-le-territoire-national/"
     },
     {
-      "media": "CNEWS",
-      "title": "Impôts : êtes-vous concerné par le dernier prélèvement du fisc ce lundi ?",
-      "url": "https://www.cnews.fr/france/2026-12-28/impots-etes-vous-concerne-par-le-dernier-prelevement-du-fisc-ce-lundi-1979188"
+      "media": "Institut de sciences sociales économiques et politiques",
+      "title": "Dons - Institut de sciences sociales économiques et politiques",
+      "url": "https://issep.com/dons/"
     },
     {
-      "media": "europe1.fr",
-      "title": "L’Alsace doit appliquer le R-Pass aux poids lourds le 1er janvier",
-      "url": "https://www.europe1.fr/societe/lalsace-va-taxer-les-poids-lourds-au-1er-janvier-1264489"
+      "media": "Le Parisien",
+      "title": "Un nouveau foyer de grippe aviaire détecté, 20 000 volailles euthanasiées",
+      "url": "https://www.leparisien.fr/societe/sante/on-espere-quil-ny-aura-pas-dautres-cas-un-nouveau-foyer-de-grippe-aviaire-detecte-la-france-perd-son-statut-indemne-28-12-2026-IDAUTADVOVBGFCLLZG4UYKZNWY.php"
     },
     {
-      "media": "europe1.fr",
-      "title": "L’Alsace doit appliquer le R-Pass aux poids lourds le 1er janvier",
-      "url": "https://www.europe1.fr/societe/poids-lourds-quest-ce-que-le-r-pass-cette-taxe-qui-risque-de-faire-grincer-les-dents-des-routiers-1264819"
-    },
-    {
-      "media": "Franceinfo / AFP",
-      "title": "L’Alsace va taxer les poids lourds à partir du 1er janvier",
-      "url": "https://www.franceinfo.fr/france/grand-est/bas-rhin/l-alsace-va-taxer-les-poids-lourds-a-partir-du-1er-janvier_8346845.html"
-    },
-    {
-      "media": "Collectivité européenne d’Alsace",
-      "title": "Taxe poids lourds : point sur la mise en place du R-PASS",
-      "url": "https://www.alsace.eu/actualites/taxe-poids-lourds-point-sur-mise-en-place-r-pass/"
-    },
-    {
-      "media": "Franceinfo",
-      "title": "Un nouveau foyer de grippe aviaire détecté dans un élevage des Deux-Sèvres – franceinfo",
-      "url": "https://www.franceinfo.fr/sante/maladie/grippe-aviaire/un-nouveau-foyer-de-grippe-aviaire-detecte-dans-un-elevage-des-deux-sevres_8345996.html"
+      "media": "Ministère de l’Agriculture",
+      "title": "Influenza aviaire : la situation en France",
+      "url": "https://agriculture.gouv.fr/influenza-aviaire-la-situation-en-france"
     },
     {
       "media": "Sud Radio",
-      "title": "Mistral incident de sécurité : l’entreprise révoque les ...",
-      "url": "https://www.sudradio.fr/societe/incident-de-securite-en-novembre-chez-mistral-qui-a-depuis-renforce-sa-plateforme"
+      "title": "Les agriculteurs pointent du doigt « une sorte de mafia » des pays de l’Est",
+      "url": "https://www.sudradio.fr/sud-radio/les-agriculteurs-pointent-du-doigt-une-sorte-de-mafia-des-pays-de-lest"
     },
     {
-      "media": "Franceinfo",
-      "title": "Mistral AI confirme avoir été victime d’une cyberattaque, avec des intrusions dans certains de ses espaces de travail",
-      "url": "https://www.afd.fr/fr/projets/voix-de-la-migration"
+      "media": "CNEWS",
+      "title": "Blocus des lycées : attention à ce qui va changer pour les conseils de discipline",
+      "url": "https://www.cnews.fr/france/2026-12-29/blocus-des-lycees-attention-ce-qui-va-changer-pour-les-conseils-de-discipline"
     },
     {
-      "media": "medias-presse.info",
-      "title": "MPI relaie exceptionnellement l'appel du maire de Domrémy à sauver le village de sainte Jeanne d’Arc, en grande difficulté financière.",
-      "url": "https://www.medias-presse.info/sauver-domremy-lmpi-relaie-exceptionnellement-lappel-du/255832/"
+      "media": "europe1.fr",
+      "title": "Les académies pourront engager des procédures disciplinaires au lycée",
+      "url": "https://www.europe1.fr/societe/au-lycee-les-conseils-de-discipline-peuvent-desormais-etre-engages-par-lacademie-1265164"
     },
     {
-      "media": "Le JDD",
-      "title": "Domrémy : le maire lance un appel pour sauver le village natal de Jeanne d’Arc",
-      "url": "https://www.lejdd.fr/Societe/domremy-le-maire-lance-un-appel-pour-sauver-le-village-natal-de-jeanne-darc-192303"
+      "media": "Le Figaro",
+      "title": "Les académies pourront désormais prendre l’initiative de convoquer des conseils de discipline dans les lycées",
+      "url": "https://www.lefigaro.fr/actualite-france/les-academies-pourront-desormais-prendre-l-initiative-de-convoquer-des-conseils-de-discipline-dans-les-lycees-20261229"
+    },
+    {
+      "media": "LCP - Assemblée Nationale",
+      "title": "L'expiration des cartes papier d'invalidité finalement repoussée à 2032 | LCP - Assemblée nationale",
+      "url": "https://lcp.fr/actualites/l-expiration-des-cartes-papier-d-invalidite-finalement-repoussee-a-2032-447432"
+    },
+    {
+      "media": "Ministère de la Transition écologique",
+      "title": "Anciennes cartes d’invalidité, de priorité et de stationnement : le Gouvernement prend des mesures pour éviter toute rupture de droits au 1er janvier 2027",
+      "url": "https://officially.news/p/01a2c26e-48ce-7f59-8fec-08f80d52f536"
+    },
+    {
+      "media": "Fdesouche",
+      "title": "Morbihan (56) – Après Noël chez sa tante, le garçon de 9 ans dont le placement avait suscité des blocages a regagné son foyer de l’ASE (MàJ)",
+      "url": "https://www.fdesouche.com/2026/12/18/baud-morbihan-gendarmerie-prise-pour-cible-un-gendarme-blesse-rn24/"
+    },
+    {
+      "media": "Ouest-France",
+      "title": "Enfant de la communauté des gens du voyage du Morbihan placé : le garçon est revenu au foyer de l’ASE après avoir passé Noël chez sa tante",
+      "url": "https://www.ouest-france.fr/societe/justice/enfant-de-la-communaute-des-gens-du-voyage-place-dans-le-morbihan-le-garcon-est-revenu-au-foyer-de-lase-apres-noel-passe-chez-sa-tante-6573e90a-02d8-11f2-a58a-82dd8596aa49"
+    },
+    {
+      "media": "leparisien.fr",
+      "title": "Le plus haut phare d’Europe paré de lumière pour la fin de l’année",
+      "url": "https://www.leparisien.fr/finistere-29/le-plus-haut-phare-deurope-pare-de-lumiere-pour-la-fin-de-lannee-29-12-2026-VI6IHN5VL5CRLBI7K3IOAQDCXI.php"
+    },
+    {
+      "media": "Le Télégramme",
+      "title": "Plouguerneau. Un Noël extra à Plouguerneau : illuminations du phare de l’Île Vierge",
+      "url": "https://www.letelegramme.fr/agenda/spectacles/finistere/plouguerneau-29880/un-noel-extra-a-plouguerneau-illuminations-du-phare-de-l-ile-vierge-3721020.php"
     }
   ],
   "sourcesAccounts": [
     {
-      "name": "Le Figaro",
-      "url": "https://x.com/Le_Figaro"
-    },
-    {
-      "name": "Le Parisien | politique",
-      "url": "https://x.com/leparisien_pol"
-    },
-    {
-      "name": "Le Point",
-      "url": "https://x.com/LePoint"
+      "name": "Sud Radio",
+      "url": "https://x.com/SudRadio"
     },
     {
       "name": "Le Parisien",
@@ -1714,16 +1594,44 @@
       "url": "https://x.com/Europe1"
     },
     {
-      "name": "LCP",
-      "url": "https://x.com/LCP"
+      "name": "Le Figaro",
+      "url": "https://x.com/Le_Figaro"
+    },
+    {
+      "name": "Fdesouche.com",
+      "url": "https://x.com/F_Desouche"
+    },
+    {
+      "name": "Le Point",
+      "url": "https://x.com/LePoint"
+    },
+    {
+      "name": "Le Crayon",
+      "url": "https://x.com/lecrayonmedia"
     },
     {
       "name": "CNEWS",
       "url": "https://x.com/CNEWS"
     },
     {
-      "name": "Fdesouche.com",
-      "url": "https://x.com/F_Desouche"
+      "name": "Gouvernement",
+      "url": "https://x.com/gouvernementFR"
+    },
+    {
+      "name": "Valeurs actuelles",
+      "url": "https://x.com/Valeurs"
+    },
+    {
+      "name": "Le Parisien | politique",
+      "url": "https://x.com/leparisien_pol"
+    },
+    {
+      "name": "Le Rempart",
+      "url": "https://x.com/rempart_media"
+    },
+    {
+      "name": "Tribune Populaire🌐",
+      "url": "https://x.com/TribunePop23"
     },
     {
       "name": "ThinkerView",
@@ -1734,32 +1642,32 @@
       "url": "https://x.com/tvlofficiel"
     },
     {
+      "name": "Reprenons le contrôle !",
+      "url": "https://x.com/RLC_officiel"
+    },
+    {
+      "name": "Jon De Lorraine",
+      "url": "https://x.com/jon_delorraine"
+    },
+    {
+      "name": "Boulevard Voltaire",
+      "url": "https://x.com/BVoltaire"
+    },
+    {
       "name": "Le JDD",
       "url": "https://x.com/leJDD"
     },
     {
-      "name": "Jean-Yves Le Gallou",
-      "url": "https://x.com/jylgallou"
+      "name": "LCP",
+      "url": "https://x.com/LCP"
     },
     {
-      "name": "Sud Radio",
-      "url": "https://x.com/SudRadio"
+      "name": "Le Média en 4⃣-4⃣-2⃣",
+      "url": "https://x.com/LeMediaEn442"
     },
     {
-      "name": "Conseil constit",
-      "url": "https://x.com/Conseil_constit"
-    },
-    {
-      "name": "Médias-Presse-Info",
-      "url": "https://x.com/InfoMdia"
-    },
-    {
-      "name": "Eric Zemmour",
-      "url": "https://x.com/ZemmourEric"
-    },
-    {
-      "name": "RECONQUÊTE !",
-      "url": "https://x.com/Reconquete_off"
+      "name": "ISSEP",
+      "url": "https://x.com/ISSEP_France"
     }
   ]
 }
