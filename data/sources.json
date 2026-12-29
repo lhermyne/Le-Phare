@@ -3,9 +3,9 @@
   "edition": 8,
   "period_start": "2026-12-28T19:00:00.000Z",
   "period_end": "2026-12-29T07:00:00.000Z",
-  "generated_at": "2026-12-29T04:31:01.565Z",
-  "coverage": "Publications non couvertes du 29/12 de 05 h 31 à 08 h 00.",
-  "post_count": 219,
+  "generated_at": "2026-12-29T05:01:01.604Z",
+  "coverage": "Publications non couvertes du 29/12 de 06 h 01 à 08 h 00.",
+  "post_count": 224,
   "entries": [
     {
       "number": 1358,
@@ -3058,7 +3058,15 @@
           "role": "publication"
         }
       ],
-      "articles": []
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/international/etats-unis/la-havane-est-loin-de-disposer-des-memes-ressources-que-teheran-le-secteur-petrolier-doute-des-justifications-de-donald-trump-29-12-2026-JWDKHWJB7VAJBNLQODB2YFFO6U.php",
+          "media": "leparisien.fr",
+          "title": "« La Havane est loin de disposer des mêmes ressources que Téhéran » : le secteur pétrolier doute des justifications de Donald Trump",
+          "description": "Selon le président américain, La Havane aurait « probablement cherché » tôt ou tard à utiliser ses armes pour attaquer des navires et pertur",
+          "published_at": "2026-12-29T04:10:00+01:00"
+        }
+      ]
     },
     {
       "number": 36,
@@ -3119,6 +3127,72 @@
           "account": "Le Parisien",
           "published_at": "2026-12-29 05:23",
           "url": "https://x.com/le_Parisien/status/2137766438379384899",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 44,
+      "aliases": [
+        44
+      ],
+      "source_count": 1,
+      "story": 44,
+      "posts": [
+        {
+          "account": "Fdesouche.com",
+          "published_at": "2026-12-29 05:58",
+          "url": "https://x.com/F_Desouche/status/2137775286682845539",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.tps.ca/media-centre/news-releases/67683/",
+          "media": "tps.ca",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 42,
+      "aliases": [
+        42,
+        45
+      ],
+      "source_count": 1,
+      "story": 42,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-29 05:48",
+          "url": "https://x.com/le_Parisien/status/2137772703230652893",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2026-12-29 05:58",
+          "url": "https://x.com/leparisien_pol/status/2137775289199477092",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 46,
+      "aliases": [
+        46
+      ],
+      "source_count": 1,
+      "story": 46,
+      "posts": [
+        {
+          "account": "Causeur.fr",
+          "published_at": "2026-12-29 06:00",
+          "url": "https://x.com/Causeur/status/2137775741139874172",
           "role": "publication"
         }
       ],
@@ -3998,6 +4072,23 @@
           "account": "Ni Oubli Ni Pardon",
           "published_at": "2026-12-29 05:15",
           "url": "https://x.com/NiONiPardon/status/2137764307559416010",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 43,
+      "aliases": [
+        43
+      ],
+      "source_count": 1,
+      "story": 43,
+      "posts": [
+        {
+          "account": "Ni Oubli Ni Pardon",
+          "published_at": "2026-12-29 05:49",
+          "url": "https://x.com/NiONiPardon/status/2137772926363394226",
           "role": "publication"
         }
       ],
