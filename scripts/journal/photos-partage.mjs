@@ -1,6 +1,6 @@
-import {mkdirSync, readFileSync, writeFileSync} from 'node:fs';
+import {copyFileSync, mkdirSync, readFileSync, writeFileSync} from 'node:fs';
 import {createHash} from 'node:crypto';
-import {articleHtml, imageMetadata, downloadPhoto} from './illustrer.mjs';
+import {leadForEdition, articleHtml, imageMetadata, downloadPhoto} from './illustrer.mjs';
 import {develop} from './similigravure.mjs';
 
 const folder = 'site/photos';
@@ -20,10 +20,10 @@ async function prepare(url) {
 
   const bytes = await downloadPhoto(photo.src);
   const name = createHash('sha256').update(bytes).digest('hex').slice(0, 24) + '.webp';
-  await develop(bytes, undefined, folder + '/' + name);
+  const print = await develop(bytes, undefined, folder + '/' + name);
   catalog.set(url, name);
   writeFileSync(folder + '/index.json', JSON.stringify(Object.fromEntries(catalog)));
-  return name;
+  return {name, print, photo};
 }
 
 /** Essaie les médias cités dans leur ordre de présentation. */
@@ -35,13 +35,29 @@ async function illustrate(topic) {
     if (!attempts.has(source.url)) {
       attempts.set(source.url, prepare(source.url).catch(() => null));
     }
-    if (await attempts.get(source.url)) return true;
+    const result = await attempts.get(source.url);
+    if (result) return {...result, source};
   }
   return false;
 }
 
 const base = read('brief');
 const update = read('update');
+const lead = leadForEdition(base, update);
+
+/** Réutilise le tirage du partage si la première recherche de une a échoué. */
+function completeLead(result) {
+  const current = read('une');
+  if (current.image?.print && current.topicId === lead.topic.id &&
+      current.date === lead.date && current.edition === lead.edition) return;
+
+  const {name, print, photo, source} = result;
+  copyFileSync(folder + '/' + name, 'site/une.webp');
+  const image = {...photo, print, sourceUrl: source.url, source: source.label};
+  const record = {date: lead.date, edition: lead.edition, topicId: lead.topic.id, image};
+  writeFileSync('site/une.json', JSON.stringify(record, null, 2));
+}
+
 const sections = [...base.sections];
 if (update.edition === 8 && update.baseDate === base.date) {
   sections.unshift(...update.sections);
@@ -55,7 +71,12 @@ writeFileSync(folder + '/index.json', '{}');
 
 async function worker() {
   while (queue.length) {
-    if (await illustrate(queue.shift())) found++;
+    const topic = queue.shift();
+    const result = await illustrate(topic);
+    if (!result) continue;
+
+    found++;
+    if (topic.id === lead.topic?.id) completeLead(result);
   }
 }
 
