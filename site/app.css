@@ -627,7 +627,7 @@ body article .tools-share{
 body article .tools-share:hover{color:var(--red)}
 body main article .actions {
   display:grid;
-  grid-template-columns:auto minmax(36px,1fr) auto;
+  grid-template-columns:minmax(0,max-content) minmax(36px,1fr) max-content;
   align-items:center;
   gap:0;
 }
