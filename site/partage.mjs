@@ -387,6 +387,24 @@ export function openCard(article){
 box.onclose=()=>{++uploadId;++version;personal=null;cardFile=null;current=null;card.height=1};
 $('#dismiss').onclick=()=>box.close();
 
+// Compatibilité avec les navigateurs sans fermeture native sur le fond.
+if (!('closedBy' in box)) {
+  function outside(event) {
+    const rect = box.getBoundingClientRect();
+    return event.target === box && (event.clientX < rect.left || event.clientX >= rect.right ||
+      event.clientY < rect.top || event.clientY >= rect.bottom);
+  }
+
+  let startedOutside = false;
+  box.addEventListener('pointerdown', event => {
+    startedOutside = outside(event);
+  });
+  box.addEventListener('click', event => {
+    if (startedOutside && outside(event)) box.close();
+    startedOutside = false;
+  });
+}
+
 for(const btn of document.querySelectorAll('#formats button')){
  btn.onclick=()=>{
    for(const item of document.querySelectorAll('#formats button'))item.setAttribute('aria-pressed',String(item===btn));

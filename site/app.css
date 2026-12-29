@@ -627,13 +627,11 @@ body article .tools-share{
 body article .tools-share:hover{color:var(--red)}
 body main article .actions {
   display:grid;
-  grid-template-columns:minmax(0,max-content) minmax(36px,1fr) max-content;
+  grid-template-columns:minmax(0,1fr) auto auto;
   align-items:center;
   gap:0;
 }
-body main article .actions:not(:has(.read-toggle)) {
-  grid-template-columns:minmax(0,1fr) 36px minmax(0,1fr);
-}
+
 body main article .actions .expanded {
   grid-column:1/-1;
   grid-row:1;
@@ -650,6 +648,7 @@ body main article .actions .read-toggle[aria-expanded] {
 body main article .actions .tools-share {
   grid-area:2/2;
   place-self:center;
+  margin-right:8px;
   justify-content:center;
   width:36px;
   min-height:36px;
