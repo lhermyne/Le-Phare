@@ -3,9 +3,9 @@
   "edition": 8,
   "period_start": "2026-12-29T19:00:00.000Z",
   "period_end": "2026-12-30T07:00:00.000Z",
-  "generated_at": "2026-12-29T22:01:01.564Z",
-  "coverage": "Publications non couvertes du 29/12 de 23 h 01 à 30/12 à 08 h 00.",
-  "post_count": 107,
+  "generated_at": "2026-12-29T22:12:09.476Z",
+  "coverage": "Publications non couvertes du 29/12 de 23 h 12 à 30/12 à 08 h 00.",
+  "post_count": 111,
   "entries": [
     {
       "number": 798,
@@ -154,6 +154,30 @@
           "published_at": "2026-12-29 22:58",
           "url": "https://x.com/le_Parisien/status/2138031851445141942",
           "photo": "https://pbs.twimg.com/media/HavQoqqXUAAOin7.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 778,
+      "aliases": [
+        778,
+        859
+      ],
+      "source_count": 2,
+      "story": 778,
+      "posts": [
+        {
+          "account": "François Asselineau 🇫🇷",
+          "published_at": "2026-12-29 20:10",
+          "url": "https://x.com/f_asselineau/status/2137989548239946144",
+          "role": "publication"
+        },
+        {
+          "account": "Union Populaire Républicaine",
+          "published_at": "2026-12-29 20:15",
+          "url": "https://x.com/uprtvfa/status/2137990895459025399",
           "role": "publication"
         }
       ],
@@ -1035,7 +1059,15 @@
           "role": "publication"
         }
       ],
-      "articles": []
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/high-tech/ia-google-victime-dune-cyberattaque-les-copies-de-code-de-deux-modeles-de-gemini-derobees-29-12-2026-BORLDBGKJFE57BTK3AHJC2WF6U.php",
+          "media": "leparisien.fr",
+          "title": "IA : Google victime d’une cyberattaque, les copies de code de deux modèles de Gemini dérobées",
+          "description": "Survenu les 24 et 25 décembre, l’incident a été déclaré aux forces de l’ordre et une enquête a été ouverte pour identifier le pirate informa",
+          "published_at": "2026-12-29T21:17:56+01:00"
+        }
+      ]
     },
     {
       "number": 829,
@@ -1301,7 +1333,15 @@
           "role": "publication"
         }
       ],
-      "articles": []
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/oise-60/il-ne-faudrait-pas-que-trop-de-monde-arrive-pourquoi-ce-village-de-loise-attire-autant-de-nouveaux-habitants-29-12-2026-3C3PBUTXWFHBTH3EN4NHP3UVXE.php",
+          "media": "leparisien.fr",
+          "title": "« Il ne faudrait pas que trop de monde arrive » : pourquoi ce village de l’Oise attire autant de nouveaux habitants ?",
+          "description": "En passant de 196 habitants en 2019 à 267 en 2025, le village de Russy-Bémont enregistre la plus forte croissance démographique de l’Oise se",
+          "published_at": "2026-12-29T06:37:00+01:00"
+        }
+      ]
     },
     {
       "number": 851,
@@ -1432,6 +1472,50 @@
       "articles": []
     },
     {
+      "number": 860,
+      "aliases": [
+        860
+      ],
+      "source_count": 1,
+      "story": 860,
+      "posts": [
+        {
+          "account": "Le Point",
+          "published_at": "2026-12-29 23:04",
+          "url": "https://x.com/LePoint/status/2138033369740890387",
+          "photo": "https://pbs.twimg.com/media/HavSA54XoAAO3FO.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 861,
+      "aliases": [
+        861,
+        862
+      ],
+      "source_count": 1,
+      "story": 861,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-29 23:04",
+          "url": "https://x.com/le_Parisien/status/2138033435889541370",
+          "photo": "https://pbs.twimg.com/media/HavSExXWQAAI8_R.jpg",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2026-12-29 23:08",
+          "url": "https://x.com/leparisien_pol/status/2138034398062842054",
+          "photo": "https://pbs.twimg.com/media/HavS807W8AAO78E.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
       "number": 772,
       "aliases": [
         772
@@ -1460,23 +1544,6 @@
           "account": "Comité Trump France",
           "published_at": "2026-12-29 20:08",
           "url": "https://x.com/TrumpFrance/status/2137989222082449470",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
-      "number": 778,
-      "aliases": [
-        778
-      ],
-      "source_count": 1,
-      "story": 778,
-      "posts": [
-        {
-          "account": "François Asselineau 🇫🇷",
-          "published_at": "2026-12-29 20:10",
-          "url": "https://x.com/f_asselineau/status/2137989548239946144",
           "role": "publication"
         }
       ],
