@@ -21,6 +21,7 @@ import {leadTopic, selectEssentials, measureReading} from './lecture.mjs';
 
     var hasRendered = false;
     var illustration = null;
+    var photos = {};
     var isLoading = false;
     var lastLoadedAt = 0;
     
@@ -537,12 +538,38 @@ let refreshNavigation;
       }
     });
 
+    function sourceTotal(topic) {
+      return new Set(topic.sources.map(sourceIdentity)).size;
+    }
+
+    /** La une est déjà visible. Les égalités conservent l’ordre éditorial. */
+    function rankSections(sections, lead) {
+      return sections.map(s => {
+        const rest = s.topics.filter(topic => topic !== lead);
+        const counts = new Map(rest.map(topic => [topic, sourceTotal(topic)]));
+        rest.sort((a, b) => counts.get(b) - counts.get(a));
+        const total = rest.reduce((sum, topic) => sum + counts.get(topic), 0);
+        const score = rest.length ? (counts.get(rest[0]) + total / rest.length) / 2 : 0;
+        return {s, rest, score};
+      }).sort((a, b) => b.score - a.score);
+    }
+
+    /** Un seul tirage par rubrique, choisi parmi les médias cités. */
+    function openingPhoto(topic) {
+      const source = topic.sources.find(item => /^[a-f0-9]{24}\.webp$/.test(photos[item.url]));
+      if (!source) return '';
+
+      return '<figure class="news-photo opening"><img loading="lazy" decoding="async" src="./photos/'
+        + photos[source.url] + '" alt="' + esc(topic.title) + '">'
+        + '<figcaption>Source de l’image · ' + link(source.url, source.label) + '</figcaption></figure>';
+    }
+
     function article(t, picture=''){
       const id=topicDomId(t.id);
       const sources = t.sources.map(source => link(source.url, source.label));
       const details=t.detail.length?'<div id="d-'+id+'" class="expanded" hidden>'+paragraphs(t.detail)+'</div><button type="button" class="read-toggle" aria-expanded="false" aria-controls="d-'+id+'"><span>Lire les détails</span>'+arrow+'</button>':'';
       // Les anciennes éditions ne fournissent que la liste de liens.
-      const count = new Set(t.sources.map(sourceIdentity)).size;
+      const count = sourceTotal(t);
       const label = count === 1 ? '1 source' : count + ' sources';
       const newspaper = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true">'
         + '<path d="M5 20h15a2 2 0 0 0 2-2V8h-4M2 4h16v14a2 2 0 0 0 2 2H5a3 3 0 0 1-3-3Z"/>'
@@ -640,9 +667,13 @@ let refreshNavigation;
         article(lead,photo)+(feature?'<a class="focus" href="'+anchor(feature)+'"><b>À voir aussi</b>'+esc(feature.text)+'</a>':'')+
         '</div>'+(essentialHtml?'<aside id="essentiel"><details class="essentials-panel"'+(!phoneLayout.matches||mobileEssentialsOpen?' open':'')+'><summary class="essentials-toggle"><b><span aria-hidden="true" class="essential-star">✦</span>L’essentiel</b><span>'+String(selectedEssentials.morning.length+selectedEssentials.evening.length)+' sujets</span>'+arrow+'</summary><div class="essentials-content" role="region" aria-label="Sommaire des essentiels" tabindex="0">'+essentialHtml+'</div></details></aside>':'')+'</div>';
       // Le classement du menu ne doit pas changer la une choisie par la rédaction.
-      const orderedSections = [...view.sections].sort((a,b)=>a.mark-b.mark);
-      orderedSections.forEach(s=>{
-        const rest=s.topics.filter(t=>t!==lead);
+      rankSections(view.sections, lead).forEach(({s, rest}) => {
+        let illustrated = false;
+        const articles = rest.map(topic => {
+          const photo = illustrated ? '' : openingPhoto(topic);
+          if (photo) illustrated = true;
+          return article(topic, photo);
+        });
         const id='rub-'+s.id;
         const target=rest.length?id:topicDomId(lead.id);
         const linkHtml='<a style="'+tone(s.mark)+'" href="#'+target+'">'+icons[s.mark]+esc(s.title)+'</a>';
@@ -652,7 +683,7 @@ let refreshNavigation;
           return;
         }
         navItems.push(linkHtml);
-        groups.push('<section id="'+id+'" style="'+tone(s.mark)+'"><div class="row"><h2>'+icons[s.mark]+esc(s.title)+'</h2><span class="sub">'+(s===mainSection?'À lire aussi':rest.length+' sujet'+(rest.length>1?'s':''))+'</span></div><div class="columns">'+rest.map(t=>article(t)).join('')+'</div></section>');
+        groups.push('<section id="'+id+'" style="'+tone(s.mark)+'"><div class="row"><h2>'+icons[s.mark]+esc(s.title)+'</h2><span class="sub">'+(s===mainSection?'À lire aussi':rest.length+' sujet'+(rest.length>1?'s':''))+'</span></div><div class="columns">'+articles.join('')+'</div></section>');
       });
       for(const [title,items] of [['Ce qui a changé',view.changed],['En bref',briefs]]){
         if(items.length)groups.push('<section><h2>'+title+'</h2>'+items.map(i=>'<p class="short"><a href="'+anchor(i)+'">'+esc(i.text)+'</a></p>').join('')+'</section>');
@@ -764,7 +795,7 @@ let refreshNavigation;
       }
       var updateData = updateResult.missing ? null : updateResult.data;
       var view = buildView(baseResult.data, updateData);
-      var documentsKey = JSON.stringify([baseResult.data, updateData, illustration]);
+      var documentsKey = JSON.stringify([baseResult.data, updateData, illustration, photos]);
       if (!hasRendered || documentsKey !== lastDocumentsKey) {
         render(view);
         lastDocumentsKey = documentsKey;
@@ -801,13 +832,16 @@ let refreshNavigation;
       var updateRequest = fetchDocument(UPDATE_PATH, controller.signal);
 
       var imageRequest=fetchDocument("une.json", controller.signal).catch(function(){return {data:illustration}});
-      Promise.all([baseRequest, updateRequest, imageRequest])
+      const photoRequest = fetchDocument('photos/index.json', controller.signal)
+        .catch(() => ({data: photos}));
+      Promise.all([baseRequest, updateRequest, imageRequest, photoRequest])
         .then(function (results) {
           clearTimeout(timer);
           isLoading = false;
           lastLoadedAt = Date.now();
           staleNote.hidden = true;
           illustration = results[2].data;
+          photos = results[3].data || {};
           handleDocuments(results[0], results[1]);
         })
         .catch(function () {

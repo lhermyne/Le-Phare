@@ -765,3 +765,17 @@ body .tools-share:focus-visible{outline:2px solid var(--red)}
 #sharebox #share-state{font:600 12px/1.4 Arial;color:#75362c}
 #sharebox .menu-tools:has(#direct:not([hidden])) .sendrow:has(#share-native[hidden]){display:none}
 body main article .actions .tools-share {min-width:36px;justify-content:center}
+
+/* Ouvertures de rubrique */
+.columns .opening {margin:9px 0 12px}
+.columns .opening img {
+  height:clamp(125px,38vw,208px);
+  object-fit:cover;
+  object-position:50% 38%;
+  padding:3px;
+}
+#rub-politique .opening img {object-fit:contain;background:#211e1a}
+.columns .opening figcaption {font-size:10px;padding-top:4px}
+@media(min-width:741px){
+  .columns .opening img {height:clamp(136px,17vw,204px)}
+}
