@@ -1,4 +1,4 @@
-import {copyFileSync, mkdirSync, readFileSync, writeFileSync} from 'node:fs';
+import {copyFileSync, existsSync, mkdirSync, readFileSync, writeFileSync} from 'node:fs';
 import {createHash} from 'node:crypto';
 import {leadForEdition, articleHtml, imageMetadata, downloadPhoto} from './illustrer.mjs';
 import {develop} from './similigravure.mjs';
@@ -14,6 +14,12 @@ function read(name) {
 
 /** Prépare une photo locale, sans exposer le navigateur au serveur du média. */
 async function prepare(url) {
+  // Un tirage de secours peut avoir été préparé depuis un autre réseau.
+  const backup = createHash('sha256').update(url).digest('hex').slice(0, 24) + '.webp';
+  if (existsSync(folder + '/' + backup)) {
+    return {name: backup};
+  }
+
   const page = await articleHtml(url);
   const photo = imageMetadata(page.html, page.url);
   if (!photo) throw new Error('Aucune photo exploitable dans les métadonnées');
@@ -21,8 +27,6 @@ async function prepare(url) {
   const bytes = await downloadPhoto(photo.src);
   const name = createHash('sha256').update(bytes).digest('hex').slice(0, 24) + '.webp';
   const print = await develop(bytes, undefined, folder + '/' + name);
-  catalog.set(url, name);
-  writeFileSync(folder + '/index.json', JSON.stringify(Object.fromEntries(catalog)));
   return {name, print, photo};
 }
 
@@ -82,8 +86,10 @@ async function worker(retry) {
       continue;
     }
 
+    catalog.set(result.source.url, result.name);
+    writeFileSync(folder + '/index.json', JSON.stringify(Object.fromEntries(catalog)));
     found++;
-    if (topic.id === lead.topic?.id) completeLead(result);
+    if (result.print && topic.id === lead.topic?.id) completeLead(result);
   }
 }
 
