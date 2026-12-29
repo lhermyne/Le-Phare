@@ -1,14 +1,14 @@
 {
   "list_name": "Info Patrie France",
   "timezone": "Europe/Paris",
-  "generated_at": "2026-12-29 23:31",
-  "period": "du 2026-12-28 23:31 au 2026-12-29 23:31",
-  "new_period": "du 2026-12-29 20:00 au 2026-12-29 23:31",
-  "context_period": "du 2026-12-28 23:31 au 2026-12-29 20:00",
+  "generated_at": "2026-12-29 23:40",
+  "period": "du 2026-12-28 23:40 au 2026-12-29 23:40",
+  "new_period": "du 2026-12-29 20:00 au 2026-12-29 23:40",
+  "context_period": "du 2026-12-28 23:40 au 2026-12-29 20:00",
   "coverage_complete": true,
-  "new_count": 109,
-  "context_count": 1042,
-  "duplicates_merged": 67,
+  "new_count": 110,
+  "context_count": 1040,
+  "duplicates_merged": 66,
   "empty_removed": 10,
   "new": [
     {
@@ -573,26 +573,18 @@
       "author_name": "Le Parisien",
       "published_at": "2026-12-29 23:29",
       "text": "🔵 INFO LE PARISIEN | Joseph Menconi, figure du grand banditisme corse, abattu à Cannes\n\nCe braqueur était associé au gang criminel dit de la Brise de mer\n➡️ https://l.leparisien.fr/QtRS"
+    },
+    {
+      "author_name": "CNEWS",
+      "published_at": "2026-12-29 23:32",
+      "text": "La petite fille de 6 ans est décédée à l'hôpital après avoir été éjectée du manège https://mrf.lu/GcYP3"
     }
   ],
   "context": [
     {
-      "author_name": "Le Crapaud",
-      "published_at": "2026-12-28 23:34",
-      "text": "[Retweet de @Le_Crapaud47] Il y a un siècle, croire au communisme pouvait s’excuser par l’ignorance. Aujourd’hui, seule la bêtise peut l’expliquer."
-    },
-    {
-      "author_name": "Clément Macchi",
-      "published_at": "2026-12-28 23:34",
-      "text": "Félicitations à Émilien et Jordan Bardella qui ont accouché du Professeur Quirrell\n[Cite @cinnamoanrol] you know what"
-    },
-    {
-      "author_name": "Le Parisien",
-      "published_at": "2026-12-28 23:38",
-      "text": "Guerre à Gaza : le ministère de la Santé annonce un bilan de 75 000 morts depuis le 7 octobre 2023\n➡️ https://l.leparisien.fr/HfSe",
-      "also_by": [
-        "Le Parisien | politique"
-      ]
+      "author_name": "Le Parisien | politique",
+      "published_at": "2026-12-28 23:41",
+      "text": "Guerre à Gaza : le ministère de la Santé annonce un bilan de 75 000 morts depuis le 7 octobre 2023\n➡️ https://l.leparisien.fr/AAbY"
     },
     {
       "author_name": "Fdesouche.com",
