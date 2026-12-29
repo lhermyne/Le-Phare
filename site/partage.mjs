@@ -1,3 +1,5 @@
+import {findPhoto} from './photo-article.mjs';
+
 // Préparation locale des cartes de presse. Ce module ne se charge qu’au premier partage.
 const $=s=>document.querySelector(s);
 const box=document.getElementById('sharebox'),card=$('#card'),ctx=card.getContext('2d');
@@ -25,27 +27,51 @@ function noise(){
  return c;
 }
 const paper=noise();
-const catalog = fetch('./photos/index.json', {cache:'no-cache'})
- .then(response => response.ok ? response.json() : {})
- .catch(() => ({}));
+let pendingPhoto;
+let search;
 
-async function articlePhoto(target) {
- const lead = target.querySelector('.news-photo img');
- if (lead && new URL(lead.src).origin === location.origin) {
-   await lead.decode().catch(() => {});
-   if (lead.naturalWidth) {
-     return {image:lead, credit:target.querySelector('figcaption a')?.textContent};
-   }
- }
+async function loadCatalog(signal) {
+  try {
+    const response = await fetch('./photos/index.json', {cache:'no-store', signal});
+    if (response.ok) return await response.json();
+  } catch {
+    // Les sources restent utilisables si le catalogue est indisponible.
+  }
+  return {};
+}
 
- const photos = await catalog;
- for (const link of target.querySelectorAll('a.source-ref')) {
-   const file = photos[link.getAttribute('href')];
-   if (!/^[a-f0-9]{24}\.webp$/.test(file)) continue;
-   const image = await loadPicture('./photos/' + file).catch(() => null);
-   if (image) return {image, credit:link.textContent};
- }
- return null;
+/** Une recherche par ouverture, commune aux trois formats. */
+async function articlePhoto(target, signal) {
+  const lead = target.querySelector('.news-photo img');
+  if (lead && new URL(lead.src).origin === location.origin) {
+    await lead.decode().catch(() => {});
+    if (lead.naturalWidth) {
+      return {image:lead, credit:target.querySelector('figcaption a')?.textContent};
+    }
+  }
+
+  const links = [...target.querySelectorAll('a.source-ref')];
+  const photos = await loadCatalog(signal);
+  for (const link of links) {
+    const file = photos?.[link.getAttribute('href')];
+    if (!/^[a-f0-9]{24}\.webp$/.test(file)) continue;
+    const image = await loadPicture('./photos/' + file).catch(() => null);
+    if (image) return {image, credit:link.textContent};
+  }
+
+  for (const link of links) {
+    if (signal.aborted) break;
+    if (!link.hasAttribute('data-article')) continue;
+    try {
+      const blob = await findPhoto(link.href, signal);
+      if (!blob) continue;
+      const image = await printFile(blob);
+      return {image, credit:link.textContent};
+    } catch {
+      // Une source peut refuser la lecture depuis le navigateur.
+    }
+  }
+  return null;
 }
 
 function loadPicture(path){
@@ -291,11 +317,11 @@ async function compose(){
  $('#share-save').disabled=true;
  $('#share-native').disabled=true;
  showDirect(!navigator.share);
- $('#share-state').textContent='Préparation du tirage…';
+ $('#share-state').textContent='Recherche de la photo et préparation du tirage…';
  await document.fonts.ready;
 
  const [logo,seal]=await darkPrint;
- const photo=await articlePhoto(target);
+ const photo=await pendingPhoto;
  const original=photo?.image;
  const img=original||personal;
  if(seq!==version)return;
@@ -370,6 +396,11 @@ export function openCard(article){
  logoReady=icon(brand,ink).catch(()=>null);
  ++uploadId;
  current=article;
+ search?.abort();
+ search=new AbortController();
+ const controller=search;
+ const timer=setTimeout(()=>controller.abort(),6000);
+ pendingPhoto=articlePhoto(article,controller.signal).finally(()=>clearTimeout(timer));
  $('#share-url').hidden=true;showDirect(false);
  const link=new URL(location.href);
  link.search='';
@@ -384,7 +415,7 @@ export function openCard(article){
  draw();
 }
 
-box.onclose=()=>{++uploadId;++version;personal=null;cardFile=null;current=null;card.height=1};
+box.onclose=()=>{search?.abort();pendingPhoto=null;++uploadId;++version;personal=null;cardFile=null;current=null;card.height=1};
 $('#dismiss').onclick=()=>box.close();
 
 // Compatibilité avec les navigateurs sans fermeture native sur le fond.
@@ -411,19 +442,10 @@ for(const btn of document.querySelectorAll('#formats button')){
    draw();
  };
 }
-$('#share-photo').onchange=async e=>{
- const file=e.target.files[0];
- if(!file)return;
- const token=++uploadId;
-   if(file.size>24000000){
-     $('#share-state').textContent='Photo trop lourde. Choisis une image de moins de 24 Mo.';
-     return;
-   }
+async function printFile(file){
  const url=URL.createObjectURL(file);
  try{
-   $('#share-state').textContent='Impression sur papier journal…';
    const image=await loadPicture(url);
-   if(token!==uploadId)return;
    const w=Math.min(image.naturalWidth,1200);
    const h=Math.round(image.naturalHeight*w/image.naturalWidth);
    if(!w||!h||h>3200)throw Error('Dimensions');
@@ -438,17 +460,33 @@ $('#share-photo').onchange=async e=>{
      rgb[i]=pixels.data[j];rgb[i+1]=pixels.data[j+1];rgb[i+2]=pixels.data[j+2];
    }
    const {printPhoto}=await import('./similigravure.mjs');
-   if(token!==uploadId)return;
    const printed=printPhoto(rgb,w,h);
    for(let i=0,j=0;i<printed.length;i+=3,j+=4){
      pixels.data[j]=printed[i];pixels.data[j+1]=printed[i+1];pixels.data[j+2]=printed[i+2];
    }
    pen.putImageData(pixels,0,0);
+   return sheet;
+ }finally{
+   URL.revokeObjectURL(url);
+ }
+}
+
+$('#share-photo').onchange=async e=>{
+ const file=e.target.files[0];
+ if(!file)return;
+ const token=++uploadId;
+ if(file.size>24000000){
+   $('#share-state').textContent='Photo trop lourde. Choisis une image de moins de 24 Mo.';
+   return;
+ }
+ try{
+   $('#share-state').textContent='Impression sur papier journal…';
+   const sheet=await printFile(file);
    if(token!==uploadId)return;
    personal=sheet;
    await draw();
  }catch{if(token===uploadId)$('#share-state').textContent='Photo illisible ou trop haute. Essaie une autre image.'}
- finally{URL.revokeObjectURL(url);e.target.value=''}
+ finally{e.target.value=''}
 };
 $('#share-save').onclick=()=>{
  if(!cardFile)return;

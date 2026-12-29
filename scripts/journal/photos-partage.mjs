@@ -16,7 +16,7 @@ function read(name) {
 async function prepare(url) {
   const page = await articleHtml(url);
   const photo = imageMetadata(page.html, page.url);
-  if (!photo) return null;
+  if (!photo) throw new Error('Aucune photo exploitable dans les métadonnées');
 
   const bytes = await downloadPhoto(photo.src);
   const name = createHash('sha256').update(bytes).digest('hex').slice(0, 24) + '.webp';
@@ -33,7 +33,10 @@ async function illustrate(topic) {
     if (source.kind !== 'article' || !source.url?.startsWith('https://')) continue;
 
     if (!attempts.has(source.url)) {
-      attempts.set(source.url, prepare(source.url).catch(() => null));
+      attempts.set(source.url, prepare(source.url).catch(error => {
+        console.warn(topic.id, source.url.split('/')[2], error.message);
+        return null;
+      }));
     }
     const result = await attempts.get(source.url);
     if (result) return {...result, source};
@@ -69,16 +72,25 @@ let found = 0;
 mkdirSync(folder, {recursive: true});
 writeFileSync(folder + '/index.json', '{}');
 
-async function worker() {
+const missing = [];
+async function worker(retry) {
   while (queue.length) {
     const topic = queue.shift();
     const result = await illustrate(topic);
-    if (!result) continue;
+    if (!result) {
+      if (!retry) missing.push(topic);
+      continue;
+    }
 
     found++;
     if (topic.id === lead.topic?.id) completeLead(result);
   }
 }
 
-await Promise.all(Array.from({length: 5}, worker));
+await Promise.all(Array.from({length: 5}, () => worker(false)));
+if (missing.length && Date.now() < deadline) {
+  attempts.clear();
+  queue.push(...missing);
+  await Promise.all(Array.from({length: 2}, () => worker(true)));
+}
 console.log('Photos de partage : ' + found + ' sujets illustrés sur ' + total);

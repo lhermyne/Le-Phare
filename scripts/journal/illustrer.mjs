@@ -1,3 +1,5 @@
+import {httpsUrl, imageMetadata} from '../../site/photo-article.mjs';
+export {imageMetadata};
 import {develop} from './similigravure.mjs';
 import {existsSync, readFileSync, rmSync, writeFileSync} from 'node:fs';
 import {pathToFileURL} from 'node:url';
@@ -13,38 +15,6 @@ export function leadForEdition(base, update) {
   return {topic, date: morning ? update.date : base.date, edition: morning ? 8 : base.edition};
 }
 
-function decode(value) {
-  const named = {amp:'&', quot:'"', apos:"'", lt:'<', gt:'>', nbsp:' '};
-  return value.replace(/&(#x[\da-f]+|#\d+|amp|quot|apos|lt|gt|nbsp);/gi, (all, key) => {
-    if (!key.startsWith('#')) return named[key.toLowerCase()];
-    const number = key[1].toLowerCase() === 'x' ? parseInt(key.slice(2), 16) : Number(key.slice(1));
-    return number > 0 && number <= 0x10ffff ? String.fromCodePoint(number) : '';
-  });
-}
-
-function httpsUrl(value, base) {
-  try {
-    const url = new URL(value, base);
-    return url.protocol === 'https:' && !url.username && !url.password ? url.href : '';
-  } catch { return ''; }
-}
-
-export function imageMetadata(html, pageUrl) {
-  const meta = new Map();
-  for (const tag of html.match(/<meta\b(?:[^"'<>]|"[^"]*"|'[^']*')*>/gi) || []) {
-    const attributes = Object.fromEntries([...tag.matchAll(/([\w:-]+)\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+))/g)]
-      .map(match => [match[1].toLowerCase(), decode(match[2] ?? match[3] ?? match[4])]));
-    const name = (attributes.property || attributes.name || '').toLowerCase();
-    if (!meta.has(name)) meta.set(name, attributes.content || '');
-  }
-  const src = httpsUrl(meta.get('og:image:secure_url') || meta.get('og:image') || meta.get('twitter:image') || '', pageUrl);
-  if (!src || !meta.get('og:image') && !meta.get('og:image:secure_url') && !meta.get('twitter:image')) return null;
-  if (/logo|placeholder|sprite|avatar/i.test(new URL(src).pathname)) return null;
-  const width = Number(meta.get('og:image:width'));
-  if (width && width < 320) return null;
-  return {src, alt: meta.get('og:image:alt') || meta.get('twitter:image:alt') || ''};
-}
-
 export async function articleHtml(url) {
   const response = await fetch(url, {
     signal: AbortSignal.timeout(8000),
@@ -52,7 +22,7 @@ export async function articleHtml(url) {
   });
   if (!response.ok || !response.headers.get('content-type')?.includes('text/html')) {
     await response.body?.cancel();
-    throw new Error('Article indisponible');
+    throw new Error('Article indisponible (HTTP ' + response.status + ')');
   }
   const chunks = [];
   let length = 0;
@@ -73,7 +43,7 @@ export async function downloadPhoto(url) {
   if (!response.ok || !httpsUrl(response.url) ||
       !/^image\/(jpeg|png|webp|avif|gif)(?:;|$)/i.test(response.headers.get('content-type') || '')) {
     await response.body?.cancel();
-    throw new Error('Photo indisponible');
+    throw new Error('Photo indisponible (HTTP ' + response.status + ')');
   }
 
   const chunks = [];

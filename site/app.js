@@ -481,10 +481,10 @@ let refreshNavigation;
     const tone=i=>'--tone:'+rubriques[i].ink+';--pale:'+rubriques[i].pale;
     const paragraphs=list=>list.map(p=>'<p>'+esc(p)+'</p>').join('');
     const outward='&nbsp;<span class="ext" aria-hidden="true">&#8594;</span>';
-    function link(href,label){
+    function link(href,label,article=false){
       const url=safeUrl(href);
       const name=asText(label).replace(/\s*·\s*\d{1,2}:\d{2}(?::\d{2})?$/, '');
-      return url?'<a class="source-ref" href="'+esc(url)+'" rel="noopener noreferrer" target="_blank">'+esc(name)+outward+'</a>':'<span class="source-ref">'+esc(name)+'</span>';
+      return url?'<a class="source-ref"'+(article?' data-article':'')+' href="'+esc(url)+'" rel="noopener noreferrer" target="_blank">'+esc(name)+outward+'</a>':'<span class="source-ref">'+esc(name)+'</span>';
     }
     function leadPhoto(view, topic) {
       const edition=view.update||view.base;
@@ -526,7 +526,7 @@ let refreshNavigation;
       const article=button.closest('article');
       button.disabled=true;
       try{
-        const {openCard}=await import('./partage.mjs?v=partage9');
+        const {openCard}=await import('./partage.mjs?v=relance1');
         openCard(article);
       }catch(error){
         console.warn('Partage indisponible',error);
@@ -566,7 +566,7 @@ let refreshNavigation;
 
     function article(t, picture=''){
       const id=topicDomId(t.id);
-      const sources = t.sources.map(source => link(source.url, source.label));
+      const sources = t.sources.map(source => link(source.url, source.label, source.kind === 'article'));
       const details=t.detail.length?'<div id="d-'+id+'" class="expanded" hidden>'+paragraphs(t.detail)+'</div><button type="button" class="read-toggle" aria-expanded="false" aria-controls="d-'+id+'"><span>Lire les détails</span>'+arrow+'</button>':'';
       // Les anciennes éditions ne fournissent que la liste de liens.
       const count = sourceTotal(t);
