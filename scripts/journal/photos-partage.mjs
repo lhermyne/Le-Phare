@@ -1,5 +1,5 @@
 import {searchEdition} from './recherche-photos.mjs';
-import {appendFileSync, mkdirSync, readdirSync, unlinkSync, readFileSync, writeFileSync} from 'node:fs';
+import {existsSync, appendFileSync, mkdirSync, readdirSync, unlinkSync, readFileSync, writeFileSync} from 'node:fs';
 import {createHash} from 'node:crypto';
 import {leadForEdition, downloadPhoto, origin} from './illustrer.mjs';
 import {develop} from './similigravure.mjs';
@@ -45,20 +45,25 @@ async function fallback({bytes, photo, source}) {
 
 async function recover(url, signal) {
   previous ??= previousCatalog().catch(() => ({}));
-  const name = (await previous)?.[url];
+  const catalog = await previous;
+  const name = catalog?.[url];
+  const credit = catalog?.['credit:' + url];
   // Le secours reste lié à la même adresse d’article et doit encore être lisible.
   if (typeof name === 'string' && name.startsWith('https://')) {
-    return prepare({src:name}, signal);
+    return {...await prepare({src:name}, signal), credit};
   }
   if (!/^[a-f0-9]{24}\.webp$/.test(name)) return null;
   const {bytes} = await downloadPhoto(origin + '/Le-Phare/photos/' + name, signal);
   writeFileSync(folder + '/' + name, bytes);
-  return {name};
+  return {name, credit};
 }
 
 const base = read('brief');
 const update = read('update');
 const lead = leadForEdition(base, update);
+const supplements = existsSync('site/photos-secours.json') ? read('photos-secours') : {};
+const current = lead.edition === 8 ? update : base;
+const pictures = supplements.generatedAt === current.generatedAt ? supplements.pictures : {};
 
 function completeLead({name, photo, source}) {
   const image = {...photo, sourceUrl: source.url, source: source.label};
@@ -93,15 +98,21 @@ for (const name of readdirSync(folder)) {
 writeFileSync(folder + '/index.json', '{}');
 
 const {missing} = await searchEdition(queue, {
-  prepare, save: fallback, recover, deadline,
+  prepare, save: fallback, recover, deadline, supplements: pictures,
   publish(topic, result) {
-    catalog.set(result.source.url, result.name);
+    const {url, credit} = result.source;
+    catalog.set(url, result.name);
+    // Le crédit photographique ne modifie pas les sources rédactionnelles du sujet.
+    const attribution = credit || result.credit;
+    if (attribution) catalog.set('credit:' + url, {url: attribution.url, label: attribution.label});
     writeFileSync(folder + '/index.json', JSON.stringify(Object.fromEntries(catalog)));
     found++;
-    if (topic.id === lead.topic?.id) completeLead(result);
+    if (topic.id === lead.topic?.id) {
+      completeLead({...result, source: attribution || result.source});
+    }
   }
 });
 if (missing.length) console.log('Sujets sans photo :', missing.map(t => t.id).join(', '));
-const remote = [...catalog.values()].filter(name => name.startsWith('https://')).length;
+const remote = [...catalog.values()].filter(name => typeof name === 'string' && name.startsWith('https://')).length;
 console.log('Photos de partage :', found, 'sur', total, 'sujets,', remote, 'liens directs et',
-  catalog.size - remote, 'liens avec secours temporaire.');
+  found - remote, 'liens avec secours temporaire.');

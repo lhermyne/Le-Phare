@@ -153,6 +153,10 @@ Le workflow `.github/workflows/scrape.yml` prend le relais quand le PC est étei
 un lancement toutes les 30 min, mais GitHub ne l'a exécuté que toutes les 6 à 8 h (mesuré en
 novembre 2026) : seul, il laisse de grands trous.
 
+## Illustrations après publication
+
+À chaque relevé, le crawler cherche une photo jointe au post d’origine ou à un post contenant le même lien d’article. Il écarte les citations et les liens multiples pour le rapprochement par article. Il consulte le catalogue public uniquement en présence d’une piste. Une nouvelle piste dans `site/photos-secours.json` déclenche GitHub Pages sans relancer la rédaction. Le fichier est remplacé à la prochaine édition enrichie. Une piste déjà transmise pour un sujet est ignorée jusqu’au changement d’édition.
+
 ## Limites
 
 - L'endpoint n'est pas documenté : si X le modifie, le script s'arrête avec un message explicite.

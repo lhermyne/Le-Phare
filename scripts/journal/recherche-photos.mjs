@@ -42,12 +42,13 @@ function memoize(load) {
 
 /** Les passes sont partagées entre tous les sujets. Le tirage est fourni par l'appelant. */
 export async function searchEdition(topics, {prepare, save, recover, publish, deadline,
-  page = articleHtml, index = indexPhoto, concurrency = 5}) {
+  supplements = {}, page = articleHtml, index = indexPhoto, concurrency = 5}) {
   const signal = AbortSignal.timeout(Math.max(1, deadline - Date.now()));
   const active = () => !signal.aborted && Date.now() < deadline;
   const missing = new Set(topics);
   const articles = new Map();
   const posts = new Map();
+  const additions = new Map();
   const choices = new Map();
   const retry = new Set();
   const counts = {};
@@ -61,6 +62,14 @@ export async function searchEdition(topics, {prepare, save, recover, publish, de
     const pictures = (topic.sources || []).filter(source => source.kind === 'post' &&
       /^https:\/\/x\.com\/[\w]{1,15}\/status\/\d+$/.test(source.url) && postPhoto(source.photo));
     posts.set(topic, pictures);
+    const extra = [];
+    for (const source of topic.sources || []) {
+      const credit = supplements[source.url];
+      if (postPhoto(credit?.photo) && /^https:\/\/x\.com\/\w{1,15}\/status\/\d+$/.test(credit.url)) {
+        extra.push({...source, credit, photo:credit.photo});
+      }
+    }
+    additions.set(topic, extra);
   }
 
   const used = new Map();
@@ -140,6 +149,12 @@ export async function searchEdition(topics, {prepare, save, recover, publish, de
     console.log(label, ':', counts[label], 'sur', initial, 'sujets à illustrer.');
   }
 
+  if (Object.keys(supplements).length) {
+    // Pendant le rattrapage, conserver les tirages publiés avant toute recherche réseau.
+    await pass('Articles déjà illustrés', null, true);
+    await pass('Posts déjà illustrés', null, true, posts);
+    await pass('Photo retrouvée', (url, source) => [{src:source.photo, alt:''}], false, additions);
+  }
   await pass('Article', async url => {
     const photos = await attempt(url);
     choices.set(url, photos.slice(1));

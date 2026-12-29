@@ -27,6 +27,7 @@ import { fetchListTimeline, extractListId } from "./lib/syndication.mjs";
 import { createEmptyStore, mergeTimeline, purgeTweets } from "./lib/store.mjs";
 import { buildCompact } from "./lib/compact.mjs";
 import { createEmptyGaps, recordRun } from "./lib/gaps.mjs";
+import { supplementPictures } from "./lib/photos-secours.mjs";
 import { enrichLinks } from "./lib/articles.mjs";
 import { prepareEdition } from "./lib/reading.mjs";
 import { readJson, writeJson } from "./lib/json-file.mjs";
@@ -85,6 +86,14 @@ async function main() {
 
     const links = await enrichLinks(store);
     await prepareEdition(store, now, options.paths);
+
+    // Une panne de Pages ne doit pas interrompre la publication des tweets.
+    try {
+        const count = await supplementPictures(store, dirname(options.paths.published), now);
+        if (count) console.log(`Photos de secours : ${count} nouvelle(s) piste(s).`);
+    } catch (error) {
+        console.warn("Photos de secours :", error.message);
+    }
 
     purgeTweets(store);
     await writeJson(options.paths.tweets, store);

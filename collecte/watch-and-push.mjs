@@ -143,7 +143,11 @@ async function alignOnRemote(cloneDir) {
  * @returns {Promise<boolean>} true si un commit a été créé
  */
 async function commitData(cloneDir) {
-    await git(cloneDir, ["add", "data"]);
+    const paths = ["data"];
+    if (existsSync(join(cloneDir, "site", "photos-secours.json"))) {
+        paths.push("site/photos-secours.json");
+    }
+    await git(cloneDir, ["add", ...paths]);
 
     const changedFiles = await git(cloneDir, ["diff", "--cached", "--name-only"]);
     if (changedFiles === "") {

@@ -525,7 +525,7 @@ let refreshNavigation;
       const article=button.closest('article');
       button.disabled=true;
       try{
-        const {openCard}=await import('./partage.mjs?v=tweet4');
+        const {openCard}=await import('./partage.mjs?v=secours1');
         openCard(article, photos);
       }catch(error){
         console.warn('Partage indisponible',error);
@@ -598,10 +598,11 @@ let refreshNavigation;
     function openingPhoto(topic) {
       const source = topic.sources.find(item => photoPath(photos[item.url]));
       if (!source) return '';
+      const credit = photos['credit:' + source.url] || source;
 
       return '<figure class="news-photo opening"><img loading="lazy" decoding="async" referrerpolicy="no-referrer" crossorigin="anonymous" src="'
         + esc(photoPath(photos[source.url])) + '" alt="' + esc(topic.title) + '">'
-        + '<figcaption>Source de l’image · ' + link(source.url, source.label) + '</figcaption></figure>';
+        + '<figcaption>Source de l’image · ' + link(credit.url, credit.label) + '</figcaption></figure>';
     }
 
     function article(t, picture=''){

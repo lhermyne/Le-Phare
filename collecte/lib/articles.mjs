@@ -156,7 +156,7 @@ export function findArticles(store, tweet) {
 }
 
 /** @param {Tweet} tweet */
-function extractUrls(tweet) {
+export function extractUrls(tweet) {
     const text = `${tweet.text} ${tweet.quoted_text ?? ""}`;
     return (text.match(URL_PATTERN) ?? []).map((url) => url.replace(TRAILING_PUNCTUATION, ""));
 }

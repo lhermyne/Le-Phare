@@ -72,7 +72,10 @@ async function articlePhoto(target, signal, catalog) {
     const image = await (path.startsWith('https:')
       ? linkedPhoto(path, signal).then(printFile)
       : loadPicture(path)).catch(() => null);
-    if (image) return {image, credit:link.textContent};
+    if (image) {
+      const credit = photos['credit:' + link.getAttribute('href')];
+      return {image, credit:credit?.label || link.textContent};
+    }
   }
 
   if (recorded || lead) return null;

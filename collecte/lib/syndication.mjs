@@ -18,6 +18,7 @@ const MAX_RATE_LIMIT_WAIT_MS = 5 * 60_000;
  * @property {string} author_name
  * @property {"tweet"|"retweet"|"quote"} type
  * @property {string} text             Texte complet, liens t.co développés
+ * @property {string} [original_url] Adresse du post relayé
  * @property {string|null} retweeted_author
  * @property {string|null} quoted_author
  * @property {string|null} quoted_text
@@ -182,6 +183,9 @@ export function normalizeTweet(raw) {
         author_name: raw.user.name,
         type,
         ...(photo ? {photo} : {}),
+        ...(retweeted && source.id_str ? {
+            original_url: `https://x.com/${source.user.screen_name}/status/${source.id_str}`,
+        } : {}),
         text: expandText(source),
         retweeted_author: retweeted ? retweeted.user.screen_name : null,
         quoted_author: quoted ? quoted.user?.screen_name ?? null : null,

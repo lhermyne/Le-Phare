@@ -85,6 +85,7 @@ export function mergeTimeline(store, timeline, window) {
         const merged = { number: known?.number, ...tweet };
         // X peut omettre une pièce jointe lors d’un relevé ultérieur du même post.
         if (!merged.photo && known?.photo) merged.photo = known.photo;
+        if (!merged.original_url && known?.original_url) merged.original_url = known.original_url;
         byId.set(tweet.id, merged);
     }
 
