@@ -655,7 +655,8 @@ body main article .actions details:last-child {
 body main article .actions details:last-child > summary {
   pointer-events:auto;
   justify-content:flex-end;
-  min-width:44px;
+  min-width:min(80px, calc(50% - 26px));
+  min-height:44px;
   gap:5px;
   color:var(--red);
 }
@@ -764,7 +765,7 @@ body .tools-share:focus-visible{outline:2px solid var(--red)}
 #sharebox #share-url{word-break:break-all}
 #sharebox #share-state{font:600 12px/1.4 Arial;color:#75362c}
 #sharebox .menu-tools:has(#direct:not([hidden])) .sendrow:has(#share-native[hidden]){display:none}
-body main article .actions .tools-share {min-width:36px;justify-content:center}
+body main article .actions .tools-share svg {width:19px;height:19px}
 
 /* Ouvertures de rubrique */
 .columns .opening {margin:9px 0 12px}
