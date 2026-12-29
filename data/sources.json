@@ -3,9 +3,9 @@
   "edition": 8,
   "period_start": "2026-12-28T19:00:00.000Z",
   "period_end": "2026-12-29T07:00:00.000Z",
-  "generated_at": "2026-12-29T00:31:01.557Z",
-  "coverage": "Publications non couvertes du 29/12 de 01 h 31 à 08 h 00.",
-  "post_count": 201,
+  "generated_at": "2026-12-29T01:01:01.525Z",
+  "coverage": "Publications non couvertes du 29/12 de 02 h 01 à 08 h 00.",
+  "post_count": 203,
   "entries": [
     {
       "number": 1358,
@@ -2788,7 +2788,15 @@
           "role": "publication"
         }
       ],
-      "articles": []
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/economie/je-nen-bois-jamais-sauf-en-avion-mais-pourquoi-le-jus-de-tomate-a-tant-de-succes-dans-les-airs-28-12-2026-UC7I5QEKD5BENA4XTGMXLKQELE.php",
+          "media": "leparisien.fr",
+          "title": "« Je n’en bois jamais, sauf en avion » : mais pourquoi le jus de tomate a tant de succès dans les airs ?",
+          "description": "Un vrai carton en vol : Air France sert 540 000 litres de jus de tomate par an. De nos papilles en altitude au bruit ambiant en passant par",
+          "published_at": "2026-12-28T18:15:53+01:00"
+        }
+      ]
     },
     {
       "number": 17,
@@ -3740,6 +3748,31 @@
         }
       ],
       "articles": []
+    },
+    {
+      "number": 24,
+      "aliases": [
+        24
+      ],
+      "source_count": 1,
+      "story": 24,
+      "posts": [
+        {
+          "account": "Médias-Presse-Info",
+          "published_at": "2026-12-29 01:35",
+          "url": "https://x.com/InfoMdia/status/2137708949855989853",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.medias-presse.info/mardi-29-decembre-mardi-dans-loctave-de-noel-saint-thomas-becket-dit-de-cantorbery-eveque-et-marty-bienheureux-gerard-cagnoli-de-valence-frere-lai-premier-ordre-franciscain/254628/",
+          "media": "medias-presse.info",
+          "title": "Mardi 29 décembre - Mardi dans l’octave de Noël - Saint Thomas Becket, dit de Cantorbéry, Évêque et Marty - Bienheureux Gérard Cagnoli de Valence, Frère lai, Premier Ordre Franciscain",
+          "description": "Sanctoral du 29 décembre dans l'octave de Noël, dédié à Saint Thomas Becket, évêque de Cantorbéry et martyr. Tout sur sa vie et la liturgie.",
+          "published_at": "2026-12-29T00:30:56+00:00"
+        }
+      ]
     }
   ]
 }
