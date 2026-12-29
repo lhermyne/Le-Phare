@@ -3,9 +3,9 @@
   "edition": 8,
   "period_start": "2026-12-28T19:00:00.000Z",
   "period_end": "2026-12-29T07:00:00.000Z",
-  "generated_at": "2026-12-29T06:31:01.501Z",
-  "coverage": "Publications non couvertes du 29/12 de 07 h 31 à 08 h 00.",
-  "post_count": 283,
+  "generated_at": "2026-12-29T07:01:01.534Z",
+  "coverage": "",
+  "post_count": 306,
   "entries": [
     {
       "number": 1358,
@@ -153,6 +153,40 @@
           "published_at": "2026-12-28T20:03:25+01:00"
         }
       ]
+    },
+    {
+      "number": 845,
+      "aliases": [
+        845
+      ],
+      "source_count": 2,
+      "story": 845,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-28 21:52",
+          "url": "https://x.com/le_Parisien/status/2137652937312670202",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 95,
+      "aliases": [
+        95
+      ],
+      "source_count": 2,
+      "story": 845,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-29 07:44",
+          "url": "https://x.com/Europe1/status/2137801806323269798",
+          "role": "publication"
+        }
+      ],
+      "articles": []
     },
     {
       "number": 19,
@@ -1185,31 +1219,6 @@
       "articles": []
     },
     {
-      "number": 823,
-      "aliases": [
-        823
-      ],
-      "source_count": 1,
-      "story": 823,
-      "posts": [
-        {
-          "account": "Le Parisien",
-          "published_at": "2026-12-28 21:26",
-          "url": "https://x.com/le_Parisien/status/2137646491732791581",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.leparisien.fr/sports/football/il-a-traumatise-tout-lidf-quand-les-reseaux-sociaux-se-souviennent-des-cracks-du-foot-qui-etaient-destines-a-tout-casser-28-12-2026-RUNMYMGC5JAAPLXOSDPSDSQ5LY.php",
-          "media": "leparisien.fr",
-          "title": "",
-          "description": "",
-          "published_at": null
-        }
-      ]
-    },
-    {
       "number": 824,
       "aliases": [
         824
@@ -1504,23 +1513,6 @@
           "account": "Tribune Populaire🌐",
           "published_at": "2026-12-28 21:51",
           "url": "https://x.com/TribunePop23/status/2137652629782360244",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
-      "number": 845,
-      "aliases": [
-        845
-      ],
-      "source_count": 1,
-      "story": 845,
-      "posts": [
-        {
-          "account": "Le Parisien",
-          "published_at": "2026-12-28 21:52",
-          "url": "https://x.com/le_Parisien/status/2137652937312670202",
           "role": "publication"
         }
       ],
@@ -3819,6 +3811,31 @@
       "articles": []
     },
     {
+      "number": 938,
+      "aliases": [
+        938
+      ],
+      "source_count": 1,
+      "story": 76,
+      "posts": [
+        {
+          "account": "Sud Radio",
+          "published_at": "2026-12-29 07:59",
+          "url": "https://x.com/SudRadio/status/2137805726403957126",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.sudradio.fr/economie/des-distributeurs-de-bouquets-de-fleurs-fraiches",
+          "media": "Sud Radio",
+          "title": "Des distributeurs de bouquets de fleurs fraîches",
+          "description": "Frank Mallez, fondateur de PDG de FLWR, propose des distributeurs de bouquets de fleurs fraîches européennes et de saison.",
+          "published_at": "2026-12-29T06:39:58+00:00"
+        }
+      ]
+    },
+    {
       "number": 77,
       "aliases": [
         77
@@ -4024,6 +4041,266 @@
           "account": "Le Figaro",
           "published_at": "2026-12-29 07:30",
           "url": "https://x.com/Le_Figaro/status/2137798422711431336",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 85,
+      "aliases": [
+        85
+      ],
+      "source_count": 1,
+      "story": 85,
+      "posts": [
+        {
+          "account": "Yann Vallerie (Breizh-Info)",
+          "published_at": "2026-12-29 07:32",
+          "url": "https://x.com/Breizh_Info/status/2137798851004420319",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 86,
+      "aliases": [
+        86
+      ],
+      "source_count": 1,
+      "story": 86,
+      "posts": [
+        {
+          "account": "Fdesouche.com",
+          "published_at": "2026-12-29 07:33",
+          "url": "https://x.com/F_Desouche/status/2137799053207355417",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.fdesouche.com/2026/12/29/agen-agression-sexuelle-gare-refugie-interdiction-definitive-territoire/",
+          "media": "Fdesouche",
+          "title": "Agen (47) – Un réfugié d’origine afghane condamné à un an de prison et à une interdiction définitive du territoire pour une agression sexuelle dans les toilettes de la gare",
+          "description": "Le tribunal judiciaire d’Agen a ordonné le maintien en détention de cet homme né en 1997. Il résidait dans le même centre d’hébergement que la victime.",
+          "published_at": "2026-12-29T06:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "number": 87,
+      "aliases": [
+        87
+      ],
+      "source_count": 1,
+      "story": 87,
+      "posts": [
+        {
+          "account": "Sud Radio",
+          "published_at": "2026-12-29 07:33",
+          "url": "https://x.com/SudRadio/status/2137799087806156877",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.sudradio.fr/sud-radio/la-meteo-du-mardi-29-decembre-2026-averses-au-nord-et-a-louest-avant-la-degradation-de-la-fin-de-semaine",
+          "media": "Sud Radio",
+          "title": "La météo du mardi 29 décembre 2026",
+          "description": "Même scénario que la veille : les perturbations restent cantonnées au nord et à l'ouest, avec des averses qui concernent la Bretagne...",
+          "published_at": "2026-12-29T05:15:00+00:00"
+        }
+      ]
+    },
+    {
+      "number": 88,
+      "aliases": [
+        88
+      ],
+      "source_count": 1,
+      "story": 88,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-29 07:36",
+          "url": "https://x.com/le_Parisien/status/2137799859742580889",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 89,
+      "aliases": [
+        89
+      ],
+      "source_count": 1,
+      "story": 89,
+      "posts": [
+        {
+          "account": "Yann Vallerie (Breizh-Info)",
+          "published_at": "2026-12-29 07:36",
+          "url": "https://x.com/Breizh_Info/status/2137799963476177287",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 97,
+      "aliases": [
+        97
+      ],
+      "source_count": 1,
+      "story": 97,
+      "posts": [
+        {
+          "account": "Ligne Droite • La matinale de RC",
+          "published_at": "2026-12-29 07:45",
+          "url": "https://x.com/Ligne__Droite/status/2137802043213414627",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 931,
+      "aliases": [
+        931
+      ],
+      "source_count": 1,
+      "story": 931,
+      "posts": [
+        {
+          "account": "Alain Weber",
+          "published_at": "2026-12-29 07:46",
+          "url": "https://x.com/alainpaulweber/status/2137802402942107856",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 932,
+      "aliases": [
+        932
+      ],
+      "source_count": 1,
+      "story": 932,
+      "posts": [
+        {
+          "account": "Sud Radio",
+          "published_at": "2026-12-29 07:47",
+          "url": "https://x.com/SudRadio/status/2137802794598109478",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 934,
+      "aliases": [
+        934
+      ],
+      "source_count": 1,
+      "story": 934,
+      "posts": [
+        {
+          "account": "Fdesouche.com",
+          "published_at": "2026-12-29 07:53",
+          "url": "https://x.com/F_Desouche/status/2137804076700066114",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.fdesouche.com/2026/12/29/suisse-geneve-bandes-francaises-vols-filmes-chantage-jeunes/",
+          "media": "Fdesouche",
+          "title": "Suisse – Des bandes françaises recrutent des jeunes en ligne puis les font chanter avec les vidéos de leurs vols, alerte la cheffe de la police genevoise",
+          "description": "Des jeunes recrutés pour voler une voiture ou cambrioler un logement sont filmés pendant les faits. Les images servent ensuite à leur imposer d’autres délits, explique Monica Bonfanti.",
+          "published_at": "2026-12-29T06:50:00+00:00"
+        }
+      ]
+    },
+    {
+      "number": 823,
+      "aliases": [
+        823,
+        935
+      ],
+      "source_count": 1,
+      "story": 823,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-28 21:26",
+          "url": "https://x.com/le_Parisien/status/2137646491732791581",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-29 07:54",
+          "url": "https://x.com/le_Parisien/status/2137804390434025900",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/sports/football/il-a-traumatise-tout-lidf-quand-les-reseaux-sociaux-se-souviennent-des-cracks-du-foot-qui-etaient-destines-a-tout-casser-28-12-2026-RUNMYMGC5JAAPLXOSDPSDSQ5LY.php",
+          "media": "leparisien.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 936,
+      "aliases": [
+        936
+      ],
+      "source_count": 1,
+      "story": 936,
+      "posts": [
+        {
+          "account": "Tribune Populaire🌐",
+          "published_at": "2026-12-29 07:56",
+          "url": "https://x.com/TribunePop23/status/2137804833864257581",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 937,
+      "aliases": [
+        937
+      ],
+      "source_count": 1,
+      "story": 937,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-29 07:56",
+          "url": "https://x.com/Europe1/status/2137805014613520702",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1403,
+      "aliases": [
+        1403
+      ],
+      "source_count": 1,
+      "story": 1403,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-29 07:59",
+          "url": "https://x.com/Europe1/status/2137805792258544068",
           "role": "publication"
         }
       ],
@@ -5064,6 +5341,125 @@
           "account": "Régis Le Sommier",
           "published_at": "2026-12-29 06:43",
           "url": "https://x.com/LeSommierRgis/status/2137786563199172904",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 90,
+      "aliases": [
+        90
+      ],
+      "source_count": 1,
+      "story": 90,
+      "posts": [
+        {
+          "account": "Comité Trump France",
+          "published_at": "2026-12-29 07:36",
+          "url": "https://x.com/TrumpFrance/status/2137799993142509836",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 91,
+      "aliases": [
+        91
+      ],
+      "source_count": 1,
+      "story": 91,
+      "posts": [
+        {
+          "account": "Comité Trump France",
+          "published_at": "2026-12-29 07:39",
+          "url": "https://x.com/TrumpFrance/status/2137800547516248325",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 92,
+      "aliases": [
+        92
+      ],
+      "source_count": 1,
+      "story": 92,
+      "posts": [
+        {
+          "account": "Comité Trump France",
+          "published_at": "2026-12-29 07:42",
+          "url": "https://x.com/TrumpFrance/status/2137801357671239915",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 93,
+      "aliases": [
+        93
+      ],
+      "source_count": 1,
+      "story": 93,
+      "posts": [
+        {
+          "account": "Comité Trump France",
+          "published_at": "2026-12-29 07:42",
+          "url": "https://x.com/TrumpFrance/status/2137801505650393438",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 94,
+      "aliases": [
+        94
+      ],
+      "source_count": 1,
+      "story": 94,
+      "posts": [
+        {
+          "account": "Comité Trump France",
+          "published_at": "2026-12-29 07:43",
+          "url": "https://x.com/TrumpFrance/status/2137801679726690713",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 96,
+      "aliases": [
+        96
+      ],
+      "source_count": 1,
+      "story": 96,
+      "posts": [
+        {
+          "account": "Comité Trump France",
+          "published_at": "2026-12-29 07:44",
+          "url": "https://x.com/TrumpFrance/status/2137802037219803168",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 933,
+      "aliases": [
+        933
+      ],
+      "source_count": 1,
+      "story": 933,
+      "posts": [
+        {
+          "account": "Comité Trump France",
+          "published_at": "2026-12-29 07:48",
+          "url": "https://x.com/TrumpFrance/status/2137802831860052415",
           "role": "publication"
         }
       ],
