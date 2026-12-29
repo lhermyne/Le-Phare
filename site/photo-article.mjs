@@ -65,5 +65,17 @@ export async function findPhoto(url, signal) {
   const page = await readMedia(url, /^text\/html$/, 2_000_000, signal);
   const photo = imageMetadata(await page.text(), url);
   if (!photo) return null;
-  return readMedia(photo.src, /^image\/(jpeg|png|webp|avif|gif)$/, 12_000_000, signal);
+  return linkedPhoto(photo.src, signal);
+}
+
+/** Une entrée du catalogue est un lien HTTPS ou le nom d’un tirage de secours. */
+export function photoPath(value) {
+  if (typeof value !== 'string') return '';
+  if (/^[a-f0-9]{24}\.webp$/.test(value)) return './photos/' + value;
+  return httpsUrl(value);
+}
+
+/** Lecture directe par adresse connue, sans téléverser le fichier. */
+export function linkedPhoto(url, signal) {
+  return readMedia(url, /^image\/(jpeg|png|webp|avif|gif)$/, 12_000_000, signal);
 }

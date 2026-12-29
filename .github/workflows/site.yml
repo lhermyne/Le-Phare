@@ -4,6 +4,9 @@ on:
     branches: [main]
     paths: ['site/**', 'scripts/journal/photos-partage.mjs', '.github/workflows/site.yml']
   workflow_dispatch:
+  # Retirer les tirages périmés même si la rédaction est interrompue.
+  schedule:
+    - cron: '45 8,20 * * *'
 
 permissions:
   contents: read
@@ -25,18 +28,28 @@ jobs:
       - uses: actions/checkout@v6
         with:
           persist-credentials: false
+      - name: Contrôler les secours de l’édition en ligne
+        id: nettoyage
+        if: github.event_name == 'schedule'
+        run: node scripts/journal/photos-partage.mjs --nettoyage
       - uses: actions/configure-pages@v5
+        if: steps.nettoyage.outputs.publier != 'false'
       - uses: actions/setup-node@v4
+        if: steps.nettoyage.outputs.publier != 'false'
         with:
           node-version: 22
       - name: Préparer les photos des cartes de partage
+        if: github.event_name != 'schedule'
         continue-on-error: true
         timeout-minutes: 3
         run: |
           node -e "require('sharp')" 2>/dev/null || npm install --no-save --no-package-lock --no-audit --no-fund sharp@0.34.5
           node scripts/journal/photos-partage.mjs
       - uses: actions/upload-pages-artifact@v4
+        if: steps.nettoyage.outputs.publier != 'false'
         with:
           path: site
+          retention-days: 1
       - id: deployment
+        if: steps.nettoyage.outputs.publier != 'false'
         uses: actions/deploy-pages@v4

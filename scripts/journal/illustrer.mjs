@@ -1,7 +1,6 @@
 import {httpsUrl, imageMetadata} from '../../site/photo-article.mjs';
 export {imageMetadata};
-import {develop} from './similigravure.mjs';
-import {existsSync, readFileSync, rmSync, writeFileSync} from 'node:fs';
+import {existsSync, readFileSync, writeFileSync} from 'node:fs';
 import {pathToFileURL} from 'node:url';
 
 const read = file => JSON.parse(readFileSync(file, 'utf8'));
@@ -34,11 +33,18 @@ export async function articleHtml(url) {
   return {html: Buffer.concat(chunks).toString('utf8'), url: response.url};
 }
 
-/** @param {string} url Adresse HTTPS de la photo originale. */
+export const origin = 'https://lhermyne.github.io';
+
+/** Une adresse seule doit aussi permettre le dessin sur la carte. */
+export function directPhoto(response) {
+  const allowed = response.headers.get('access-control-allow-origin');
+  return allowed === '*' || allowed === origin;
+}
+
 export async function downloadPhoto(url) {
   const response = await fetch(url, {
     signal: AbortSignal.timeout(10000),
-    headers: {Accept: 'image/jpeg,image/png,image/webp,image/gif'}
+    headers: {Origin: origin, Accept: 'image/jpeg,image/png,image/webp,image/gif'}
   });
   if (!response.ok || !httpsUrl(response.url) ||
       !/^image\/(jpeg|png|webp|avif|gif)(?:;|$)/i.test(response.headers.get('content-type') || '')) {
@@ -53,7 +59,7 @@ export async function downloadPhoto(url) {
     if (size > 12_000_000) throw new Error('Photo trop volumineuse');
     chunks.push(chunk);
   }
-  return Buffer.concat(chunks);
+  return {bytes: Buffer.concat(chunks), direct: directPhoto(response)};
 }
 
 export async function updateImage() {
@@ -61,32 +67,24 @@ export async function updateImage() {
   const result = {date, edition, topicId:topic?.id || '', image:null};
   const previous = existsSync(output) ? read(output) : null;
   if (topic) {
-    // Conserver le tirage de ce sujet si le média est temporairement inaccessible.
+    // Conserver le lien de ce sujet si le média est temporairement inaccessible.
     if (previous?.date === date && previous.edition === edition && previous.topicId === topic.id
       && previous.image && topic.sources.some(source => source.url === previous.image.sourceUrl)) {
-      result.image = previous.image;
+      const {print, ...link} = previous.image;
+      result.image = link;
     }
     for (const source of topic.sources.filter(item => item.kind === 'article').slice(0, 3)) {
       try {
         const page = await articleHtml(source.url);
         const image = imageMetadata(page.html, page.url);
         if (!image) continue;
-        const bytes = await downloadPhoto(image.src);
         result.image = {...image, alt:image.alt || topic.title, sourceUrl:source.url, source:source.label};
-        try {
-          result.image.print = await develop(bytes, previous?.image?.print?.hash);
-        } catch (error) {
-          console.warn('Tirage impossible, conservation du lien original :', error.message);
-        }
         console.log('Illustration distante trouvée pour', topic.id, 'dans', source.label);
         break;
       } catch {
         console.log('Illustration indisponible pour', topic.id, 'dans', source.label);
       }
     }
-  }
-  if (!result.image?.print) {
-    rmSync('site/une.webp', {force: true});
   }
   writeFileSync(output, JSON.stringify(result, null, 2) + '\n');
   if (!result.image) console.log('Aucune illustration exploitable, la une sera affichée sans photo.');

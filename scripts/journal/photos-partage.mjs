@@ -1,39 +1,63 @@
-import {copyFileSync, existsSync, mkdirSync, readFileSync, writeFileSync} from 'node:fs';
+import {appendFileSync, mkdirSync, readdirSync, unlinkSync, readFileSync, writeFileSync} from 'node:fs';
 import {createHash} from 'node:crypto';
-import {leadForEdition, articleHtml, imageMetadata, downloadPhoto} from './illustrer.mjs';
+import {leadForEdition, articleHtml, imageMetadata, downloadPhoto, origin} from './illustrer.mjs';
 import {develop} from './similigravure.mjs';
 
 const folder = 'site/photos';
 const catalog = new Map();
 const attempts = new Map();
+const written = new Map();
 const deadline = Date.now() + 115000;
 
 function read(name) {
   return JSON.parse(readFileSync('site/' + name + '.json', 'utf8'));
 }
 
-/** Prépare une photo locale, sans exposer le navigateur au serveur du média. */
-async function prepare(url) {
-  // Un tirage de secours peut avoir été préparé depuis un autre réseau.
-  const backup = createHash('sha256').update(url).digest('hex').slice(0, 24) + '.webp';
-  if (existsSync(folder + '/' + backup)) {
-    return {name: backup};
-  }
+// Un secours de la dernière publication n'est réutilisé que pour une source encore citée.
+async function previousCatalog() {
+  const response = await fetch(origin + '/Le-Phare/photos/index.json', {
+    signal: AbortSignal.timeout(4000)
+  });
+  return response.ok ? response.json() : {};
+}
 
+let previous;
+
+async function prepare(url) {
   const page = await articleHtml(url);
   const photo = imageMetadata(page.html, page.url);
   if (!photo) throw new Error('Aucune photo exploitable dans les métadonnées');
 
-  const bytes = await downloadPhoto(photo.src);
+  const {bytes, direct} = await downloadPhoto(photo.src);
+  if (direct) return {name: photo.src, photo};
+
+  // Ne faire le tirage qu'après épuisement des liens utilisables.
+  return {bytes, photo};
+}
+
+async function fallback({bytes, photo, source}) {
   const name = createHash('sha256').update(bytes).digest('hex').slice(0, 24) + '.webp';
-  const print = await develop(bytes, undefined, folder + '/' + name);
-  return {name, print, photo};
+  if (!written.has(name)) {
+    written.set(name, develop(bytes, folder + '/' + name));
+  }
+  await written.get(name);
+  return {name, photo, source};
+}
+
+async function recover(url) {
+  previous ??= previousCatalog().catch(() => ({}));
+  const name = (await previous)?.[url];
+  if (!/^[a-f0-9]{24}\.webp$/.test(name)) return null;
+  const {bytes} = await downloadPhoto(origin + '/Le-Phare/photos/' + name);
+  writeFileSync(folder + '/' + name, bytes);
+  return {name};
 }
 
 /** Essaie les médias cités dans leur ordre de présentation. */
 async function illustrate(topic) {
+  let spare = null;
   for (const source of topic.sources || []) {
-    if (Date.now() >= deadline) return false;
+    if (Date.now() >= deadline) break;
     if (source.kind !== 'article' || !source.url?.startsWith('https://')) continue;
 
     if (!attempts.has(source.url)) {
@@ -43,7 +67,21 @@ async function illustrate(topic) {
       }));
     }
     const result = await attempts.get(source.url);
-    if (result) return {...result, source};
+    if (result?.name) return {...result, source};
+    if (result && !spare) spare = {...result, source};
+  }
+
+  if (spare) {
+    try {
+      return await fallback(spare);
+    } catch (error) {
+      console.warn(topic.id, error.message);
+    }
+  }
+  for (const source of topic.sources || []) {
+    if (source.kind !== 'article') continue;
+    const saved = await recover(source.url).catch(() => null);
+    if (saved) return {...saved, source};
   }
   return false;
 }
@@ -52,15 +90,9 @@ const base = read('brief');
 const update = read('update');
 const lead = leadForEdition(base, update);
 
-/** Réutilise le tirage du partage si la première recherche de une a échoué. */
-function completeLead(result) {
-  const current = read('une');
-  if (current.image?.print && current.topicId === lead.topic.id &&
-      current.date === lead.date && current.edition === lead.edition) return;
-
-  const {name, print, photo, source} = result;
-  copyFileSync(folder + '/' + name, 'site/une.webp');
-  const image = {...photo, print, sourceUrl: source.url, source: source.label};
+function completeLead({name, photo, source}) {
+  const image = {...photo, sourceUrl: source.url, source: source.label};
+  if (!name.startsWith('https:')) image.file = name;
   const record = {date: lead.date, edition: lead.edition, topicId: lead.topic.id, image};
   writeFileSync('site/une.json', JSON.stringify(record, null, 2));
 }
@@ -70,10 +102,24 @@ if (update.edition === 8 && update.baseDate === base.date) {
   sections.unshift(...update.sections);
 }
 
-const queue = sections.flatMap(section => section.topics);
+const published = new Date((lead.edition === 8 ? update : base).generatedAt).getTime();
+const expired = !Number.isFinite(published) || Date.now() >= published + 24 * 60 * 60 * 1000;
+const queue = expired ? [] : sections.flatMap(section => section.topics);
+const cleanup = process.argv.includes('--nettoyage');
+if (cleanup) {
+  const deployed = expired && await previousCatalog();
+  const hasFiles = Object.values(deployed || {}).some(name => /^[a-f0-9]{24}\.webp$/.test(name));
+  appendFileSync(process.env.GITHUB_OUTPUT, 'publier=' + hasFiles + '\n');
+  if (!hasFiles) process.exit(0);
+}
+
 const total = queue.length;
 let found = 0;
+// Chaque déploiement repart avec un catalogue vide.
 mkdirSync(folder, {recursive: true});
+for (const name of readdirSync(folder)) {
+  if (/^[a-f0-9]{24}\.webp$/.test(name)) unlinkSync(folder + '/' + name);
+}
 writeFileSync(folder + '/index.json', '{}');
 
 const missing = [];
@@ -89,7 +135,7 @@ async function worker(retry) {
     catalog.set(result.source.url, result.name);
     writeFileSync(folder + '/index.json', JSON.stringify(Object.fromEntries(catalog)));
     found++;
-    if (result.print && topic.id === lead.topic?.id) completeLead(result);
+    if (topic.id === lead.topic?.id) completeLead(result);
   }
 }
 
@@ -99,4 +145,6 @@ if (missing.length && Date.now() < deadline) {
   queue.push(...missing);
   await Promise.all(Array.from({length: 2}, () => worker(true)));
 }
-console.log('Photos de partage : ' + found + ' sujets illustrés sur ' + total);
+const remote = [...catalog.values()].filter(name => name.startsWith('https://')).length;
+console.log('Photos de partage :', found, 'sur', total, 'sujets,', remote, 'liens directs et',
+  catalog.size - remote, 'liens avec secours temporaire.');

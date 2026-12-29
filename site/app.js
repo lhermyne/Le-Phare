@@ -1,3 +1,4 @@
+import {photoPath} from './photo-article.mjs?v=liens2';
 import {rubriques, regrouper} from './rubriques.mjs?v=medias';
 import {leadTopic, selectEssentials, measureReading} from './lecture.mjs';
 
@@ -489,14 +490,12 @@ let refreshNavigation;
     function leadPhoto(view, topic) {
       const edition=view.update||view.base;
       const image=illustration?.image;
-      const src=safeUrl(image?.src), source=safeUrl(image?.sourceUrl);
-      if(!src||!source||illustration.topicId!==topic.id||illustration.date!==edition.date||illustration.edition!==view.editionNumber)return '';
-      const print=image.print;
-      const printed=/^[a-f0-9]{64}$/.test(print?.hash) && print.width>0 && print.height>0;
-      const photo=printed?'./une.webp?v='+print.hash:src;
-      const dimensions=printed?' width="'+Number(print.width)+'" height="'+Number(print.height)+'"':'';
-      const fallback=printed?' data-original="'+esc(src)+'"':'';
-      return '<figure class="news-photo"><div class="photo-print"><img src="'+esc(photo)+'"'+dimensions+fallback+' alt="'+esc(image.alt||topic.title)+'" decoding="async" fetchpriority="high"></div><figcaption>Source de l’image · <a href="'+esc(source)+'" target="_blank" rel="noopener noreferrer">'+esc(image.source)+outward+'</a></figcaption></figure>';
+      const src=photoPath(image?.src), source=safeUrl(image?.sourceUrl);
+      if(!source||illustration.topicId!==topic.id||illustration.date!==edition.date||illustration.edition!==view.editionNumber)return '';
+      const photo=photoPath(photos[source])||photoPath(image.file)||src;
+      if (!photo) return '';
+      const fallback=src && photo!==src?' data-original="'+esc(src)+'"':'';
+      return '<figure class="news-photo"><div class="photo-print"><img src="'+esc(photo)+'" referrerpolicy="no-referrer" crossorigin="anonymous"'+fallback+' alt="'+esc(image.alt||topic.title)+'" decoding="async" fetchpriority="high"></div><figcaption>Source de l’image · <a href="'+esc(source)+'" target="_blank" rel="noopener noreferrer">'+esc(image.source)+outward+'</a></figcaption></figure>';
     }
 
     function relatedTopic(topics, lead) {
@@ -526,7 +525,7 @@ let refreshNavigation;
       const article=button.closest('article');
       button.disabled=true;
       try{
-        const {openCard}=await import('./partage.mjs?v=relance1');
+        const {openCard}=await import('./partage.mjs?v=liens2');
         openCard(article);
       }catch(error){
         console.warn('Partage indisponible',error);
@@ -555,12 +554,53 @@ let refreshNavigation;
     }
 
     /** Un seul tirage par rubrique, choisi parmi les médias cités. */
+    function preparePhoto(image) {
+      const onError = () => {
+        if (image.dataset.original) {
+          const original = image.dataset.original;
+          delete image.dataset.original;
+          image.removeAttribute('crossorigin');
+          image.src = original;
+          return;
+        }
+        // Certains médias autorisent l’affichage sans permettre le dessin de la carte.
+        if (image.crossOrigin && image.src.startsWith('https:') &&
+            new URL(image.src).origin !== location.origin) {
+          const original = image.src;
+          image.removeAttribute('crossorigin');
+          image.src = original;
+          return;
+        }
+        image.closest('figure')?.remove();
+      };
+      image.onerror = onError;
+      if (image.complete && !image.naturalWidth) {
+        onError();
+        return;
+      }
+      if (new URL(image.src).origin === location.origin) return;
+
+      async function applyScreen() {
+        image.onload = null;
+        try {
+          const {printImage} = await import('./tirage.mjs');
+          if (image.isConnected && image.naturalWidth) {
+            image.src = printImage(image).toDataURL('image/webp', 0.93);
+          }
+        } catch {
+          // Si le média refuse le canevas, garder sa photo distante.
+        }
+      }
+      if (image.complete) applyScreen();
+      else image.onload = applyScreen;
+    }
+
     function openingPhoto(topic) {
-      const source = topic.sources.find(item => /^[a-f0-9]{24}\.webp$/.test(photos[item.url]));
+      const source = topic.sources.find(item => photoPath(photos[item.url]));
       if (!source) return '';
 
-      return '<figure class="news-photo opening"><img loading="lazy" decoding="async" src="./photos/'
-        + photos[source.url] + '" alt="' + esc(topic.title) + '">'
+      return '<figure class="news-photo opening"><img loading="lazy" decoding="async" referrerpolicy="no-referrer" crossorigin="anonymous" src="'
+        + esc(photoPath(photos[source.url])) + '" alt="' + esc(topic.title) + '">'
         + '<figcaption>Source de l’image · ' + link(source.url, source.label) + '</figcaption></figure>';
     }
 
@@ -713,19 +753,7 @@ let refreshNavigation;
         });
         document.querySelector('nav a[href="#essentiel"]').onclick=()=>{if(phoneLayout.matches)essentialsPanel.open=true};
       }
-      const leadImage=app.querySelector('.news-photo img');
-      if(leadImage){
-        const hidePhoto=()=>{
-          if(leadImage.dataset.original){
-            leadImage.src=leadImage.dataset.original;
-            leadImage.removeAttribute('data-original');
-            return;
-          }
-          leadImage.closest('figure').remove();
-        };
-        leadImage.onerror=hidePhoto;
-        if(leadImage.complete&&!leadImage.naturalWidth)hidePhoto();
-      }
+      app.querySelectorAll('.news-photo img').forEach(preparePhoto);
       // Chaque feuille recouvre la suivante, quel que soit le nombre de rubriques.
       Array.from(app.children).forEach((sheet,i,sheets)=>{sheet.style.zIndex=String(sheets.length-i)});
       const all=document.getElementById('expand-all');

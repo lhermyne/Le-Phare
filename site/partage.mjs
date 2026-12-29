@@ -1,4 +1,4 @@
-import {findPhoto} from './photo-article.mjs';
+import {findPhoto, photoPath, linkedPhoto} from './photo-article.mjs?v=liens2';
 
 // Préparation locale des cartes de presse. Ce module ne se charge qu’au premier partage.
 const $=s=>document.querySelector(s);
@@ -43,7 +43,7 @@ async function loadCatalog(signal) {
 /** Une recherche par ouverture, commune aux trois formats. */
 async function articlePhoto(target, signal) {
   const lead = target.querySelector('.news-photo img');
-  if (lead && new URL(lead.src).origin === location.origin) {
+  if (lead && (new URL(lead.src).origin === location.origin || lead.src.startsWith('data:image/'))) {
     await lead.decode().catch(() => {});
     if (lead.naturalWidth) {
       return {image:lead, credit:target.querySelector('figcaption a')?.textContent};
@@ -53,9 +53,11 @@ async function articlePhoto(target, signal) {
   const links = [...target.querySelectorAll('a.source-ref')];
   const photos = await loadCatalog(signal);
   for (const link of links) {
-    const file = photos?.[link.getAttribute('href')];
-    if (!/^[a-f0-9]{24}\.webp$/.test(file)) continue;
-    const image = await loadPicture('./photos/' + file).catch(() => null);
+    const path = photoPath(photos?.[link.getAttribute('href')]);
+    if (!path || signal.aborted) continue;
+    const image = await (path.startsWith('https:')
+      ? linkedPhoto(path, signal).then(printFile)
+      : loadPicture(path)).catch(() => null);
     if (image) return {image, credit:link.textContent};
   }
 
@@ -446,26 +448,8 @@ async function printFile(file){
  const url=URL.createObjectURL(file);
  try{
    const image=await loadPicture(url);
-   const w=Math.min(image.naturalWidth,1200);
-   const h=Math.round(image.naturalHeight*w/image.naturalWidth);
-   if(!w||!h||h>3200)throw Error('Dimensions');
-   const sheet=document.createElement('canvas');
-   sheet.width=w;sheet.height=h;
-   const pen=sheet.getContext('2d');
-   pen.fillStyle='white';pen.fillRect(0,0,w,h);
-   pen.drawImage(image,0,0,w,h);
-   const pixels=pen.getImageData(0,0,w,h);
-   const rgb=new Uint8Array(w*h*3);
-   for(let i=0,j=0;i<rgb.length;i+=3,j+=4){
-     rgb[i]=pixels.data[j];rgb[i+1]=pixels.data[j+1];rgb[i+2]=pixels.data[j+2];
-   }
-   const {printPhoto}=await import('./similigravure.mjs');
-   const printed=printPhoto(rgb,w,h);
-   for(let i=0,j=0;i<printed.length;i+=3,j+=4){
-     pixels.data[j]=printed[i];pixels.data[j+1]=printed[i+1];pixels.data[j+2]=printed[i+2];
-   }
-   pen.putImageData(pixels,0,0);
-   return sheet;
+   const {printImage}=await import('./tirage.mjs');
+   return printImage(image);
  }finally{
    URL.revokeObjectURL(url);
  }
