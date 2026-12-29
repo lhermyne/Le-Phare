@@ -3,9 +3,9 @@
   "edition": 20,
   "period_start": "2026-12-28T19:00:00.000Z",
   "period_end": "2026-12-29T19:00:00.000Z",
-  "generated_at": "2026-12-29T18:01:01.516Z",
-  "coverage": "Publications non couvertes du 29/12 de 19 h 01 à 20 h 00.",
-  "post_count": 1204,
+  "generated_at": "2026-12-29T18:31:01.537Z",
+  "coverage": "Publications non couvertes du 29/12 de 19 h 31 à 20 h 00.",
+  "post_count": 1242,
   "entries": [
     {
       "number": 1047,
@@ -215,6 +215,95 @@
           "account": "Le Point",
           "published_at": "2026-12-29 15:16",
           "url": "https://x.com/LePoint/status/2137915787604345104",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 684,
+      "aliases": [
+        684
+      ],
+      "source_count": 5,
+      "story": 684,
+      "posts": [
+        {
+          "account": "Le Figaro",
+          "published_at": "2026-12-29 18:19",
+          "url": "https://x.com/Le_Figaro/status/2137961669300977889",
+          "role": "publication"
+        },
+        {
+          "account": "Le Figaro",
+          "published_at": "2026-12-29 18:35",
+          "url": "https://x.com/Le_Figaro/status/2137965753793937421",
+          "role": "relais"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.lefigaro.fr/nice/la-figure-du-grand-banditisme-corse-joseph-menconi-abattu-a-cannes-20261229",
+          "media": "Le Figaro",
+          "title": "La figure du grand banditisme corse Joseph Menconi abattu à Cannes",
+          "description": "INFO LE FIGARO - L’homme a été abattu au volant de sa voiture. Le passager, Johann Carta, est blessé. L’auteur des tirs a été interpellé.",
+          "published_at": "2026-12-29T18:13:27+01:00"
+        }
+      ]
+    },
+    {
+      "number": 1147,
+      "aliases": [
+        1147,
+        728
+      ],
+      "source_count": 5,
+      "story": 684,
+      "posts": [
+        {
+          "account": "Occidentis",
+          "published_at": "2026-12-29 18:29",
+          "url": "https://x.com/OccidentisMedia/status/2137964176408809806",
+          "role": "publication"
+        },
+        {
+          "account": "Le Point",
+          "published_at": "2026-12-29 19:10",
+          "url": "https://x.com/LePoint/status/2137974650047176974",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 700,
+      "aliases": [
+        700
+      ],
+      "source_count": 5,
+      "story": 684,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-29 18:34",
+          "url": "https://x.com/le_Parisien/status/2137965495764836567",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 719,
+      "aliases": [
+        719
+      ],
+      "source_count": 5,
+      "story": 684,
+      "posts": [
+        {
+          "account": "Le Crayon",
+          "published_at": "2026-12-29 19:03",
+          "url": "https://x.com/lecrayonmedia/status/2137972910912335975",
           "role": "publication"
         }
       ],
@@ -511,6 +600,105 @@
       ]
     },
     {
+      "number": 1015,
+      "aliases": [
+        1015,
+        1016
+      ],
+      "source_count": 4,
+      "story": 1015,
+      "posts": [
+        {
+          "account": "Le Figaro",
+          "published_at": "2026-12-29 11:30",
+          "url": "https://x.com/Le_Figaro/status/2137858798194757714",
+          "role": "publication"
+        },
+        {
+          "account": "Le Figaro Culture",
+          "published_at": "2026-12-29 11:30",
+          "url": "https://x.com/Figaro_Culture/status/2137858804259668018",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 389,
+      "aliases": [
+        389
+      ],
+      "source_count": 4,
+      "story": 1015,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-29 13:06",
+          "url": "https://x.com/Europe1/status/2137882832601051223",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/culture/harry-potter-un-lancement-magique-pour-la-serie-avec-468-millions-de-telespectateurs-en-seulement-trois-jours-1265245",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 584,
+      "aliases": [
+        584
+      ],
+      "source_count": 4,
+      "story": 1015,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-29 16:40",
+          "url": "https://x.com/le_Parisien/status/2137936694078750988",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/culture-loisirs/series/la-nouvelle-serie-harry-potter-pulverise-les-records-et-signe-le-meilleur-lancement-de-lhistoire-de-hbo-max-29-12-2026-BFVZH7MGBBDM7DAIVITKW5YYGM.php",
+          "media": "leparisien.fr",
+          "title": "La nouvelle série « Harry Potter » pulvérise les records et signe le meilleur lancement de l’histoire de HBO Max",
+          "description": "Avec plus de 46 millions de spectateurs dans le monde entier en trois jours, la nouvelle série « Harry Potter » fait exploser les compteurs",
+          "published_at": "2026-12-29T15:41:52+01:00"
+        }
+      ]
+    },
+    {
+      "number": 716,
+      "aliases": [
+        716
+      ],
+      "source_count": 4,
+      "story": 1015,
+      "posts": [
+        {
+          "account": "Le JDD",
+          "published_at": "2026-12-29 19:02",
+          "url": "https://x.com/leJDD/status/2137972424675070006",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.lejdd.fr/Societe/harry-potter-la-serie-hbo-cartonne-malgre-les-accusations-de-transphobie-contre-j-k-rowling-192504",
+          "media": "lejdd.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
       "number": 359,
       "aliases": [
         1030,
@@ -730,7 +918,8 @@
     {
       "number": 1069,
       "aliases": [
-        1069
+        1069,
+        734
       ],
       "source_count": 3,
       "story": 240,
@@ -739,6 +928,12 @@
           "account": "Europe 1",
           "published_at": "2026-12-29 13:41",
           "url": "https://x.com/Europe1/status/2137891738899386572",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-29 19:13",
+          "url": "https://x.com/le_Parisien/status/2137975282514489665",
           "role": "publication"
         }
       ],
@@ -853,80 +1048,6 @@
       ]
     },
     {
-      "number": 1015,
-      "aliases": [
-        1015,
-        1016
-      ],
-      "source_count": 3,
-      "story": 1015,
-      "posts": [
-        {
-          "account": "Le Figaro",
-          "published_at": "2026-12-29 11:30",
-          "url": "https://x.com/Le_Figaro/status/2137858798194757714",
-          "role": "publication"
-        },
-        {
-          "account": "Le Figaro Culture",
-          "published_at": "2026-12-29 11:30",
-          "url": "https://x.com/Figaro_Culture/status/2137858804259668018",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
-      "number": 389,
-      "aliases": [
-        389
-      ],
-      "source_count": 3,
-      "story": 1015,
-      "posts": [
-        {
-          "account": "Europe 1",
-          "published_at": "2026-12-29 13:06",
-          "url": "https://x.com/Europe1/status/2137882832601051223",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.europe1.fr/culture/harry-potter-un-lancement-magique-pour-la-serie-avec-468-millions-de-telespectateurs-en-seulement-trois-jours-1265245",
-          "media": "europe1.fr",
-          "title": "",
-          "description": "",
-          "published_at": null
-        }
-      ]
-    },
-    {
-      "number": 584,
-      "aliases": [
-        584
-      ],
-      "source_count": 3,
-      "story": 1015,
-      "posts": [
-        {
-          "account": "Le Parisien",
-          "published_at": "2026-12-29 16:40",
-          "url": "https://x.com/le_Parisien/status/2137936694078750988",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.leparisien.fr/culture-loisirs/series/la-nouvelle-serie-harry-potter-pulverise-les-records-et-signe-le-meilleur-lancement-de-lhistoire-de-hbo-max-29-12-2026-BFVZH7MGBBDM7DAIVITKW5YYGM.php",
-          "media": "leparisien.fr",
-          "title": "La nouvelle série « Harry Potter » pulvérise les records et signe le meilleur lancement de l’histoire de HBO Max",
-          "description": "Avec plus de 46 millions de spectateurs dans le monde entier en trois jours, la nouvelle série « Harry Potter » fait exploser les compteurs",
-          "published_at": "2026-12-29T15:41:52+01:00"
-        }
-      ]
-    },
-    {
       "number": 312,
       "aliases": [
         312
@@ -1004,6 +1125,81 @@
           "title": "",
           "description": "",
           "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 322,
+      "aliases": [
+        322
+      ],
+      "source_count": 3,
+      "story": 322,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-29 12:06",
+          "url": "https://x.com/CNEWS/status/2137867925537079731",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.cnews.fr/france/2026-12-29/sncf-les-prix-des-billets-geles-en-2027-sur-les-lignes-paris-clermont-ferrand-et",
+          "media": "CNEWS",
+          "title": "SNCF : les prix des billets gelés en 2027 sur les lignes Paris-Clermont-Ferrand et Paris-Orléans-Limoges-Toulouse",
+          "description": "Philippe Tabarot a annoncé ce mardi le gel des tarifs pour les usagers des lignes Paris-Clermont-Ferrand et Paris-Orléans-Limoges-Toulouse.",
+          "published_at": "2026-12-29T11:45:06+01:00"
+        }
+      ]
+    },
+    {
+      "number": 369,
+      "aliases": [
+        369
+      ],
+      "source_count": 3,
+      "story": 322,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-29 12:51",
+          "url": "https://x.com/Europe1/status/2137879213575151658",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/societe/les-tarifs-des-trains-intercites-paris-clermont-et-polt-geles-en-2027-pour-la-deuxieme-annee-consecutive-1265203",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 1115,
+      "aliases": [
+        1115
+      ],
+      "source_count": 3,
+      "story": 322,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-29 17:25",
+          "url": "https://x.com/le_Parisien/status/2137948141659779173",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/societe/la-sncf-annonce-levolution-des-prix-de-ses-services-pour-2027-15-daugmentation-pour-les-tgv-inoui-29-12-2026-XN4C4BAZU5AY7HOWUHO33PUPMA.php",
+          "media": "leparisien.fr",
+          "title": "La SNCF annonce l’évolution des prix de ses services pour 2027, 1,5 % d’augmentation pour les TGV Inoui",
+          "description": "La société ferroviaire et le ministère des Transports ont détaillé ce mardi 29 décembre l’évolution des tarifs des billets pour l’année à ve",
+          "published_at": "2026-12-29T16:30:44+01:00"
         }
       ]
     },
@@ -1169,69 +1365,61 @@
       ]
     },
     {
-      "number": 684,
+      "number": 1128,
       "aliases": [
-        684
+        1128,
+        1195
       ],
       "source_count": 3,
-      "story": 684,
+      "story": 1128,
       "posts": [
         {
-          "account": "Le Figaro",
-          "published_at": "2026-12-29 18:19",
-          "url": "https://x.com/Le_Figaro/status/2137961669300977889",
+          "account": "Le Parisien",
+          "published_at": "2026-12-29 17:53",
+          "url": "https://x.com/le_Parisien/status/2137955280738566322",
           "role": "publication"
         },
         {
-          "account": "Le Figaro",
-          "published_at": "2026-12-29 18:35",
-          "url": "https://x.com/Le_Figaro/status/2137965753793937421",
-          "role": "relais"
+          "account": "Sud Radio",
+          "published_at": "2026-12-29 19:27",
+          "url": "https://x.com/SudRadio/status/2137978860553785728",
+          "role": "publication"
         }
       ],
       "articles": [
         {
-          "url": "https://www.lefigaro.fr/nice/la-figure-du-grand-banditisme-corse-joseph-menconi-abattu-a-cannes-20261229",
-          "media": "Le Figaro",
-          "title": "La figure du grand banditisme corse Joseph Menconi abattu à Cannes",
-          "description": "INFO LE FIGARO - L’homme a été abattu au volant de sa voiture. Le passager, Johann Carta, est blessé. L’auteur des tirs a été interpellé.",
-          "published_at": "2026-12-29T18:13:27+01:00"
+          "url": "https://www.sudradio.fr/societe/le-president-du-bhv-qui-vient-de-fermer-sera-juge-en-2027-pour-travail-dissimule",
+          "media": "Sud Radio",
+          "title": "Le président du BHV jugé en septembre pour travail dissimulé",
+          "description": "Après la fermeture du grand magasin, un procès pour travail dissimulé au BHV est prévu à Paris le 20 septembre 2027, selon le parquet.",
+          "published_at": "2026-12-29T16:36:11+00:00"
         }
       ]
     },
     {
-      "number": 1147,
+      "number": 682,
       "aliases": [
-        1147
+        682
       ],
       "source_count": 3,
-      "story": 684,
+      "story": 1128,
       "posts": [
         {
-          "account": "Occidentis",
-          "published_at": "2026-12-29 18:29",
-          "url": "https://x.com/OccidentisMedia/status/2137964176408809806",
+          "account": "Europe 1",
+          "published_at": "2026-12-29 18:18",
+          "url": "https://x.com/Europe1/status/2137961353859989957",
           "role": "publication"
         }
       ],
-      "articles": []
-    },
-    {
-      "number": 700,
-      "aliases": [
-        700
-      ],
-      "source_count": 3,
-      "story": 684,
-      "posts": [
+      "articles": [
         {
-          "account": "Le Parisien",
-          "published_at": "2026-12-29 18:34",
-          "url": "https://x.com/le_Parisien/status/2137965495764836567",
-          "role": "publication"
+          "url": "https://www.europe1.fr/police-justice/le-president-du-bhv-qui-vient-de-fermer-sera-juge-en-2027-pour-travail-dissimule-1265452",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
         }
-      ],
-      "articles": []
+      ]
     },
     {
       "number": 265,
@@ -2747,6 +2935,65 @@
       ]
     },
     {
+      "number": 302,
+      "aliases": [
+        302
+      ],
+      "source_count": 2,
+      "story": 302,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-29 11:44",
+          "url": "https://x.com/CNEWS/status/2137862200001786072",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 368,
+      "aliases": [
+        368
+      ],
+      "source_count": 2,
+      "story": 302,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-29 12:50",
+          "url": "https://x.com/CNEWS/status/2137879002484441366",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 724,
+      "aliases": [
+        724
+      ],
+      "source_count": 2,
+      "story": 302,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-29 19:08",
+          "url": "https://x.com/Europe1/status/2137973956300710044",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/international/frappes-americaines-a-cuba-le-geopolitologue-francois-costantini-denonce-le-sinistrisme-de-la-diplomatie-francaise-1265455",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
       "number": 310,
       "aliases": [
         964,
@@ -2831,56 +3078,6 @@
         {
           "url": "https://www.lejdd.fr/culture/documentaire-you-can-see-everything-le-vertigineux-jeu-de-dupes-delizabeth-holmes-192396",
           "media": "lejdd.fr",
-          "title": "",
-          "description": "",
-          "published_at": null
-        }
-      ]
-    },
-    {
-      "number": 322,
-      "aliases": [
-        322
-      ],
-      "source_count": 2,
-      "story": 322,
-      "posts": [
-        {
-          "account": "CNEWS",
-          "published_at": "2026-12-29 12:06",
-          "url": "https://x.com/CNEWS/status/2137867925537079731",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.cnews.fr/france/2026-12-29/sncf-les-prix-des-billets-geles-en-2027-sur-les-lignes-paris-clermont-ferrand-et",
-          "media": "CNEWS",
-          "title": "SNCF : les prix des billets gelés en 2027 sur les lignes Paris-Clermont-Ferrand et Paris-Orléans-Limoges-Toulouse",
-          "description": "Philippe Tabarot a annoncé ce mardi le gel des tarifs pour les usagers des lignes Paris-Clermont-Ferrand et Paris-Orléans-Limoges-Toulouse.",
-          "published_at": "2026-12-29T11:45:06+01:00"
-        }
-      ]
-    },
-    {
-      "number": 369,
-      "aliases": [
-        369
-      ],
-      "source_count": 2,
-      "story": 322,
-      "posts": [
-        {
-          "account": "Europe 1",
-          "published_at": "2026-12-29 12:51",
-          "url": "https://x.com/Europe1/status/2137879213575151658",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.europe1.fr/societe/les-tarifs-des-trains-intercites-paris-clermont-et-polt-geles-en-2027-pour-la-deuxieme-annee-consecutive-1265203",
-          "media": "europe1.fr",
           "title": "",
           "description": "",
           "published_at": null
@@ -3387,56 +3584,6 @@
       "articles": []
     },
     {
-      "number": 1115,
-      "aliases": [
-        1115
-      ],
-      "source_count": 2,
-      "story": 1115,
-      "posts": [
-        {
-          "account": "Le Parisien",
-          "published_at": "2026-12-29 17:25",
-          "url": "https://x.com/le_Parisien/status/2137948141659779173",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.leparisien.fr/societe/la-sncf-annonce-levolution-des-prix-de-ses-services-pour-2027-15-daugmentation-pour-les-tgv-inoui-29-12-2026-XN4C4BAZU5AY7HOWUHO33PUPMA.php",
-          "media": "leparisien.fr",
-          "title": "La SNCF annonce l’évolution des prix de ses services pour 2027, 1,5 % d’augmentation pour les TGV Inoui",
-          "description": "La société ferroviaire et le ministère des Transports ont détaillé ce mardi 29 décembre l’évolution des tarifs des billets pour l’année à ve",
-          "published_at": "2026-12-29T16:30:44+01:00"
-        }
-      ]
-    },
-    {
-      "number": 641,
-      "aliases": [
-        641
-      ],
-      "source_count": 2,
-      "story": 1115,
-      "posts": [
-        {
-          "account": "CNEWS",
-          "published_at": "2026-12-29 17:44",
-          "url": "https://x.com/CNEWS/status/2137952923514470749",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.cnews.fr/france/2026-12-29/sncf-prix-des-billets-abonnements-voici-ce-qui-va-changer-en-2027-1980577",
-          "media": "CNEWS",
-          "title": "SNCF : prix des billets, abonnements... Voici ce qui va changer en 2027",
-          "description": "Les prix des billets de TGV Inoui vont augmenter de 1,5% en moyenne en 2027, contrairement aux tarifs des Ouigo et des cartes d'abonnement ou de réduction.",
-          "published_at": "2026-12-29T17:33:45+01:00"
-        }
-      ]
-    },
-    {
       "number": 622,
       "aliases": [
         622
@@ -3475,48 +3622,6 @@
           "title": "Dans « Avis de tempête », Christian Clavier joue Malraux et perd La Joconde en plein Atlantique. Que sait-on du vrai voyage du tableau ?",
           "description": "En décembre 1962, La Joconde a traversé l’Atlantique dans une cabine de luxe du France. À Washington, les Kennedy ont assisté à sa présentation la veille de l’ouverture au public.",
           "published_at": "2026-12-29T17:33:54+00:00"
-        }
-      ]
-    },
-    {
-      "number": 1128,
-      "aliases": [
-        1128
-      ],
-      "source_count": 2,
-      "story": 1128,
-      "posts": [
-        {
-          "account": "Le Parisien",
-          "published_at": "2026-12-29 17:53",
-          "url": "https://x.com/le_Parisien/status/2137955280738566322",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
-      "number": 682,
-      "aliases": [
-        682
-      ],
-      "source_count": 2,
-      "story": 1128,
-      "posts": [
-        {
-          "account": "Europe 1",
-          "published_at": "2026-12-29 18:18",
-          "url": "https://x.com/Europe1/status/2137961353859989957",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.europe1.fr/police-justice/le-president-du-bhv-qui-vient-de-fermer-sera-juge-en-2027-pour-travail-dissimule-1265452",
-          "media": "europe1.fr",
-          "title": "",
-          "description": "",
-          "published_at": null
         }
       ]
     },
@@ -3680,6 +3785,38 @@
           "title": "« Le bulot est sans doute en train de disparaître définitivement » : dans la Manche, la détresse de pêcheurs normands",
           "description": "Ce coquillage parmi les plus appréciés des Français ne supporte pas le réchauffement climatique et la surpêche. À Granville, le port de réfé",
           "published_at": "2026-12-29T16:18:58+01:00"
+        }
+      ]
+    },
+    {
+      "number": 1188,
+      "aliases": [
+        1436,
+        1188
+      ],
+      "source_count": 2,
+      "story": 1188,
+      "posts": [
+        {
+          "account": "Le Figaro",
+          "published_at": "2026-12-29 12:30",
+          "url": "https://x.com/Le_Figaro/status/2137873903552999844",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-29 19:20",
+          "url": "https://x.com/le_Parisien/status/2137977121247007213",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.lefigaro.fr/conjoncture/salaire-mirobolant-achats-d-electromenager-la-chambre-regionale-des-comptes-epingle-une-ancienne-fonctionnaire-corse-20261228",
+          "media": "Le Figaro",
+          "title": "Salaire mirobolant, achats d’électroménager : la chambre régionale des comptes épingle une ancienne fonctionnaire corse",
+          "description": "Un contrôle des comptes du centre de gestion de la fonction publique territoriale en Corse-du-Sud a mis au jour la situation très particulière de l’ancienne directrice générale des services. Partie à la retraite fin 2024, elle a été remplacée par son fils.",
+          "published_at": "2026-12-28T18:30:03+01:00"
         }
       ]
     },
@@ -10110,40 +10247,6 @@
       ]
     },
     {
-      "number": 302,
-      "aliases": [
-        302
-      ],
-      "source_count": 1,
-      "story": 302,
-      "posts": [
-        {
-          "account": "CNEWS",
-          "published_at": "2026-12-29 11:44",
-          "url": "https://x.com/CNEWS/status/2137862200001786072",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
-      "number": 368,
-      "aliases": [
-        368
-      ],
-      "source_count": 1,
-      "story": 302,
-      "posts": [
-        {
-          "account": "CNEWS",
-          "published_at": "2026-12-29 12:50",
-          "url": "https://x.com/CNEWS/status/2137879002484441366",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
       "number": 305,
       "aliases": [
         305
@@ -10458,23 +10561,6 @@
           "account": "TVL",
           "published_at": "2026-12-29 12:07",
           "url": "https://x.com/tvlofficiel/status/2137868153023578511",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
-      "number": 328,
-      "aliases": [
-        328
-      ],
-      "source_count": 1,
-      "story": 328,
-      "posts": [
-        {
-          "account": "Le Parisien",
-          "published_at": "2026-12-29 12:09",
-          "url": "https://x.com/le_Parisien/status/2137868536961720799",
           "role": "publication"
         }
       ],
@@ -10818,31 +10904,6 @@
           "title": "",
           "description": "",
           "published_at": null
-        }
-      ]
-    },
-    {
-      "number": 1436,
-      "aliases": [
-        1436
-      ],
-      "source_count": 1,
-      "story": 1436,
-      "posts": [
-        {
-          "account": "Le Figaro",
-          "published_at": "2026-12-29 12:30",
-          "url": "https://x.com/Le_Figaro/status/2137873903552999844",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.lefigaro.fr/conjoncture/salaire-mirobolant-achats-d-electromenager-la-chambre-regionale-des-comptes-epingle-une-ancienne-fonctionnaire-corse-20261228",
-          "media": "Le Figaro",
-          "title": "Salaire mirobolant, achats d’électroménager : la chambre régionale des comptes épingle une ancienne fonctionnaire corse",
-          "description": "Un contrôle des comptes du centre de gestion de la fonction publique territoriale en Corse-du-Sud a mis au jour la situation très particulière de l’ancienne directrice générale des services. Partie à la retraite fin 2024, elle a été remplacée par son fils.",
-          "published_at": "2026-12-28T18:30:03+01:00"
         }
       ]
     },
@@ -15232,6 +15293,31 @@
       "articles": []
     },
     {
+      "number": 641,
+      "aliases": [
+        641
+      ],
+      "source_count": 1,
+      "story": 641,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-29 17:44",
+          "url": "https://x.com/CNEWS/status/2137952923514470749",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.cnews.fr/france/2026-12-29/sncf-prix-des-billets-abonnements-voici-ce-qui-va-changer-en-2027-1980577",
+          "media": "CNEWS",
+          "title": "SNCF : prix des billets, abonnements... Voici ce qui va changer en 2027",
+          "description": "Les prix des billets de TGV Inoui vont augmenter de 1,5% en moyenne en 2027, contrairement aux tarifs des Ouigo et des cartes d'abonnement ou de réduction.",
+          "published_at": "2026-12-29T17:33:45+01:00"
+        }
+      ]
+    },
+    {
       "number": 645,
       "aliases": [
         645
@@ -15417,23 +15503,6 @@
           "account": "Alain Weber",
           "published_at": "2026-12-29 17:59",
           "url": "https://x.com/alainpaulweber/status/2137956718038704510",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
-      "number": 1138,
-      "aliases": [
-        1138
-      ],
-      "source_count": 1,
-      "story": 1138,
-      "posts": [
-        {
-          "account": "Sud Radio",
-          "published_at": "2026-12-29 17:59",
-          "url": "https://x.com/SudRadio/status/2137956787961663545",
           "role": "publication"
         }
       ],
@@ -16372,6 +16441,412 @@
           "account": "Le Figaro",
           "published_at": "2026-12-29 19:00",
           "url": "https://x.com/Le_Figaro/status/2137972156730363916",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 715,
+      "aliases": [
+        715
+      ],
+      "source_count": 1,
+      "story": 715,
+      "posts": [
+        {
+          "account": "Polémia",
+          "published_at": "2026-12-29 19:01",
+          "url": "https://x.com/_polemia/status/2137972270412808304",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 328,
+      "aliases": [
+        328,
+        722
+      ],
+      "source_count": 1,
+      "story": 328,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-29 12:09",
+          "url": "https://x.com/le_Parisien/status/2137868536961720799",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-29 19:07",
+          "url": "https://x.com/le_Parisien/status/2137973677350084707",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1138,
+      "aliases": [
+        1138,
+        723
+      ],
+      "source_count": 1,
+      "story": 1138,
+      "posts": [
+        {
+          "account": "Sud Radio",
+          "published_at": "2026-12-29 17:59",
+          "url": "https://x.com/SudRadio/status/2137956787961663545",
+          "role": "publication"
+        },
+        {
+          "account": "Sud Radio",
+          "published_at": "2026-12-29 19:07",
+          "url": "https://x.com/SudRadio/status/2137973875795247386",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 725,
+      "aliases": [
+        725
+      ],
+      "source_count": 1,
+      "story": 725,
+      "posts": [
+        {
+          "account": "Fdesouche.com",
+          "published_at": "2026-12-29 19:08",
+          "url": "https://x.com/F_Desouche/status/2137973997299966147",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.fdesouche.com/2026/12/29/georges-sorel-greve-generale-mythe-michel-lhomme/",
+          "media": "Fdesouche",
+          "title": "Pourquoi la grève générale peut-elle mobiliser même si elle n’a jamais lieu ? Michel Lhomme relit Georges Sorel",
+          "description": "Chez Georges Sorel, la grève générale tire sa force des conflits déjà vécus par les ouvriers. Michel Lhomme explique pourquoi Carl Schmitt y voyait l’écho des batailles nationales.",
+          "published_at": "2026-12-29T17:34:24+00:00"
+        }
+      ]
+    },
+    {
+      "number": 720,
+      "aliases": [
+        720,
+        726
+      ],
+      "source_count": 1,
+      "story": 720,
+      "posts": [
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2026-12-29 19:04",
+          "url": "https://x.com/leparisien_pol/status/2137972978419990562",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-29 19:09",
+          "url": "https://x.com/le_Parisien/status/2137974336057385466",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 727,
+      "aliases": [
+        727
+      ],
+      "source_count": 1,
+      "story": 727,
+      "posts": [
+        {
+          "account": "Sud Radio",
+          "published_at": "2026-12-29 19:10",
+          "url": "https://x.com/SudRadio/status/2137974429435199902",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 729,
+      "aliases": [
+        729
+      ],
+      "source_count": 1,
+      "story": 729,
+      "posts": [
+        {
+          "account": "Le Figaro",
+          "published_at": "2026-12-29 19:11",
+          "url": "https://x.com/Le_Figaro/status/2137974755206595063",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.lefigaro.fr/elections/presidentielles/ne-pas-gaspiller-sa-voix-face-a-marine-le-pen-et-jean-luc-melenchon-comment-le-vote-utile-a-remplace-le-vote-d-adhesion-20261229",
+          "media": "Le Figaro",
+          "title": "« Ne pas gaspiller sa voix » : face à Marine Le Pen et Jean-Luc Mélenchon, comment le vote utile a remplacé le vote d’adhésion",
+          "description": "DÉCRYPTAGE - Voter, est-ce une affaire de stratégie ou de conviction ? Au sein des équipes des candidats, certains font le pari que le vote utile fera basculer les résultats.",
+          "published_at": "2026-12-29T18:23:13+01:00"
+        }
+      ]
+    },
+    {
+      "number": 731,
+      "aliases": [
+        731
+      ],
+      "source_count": 1,
+      "story": 731,
+      "posts": [
+        {
+          "account": "Alain Weber",
+          "published_at": "2026-12-29 19:12",
+          "url": "https://x.com/alainpaulweber/status/2137974987617095850",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1187,
+      "aliases": [
+        1187
+      ],
+      "source_count": 1,
+      "story": 1187,
+      "posts": [
+        {
+          "account": "Fdesouche.com",
+          "published_at": "2026-12-29 19:15",
+          "url": "https://x.com/F_Desouche/status/2137975895142908095",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.fdesouche.com/2026/12/29/paris-winnaretta-singer-princesse-polignac-salon-musique/",
+          "media": "Fdesouche",
+          "title": "Paris (75) – L’héritière des machines à coudre Singer commandait des œuvres à Satie et à Stravinsky et en réclamait la première dans son salon",
+          "description": "Winnaretta Singer payait les interprètes et demandait le manuscrit signé. Pendant six mois, jouer l’œuvre ailleurs qu’à son domicile nécessitait son accord.",
+          "published_at": "2026-12-29T17:34:16+00:00"
+        }
+      ]
+    },
+    {
+      "number": 1189,
+      "aliases": [
+        1189
+      ],
+      "source_count": 1,
+      "story": 1189,
+      "posts": [
+        {
+          "account": "Parti National Breton | Strollad Broadel Breizh",
+          "published_at": "2026-12-29 19:21",
+          "url": "https://x.com/pnbsbb/status/2137977329230262606",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1190,
+      "aliases": [
+        1190,
+        1191
+      ],
+      "source_count": 1,
+      "story": 1190,
+      "posts": [
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2026-12-29 19:23",
+          "url": "https://x.com/leparisien_pol/status/2137977830730531033",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-29 19:23",
+          "url": "https://x.com/le_Parisien/status/2137977950750257554",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1192,
+      "aliases": [
+        1192
+      ],
+      "source_count": 1,
+      "story": 1192,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-29 19:24",
+          "url": "https://x.com/CNEWS/status/2137978122133737635",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1193,
+      "aliases": [
+        1193
+      ],
+      "source_count": 1,
+      "story": 1193,
+      "posts": [
+        {
+          "account": "L'Observatoire des violences politiques",
+          "published_at": "2026-12-29 19:25",
+          "url": "https://x.com/Observatoire_VP/status/2137978203989762362",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.observatoire-violences.fr/articles/lextreme-gauche-fait-elle-regner-un-climat-de-terreur-a-parempuyre",
+          "media": "observatoire-violences.fr",
+          "title": "Gironde : marché de Noël perturbé, incendies et intimidations… L’extrême gauche fait-elle régner un climat de terreur à Parempuyre ?",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 1194,
+      "aliases": [
+        1194
+      ],
+      "source_count": 1,
+      "story": 1194,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-29 19:25",
+          "url": "https://x.com/Europe1/status/2137978404485931519",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1196,
+      "aliases": [
+        1196
+      ],
+      "source_count": 1,
+      "story": 1194,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-29 19:27",
+          "url": "https://x.com/Europe1/status/2137978940987707479",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1197,
+      "aliases": [
+        1197
+      ],
+      "source_count": 1,
+      "story": 1197,
+      "posts": [
+        {
+          "account": "Fdesouche.com",
+          "published_at": "2026-12-29 19:28",
+          "url": "https://x.com/F_Desouche/status/2137979159003451594",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.fdesouche.com/2026/12/29/cuba-1971-sartre-beauvoir-duras-lettres-castro-heberto-padilla/",
+          "media": "Fdesouche",
+          "title": "Cuba, 1971 – Les deux lettres de Sartre, Beauvoir et Duras à Castro, du soutien à la révolution à la dénonciation des méthodes staliniennes en six semaines",
+          "description": "Le 27 avril 1971, à peine libéré, le poète Heberto Padilla déclare devant ses confrères qu’il ne méritait pas d’être libre. Les images de son autocritique à La Havane et…",
+          "published_at": "2026-12-29T17:34:21+00:00"
+        }
+      ]
+    },
+    {
+      "number": 1199,
+      "aliases": [
+        1199
+      ],
+      "source_count": 1,
+      "story": 1199,
+      "posts": [
+        {
+          "account": "Boulevard Voltaire",
+          "published_at": "2026-12-29 19:30",
+          "url": "https://x.com/BVoltaire/status/2137979474792624626",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.bvoltaire.fr/domremy-le-maire-lance-un-appel-pour-sauver-lheritage-de-jeanne-darc/",
+          "media": "Boulevard Voltaire",
+          "title": "Domrémy : le maire lance un appel pour sauver l'héritage de Jeanne d'Arc - Boulevard Voltaire",
+          "description": "Le maire du village vosgien a besoin de 400 000 euros pour sauver le patrimoine de sa commune.",
+          "published_at": "2026-12-29T18:12:52+00:00"
+        }
+      ]
+    },
+    {
+      "number": 1200,
+      "aliases": [
+        1200
+      ],
+      "source_count": 1,
+      "story": 1200,
+      "posts": [
+        {
+          "account": "Le Figaro",
+          "published_at": "2026-12-29 19:30",
+          "url": "https://x.com/Le_Figaro/status/2137979656636616963",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1198,
+      "aliases": [
+        1198,
+        1201
+      ],
+      "source_count": 1,
+      "story": 1198,
+      "posts": [
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2026-12-29 19:29",
+          "url": "https://x.com/leparisien_pol/status/2137979353439117736",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-29 19:30",
+          "url": "https://x.com/le_Parisien/status/2137979658822127916",
           "role": "publication"
         }
       ],
@@ -21436,6 +21911,133 @@
           "account": "Le Figaro Culture",
           "published_at": "2026-12-29 18:49",
           "url": "https://x.com/Figaro_Culture/status/2137969394600882505",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 717,
+      "aliases": [
+        717
+      ],
+      "source_count": 1,
+      "story": 717,
+      "posts": [
+        {
+          "account": "Damien Rieu",
+          "published_at": "2026-12-29 19:03",
+          "url": "https://x.com/DamienRieu/status/2137972812237467779",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 730,
+      "aliases": [
+        730
+      ],
+      "source_count": 1,
+      "story": 730,
+      "posts": [
+        {
+          "account": "Police nationale",
+          "published_at": "2026-12-29 19:11",
+          "url": "https://x.com/PoliceNationale/status/2137974882667290931",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 732,
+      "aliases": [
+        732
+      ],
+      "source_count": 1,
+      "story": 732,
+      "posts": [
+        {
+          "account": "Le Crayon",
+          "published_at": "2026-12-29 19:12",
+          "url": "https://x.com/lecrayonmedia/status/2137975022278840626",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 733,
+      "aliases": [
+        733
+      ],
+      "source_count": 1,
+      "story": 733,
+      "posts": [
+        {
+          "account": "Ni Oubli Ni Pardon",
+          "published_at": "2026-12-29 19:12",
+          "url": "https://x.com/NiONiPardon/status/2137975045699846352",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 735,
+      "aliases": [
+        735
+      ],
+      "source_count": 1,
+      "story": 735,
+      "posts": [
+        {
+          "account": "Dreuz",
+          "published_at": "2026-12-29 19:13",
+          "url": "https://x.com/Dreuz_1fo/status/2137975290932371828",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.dreuz.com/2026/12/lice-arrete-un-immigrant-illegal-accuse-de-viol-qui-travaillait-toujours-pour-la-police-de-new-york-335729.html",
+          "media": "Dreuz",
+          "title": "L'ICE arrête un immigrant illégal, accusé de viol, qui travaillait toujours pour la police de New York - Dreuz",
+          "description": "Pour les lecteurs de Dreuz, j’ai traduit l’article de Ward Clark, paru sur le site de RedState, le 28 décembre. ********************** L’ICE arrête un étranger en situation irrégulière accusé de viol qui travaillait toujours pour le NYPD L’Immigration and Customs Enforcement (ICE) a procédé à une…",
+          "published_at": "2026-12-29T18:13:14+00:00"
+        }
+      ]
+    },
+    {
+      "number": 736,
+      "aliases": [
+        736
+      ],
+      "source_count": 1,
+      "story": 736,
+      "posts": [
+        {
+          "account": "Conseil constit",
+          "published_at": "2026-12-29 19:13",
+          "url": "https://x.com/Conseil_constit/status/2137975432871911464",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 737,
+      "aliases": [
+        737
+      ],
+      "source_count": 1,
+      "story": 737,
+      "posts": [
+        {
+          "account": "Le Crayon",
+          "published_at": "2026-12-29 19:14",
+          "url": "https://x.com/lecrayonmedia/status/2137975548898873606",
           "role": "publication"
         }
       ],
