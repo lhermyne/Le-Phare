@@ -1,14 +1,28 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2026-12-29T02:01:01.553Z",
+  "updated_at": "2026-12-29T02:31:01.630Z",
   "window_hours": 24,
-  "window_start": "2026-12-28T02:01:01.553Z",
+  "window_start": "2026-12-28T02:31:01.630Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": true,
   "possible_gaps": [],
-  "count": 1370,
+  "count": 1368,
   "tweets": [
+    {
+      "number": 29,
+      "id": "2137735668914868376",
+      "created_at": "2026-12-29T02:21:15.000Z",
+      "author": "LePoint",
+      "author_name": "Le Point",
+      "type": "tweet",
+      "text": "Qualifiée de hors norme par les acteurs du vignoble, la vendange 2026, commencée mi-août, s’annonce remarquable à plus d’un titre.\n\nPar @Dupont_LePoint\n➡️ https://l.lepoint.fr/73g",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/LePoint/status/2137735668914868376"
+    },
     {
       "number": 28,
       "id": "2137727574398718221",
@@ -19146,64 +19160,27 @@
       "quoted_text": null,
       "lang": "fr",
       "url": "https://x.com/leparisien_pol/status/2137384823459070103"
-    },
-    {
-      "number": 41,
-      "id": "2137374769339134199",
-      "created_at": "2026-12-28T02:27:10.000Z",
-      "author": "LeSommierRgis",
-      "author_name": "Régis Le Sommier",
-      "type": "retweet",
-      "text": "🤳 Images amateurs montrant des incendies dans un quartier de la banlieue sud de Beyrouth, à la suite d’explosions dans la zone, dans la nuit de dimanche à lundi.",
-      "retweeted_author": "LOrientLeJour",
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/LeSommierRgis/status/2137374769339134199"
-    },
-    {
-      "number": 40,
-      "id": "2137374580826161344",
-      "created_at": "2026-12-28T02:26:25.000Z",
-      "author": "LeSommierRgis",
-      "author_name": "Régis Le Sommier",
-      "type": "retweet",
-      "text": "Tonight, Ukraine struck the Smolensk Aviation Plant with ballistic missiles. The plant is reportedly involved in the production of Kh-59, Kh-101 and Kh-58UShK missiles.\n\nA large fire is burning at the facility following the attack.",
-      "retweeted_author": "cym27s",
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "en",
-      "url": "https://x.com/LeSommierRgis/status/2137374580826161344"
-    },
-    {
-      "number": 39,
-      "id": "2137373680296669330",
-      "created_at": "2026-12-28T02:22:50.000Z",
-      "author": "LePoint",
-      "author_name": "Le Point",
-      "type": "tweet",
-      "text": "On a tous en tête un Noël d'entreprise qu'on aurait préféré éviter. Mais certains ont connu des épisodes autrement plus mémorables. 🥴\n\n➡️ https://l.lepoint.fr/X4C",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/LePoint/status/2137373680296669330"
     }
   ],
   "links": {
-    "https://l.leparisien.fr/N0TH": {
+    "https://l.lepoint.fr/73g": {
       "attempts": 1,
       "done": false,
       "article": null
     },
-    "https://l.leparisien.fr/cGLm": {
+    "https://l.leparisien.fr/N0TH": {
       "attempts": 2,
       "done": false,
       "article": null
     },
+    "https://l.leparisien.fr/cGLm": {
+      "attempts": 3,
+      "done": true,
+      "article": null
+    },
     "https://l.leparisien.fr/Le4o": {
-      "attempts": 2,
-      "done": false,
+      "attempts": 3,
+      "done": true,
       "article": null
     },
     "https://www.medias-presse.info/mardi-29-decembre-mardi-dans-loctave-de-noel-saint-thomas-becket-dit-de-cantorbery-eveque-et-marty-bienheureux-gerard-cagnoli-de-valence-frere-lai-premier-ordre-franciscain/254628/": {
@@ -25028,16 +25005,6 @@
       }
     },
     "https://l.lepoint.fr/X4C": {
-      "attempts": 3,
-      "done": true,
-      "article": null
-    },
-    "https://l.leparisien.fr/jTQI": {
-      "attempts": 3,
-      "done": true,
-      "article": null
-    },
-    "https://l.leparisien.fr/pMB0": {
       "attempts": 3,
       "done": true,
       "article": null

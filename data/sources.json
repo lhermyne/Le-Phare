@@ -3,9 +3,9 @@
   "edition": 8,
   "period_start": "2026-12-28T19:00:00.000Z",
   "period_end": "2026-12-29T07:00:00.000Z",
-  "generated_at": "2026-12-29T02:01:01.553Z",
-  "coverage": "Publications non couvertes du 29/12 de 03 h 01 à 08 h 00.",
-  "post_count": 206,
+  "generated_at": "2026-12-29T02:31:01.630Z",
+  "coverage": "Publications non couvertes du 29/12 de 03 h 31 à 08 h 00.",
+  "post_count": 207,
   "entries": [
     {
       "number": 1358,
@@ -2959,6 +2959,23 @@
           "published_at": "2026-12-28T21:07:01+01:00"
         }
       ]
+    },
+    {
+      "number": 29,
+      "aliases": [
+        29
+      ],
+      "source_count": 1,
+      "story": 29,
+      "posts": [
+        {
+          "account": "Le Point",
+          "published_at": "2026-12-29 03:21",
+          "url": "https://x.com/LePoint/status/2137735668914868376",
+          "role": "publication"
+        }
+      ],
+      "articles": []
     },
     {
       "number": 1333,
