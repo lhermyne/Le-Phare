@@ -3,9 +3,9 @@
   "edition": 8,
   "period_start": "2026-12-28T19:00:00.000Z",
   "period_end": "2026-12-29T07:00:00.000Z",
-  "generated_at": "2026-12-28T23:31:01.594Z",
-  "coverage": "Publications non couvertes du 29/12 de 00 h 31 à 08 h 00.",
-  "post_count": 189,
+  "generated_at": "2026-12-29T00:01:02.841Z",
+  "coverage": "Publications non couvertes du 29/12 de 01 h 01 à 08 h 00.",
+  "post_count": 197,
   "entries": [
     {
       "number": 1358,
@@ -195,6 +195,29 @@
           "published_at": "2026-12-28T20:03:25+01:00"
         }
       ]
+    },
+    {
+      "number": 19,
+      "aliases": [
+        19
+      ],
+      "source_count": 2,
+      "story": 19,
+      "posts": [
+        {
+          "account": "ThinkerView",
+          "published_at": "2026-12-29 01:00",
+          "url": "https://x.com/Thinker_View/status/2137700264094089494",
+          "role": "publication"
+        },
+        {
+          "account": "Florian Philippot",
+          "published_at": "2026-12-28 22:02",
+          "url": "https://x.com/f_philippot/status/2137655439386878030",
+          "role": "relais"
+        }
+      ],
+      "articles": []
     },
     {
       "number": 1332,
@@ -1676,31 +1699,6 @@
       ]
     },
     {
-      "number": 854,
-      "aliases": [
-        854
-      ],
-      "source_count": 1,
-      "story": 854,
-      "posts": [
-        {
-          "account": "Fdesouche.com",
-          "published_at": "2026-12-28 22:02",
-          "url": "https://x.com/F_Desouche/status/2137655550473019530",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.fdesouche.com/2026/12/28/brigitte-bardot-francaise-de-souche-lointaine-et-fiere-de-letre/",
-          "media": "Fdesouche",
-          "title": "Il y a un an jour pour jour, s’éteignait Brigitte Bardot – « Je suis française “de souche lointaine” et fière de l’être »",
-          "description": "Un an après la mort de Brigitte Bardot, ses confidences sur son père et son grand-père, son amour de la France, ses racines chrétiennes et son refus d’Hollywood.",
-          "published_at": "2026-12-28T11:30:00+00:00"
-        }
-      ]
-    },
-    {
       "number": 855,
       "aliases": [
         855
@@ -2783,7 +2781,89 @@
           "role": "publication"
         }
       ],
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/international/cuba/en-reponse-a-emmanuel-macron-le-premier-ministre-slovene-compare-lattaque-americaine-sur-cuba-a-la-liberation-de-la-france-28-12-2026-D2NWOESO7NEL5GQX2VGUAJM3CY.php",
+          "media": "leparisien.fr",
+          "title": "En réponse à Emmanuel Macron, le Premier ministre slovène compare l’attaque américaine sur Cuba à la Libération de la France",
+          "description": "En réponse à la condamnation d’Emmanuel Macron des frappes à Cuba, le pro-Trump Janez Jansa a fait le parallèle avec l’intervention des trou",
+          "published_at": "2026-12-28T23:23:01+01:00"
+        }
+      ]
+    },
+    {
+      "number": 854,
+      "aliases": [
+        854,
+        12
+      ],
+      "source_count": 1,
+      "story": 854,
+      "posts": [
+        {
+          "account": "Fdesouche.com",
+          "published_at": "2026-12-28 22:02",
+          "url": "https://x.com/F_Desouche/status/2137655550473019530",
+          "role": "publication"
+        },
+        {
+          "account": "Pierre Sautarel",
+          "published_at": "2026-12-29 00:40",
+          "url": "https://x.com/FrDesouche/status/2137695161329254711",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.fdesouche.com/2026/12/28/brigitte-bardot-francaise-de-souche-lointaine-et-fiere-de-letre/",
+          "media": "Fdesouche",
+          "title": "Il y a un an jour pour jour, s’éteignait Brigitte Bardot – « Je suis française “de souche lointaine” et fière de l’être »",
+          "description": "Un an après la mort de Brigitte Bardot, ses confidences sur son père et son grand-père, son amour de la France, ses racines chrétiennes et son refus d’Hollywood.",
+          "published_at": "2026-12-28T11:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "number": 15,
+      "aliases": [
+        15
+      ],
+      "source_count": 1,
+      "story": 15,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-29 00:45",
+          "url": "https://x.com/le_Parisien/status/2137696541880234000",
+          "role": "publication"
+        }
+      ],
       "articles": []
+    },
+    {
+      "number": 17,
+      "aliases": [
+        17
+      ],
+      "source_count": 1,
+      "story": 17,
+      "posts": [
+        {
+          "account": "ThinkerView",
+          "published_at": "2026-12-29 00:50",
+          "url": "https://x.com/Thinker_View/status/2137697710157210052",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.01net.com/actualites/le-ministere-de-linterieur-victime-dune-cyberattaque-la-dgsi-enquete-sur-une-possible-ingerence-etrangere.html",
+          "media": "01net.com",
+          "title": "Le ministère de l’Intérieur victime d’une cyberattaque : la DGSI enquête sur une possible ingérence étrangère",
+          "description": "Le 24 décembre dernier, le ministère de l’Intérieur a détecté une intrusion visant son système Hesperis. La DGSI a été saisie pour mener l’enquête, notamment sur une possible implication étrangère. Une autre cyberattaque, visant un prestataire de l’Antai, a également été révélée le même jour.",
+          "published_at": "2026-12-28T15:18:16+00:00"
+        }
+      ]
     },
     {
       "number": 1333,
@@ -3275,23 +3355,6 @@
       ]
     },
     {
-      "number": 852,
-      "aliases": [
-        852
-      ],
-      "source_count": 1,
-      "story": 852,
-      "posts": [
-        {
-          "account": "Florian Philippot",
-          "published_at": "2026-12-28 22:02",
-          "url": "https://x.com/f_philippot/status/2137655439386878030",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
       "number": 856,
       "aliases": [
         856
@@ -3541,6 +3604,82 @@
           "account": "Jon De Lorraine",
           "published_at": "2026-12-29 00:19",
           "url": "https://x.com/jon_delorraine/status/2137689865554645237",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 13,
+      "aliases": [
+        13
+      ],
+      "source_count": 1,
+      "story": 13,
+      "posts": [
+        {
+          "account": "Jon De Lorraine",
+          "published_at": "2026-12-29 00:40",
+          "url": "https://x.com/jon_delorraine/status/2137695170292289949",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 14,
+      "aliases": [
+        14
+      ],
+      "source_count": 1,
+      "story": 14,
+      "posts": [
+        {
+          "account": "Médias-Presse-Info",
+          "published_at": "2026-12-29 00:45",
+          "url": "https://x.com/InfoMdia/status/2137696367208227130",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.medias-presse.info/trump-macron-ignace-dit-a-de-se-meler-ses/255881/",
+          "media": "medias-presse.info",
+          "title": "Ignace - Trump dit à Macron de se mêler de ses affaires",
+          "description": "Ignace – Trump dit à Macron de se mêler de ses affaires — Médias-Presse-Info, réinformation catholique.",
+          "published_at": "2026-12-28T23:39:20+00:00"
+        }
+      ]
+    },
+    {
+      "number": 16,
+      "aliases": [
+        16
+      ],
+      "source_count": 1,
+      "story": 16,
+      "posts": [
+        {
+          "account": "Jon De Lorraine",
+          "published_at": "2026-12-29 00:49",
+          "url": "https://x.com/jon_delorraine/status/2137697572496007557",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 18,
+      "aliases": [
+        18
+      ],
+      "source_count": 1,
+      "story": 18,
+      "posts": [
+        {
+          "account": "Reprenons le contrôle !",
+          "published_at": "2026-12-29 00:56",
+          "url": "https://x.com/RLC_officiel/status/2137699348393648249",
           "role": "publication"
         }
       ],
