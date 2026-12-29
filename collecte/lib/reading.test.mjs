@@ -162,6 +162,22 @@ test("un commentaire crédite l'info citée et garde sa ligne", () => {
     assert.deepEqual(sources.entries[0].posts.map((post) => post.role), ["publication", "relais", "relais"]);
 });
 
+test("un lien court en échec oriente la lecture sans devenir une source vérifiée", async () => {
+    const url = "https://l.lepoint.fr/abc";
+    const store = createStore([createTweet("a", "10:00", "Le Sénat examine le budget de la défense en séance publique " + url)]);
+    await enrichLinks(store, async () => {
+        throw new Error("Page indisponible");
+    });
+    const { lines, sources } = prepare(store);
+    assert.ok(lines[1].endsWith("[Le Point à vérifier : " + url + "]"));
+    assert.ok(!lines[1].startsWith("1+"));
+    assert.deepEqual(sources.entries[0].articles, []);
+
+    const direct = "https://www.lepoint.fr/politique/budget-de-la-defense";
+    await enrichLinks(store, async () => ({url: direct, media: "Le Point", title: "Budget", description: ""}));
+    assert.ok(!prepare(store).lines[1].includes(url));
+});
+
 test("un texte court est complété par le résumé de son article", async () => {
     const store = createStore([createTweet("a", "10:00", "Budget : le Sénat adopte le texte après une nuit de débats https://exemple.fr/a.")]);
     const article = {

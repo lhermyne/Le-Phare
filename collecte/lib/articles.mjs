@@ -109,6 +109,35 @@ async function updateRecord(record, url, readArticle) {
     }
 }
 
+const shortMedia = new Map([
+    ["l.leparisien.fr", "Le Parisien"],
+    ["l.lepoint.fr", "Le Point"],
+]);
+
+/**
+ * Un seul raccourci de presse en secours pour le fil, jamais une fiche validée.
+ * @param {TweetStore} store
+ * @param {Tweet[]} tweets
+ * @returns {{url: string, media: string}|null}
+ */
+export function unresolvedMediaLink(store, tweets) {
+    for (const tweet of tweets) {
+        for (const url of extractUrls(tweet)) {
+            const record = store.links?.[url];
+            if (!record?.attempts || record.article || !URL.canParse(url)) {
+                continue;
+            }
+            const target = new URL(url);
+            const media = shortMedia.get(target.hostname);
+            if (media && target.protocol === "https:" && !target.username && !target.password &&
+                !target.port && target.pathname !== "/") {
+                return {url, media};
+            }
+        }
+    }
+    return null;
+}
+
 /**
  * Articles liés dans un tweet, sans doublon.
  * @param {TweetStore} store

@@ -6,7 +6,7 @@
 
 import { writeFile } from "node:fs/promises";
 
-import { findArticles } from "./articles.mjs";
+import { findArticles, unresolvedMediaLink } from "./articles.mjs";
 import { cleanQuote } from "./clean-text.mjs";
 import { describeCoverage, findEdition, selectTweets } from "./edition.mjs";
 import { groupTweets } from "./grouping.mjs";
@@ -51,6 +51,7 @@ const PROMOTION_PATTERN = new RegExp([
  * @property {number} sourceCount                Sources distinctes de tout le sujet
  * @property {number} storyNumber                Numéro de la première information du sujet
  * @property {import("./articles.mjs").Article[]} articles   Sources préférées en premier
+ * @property {{url: string, media: string}|null} fallback  Lien court non résolu
  * @property {boolean} isPreferred               Publiée ou relayée par une source préférée
  * @property {string} latestAt                   Dernière publication (ISO)
  */
@@ -142,7 +143,7 @@ function isFrozen(sources, edition) {
 export function collectInformation(store, tweets, preferred) {
     const groups = groupTweets(tweets, (tweet) => findArticles(store, tweet));
     const stories = buildStories(groups)
-        .map((story) => describeStory(story, preferred))
+        .map((story) => describeStory(story, preferred, store))
         .sort((a, b) => b.sourceCount - a.sourceCount
             || b.isPreferred - a.isPreferred
             || a.infos[0].latestAt.localeCompare(b.infos[0].latestAt));
@@ -153,14 +154,15 @@ export function collectInformation(store, tweets, preferred) {
 /**
  * Compte les sources du sujet entier : reprises, relais et formulations différentes.
  * @param {TweetGroup[]} groups
+ * @param {TweetStore} store
  * @param {PreferredSources} preferred
  * @returns {{sourceCount: number, isPreferred: boolean, infos: Information[]}}
  */
-function describeStory(groups, preferred) {
+function describeStory(groups, preferred, store) {
     const tweets = groups.flatMap((group) => [...group.tweets, ...group.relays]);
     const sourceCount = countSources(tweets);
     const storyNumber = groups[0].lead.number;
-    const infos = groups.map((group) => createInformation(group, sourceCount, storyNumber, preferred));
+    const infos = groups.map((group) => createInformation(group, sourceCount, storyNumber, preferred, store));
     return {
         sourceCount,
         isPreferred: infos.some((info) => info.isPreferred),
@@ -170,12 +172,13 @@ function describeStory(groups, preferred) {
 
 /**
  * @param {TweetGroup} group
+ * @param {TweetStore} store
  * @param {number} sourceCount
  * @param {number} storyNumber
  * @param {PreferredSources} preferred
  * @returns {Information}
  */
-function createInformation(group, sourceCount, storyNumber, preferred) {
+function createInformation(group, sourceCount, storyNumber, preferred, store) {
     const preferredArticles = group.articles.filter((article) => isPreferredSite(article.url, preferred));
     const otherArticles = group.articles.filter((article) => !preferredArticles.includes(article));
 
@@ -184,6 +187,7 @@ function createInformation(group, sourceCount, storyNumber, preferred) {
         sourceCount,
         storyNumber,
         articles: [...preferredArticles, ...otherArticles],
+        fallback: unresolvedMediaLink(store, group.tweets),
         isPreferred: preferredArticles.length > 0 || group.tweets.some((tweet) => isPreferredTweet(tweet, preferred)),
         latestAt: group.tweets.at(-1).created_at,
     };
@@ -347,7 +351,7 @@ function firstSentence(text) {
  * @param {Information} info
  * @param {boolean} isContinuation   La ligne précédente donne déjà le nombre de sources
  */
-function describeInformation({ group, sourceCount, articles, isPreferred, latestAt }, isContinuation) {
+function describeInformation({ group, sourceCount, articles, fallback, isPreferred, latestAt }, isContinuation) {
     const [article] = articles;
 
     const marks = [`${group.lead.number}${article ? "+" : ""}${isPreferred ? "★" : ""}`];
@@ -361,8 +365,10 @@ function describeInformation({ group, sourceCount, articles, isPreferred, latest
 
     const text = group.text.length >= MIN_TEXT_LENGTH ? group.text : completeText(group.text, article);
     const parts = [...marks, shorten(text, MAX_TEXT_LENGTH), describeQuote(group), describeArticle(text, article)];
-    if (article && sourceCount > 1) {
+    if (article && (sourceCount > 1 || fallback)) {
         parts.push(`<${article.url}>`);
+    } else if (fallback) {
+        parts.push(`[${fallback.media} à vérifier : ${fallback.url}]`);
     }
     return parts.filter(Boolean).join(" ");
 }
