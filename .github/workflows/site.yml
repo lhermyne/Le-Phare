@@ -2,7 +2,7 @@ name: Le Phare • GitHub Pages
 on:
   push:
     branches: [main]
-    paths: ['site/**', '.github/workflows/site.yml']
+    paths: ['site/**', 'scripts/journal/photos-partage.mjs', '.github/workflows/site.yml']
   workflow_dispatch:
 
 permissions:
