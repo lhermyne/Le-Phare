@@ -82,7 +82,10 @@ export function mergeTimeline(store, timeline, window) {
         if (!known) {
             newTweets++;
         }
-        byId.set(tweet.id, { number: known?.number, ...tweet });
+        const merged = { number: known?.number, ...tweet };
+        // X peut omettre une pièce jointe lors d’un relevé ultérieur du même post.
+        if (!merged.photo && known?.photo) merged.photo = known.photo;
+        byId.set(tweet.id, merged);
     }
 
     store.tweets = [...byId.values()]

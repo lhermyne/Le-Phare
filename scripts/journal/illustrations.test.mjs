@@ -180,3 +180,25 @@ test('Le budget écoulé interdit toute requête et les publications sociales so
   await searchEdition([{id:'b',sources:[{kind:'post',url:article}]}],opts);
   assert.equal(requests,0);
 });
+
+test('La photo X est réservée aux sujets encore manquants et son crédit conserve le bon lien',async()=>{
+  const img='https://pbs.twimg.com/media/Photo_123.jpg';
+  const post={kind:'post',url:'https://x.com/presse/status/123',label:'Journal',photo:img};
+  const covered=topic('illustre',article);
+  covered.sources.push(post);
+  const empty=topic('sans');
+  empty.sources.push({...post,url:'https://x.com/presse/status/456'});
+  const fake=topic('rejet');
+  fake.sources.push({...post,photo:'https://invalid.example/visuel.jpg'});
+  const renders=[];
+  const calls=[];
+  const result=await searchEdition([covered,empty,fake],searchOptions({
+    page:async url=>({url,html:'<meta property="og:image" content="/priorite.jpg">'}),
+    prepare:async photo=>{calls.push(photo.src);return {name:photo.src}},
+    publish:(item,asset)=>renders.push([item.id,asset.source.url]),
+    index:async()=>null
+  }));
+  assert.deepEqual(calls,[host+'/priorite.jpg',img]);
+  assert.deepEqual(renders,[['illustre',article],['sans',empty.sources[0].url]]);
+  assert.deepEqual(result.missing.map(s=>s.id),['rejet']);
+});

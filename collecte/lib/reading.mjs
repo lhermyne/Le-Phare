@@ -243,6 +243,7 @@ function describePost(tweet, role) {
         account: tweet.author_name,
         published_at: formatParis(tweet.created_at),
         url: tweet.url,
+        ...(tweet.photo ? {photo: tweet.photo} : {}),
         role,
     };
 }

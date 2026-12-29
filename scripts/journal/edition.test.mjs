@@ -272,3 +272,13 @@ test('Un titre connu rattrape un code inconnu et le reste rejoint Société', ()
   assert.deepEqual(sections.map(group => group.id), ['ruralite', 'societe']);
   assert.equal(sections[1].topics.length, 3);
 });
+
+test('Le lien photo d’un post passe dans la publication uniquement sur le domaine prévu',()=>{
+  const img='https://pbs.twimg.com/media/Photo_123.jpg';
+  for (const value of [img, 'https://pbs.twimg.com.example.com/media/x.png', 'https://pbs.twimg.com/profile_images/x.png', 'http://pbs.twimg.com/media/a.png']) {
+    const input=snapshot();
+    for(const entry of input.entries) entry.posts=[{...post,photo:value}];
+    const article=assemble(input,submission()).sections[0].topics[0];
+    assert.equal(article.sources.find(s=>s.kind==='post').photo,value===img?img:undefined);
+  }
+});

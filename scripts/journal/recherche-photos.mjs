@@ -1,5 +1,5 @@
 import {articleHtml, articleKey, indexPhoto} from './illustrer.mjs';
-import {imageCandidates, articleImageUrl, httpsUrl} from '../../site/photo-article.mjs';
+import {postPhoto, imageCandidates, articleImageUrl, httpsUrl} from '../../site/photo-article.mjs';
 
 const publisher = 'https://www.leparisien.fr';
 
@@ -47,6 +47,7 @@ export async function searchEdition(topics, {prepare, save, recover, publish, de
   const active = () => !signal.aborted && Date.now() < deadline;
   const missing = new Set(topics);
   const articles = new Map();
+  const posts = new Map();
   const choices = new Map();
   const retry = new Set();
   const counts = {};
@@ -57,6 +58,9 @@ export async function searchEdition(topics, {prepare, save, recover, publish, de
       if (source.kind === 'article' && httpsUrl(source.url)) links.set(source.url, source);
     }
     articles.set(topic, [...links.values()]);
+    const pictures = (topic.sources || []).filter(source => source.kind === 'post' &&
+      /^https:\/\/x\.com\/[\w]{1,15}\/status\/\d+$/.test(source.url) && postPhoto(source.photo));
+    posts.set(topic, pictures);
   }
 
   const used = new Map();
@@ -83,9 +87,9 @@ export async function searchEdition(topics, {prepare, save, recover, publish, de
     }
   });
 
-  async function processTopic(topic, candidates, cacheOnly) {
+  async function processTopic(topic, candidates, cacheOnly, sources) {
     let spare;
-    for (const source of articles.get(topic)) {
+    for (const source of sources.get(topic)) {
       if (!active()) break;
       if (cacheOnly) {
         const previous = await archive(source.url);
@@ -93,7 +97,7 @@ export async function searchEdition(topics, {prepare, save, recover, publish, de
         if (previous?.bytes && !spare) spare = {...previous, source};
         continue;
       }
-      const options = await candidates(source.url);
+      const options = await candidates(source.url, source);
       for (const photo of options) {
         if (!active() || !photo?.src) break;
         if (!used.has(photo.src)) {
@@ -113,7 +117,7 @@ export async function searchEdition(topics, {prepare, save, recover, publish, de
     return null;
   }
 
-  async function pass(label, candidates, cacheOnly = false) {
+  async function pass(label, candidates, cacheOnly = false, sources = articles) {
     if (!missing.size || !active()) return;
     const queue = [...missing];
     const initial = queue.length;
@@ -122,7 +126,7 @@ export async function searchEdition(topics, {prepare, save, recover, publish, de
         const item = queue.shift();
         let result;
         try {
-          result = await processTopic(item, candidates, cacheOnly);
+          result = await processTopic(item, candidates, cacheOnly, sources);
         } catch (error) {
           console.warn(label, item.id, error.message);
         }
@@ -148,6 +152,8 @@ export async function searchEdition(topics, {prepare, save, recover, publish, de
     return [(await front(publisher)).get(articleKey(url))];
   });
   await pass('Catalogue précédent', null, true);
+  await pass('Photo du post cité', (url, source) => [{src:source.photo, alt:''}], false, posts);
+  await pass('Tirage précédent du post cité', null, true, posts);
   if (retry.size) {
     const retryPage = memoize(async url => {
       const result = await page(url, 'text/html', 2_000_000, signal);

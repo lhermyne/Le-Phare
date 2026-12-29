@@ -1,3 +1,4 @@
+import {postPhoto} from '../../site/photo-article.mjs';
 import {regrouper} from '../../site/rubriques.mjs';
 import assert from 'node:assert/strict';
 import {indexPosts, metadata} from './flux.mjs';
@@ -84,7 +85,8 @@ class Catalogue {
         assert(/^\d{4}-\d\d-\d\d \d\d:\d\d$/.test(stamp), 'Heure du post invalide');
         const time = stamp.slice(11, 16);
         const label = name + ' · ' + time;
-        publications.set(url, {kind: 'post', label, url});
+        const photo = postPhoto(post.photo) || publications.get(url)?.photo;
+        publications.set(url, {kind: 'post', label, url, ...(photo ? {photo} : {})});
 
         const profile = new URL(url);
         profile.pathname = profile.pathname.split('/status/')[0];

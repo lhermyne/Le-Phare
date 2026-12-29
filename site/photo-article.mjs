@@ -158,3 +158,9 @@ export function photoPath(value) {
 export function linkedPhoto(url, signal) {
   return readMedia(url, /^image\/(jpeg|png|webp|avif|gif)$/, 12_000_000, signal);
 }
+
+/** URL d’une photo native, jamais l’avatar ou l’aperçu d’une vidéo. */
+export function postPhoto(value) {
+  return typeof value === 'string' && /^https:\/\/pbs\.twimg\.com\/media\/[A-Za-z0-9_-]+\.(?:jpeg|jpg|webp|png)$/i.test(value)
+    ? value : '';
+}

@@ -21,6 +21,7 @@ const MAX_RATE_LIMIT_WAIT_MS = 5 * 60_000;
  * @property {string|null} retweeted_author
  * @property {string|null} quoted_author
  * @property {string|null} quoted_text
+ * @property {string} [photo] Adresse de la première photo jointe, si présente
  * @property {string} lang
  * @property {string} url
  */
@@ -155,7 +156,7 @@ function decodeEntities(text) {
  * @param {Object} raw
  * @returns {Tweet}
  */
-function normalizeTweet(raw) {
+export function normalizeTweet(raw) {
     const retweeted = raw.retweeted_status ?? null;
     const source = retweeted ?? raw;
     const quoted = source.quoted_status ?? null;
@@ -167,12 +168,20 @@ function normalizeTweet(raw) {
         type = "quote";
     }
 
+    // L’original d’un relais est prioritaire. Ni vignette vidéo, ni avatar,
+    // ni photo d’une citation qui pourrait traiter d’un autre sujet.
+    const media = source.extended_entities?.media ?? source.entities?.media;
+    const photo = Array.isArray(media) && media.find(item => item?.type === "photo" &&
+        /^https:\/\/pbs\.twimg\.com\/media\/[a-zA-Z0-9_-]+\.(?:jpg|jpeg|png|webp)$/i.test(item.media_url_https)
+    )?.media_url_https;
+
     return {
         id: raw.id_str,
         created_at: new Date(raw.created_at).toISOString(),
         author: raw.user.screen_name,
         author_name: raw.user.name,
         type,
+        ...(photo ? {photo} : {}),
         text: expandText(source),
         retweeted_author: retweeted ? retweeted.user.screen_name : null,
         quoted_author: quoted ? quoted.user?.screen_name ?? null : null,

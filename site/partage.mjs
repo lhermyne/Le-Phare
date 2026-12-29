@@ -1,4 +1,4 @@
-import {findPhoto, photoPath, linkedPhoto} from './photo-article.mjs?v=presse3';
+import {findPhoto, photoPath, linkedPhoto} from './photo-article.mjs?v=tweet4';
 
 // Préparation locale des cartes de presse. Ce module ne se charge qu’au premier partage.
 const $=s=>document.querySelector(s);
@@ -41,25 +41,41 @@ async function loadCatalog(signal) {
 }
 
 /** Une recherche par ouverture, commune aux trois formats. */
-async function articlePhoto(target, signal) {
+async function articlePhoto(target, signal, catalog) {
   const lead = target.querySelector('.news-photo img');
-  if (lead && (new URL(lead.src).origin === location.origin || lead.src.startsWith('data:image/'))) {
+  if (lead) {
     await lead.decode().catch(() => {});
     if (lead.naturalWidth) {
-      return {image:lead, credit:target.querySelector('figcaption a')?.textContent};
+      let image = lead;
+      if (new URL(lead.src).origin !== location.origin && !lead.src.startsWith('data:image/')) {
+        try {
+          const {printImage} = await import('./tirage.mjs');
+          image = printImage(lead);
+        } catch {
+          // Une image distante protégée peut rester visible sans être exportable.
+          image = null;
+        }
+      }
+      if (image) return {image, credit:target.querySelector('figcaption a')?.textContent};
     }
   }
 
   const links = [...target.querySelectorAll('a.source-ref')];
-  const photos = await loadCatalog(signal);
+  const known = links.some(link => photoPath(catalog?.[link.getAttribute('href')]));
+  const photos = known ? catalog : await loadCatalog(signal);
+  // Si une illustration est déjà publiée, aucune page de presse ne doit être relue.
+  let recorded = false;
   for (const link of links) {
     const path = photoPath(photos?.[link.getAttribute('href')]);
     if (!path || signal.aborted) continue;
+    recorded = true;
     const image = await (path.startsWith('https:')
       ? linkedPhoto(path, signal).then(printFile)
       : loadPicture(path)).catch(() => null);
     if (image) return {image, credit:link.textContent};
   }
+
+  if (recorded || lead) return null;
 
   for (const link of links) {
     if (signal.aborted) break;
@@ -393,7 +409,7 @@ async function compose(){
 }
 let uploadId=0;
 /** @param {HTMLElement} article Sujet affiché dans la page. */
-export function openCard(article){
+export function openCard(article, catalogue){
  prepareEdition();
  logoReady=icon(brand,ink).catch(()=>null);
  ++uploadId;
@@ -402,7 +418,7 @@ export function openCard(article){
  search=new AbortController();
  const controller=search;
  const timer=setTimeout(()=>controller.abort(),6000);
- pendingPhoto=articlePhoto(article,controller.signal).finally(()=>clearTimeout(timer));
+ pendingPhoto=articlePhoto(article,controller.signal,catalogue).finally(()=>clearTimeout(timer));
  $('#share-url').hidden=true;showDirect(false);
  const link=new URL(location.href);
  link.search='';

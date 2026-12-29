@@ -1,4 +1,4 @@
-import {photoPath} from './photo-article.mjs?v=presse3';
+import {photoPath} from './photo-article.mjs?v=tweet4';
 import {rubriques, regrouper} from './rubriques.mjs?v=medias';
 import {leadTopic, selectEssentials, measureReading} from './lecture.mjs';
 
@@ -525,8 +525,8 @@ let refreshNavigation;
       const article=button.closest('article');
       button.disabled=true;
       try{
-        const {openCard}=await import('./partage.mjs?v=presse3');
-        openCard(article);
+        const {openCard}=await import('./partage.mjs?v=tweet4');
+        openCard(article, photos);
       }catch(error){
         console.warn('Partage indisponible',error);
         const link=new URL(location.href);

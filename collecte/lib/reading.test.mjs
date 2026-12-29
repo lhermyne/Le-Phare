@@ -1,3 +1,4 @@
+import {normalizeTweet} from "./syndication.mjs";
 import assert from "node:assert/strict";
 import { mkdtemp, readFile, rm } from "node:fs/promises";
 import { tmpdir } from "node:os";
@@ -257,4 +258,33 @@ test("le crawler refuse le réseau local", async () => {
     await assert.rejects(fetchArticle("http://[::1]/article"), /Adresse privée/);
     await assert.rejects(fetchArticle("http://192.168.1.1/article"), /Adresse privée/);
     await assert.rejects(fetchArticle("http://[::ffff:127.0.0.1]/article"), /Adresse privée/);
+});
+
+test("La collecte conserve la photo native sans l’injecter dans le texte de rédaction", () => {
+    const img = "https://pbs.twimg.com/media/Photo_123.jpg";
+    const raw = {
+        id_str: "456", created_at: "2026-12-27T17:30:00Z",
+        user: {screen_name:"presse", name:"Journal"},
+        full_text:"Compte rendu du scrutin https://t.co/media",
+        entities:{media:[{type:"photo", url:"https://t.co/media",media_url_https:img}]},
+    };
+    const tweet = normalizeTweet(raw);
+    assert.equal(tweet.photo,img);
+    assert.ok(!tweet.text.includes('t.co'));
+    const store = createStore([tweet]);
+    const {photo, ...without} = tweet;
+    mergeTimeline(store,{tweets:[without],listName:"Test"},{now:EVENING,windowHours:24});
+    assert.equal(store.tweets[0].photo,img);
+    const infos=[{
+        group:{lead:store.tweets[0],tweets:store.tweets,relays:[]},
+        sourceCount:1,storyNumber:1,articles:[]
+    }];
+    const sources=buildSources(store,findEdition(EVENING),1,infos);
+    assert.equal(sources.entries[0].posts[0].photo,img);
+    const relay = normalizeTweet({...raw,retweeted_status:raw});
+    assert.equal(relay.photo,img);
+    assert.equal(normalizeTweet({...raw,entities:{},quoted_status:raw}).photo,undefined);
+    for (const type of ["animated_gif","video"]) {
+        assert.equal(normalizeTweet({...raw,entities:{media:[{...raw.entities.media[0],type}]}}).photo,undefined);
+    }
 });
