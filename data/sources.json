@@ -3,9 +3,9 @@
   "edition": 8,
   "period_start": "2026-12-28T19:00:00.000Z",
   "period_end": "2026-12-29T07:00:00.000Z",
-  "generated_at": "2026-12-29T03:37:56.255Z",
-  "coverage": "Publications non couvertes du 29/12 de 04 h 37 à 08 h 00.",
-  "post_count": 211,
+  "generated_at": "2026-12-29T04:01:01.636Z",
+  "coverage": "Publications non couvertes du 29/12 de 05 h 01 à 08 h 00.",
+  "post_count": 214,
   "entries": [
     {
       "number": 1358,
@@ -3012,9 +3012,35 @@
       "articles": []
     },
     {
+      "number": 34,
+      "aliases": [
+        34
+      ],
+      "source_count": 1,
+      "story": 34,
+      "posts": [
+        {
+          "account": "Cercle Aristote",
+          "published_at": "2026-12-29 04:49",
+          "url": "https://x.com/Cercle_Aristote/status/2137757776256377093",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://cerclearistote.fr/nous-soutenir/",
+          "media": "cerclearistote.fr",
+          "title": "Nous soutenir | Cercle Aristote",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
       "number": 33,
       "aliases": [
-        33
+        33,
+        35
       ],
       "source_count": 1,
       "story": 33,
@@ -3023,6 +3049,29 @@
           "account": "Le Parisien | politique",
           "published_at": "2026-12-29 04:21",
           "url": "https://x.com/leparisien_pol/status/2137750760645447972",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-29 04:55",
+          "url": "https://x.com/le_Parisien/status/2137759348743098426",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 36,
+      "aliases": [
+        36
+      ],
+      "source_count": 1,
+      "story": 36,
+      "posts": [
+        {
+          "account": "Sud Radio",
+          "published_at": "2026-12-29 05:00",
+          "url": "https://x.com/SudRadio/status/2137760521076035741",
           "role": "publication"
         }
       ],

@@ -1,14 +1,56 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2026-12-29T03:37:56.255Z",
+  "updated_at": "2026-12-29T04:01:01.636Z",
   "window_hours": 24,
-  "window_start": "2026-12-28T03:37:56.255Z",
+  "window_start": "2026-12-28T04:01:01.636Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": true,
   "possible_gaps": [],
-  "count": 1370,
+  "count": 1371,
   "tweets": [
+    {
+      "number": 36,
+      "id": "2137760521076035741",
+      "created_at": "2026-12-29T04:00:00.000Z",
+      "author": "SudRadio",
+      "author_name": "Sud Radio",
+      "type": "tweet",
+      "text": "🇨🇺 Attaque de #Cuba : Donald Trump va-t-il trop loin ?  \n\n💬Votre avis nous intéresse dans le #GrandMatin avec @JFAchilli. Réagissez en commentaires !\n\n📻https://sudradio.fr",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/SudRadio/status/2137760521076035741"
+    },
+    {
+      "number": 35,
+      "id": "2137759348743098426",
+      "created_at": "2026-12-29T03:55:21.000Z",
+      "author": "le_Parisien",
+      "author_name": "Le Parisien",
+      "type": "tweet",
+      "text": "« La Havane est loin de disposer des mêmes ressources que Téhéran » : le secteur pétrolier doute des justifications de Donald Trump\n➡️ https://l.leparisien.fr/aChN",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/le_Parisien/status/2137759348743098426"
+    },
+    {
+      "number": 34,
+      "id": "2137757776256377093",
+      "created_at": "2026-12-29T03:49:06.000Z",
+      "author": "Cercle_Aristote",
+      "author_name": "Cercle Aristote",
+      "type": "retweet",
+      "text": "Nous soutenir avec un meilleur lien : Amitiés à tous \n\nhttps://cerclearistote.fr/nous-soutenir/",
+      "retweeted_author": "rougeyronpierre",
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/Cercle_Aristote/status/2137757776256377093"
+    },
     {
       "number": 33,
       "id": "2137750760645447972",
@@ -19160,40 +19202,33 @@
       "quoted_text": null,
       "lang": "fr",
       "url": "https://x.com/le_Parisien/status/2137398975372394928"
-    },
-    {
-      "number": 45,
-      "id": "2137398141573898273",
-      "created_at": "2026-12-28T04:00:02.000Z",
-      "author": "SudRadio",
-      "author_name": "Sud Radio",
-      "type": "tweet",
-      "text": "🇫🇷 #Présidentielle2027 : un rapprochement entre Sarah Knafo et David Lisnard serait-il logique ?\n\n💬Votre avis nous intéresse dans le #GrandMatin avec @JFAchilli. Réagissez en commentaires ! \n\n📻https://www.sudradio.fr/",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/SudRadio/status/2137398141573898273"
-    },
-    {
-      "number": 44,
-      "id": "2137392993514492190",
-      "created_at": "2026-12-28T03:39:35.000Z",
-      "author": "leparisien_pol",
-      "author_name": "Le Parisien | politique",
-      "type": "tweet",
-      "text": "À New York, psychose autour de la présence d’un serial killer autour des clubs techno de la ville, après le décès de quatre hommes\n➡️ https://l.leparisien.fr/EJwe",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/leparisien_pol/status/2137392993514492190"
     }
   ],
   "links": {
-    "https://l.leparisien.fr/EJ88": {
+    "https://sudradio.fr": {
       "attempts": 2,
+      "done": true,
+      "article": null
+    },
+    "https://l.leparisien.fr/aChN": {
+      "attempts": 1,
       "done": false,
+      "article": null
+    },
+    "https://cerclearistote.fr/nous-soutenir/": {
+      "attempts": 1,
+      "done": true,
+      "article": {
+        "url": "https://cerclearistote.fr/nous-soutenir/",
+        "media": "cerclearistote.fr",
+        "title": "Nous soutenir | Cercle Aristote",
+        "description": "",
+        "published_at": null
+      }
+    },
+    "https://l.leparisien.fr/EJ88": {
+      "attempts": 3,
+      "done": true,
       "article": null
     },
     "https://l.leparisien.fr/43HF": {
@@ -24373,11 +24408,6 @@
         "description": "",
         "published_at": null
       }
-    },
-    "https://sudradio.fr": {
-      "attempts": 2,
-      "done": true,
-      "article": null
     },
     "https://www.nytimes.com/2026/12/27/world/europe/ukraine-russia-war-world.html?unlocked_article_code=1.bFE.BZhI.kseBslIpHWZC&smid=tw-share": {
       "attempts": 1,
