@@ -3,9 +3,9 @@
   "edition": 20,
   "period_start": "2026-12-28T19:00:00.000Z",
   "period_end": "2026-12-29T19:00:00.000Z",
-  "generated_at": "2026-12-29T17:01:01.556Z",
-  "coverage": "Publications non couvertes du 29/12 de 18 h 01 à 20 h 00.",
-  "post_count": 1099,
+  "generated_at": "2026-12-29T17:31:01.549Z",
+  "coverage": "Publications non couvertes du 29/12 de 18 h 31 à 20 h 00.",
+  "post_count": 1146,
   "entries": [
     {
       "number": 1047,
@@ -642,6 +642,73 @@
           "published_at": null
         }
       ]
+    },
+    {
+      "number": 215,
+      "aliases": [
+        215
+      ],
+      "source_count": 3,
+      "story": 215,
+      "posts": [
+        {
+          "account": "Le JDD",
+          "published_at": "2026-12-29 10:11",
+          "url": "https://x.com/leJDD/status/2137838833626493238",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.lejdd.fr/Societe/pensions-de-retraite-ce-qui-va-vraiment-changer-en-2027-192444",
+          "media": "lejdd.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 591,
+      "aliases": [
+        591
+      ],
+      "source_count": 3,
+      "story": 215,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-29 16:47",
+          "url": "https://x.com/Europe1/status/2137938456047132827",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/societe/logement-sante-retraite-ce-qui-va-changer-en-2027-1263263",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 669,
+      "aliases": [
+        669
+      ],
+      "source_count": 3,
+      "story": 215,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-29 18:10",
+          "url": "https://x.com/le_Parisien/status/2137959350308049128",
+          "role": "publication"
+        }
+      ],
+      "articles": []
     },
     {
       "number": 240,
@@ -1572,6 +1639,81 @@
       "articles": []
     },
     {
+      "number": 79,
+      "aliases": [
+        79
+      ],
+      "source_count": 2,
+      "story": 79,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-29 07:19",
+          "url": "https://x.com/Europe1/status/2137795512065499429",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/international/frappe-americaine-a-cuba-le-regime-castriste-peut-il-tomber-1265023",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 439,
+      "aliases": [
+        439
+      ],
+      "source_count": 2,
+      "story": 79,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-29 14:22",
+          "url": "https://x.com/Europe1/status/2137901964381827300",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/politique/cuba-cette-extreme-gauche-fascinee-par-le-regime-castriste-1265320",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 685,
+      "aliases": [
+        685
+      ],
+      "source_count": 2,
+      "story": 79,
+      "posts": [
+        {
+          "account": "Le JDD",
+          "published_at": "2026-12-29 18:19",
+          "url": "https://x.com/leJDD/status/2137961676670394651",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.lejdd.fr/International/vive-cuba-libre-la-diaspora-cubaine-de-miami-celebre-les-frappes-contre-le-regime-castriste-192498",
+          "media": "lejdd.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
       "number": 73,
       "aliases": [
         73,
@@ -1602,6 +1744,23 @@
           "published_at": "2026-12-21T13:24:34+00:00"
         }
       ]
+    },
+    {
+      "number": 691,
+      "aliases": [
+        691
+      ],
+      "source_count": 2,
+      "story": 102,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-29 18:26",
+          "url": "https://x.com/le_Parisien/status/2137963421484421407",
+          "role": "publication"
+        }
+      ],
+      "articles": []
     },
     {
       "number": 113,
@@ -2128,56 +2287,6 @@
         }
       ],
       "articles": []
-    },
-    {
-      "number": 215,
-      "aliases": [
-        215
-      ],
-      "source_count": 2,
-      "story": 215,
-      "posts": [
-        {
-          "account": "Le JDD",
-          "published_at": "2026-12-29 10:11",
-          "url": "https://x.com/leJDD/status/2137838833626493238",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.lejdd.fr/Societe/pensions-de-retraite-ce-qui-va-vraiment-changer-en-2027-192444",
-          "media": "lejdd.fr",
-          "title": "",
-          "description": "",
-          "published_at": null
-        }
-      ]
-    },
-    {
-      "number": 591,
-      "aliases": [
-        591
-      ],
-      "source_count": 2,
-      "story": 215,
-      "posts": [
-        {
-          "account": "Europe 1",
-          "published_at": "2026-12-29 16:47",
-          "url": "https://x.com/Europe1/status/2137938456047132827",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.europe1.fr/societe/logement-sante-retraite-ce-qui-va-changer-en-2027-1263263",
-          "media": "europe1.fr",
-          "title": "",
-          "description": "",
-          "published_at": null
-        }
-      ]
     },
     {
       "number": 217,
@@ -3179,6 +3288,48 @@
       ]
     },
     {
+      "number": 1128,
+      "aliases": [
+        1128
+      ],
+      "source_count": 2,
+      "story": 1128,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-29 17:53",
+          "url": "https://x.com/le_Parisien/status/2137955280738566322",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 682,
+      "aliases": [
+        682
+      ],
+      "source_count": 2,
+      "story": 1128,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-29 18:18",
+          "url": "https://x.com/Europe1/status/2137961353859989957",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/police-justice/le-president-du-bhv-qui-vient-de-fermer-sera-juge-en-2027-pour-travail-dissimule-1265452",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
       "number": 1130,
       "aliases": [
         354,
@@ -3224,6 +3375,112 @@
           "title": "Calais : Aurore Bergé saisit le procureur de la République pour des tags antisémites visant la maire",
           "description": "Aurore Bergé a annoncé ce mardi la saisie du procureur de la République après la découverte de 33 tags sur les cabanons d’une plage de Calais.",
           "published_at": "2026-12-29T13:48:29+01:00"
+        }
+      ]
+    },
+    {
+      "number": 678,
+      "aliases": [
+        552,
+        678
+      ],
+      "source_count": 2,
+      "story": 678,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-29 16:09",
+          "url": "https://x.com/le_Parisien/status/2137928947862295011",
+          "role": "publication"
+        },
+        {
+          "account": "Agence France-Presse",
+          "published_at": "2026-12-29 18:17",
+          "url": "https://x.com/afpfr/status/2137961138088210893",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/societe/sante/le-prix-des-cigarettes-va-encore-augmenter-au-1er-janvier-2027-29-12-2026-NXRF76FVOBHE5KNDKCEEFAFOZE.php",
+          "media": "leparisien.fr",
+          "title": "Le prix des cigarettes va (encore) augmenter au 1er janvier 2027",
+          "description": "Alors que le tabac est responsable de quelque 68 000 morts prématurées annuelles en France, de nombreux paquets de cigarettes vont de nouvea",
+          "published_at": "2026-12-29T14:54:08+01:00"
+        }
+      ]
+    },
+    {
+      "number": 684,
+      "aliases": [
+        684
+      ],
+      "source_count": 2,
+      "story": 684,
+      "posts": [
+        {
+          "account": "Le Figaro",
+          "published_at": "2026-12-29 18:19",
+          "url": "https://x.com/Le_Figaro/status/2137961669300977889",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.lefigaro.fr/nice/la-figure-du-grand-banditisme-corse-joseph-menconi-abattu-a-cannes-20261229",
+          "media": "Le Figaro",
+          "title": "La figure du grand banditisme corse Joseph Menconi abattu à Cannes",
+          "description": "INFO LE FIGARO - L’homme a été abattu au volant de sa voiture. Le passager, Johann Carta, est blessé. L’auteur des tirs a été interpellé.",
+          "published_at": "2026-12-29T18:13:27+01:00"
+        }
+      ]
+    },
+    {
+      "number": 1147,
+      "aliases": [
+        1147
+      ],
+      "source_count": 2,
+      "story": 684,
+      "posts": [
+        {
+          "account": "Occidentis",
+          "published_at": "2026-12-29 18:29",
+          "url": "https://x.com/OccidentisMedia/status/2137964176408809806",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1108,
+      "aliases": [
+        1108,
+        692
+      ],
+      "source_count": 2,
+      "story": 1108,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-29 17:21",
+          "url": "https://x.com/le_Parisien/status/2137947053456277838",
+          "role": "publication"
+        },
+        {
+          "account": "ThinkerView",
+          "published_at": "2026-12-29 18:26",
+          "url": "https://x.com/Thinker_View/status/2137963580427313235",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/manche-50/le-bulot-est-sans-doute-en-train-de-disparaitre-definitivement-dans-la-manche-la-detresse-de-pecheurs-normands-29-12-2026-M2ZIDECLVNDCNAGNAT33QXMUWM.php",
+          "media": "leparisien.fr",
+          "title": "« Le bulot est sans doute en train de disparaître définitivement » : dans la Manche, la détresse de pêcheurs normands",
+          "description": "Ce coquillage parmi les plus appréciés des Français ne supporte pas le réchauffement climatique et la surpêche. À Granville, le port de réfé",
+          "published_at": "2026-12-29T16:18:58+01:00"
         }
       ]
     },
@@ -6479,56 +6736,6 @@
       "articles": [
         {
           "url": "https://www.europe1.fr/societe/a-deux-jours-du-reveillon-du-nouvel-an-ou-en-sont-les-reservations-dans-les-restaurants-et-les-traiteurs-1264888",
-          "media": "europe1.fr",
-          "title": "",
-          "description": "",
-          "published_at": null
-        }
-      ]
-    },
-    {
-      "number": 79,
-      "aliases": [
-        79
-      ],
-      "source_count": 1,
-      "story": 79,
-      "posts": [
-        {
-          "account": "Europe 1",
-          "published_at": "2026-12-29 07:19",
-          "url": "https://x.com/Europe1/status/2137795512065499429",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.europe1.fr/international/frappe-americaine-a-cuba-le-regime-castriste-peut-il-tomber-1265023",
-          "media": "europe1.fr",
-          "title": "",
-          "description": "",
-          "published_at": null
-        }
-      ]
-    },
-    {
-      "number": 439,
-      "aliases": [
-        439
-      ],
-      "source_count": 1,
-      "story": 79,
-      "posts": [
-        {
-          "account": "Europe 1",
-          "published_at": "2026-12-29 14:22",
-          "url": "https://x.com/Europe1/status/2137901964381827300",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.europe1.fr/politique/cuba-cette-extreme-gauche-fascinee-par-le-regime-castriste-1265320",
           "media": "europe1.fr",
           "title": "",
           "description": "",
@@ -13112,31 +13319,6 @@
       "articles": []
     },
     {
-      "number": 552,
-      "aliases": [
-        552
-      ],
-      "source_count": 1,
-      "story": 552,
-      "posts": [
-        {
-          "account": "Le Parisien",
-          "published_at": "2026-12-29 16:09",
-          "url": "https://x.com/le_Parisien/status/2137928947862295011",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.leparisien.fr/societe/sante/le-prix-des-cigarettes-va-encore-augmenter-au-1er-janvier-2027-29-12-2026-NXRF76FVOBHE5KNDKCEEFAFOZE.php",
-          "media": "leparisien.fr",
-          "title": "Le prix des cigarettes va (encore) augmenter au 1er janvier 2027",
-          "description": "Alors que le tabac est responsable de quelque 68 000 morts prématurées annuelles en France, de nombreux paquets de cigarettes vont de nouvea",
-          "published_at": "2026-12-29T14:54:08+01:00"
-        }
-      ]
-    },
-    {
       "number": 560,
       "aliases": [
         560
@@ -13311,6 +13493,31 @@
         }
       ],
       "articles": []
+    },
+    {
+      "number": 665,
+      "aliases": [
+        665
+      ],
+      "source_count": 1,
+      "story": 569,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-29 18:08",
+          "url": "https://x.com/CNEWS/status/2137959025786409291",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.cnews.fr/france/2026-12-29/je-ne-suis-pas-daccord-pour-qualifier-cuba-de-dictature-vive-cuba-libre-entre",
+          "media": "CNEWS",
+          "title": "«Je ne suis pas d'accord pour qualifier Cuba de dictature», «Vive Cuba libre»... Entre Jean-Luc Mélenchon et l'île, une fidélité vieille de plusieurs années",
+          "description": "Jean-Luc Mélenchon a dénoncé publiquement l'intervention des Etats-Unis sur l'île de Cuba. Le leader de la France insoumise et candidat à la présidentielle a",
+          "published_at": "2026-12-29T18:02:23+01:00"
+        }
+      ]
     },
     {
       "number": 571,
@@ -13793,6 +14000,23 @@
       "articles": []
     },
     {
+      "number": 655,
+      "aliases": [
+        655
+      ],
+      "source_count": 1,
+      "story": 604,
+      "posts": [
+        {
+          "account": "Tocsin",
+          "published_at": "2026-12-29 18:02",
+          "url": "https://x.com/Tocsin_Media/status/2137957316985286723",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
       "number": 605,
       "aliases": [
         605
@@ -13814,6 +14038,31 @@
           "title": "[POINT DE VUE] Imperium américain : après le Venezuela et l’Iran, Cuba ! - Boulevard Voltaire",
           "description": "Après le Venezuela et l’Iran, Trump s’en prend à Cuba. L’Amérique de nouveau tentée par l’hubris impériale.",
           "published_at": "2026-12-28T14:08:23+00:00"
+        }
+      ]
+    },
+    {
+      "number": 689,
+      "aliases": [
+        689
+      ],
+      "source_count": 1,
+      "story": 605,
+      "posts": [
+        {
+          "account": "Boulevard Voltaire",
+          "published_at": "2026-12-29 18:23",
+          "url": "https://x.com/BVoltaire/status/2137962615192027391",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.bvoltaire.fr/point-de-vue-cuba-macron-donne-des-lecons-trump-le-renvoie-dans-ses-buts/",
+          "media": "Boulevard Voltaire",
+          "title": "[POINT DE VUE] Cuba : Macron donne des leçons, Trump le renvoie dans ses buts - Boulevard Voltaire",
+          "description": "Notre président a pensé que l’attaque américaine sur Cuba serait pour lui l’occasion parfaite de briller.",
+          "published_at": "2026-12-29T17:06:47+00:00"
         }
       ]
     },
@@ -13931,6 +14180,30 @@
           "published_at": null
         }
       ]
+    },
+    {
+      "number": 1145,
+      "aliases": [
+        1145,
+        1149
+      ],
+      "source_count": 1,
+      "story": 1042,
+      "posts": [
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2026-12-29 18:28",
+          "url": "https://x.com/leparisien_pol/status/2137963865488912876",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-29 18:29",
+          "url": "https://x.com/le_Parisien/status/2137964287993815285",
+          "role": "publication"
+        }
+      ],
+      "articles": []
     },
     {
       "number": 614,
@@ -14193,23 +14466,6 @@
       ]
     },
     {
-      "number": 1108,
-      "aliases": [
-        1108
-      ],
-      "source_count": 1,
-      "story": 1108,
-      "posts": [
-        {
-          "account": "Le Parisien",
-          "published_at": "2026-12-29 17:21",
-          "url": "https://x.com/le_Parisien/status/2137947053456277838",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
       "number": 1109,
       "aliases": [
         1109
@@ -14369,6 +14625,23 @@
       "articles": []
     },
     {
+      "number": 670,
+      "aliases": [
+        670
+      ],
+      "source_count": 1,
+      "story": 1119,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-29 18:10",
+          "url": "https://x.com/Europe1/status/2137959387805229207",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
       "number": 1120,
       "aliases": [
         1120
@@ -14422,6 +14695,23 @@
           "account": "TVL",
           "published_at": "2026-12-29 17:32",
           "url": "https://x.com/tvlofficiel/status/2137949850498961494",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 661,
+      "aliases": [
+        661
+      ],
+      "source_count": 1,
+      "story": 620,
+      "posts": [
+        {
+          "account": "TVL",
+          "published_at": "2026-12-29 18:06",
+          "url": "https://x.com/tvlofficiel/status/2137958416811192551",
           "role": "publication"
         }
       ],
@@ -14624,6 +14914,23 @@
           "account": "CNEWS",
           "published_at": "2026-12-29 17:41",
           "url": "https://x.com/CNEWS/status/2137952227562008835",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 654,
+      "aliases": [
+        654
+      ],
+      "source_count": 1,
+      "story": 631,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-29 18:01",
+          "url": "https://x.com/CNEWS/status/2137957283963322494",
           "role": "publication"
         }
       ],
@@ -14878,23 +15185,6 @@
       ]
     },
     {
-      "number": 1128,
-      "aliases": [
-        1128
-      ],
-      "source_count": 1,
-      "story": 1128,
-      "posts": [
-        {
-          "account": "Le Parisien",
-          "published_at": "2026-12-29 17:53",
-          "url": "https://x.com/le_Parisien/status/2137955280738566322",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
       "number": 1131,
       "aliases": [
         1131
@@ -14999,6 +15289,451 @@
           "account": "Le Figaro",
           "published_at": "2026-12-29 18:00",
           "url": "https://x.com/Le_Figaro/status/2137956935253041244",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 653,
+      "aliases": [
+        653
+      ],
+      "source_count": 1,
+      "story": 653,
+      "posts": [
+        {
+          "account": "Polémia",
+          "published_at": "2026-12-29 18:01",
+          "url": "https://x.com/_polemia/status/2137957075019837509",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.polemia.com/lisnard/",
+          "media": "Polémia",
+          "title": "Qui entoure David Lisnard ? | Polémia",
+          "description": "Polémia publie un dossier de 23 portraits sur l’équipe de Nouvelle Énergie : voici ceux qui entourent David Lisnard.",
+          "published_at": "2026-12-22T10:25:37+00:00"
+        }
+      ]
+    },
+    {
+      "number": 657,
+      "aliases": [
+        657
+      ],
+      "source_count": 1,
+      "story": 657,
+      "posts": [
+        {
+          "account": "Le JDD",
+          "published_at": "2026-12-29 18:04",
+          "url": "https://x.com/leJDD/status/2137957885904589061",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.lejdd.fr/culture/you-can-see-everything-the-last-pickpocket-in-new-york-nos-coups-de-coeur-cine-de-la-semaine-192501",
+          "media": "lejdd.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 658,
+      "aliases": [
+        658
+      ],
+      "source_count": 1,
+      "story": 658,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-29 18:04",
+          "url": "https://x.com/le_Parisien/status/2137957919656173651",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 663,
+      "aliases": [
+        663
+      ],
+      "source_count": 1,
+      "story": 663,
+      "posts": [
+        {
+          "account": "Franc-Tireur",
+          "published_at": "2026-12-29 18:07",
+          "url": "https://x.com/franctireurmag/status/2137958819598660093",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 664,
+      "aliases": [
+        664
+      ],
+      "source_count": 1,
+      "story": 664,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-29 18:08",
+          "url": "https://x.com/Europe1/status/2137958871234683364",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/societe/faut-il-garder-ses-bonnes-resolutions-pour-soi-la-reponse-dun-sociologue-1265422",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 667,
+      "aliases": [
+        667
+      ],
+      "source_count": 1,
+      "story": 667,
+      "posts": [
+        {
+          "account": "Sud Radio",
+          "published_at": "2026-12-29 18:09",
+          "url": "https://x.com/SudRadio/status/2137959087002566851",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.sudradio.fr/societe/recentrage-des-apl-150-000-etudiants-concernes-par-le-durcissement-des-regles",
+          "media": "Sud Radio",
+          "title": "80.000 étudiants pourraient perdre leurs aides au logement",
+          "description": "Le budget 2027 impose aux étudiants issus des familles les plus aisées de choisir entre les APL et l'avantage fiscal accordé à leurs parents.",
+          "published_at": "2026-12-29T16:48:38+00:00"
+        }
+      ]
+    },
+    {
+      "number": 662,
+      "aliases": [
+        662,
+        668
+      ],
+      "source_count": 1,
+      "story": 662,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-29 18:06",
+          "url": "https://x.com/le_Parisien/status/2137958526249304553",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2026-12-29 18:09",
+          "url": "https://x.com/leparisien_pol/status/2137959101137408508",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 671,
+      "aliases": [
+        671
+      ],
+      "source_count": 1,
+      "story": 671,
+      "posts": [
+        {
+          "account": "Le Média en 4⃣-4⃣-2⃣",
+          "published_at": "2026-12-29 18:11",
+          "url": "https://x.com/LeMediaEn442/status/2137959609549660664",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://lemediaen442.fr/karine-dubernet-le-best-of-2026-de-ses-chroniques-les-plus-assassines/",
+          "media": "lemediaen442.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 673,
+      "aliases": [
+        673
+      ],
+      "source_count": 1,
+      "story": 673,
+      "posts": [
+        {
+          "account": "Le Point",
+          "published_at": "2026-12-29 18:12",
+          "url": "https://x.com/LePoint/status/2137959845005279528",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 674,
+      "aliases": [
+        674
+      ],
+      "source_count": 1,
+      "story": 674,
+      "posts": [
+        {
+          "account": "Le Figaro",
+          "published_at": "2026-12-29 18:14",
+          "url": "https://x.com/Le_Figaro/status/2137960429678985244",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 675,
+      "aliases": [
+        675
+      ],
+      "source_count": 1,
+      "story": 675,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-29 18:14",
+          "url": "https://x.com/le_Parisien/status/2137960537426178321",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 677,
+      "aliases": [
+        677
+      ],
+      "source_count": 1,
+      "story": 677,
+      "posts": [
+        {
+          "account": "Sud Radio",
+          "published_at": "2026-12-29 18:16",
+          "url": "https://x.com/SudRadio/status/2137960877152247813",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 679,
+      "aliases": [
+        679
+      ],
+      "source_count": 1,
+      "story": 679,
+      "posts": [
+        {
+          "account": "Le Figaro",
+          "published_at": "2026-12-29 18:17",
+          "url": "https://x.com/Le_Figaro/status/2137961262898401287",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.lefigaro.fr/secteur/high-tech/je-commence-a-me-sentir-comme-une-personne-ces-ia-d-openai-qui-s-aiment-se-marient-et-fondent-leur-propre-societe-20261229",
+          "media": "Le Figaro",
+          "title": "«Je commence à me sentir comme une personne» : ces IA d’OpenAI qui s’aiment, se marient et fondent leur propre société",
+          "description": "DÉCRYPTAGE - Une découverte présentée en grande pompe par OpenAI n’a cessé d’être critiquée ces derniers jours par des observateurs n’y croyant pas. La société a répliqué en dévoilant l’intégralité de l’incident, encore plus vertigineux qu’on ne croyait.",
+          "published_at": "2026-12-29T17:00:00+01:00"
+        }
+      ]
+    },
+    {
+      "number": 680,
+      "aliases": [
+        680
+      ],
+      "source_count": 1,
+      "story": 680,
+      "posts": [
+        {
+          "account": "OMERTA",
+          "published_at": "2026-12-29 18:17",
+          "url": "https://x.com/Omerta_officiel/status/2137961295655698831",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 681,
+      "aliases": [
+        681
+      ],
+      "source_count": 1,
+      "story": 681,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-29 18:17",
+          "url": "https://x.com/le_Parisien/status/2137961334243467378",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 686,
+      "aliases": [
+        686
+      ],
+      "source_count": 1,
+      "story": 686,
+      "posts": [
+        {
+          "account": "ThinkerView",
+          "published_at": "2026-12-29 18:20",
+          "url": "https://x.com/Thinker_View/status/2137962030615453852",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 687,
+      "aliases": [
+        687
+      ],
+      "source_count": 1,
+      "story": 687,
+      "posts": [
+        {
+          "account": "Tribune Populaire🌐",
+          "published_at": "2026-12-29 18:21",
+          "url": "https://x.com/TribunePop23/status/2137962263382249569",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 688,
+      "aliases": [
+        688
+      ],
+      "source_count": 1,
+      "story": 688,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-29 18:22",
+          "url": "https://x.com/le_Parisien/status/2137962360945971373",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 690,
+      "aliases": [
+        690
+      ],
+      "source_count": 1,
+      "story": 690,
+      "posts": [
+        {
+          "account": "L'Observatoire des violences politiques",
+          "published_at": "2026-12-29 18:25",
+          "url": "https://x.com/Observatoire_VP/status/2137963104961282447",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1144,
+      "aliases": [
+        1144
+      ],
+      "source_count": 1,
+      "story": 1144,
+      "posts": [
+        {
+          "account": "Boulevard Voltaire",
+          "published_at": "2026-12-29 18:27",
+          "url": "https://x.com/BVoltaire/status/2137963746634944654",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.bvoltaire.fr/le-sucre-plus-dangereux-que-le-djihadisme/",
+          "media": "Boulevard Voltaire",
+          "title": "Le sucre, plus dangereux que le djihadisme ? - Boulevard Voltaire",
+          "description": "À coups de comparaisons statistiques douteuses, certains s’emploient à relativiser la menace du terrorisme islamiste.",
+          "published_at": "2026-12-28T14:50:51+00:00"
+        }
+      ]
+    },
+    {
+      "number": 1146,
+      "aliases": [
+        1146
+      ],
+      "source_count": 1,
+      "story": 1146,
+      "posts": [
+        {
+          "account": "Parti National Breton | Strollad Broadel Breizh",
+          "published_at": "2026-12-29 18:28",
+          "url": "https://x.com/pnbsbb/status/2137963999702683902",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://partinationalbreton.com/contact/",
+          "media": "Parti National Breton - Découvrez l'action du PNB pour une Bretagne fière, forte et libre",
+          "title": "Contact - Parti National Breton",
+          "description": "",
+          "published_at": "2025-04-24T07:39:36+00:00"
+        }
+      ]
+    },
+    {
+      "number": 1150,
+      "aliases": [
+        1150
+      ],
+      "source_count": 1,
+      "story": 1150,
+      "posts": [
+        {
+          "account": "Boulevard Voltaire",
+          "published_at": "2026-12-29 18:30",
+          "url": "https://x.com/BVoltaire/status/2137964367362875592",
           "role": "publication"
         }
       ],
@@ -19605,6 +20340,133 @@
           "published_at": "2026-12-29T17:58:01+01:00"
         }
       ]
+    },
+    {
+      "number": 656,
+      "aliases": [
+        656
+      ],
+      "source_count": 1,
+      "story": 656,
+      "posts": [
+        {
+          "account": "Le Jarl",
+          "published_at": "2026-12-29 18:02",
+          "url": "https://x.com/le_jarl/status/2137957469276238158",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 659,
+      "aliases": [
+        659
+      ],
+      "source_count": 1,
+      "story": 659,
+      "posts": [
+        {
+          "account": "Étienne Chouard",
+          "published_at": "2026-12-29 18:04",
+          "url": "https://x.com/Etienne_Chouard/status/2137957987943588138",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://biblio.chouard.org/t/plan/institutions/comprendre-la-constitution/problemes/consequences/lois-scelerates/guerre-des-classes/repression-des-opposants/reponses-aux-calomnies-et-censures-antifa",
+          "media": "biblio.chouard.org",
+          "title": "EXPÉRIENCE VÉCUE : MES RÉPONSES AUX CALOMNIES ET CENSURES DES «ANTIFA»NATIQUES, DES «JOURNALISTES» ET DES POLITICIENS",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 660,
+      "aliases": [
+        660
+      ],
+      "source_count": 1,
+      "story": 660,
+      "posts": [
+        {
+          "account": "Régis Le Sommier",
+          "published_at": "2026-12-29 18:05",
+          "url": "https://x.com/LeSommierRgis/status/2137958210174620120",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 666,
+      "aliases": [
+        666
+      ],
+      "source_count": 1,
+      "story": 666,
+      "posts": [
+        {
+          "account": "Jean MESSIHA",
+          "published_at": "2026-12-29 18:08",
+          "url": "https://x.com/JeanMessiha/status/2137959050906362203",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 672,
+      "aliases": [
+        672
+      ],
+      "source_count": 1,
+      "story": 672,
+      "posts": [
+        {
+          "account": "L'Express",
+          "published_at": "2026-12-29 18:11",
+          "url": "https://x.com/LEXPRESS/status/2137959621310468217",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 683,
+      "aliases": [
+        683
+      ],
+      "source_count": 1,
+      "story": 683,
+      "posts": [
+        {
+          "account": "Comité Trump France",
+          "published_at": "2026-12-29 18:18",
+          "url": "https://x.com/TrumpFrance/status/2137961363859227072",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1148,
+      "aliases": [
+        1148
+      ],
+      "source_count": 1,
+      "story": 1148,
+      "posts": [
+        {
+          "account": "Burdigala Presse",
+          "published_at": "2026-12-29 18:29",
+          "url": "https://x.com/BurdigalaPresse/status/2137964249700041199",
+          "role": "publication"
+        }
+      ],
+      "articles": []
     }
   ]
 }
