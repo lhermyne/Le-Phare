@@ -3,9 +3,9 @@
   "edition": 20,
   "period_start": "2026-12-28T19:00:00.000Z",
   "period_end": "2026-12-29T19:00:00.000Z",
-  "generated_at": "2026-12-29T16:01:01.534Z",
-  "coverage": "Publications non couvertes du 29/12 de 17 h 01 à 20 h 00.",
-  "post_count": 1001,
+  "generated_at": "2026-12-29T16:31:02.444Z",
+  "coverage": "Publications non couvertes du 29/12 de 17 h 31 à 20 h 00.",
+  "post_count": 1046,
   "entries": [
     {
       "number": 1047,
@@ -824,7 +824,15 @@
           "role": "publication"
         }
       ],
-      "articles": []
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/culture-loisirs/series/la-nouvelle-serie-harry-potter-pulverise-les-records-et-signe-le-meilleur-lancement-de-lhistoire-de-hbo-max-29-12-2026-BFVZH7MGBBDM7DAIVITKW5YYGM.php",
+          "media": "leparisien.fr",
+          "title": "La nouvelle série « Harry Potter » pulvérise les records et signe le meilleur lancement de l’histoire de HBO Max",
+          "description": "Avec plus de 46 millions de spectateurs dans le monde entier en trois jours, la nouvelle série « Harry Potter » fait exploser les compteurs",
+          "published_at": "2026-12-29T15:41:52+01:00"
+        }
+      ]
     },
     {
       "number": 312,
@@ -1173,6 +1181,48 @@
       ]
     },
     {
+      "number": 815,
+      "aliases": [
+        815
+      ],
+      "source_count": 2,
+      "story": 815,
+      "posts": [
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2026-12-28 21:11",
+          "url": "https://x.com/leparisien_pol/status/2137642625091944464",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/international/cuba/frappe-des-etats-unis-sur-le-port-de-la-havane-cuba-cest-un-caillou-dans-la-chaussure-americaine-28-12-2026-HYXLM36V4NH27LR4AQCYX37DIA.php",
+          "media": "leparisien.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 1121,
+      "aliases": [
+        1121
+      ],
+      "source_count": 2,
+      "story": 815,
+      "posts": [
+        {
+          "account": "Le Figaro",
+          "published_at": "2026-12-29 17:30",
+          "url": "https://x.com/Le_Figaro/status/2137949376983253466",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
       "number": 848,
       "aliases": [
         848
@@ -1401,48 +1451,6 @@
           "published_at": "2026-12-28 22:02",
           "url": "https://x.com/f_philippot/status/2137655439386878030",
           "role": "relais"
-        }
-      ],
-      "articles": []
-    },
-    {
-      "number": 49,
-      "aliases": [
-        49
-      ],
-      "source_count": 2,
-      "story": 49,
-      "posts": [
-        {
-          "account": "Europe 1",
-          "published_at": "2026-12-29 06:03",
-          "url": "https://x.com/Europe1/status/2137776381756952611",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.europe1.fr/societe/gaz-assurances-transports-timbres-voici-tout-ce-qui-va-augmenter-au-1er-janvier-2027-1264816",
-          "media": "europe1.fr",
-          "title": "",
-          "description": "",
-          "published_at": null
-        }
-      ]
-    },
-    {
-      "number": 552,
-      "aliases": [
-        552
-      ],
-      "source_count": 2,
-      "story": 49,
-      "posts": [
-        {
-          "account": "Le Parisien",
-          "published_at": "2026-12-29 16:09",
-          "url": "https://x.com/le_Parisien/status/2137928947862295011",
-          "role": "publication"
         }
       ],
       "articles": []
@@ -2181,6 +2189,48 @@
       "articles": []
     },
     {
+      "number": 235,
+      "aliases": [
+        235
+      ],
+      "source_count": 2,
+      "story": 235,
+      "posts": [
+        {
+          "account": "Médias-Presse-Info",
+          "published_at": "2026-12-29 10:35",
+          "url": "https://x.com/InfoMdia/status/2137844846362578945",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.medias-presse.info/catholiques-decapites-mozambique-34-retrouves-au/255907/",
+          "media": "medias-presse.info",
+          "title": "34 catholiques retrouvés décapités au Mozambique",
+          "description": "Au moins 34 catholiques décapités au Mozambique après une attaque djihadiste dans une église. Découvrez les détails de ce drame avec MPI.",
+          "published_at": "2026-12-29T09:29:58+00:00"
+        }
+      ]
+    },
+    {
+      "number": 1113,
+      "aliases": [
+        1113
+      ],
+      "source_count": 2,
+      "story": 235,
+      "posts": [
+        {
+          "account": "Valeurs actuelles",
+          "published_at": "2026-12-29 17:24",
+          "url": "https://x.com/Valeurs/status/2137947803095846947",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
       "number": 249,
       "aliases": [
         249
@@ -2224,6 +2274,23 @@
           "account": "Le Parisien",
           "published_at": "2026-12-29 11:23",
           "url": "https://x.com/le_Parisien/status/2137856972003139880",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1106,
+      "aliases": [
+        1106
+      ],
+      "source_count": 2,
+      "story": 249,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-29 17:19",
+          "url": "https://x.com/CNEWS/status/2137946727994855429",
           "role": "publication"
         }
       ],
@@ -2481,27 +2548,27 @@
       ]
     },
     {
-      "number": 369,
+      "number": 1115,
       "aliases": [
-        369
+        1115
       ],
       "source_count": 2,
       "story": 322,
       "posts": [
         {
-          "account": "Europe 1",
-          "published_at": "2026-12-29 12:51",
-          "url": "https://x.com/Europe1/status/2137879213575151658",
+          "account": "Le Parisien",
+          "published_at": "2026-12-29 17:25",
+          "url": "https://x.com/le_Parisien/status/2137948141659779173",
           "role": "publication"
         }
       ],
       "articles": [
         {
-          "url": "https://www.europe1.fr/societe/les-tarifs-des-trains-intercites-paris-clermont-et-polt-geles-en-2027-pour-la-deuxieme-annee-consecutive-1265203",
-          "media": "europe1.fr",
-          "title": "",
-          "description": "",
-          "published_at": null
+          "url": "https://www.leparisien.fr/societe/la-sncf-annonce-levolution-des-prix-de-ses-services-pour-2027-15-daugmentation-pour-les-tgv-inoui-29-12-2026-XN4C4BAZU5AY7HOWUHO33PUPMA.php",
+          "media": "leparisien.fr",
+          "title": "La SNCF annonce l’évolution des prix de ses services pour 2027, 1,5 % d’augmentation pour les TGV Inoui",
+          "description": "La société ferroviaire et le ministère des Transports ont détaillé ce mardi 29 décembre l’évolution des tarifs des billets pour l’année à ve",
+          "published_at": "2026-12-29T16:30:44+01:00"
         }
       ]
     },
@@ -2945,7 +3012,15 @@
           "role": "publication"
         }
       ],
-      "articles": []
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/international/ukraine/guerre-en-ukraine-moscou-et-kiev-vont-proceder-a-un-nouvel-echange-de-1-400-prisonniers-annonce-donald-trump-29-12-2026-3AHJKLOOPND3VERCN6KP4ODJNA.php",
+          "media": "leparisien.fr",
+          "title": "Guerre en Ukraine : Moscou et Kiev vont procéder à un nouvel échange de 1 400 prisonniers, annonce Donald Trump",
+          "description": "Un nouvel échange de prisonniers russes et ukrainiens aura lieu les 30 et 31 décembre, a annoncé ce mardi le président américain.",
+          "published_at": "2026-12-29T15:45:59+01:00"
+        }
+      ]
     },
     {
       "number": 529,
@@ -3902,31 +3977,6 @@
         }
       ],
       "articles": []
-    },
-    {
-      "number": 815,
-      "aliases": [
-        815
-      ],
-      "source_count": 1,
-      "story": 815,
-      "posts": [
-        {
-          "account": "Le Parisien | politique",
-          "published_at": "2026-12-28 21:11",
-          "url": "https://x.com/leparisien_pol/status/2137642625091944464",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.leparisien.fr/international/cuba/frappe-des-etats-unis-sur-le-port-de-la-havane-cuba-cest-un-caillou-dans-la-chaussure-americaine-28-12-2026-HYXLM36V4NH27LR4AQCYX37DIA.php",
-          "media": "leparisien.fr",
-          "title": "",
-          "description": "",
-          "published_at": null
-        }
-      ]
     },
     {
       "number": 821,
@@ -5758,6 +5808,31 @@
           "title": "«Que savent-ils que nous ignorons ?» : le mystérieux refuge anti-apocalypse de Sam Altman intrigue aux États-Unis",
           "description": "Complexes souterrains, microcentrale solaire, réservoirs d’eau géants… Le PDG d’OpenAI, figure centrale du développement de l’IA, aurait déboursé plus de 22,5 millions de dollars pour transformer son ranch californien en un abri autosuffisant.",
           "published_at": "2026-12-28T19:01:00+01:00"
+        }
+      ]
+    },
+    {
+      "number": 49,
+      "aliases": [
+        49
+      ],
+      "source_count": 1,
+      "story": 49,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-29 06:03",
+          "url": "https://x.com/Europe1/status/2137776381756952611",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/societe/gaz-assurances-transports-timbres-voici-tout-ce-qui-va-augmenter-au-1er-janvier-2027-1264816",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
         }
       ]
     },
@@ -10130,38 +10205,6 @@
       ]
     },
     {
-      "number": 1042,
-      "aliases": [
-        1042,
-        1434
-      ],
-      "source_count": 1,
-      "story": 1042,
-      "posts": [
-        {
-          "account": "Le Parisien",
-          "published_at": "2026-12-29 12:21",
-          "url": "https://x.com/le_Parisien/status/2137871549713772710",
-          "role": "publication"
-        },
-        {
-          "account": "Le Parisien | politique",
-          "published_at": "2026-12-29 12:30",
-          "url": "https://x.com/leparisien_pol/status/2137873774037160177",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-vers-un-rapprochement-entre-lisnard-et-knafo-il-y-a-une-ligne-rouge-assure-guillaume-kasbarian-29-12-2026-LMCKTVWIAZGSJFB5U33E7GCTHI.php",
-          "media": "leparisien.fr",
-          "title": "",
-          "description": "",
-          "published_at": null
-        }
-      ]
-    },
-    {
       "number": 1435,
       "aliases": [
         1435
@@ -10443,6 +10486,31 @@
         }
       ],
       "articles": []
+    },
+    {
+      "number": 369,
+      "aliases": [
+        369
+      ],
+      "source_count": 1,
+      "story": 369,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-29 12:51",
+          "url": "https://x.com/Europe1/status/2137879213575151658",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/societe/les-tarifs-des-trains-intercites-paris-clermont-et-polt-geles-en-2027-pour-la-deuxieme-annee-consecutive-1265203",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
     },
     {
       "number": 370,
@@ -12860,7 +12928,15 @@
           "role": "publication"
         }
       ],
-      "articles": []
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/yvelines-78/fillette-invitee-a-sasseoir-sur-un-petit-garcon-chaussures-et-lunettes-confisquees-deux-animateurs-du-periscolaire-suspendus-dans-les-yvelines-29-12-2026-XZ2YSLABUBF7JIJDKEAZB5DUUI.php",
+          "media": "leparisien.fr",
+          "title": "Cheveux tirés, « taquets » sur la tête, « balayettes »… Deux animateurs du périscolaire suspendus dans les Yvelines",
+          "description": "INFO LE PARISIEN. La justice a ouvert une enquête à la suite d’un signalement adressé juste avant Noël par l’école Pré-Seigneur, à Villennes",
+          "published_at": "2026-12-29T15:48:08+01:00"
+        }
+      ]
     },
     {
       "number": 551,
@@ -12878,6 +12954,31 @@
         }
       ],
       "articles": []
+    },
+    {
+      "number": 552,
+      "aliases": [
+        552
+      ],
+      "source_count": 1,
+      "story": 552,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-29 16:09",
+          "url": "https://x.com/le_Parisien/status/2137928947862295011",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/societe/sante/le-prix-des-cigarettes-va-encore-augmenter-au-1er-janvier-2027-29-12-2026-NXRF76FVOBHE5KNDKCEEFAFOZE.php",
+          "media": "leparisien.fr",
+          "title": "Le prix des cigarettes va (encore) augmenter au 1er janvier 2027",
+          "description": "Alors que le tabac est responsable de quelque 68 000 morts prématurées annuelles en France, de nombreux paquets de cigarettes vont de nouvea",
+          "published_at": "2026-12-29T14:54:08+01:00"
+        }
+      ]
     },
     {
       "number": 560,
@@ -12919,7 +13020,15 @@
           "role": "publication"
         }
       ],
-      "articles": []
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/faits-divers/incendie-mortel-de-crans-montana-pourquoi-les-familles-des-victimes-italiennes-ne-participeront-pas-a-la-commemoration-29-12-2026-PE7APKRUFRGU5MUTFCL65D6KWQ.php",
+          "media": "leparisien.fr",
+          "title": "Incendie mortel de Crans-Montana : pourquoi les familles des victimes italiennes ne participeront pas à la commémoration",
+          "description": "500 personnes sont attendues à la cérémonie d’hommage, un an après le drame de Crans-Montana, mais les six familles des victimes italiennes",
+          "published_at": "2026-12-29T14:58:37+01:00"
+        }
+      ]
     },
     {
       "number": 562,
@@ -13003,7 +13112,15 @@
           "role": "publication"
         }
       ],
-      "articles": []
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/sports/football/oh-retourne-en-afrique-paul-pogba-sous-le-choc-dune-insulte-raciste-sur-une-aire-dautoroute-en-italie-29-12-2026-PHEJX2XNKJAGJFSDGMYEIYTMLY.php",
+          "media": "leparisien.fr",
+          "title": "« Oh, retourne en Afrique » : Paul Pogba « sous le choc » d’une insulte raciste sur une aire d’autoroute en Italie",
+          "description": "Lors d’un sommet sur le football organisé à Dubaï ce lundi en marge des Globe Soccer Awards, le milieu de terrain français s’est exprimé sur",
+          "published_at": "2026-12-29T15:18:16+01:00"
+        }
+      ]
     },
     {
       "number": 568,
@@ -13135,7 +13252,15 @@
           "role": "publication"
         }
       ],
-      "articles": []
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-david-lisnard-nest-pas-la-solution-a-un-duel-entre-le-pen-et-melenchon-estime-le-modem-29-12-2026-H37WOXYZ5FCDJLE3KPX5YSX4TI.php",
+          "media": "leparisien.fr",
+          "title": "Présidentielle 2027 : « David Lisnard n’est pas la solution » à un duel entre Le Pen et Mélenchon, estime le Modem",
+          "description": "Le président du groupe MoDem à l’Assemblée nationale Marc Fesneau explique ce mardi pourquoi le MoDem n’a toujours pas désigné de candidat p",
+          "published_at": "2026-12-29T16:02:50+01:00"
+        }
+      ]
     },
     {
       "number": 576,
@@ -13219,7 +13344,15 @@
           "role": "publication"
         }
       ],
-      "articles": []
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/oise-60/il-ne-faudrait-pas-que-trop-de-monde-arrive-pourquoi-ce-village-de-loise-attire-autant-de-nouveaux-habitants-29-12-2026-3C3PBUTXWFHBTH3EN4NHP3UVXE.php",
+          "media": "leparisien.fr",
+          "title": "« Il ne faudrait pas que trop de monde arrive » : pourquoi ce village de l’Oise attire autant de nouveaux habitants ?",
+          "description": "En passant de 196 habitants en 2019 à 267 en 2025, le village de Russy-Bémont enregistre la plus forte croissance démographique de l’Oise se",
+          "published_at": "2026-12-29T06:37:00+01:00"
+        }
+      ]
     },
     {
       "number": 585,
@@ -13466,6 +13599,658 @@
           "title": "Le palmarès des 100 meilleurs films de science-fiction de tous les temps, selon des scientifiques de renom",
           "description": "Nous avons demandé à 90 scientifiques, astronautes, physiciens, archéologues, mathématiciens… quels étaient leurs films de science-fiction préférés, toutes périodes confondues. Près de 100 films ont été cités, et les avis des experts font parfois froid dans le dos.",
           "published_at": "2026-12-29T07:00:05+01:00"
+        }
+      ]
+    },
+    {
+      "number": 603,
+      "aliases": [
+        603
+      ],
+      "source_count": 1,
+      "story": 603,
+      "posts": [
+        {
+          "account": "Causeur.fr",
+          "published_at": "2026-12-29 17:00",
+          "url": "https://x.com/Causeur/status/2137941947713007727",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 604,
+      "aliases": [
+        604
+      ],
+      "source_count": 1,
+      "story": 604,
+      "posts": [
+        {
+          "account": "Tocsin",
+          "published_at": "2026-12-29 17:02",
+          "url": "https://x.com/Tocsin_Media/status/2137942217742295309",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 605,
+      "aliases": [
+        605
+      ],
+      "source_count": 1,
+      "story": 605,
+      "posts": [
+        {
+          "account": "Boulevard Voltaire",
+          "published_at": "2026-12-29 17:02",
+          "url": "https://x.com/BVoltaire/status/2137942372722098314",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.bvoltaire.fr/point-de-vue-imperium-americain-apres-le-venezuela-et-liran-cuba/",
+          "media": "Boulevard Voltaire",
+          "title": "[POINT DE VUE] Imperium américain : après le Venezuela et l’Iran, Cuba ! - Boulevard Voltaire",
+          "description": "Après le Venezuela et l’Iran, Trump s’en prend à Cuba. L’Amérique de nouveau tentée par l’hubris impériale.",
+          "published_at": "2026-12-28T14:08:23+00:00"
+        }
+      ]
+    },
+    {
+      "number": 606,
+      "aliases": [
+        606
+      ],
+      "source_count": 1,
+      "story": 606,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-29 17:02",
+          "url": "https://x.com/le_Parisien/status/2137942419102450036",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 609,
+      "aliases": [
+        609
+      ],
+      "source_count": 1,
+      "story": 609,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-29 17:06",
+          "url": "https://x.com/le_Parisien/status/2137943360463933914",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 610,
+      "aliases": [
+        610
+      ],
+      "source_count": 1,
+      "story": 610,
+      "posts": [
+        {
+          "account": "TVL",
+          "published_at": "2026-12-29 17:07",
+          "url": "https://x.com/tvlofficiel/status/2137943705977762294",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 612,
+      "aliases": [
+        612
+      ],
+      "source_count": 1,
+      "story": 612,
+      "posts": [
+        {
+          "account": "Le Figaro",
+          "published_at": "2026-12-29 17:09",
+          "url": "https://x.com/Le_Figaro/status/2137943978637234404",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.lefigaro.fr/actualite-france/intelligence-artificielle-quand-la-disparition-annoncee-des-metiers-paralyse-les-jeunes-20261229",
+          "media": "Le Figaro",
+          "title": "Intelligence artificielle : quand la disparition annoncée des métiers paralyse les jeunes",
+          "description": "DÉCRYPTAGE - Avec le spectre des tâches, voire des métiers « automatisables », les jeunes peinent à se projeter dans le monde professionnel, d’autant que leur scolarité apparaît déconnectée de ces enjeux. Mais certains gardent espoir malgré le pessimisme ambiant.",
+          "published_at": "2026-12-29T09:00:00+01:00"
+        }
+      ]
+    },
+    {
+      "number": 1042,
+      "aliases": [
+        1042,
+        1434,
+        613
+      ],
+      "source_count": 1,
+      "story": 1042,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-29 12:21",
+          "url": "https://x.com/le_Parisien/status/2137871549713772710",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2026-12-29 12:30",
+          "url": "https://x.com/leparisien_pol/status/2137873774037160177",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2026-12-29 17:09",
+          "url": "https://x.com/leparisien_pol/status/2137944024875241955",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-vers-un-rapprochement-entre-lisnard-et-knafo-il-y-a-une-ligne-rouge-assure-guillaume-kasbarian-29-12-2026-LMCKTVWIAZGSJFB5U33E7GCTHI.php",
+          "media": "leparisien.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 614,
+      "aliases": [
+        614
+      ],
+      "source_count": 1,
+      "story": 614,
+      "posts": [
+        {
+          "account": "Le Média en 4⃣-4⃣-2⃣",
+          "published_at": "2026-12-29 17:09",
+          "url": "https://x.com/LeMediaEn442/status/2137944053870207344",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://lemediaen442.fr/ukraine-centres-appels-frauduleux-corruption/",
+          "media": "lemediaen442.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 615,
+      "aliases": [
+        615
+      ],
+      "source_count": 1,
+      "story": 615,
+      "posts": [
+        {
+          "account": "Sud Radio",
+          "published_at": "2026-12-29 17:10",
+          "url": "https://x.com/SudRadio/status/2137944254865703336",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.sudradio.fr/politique/securite-sociale-septennat-knafo-la-mise-au-point-du-staff-de-lisnard",
+          "media": "Sud Radio",
+          "title": "Sécurité sociale, Knafo... la mise au point du staff de Lisnard",
+          "description": "Alors que les candidats à la présidentielle se font discrets pendant cette période de fêtes, David Lisnard fait toujours parler de lui.",
+          "published_at": "2026-12-29T16:09:19+00:00"
+        }
+      ]
+    },
+    {
+      "number": 617,
+      "aliases": [
+        617
+      ],
+      "source_count": 1,
+      "story": 617,
+      "posts": [
+        {
+          "account": "Une Bonne Droite 🥊",
+          "published_at": "2026-12-29 17:10",
+          "url": "https://x.com/BonneDroite/status/2137944473921335448",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 652,
+      "aliases": [
+        652
+      ],
+      "source_count": 1,
+      "story": 652,
+      "posts": [
+        {
+          "account": "Le JDD",
+          "published_at": "2026-12-29 17:12",
+          "url": "https://x.com/leJDD/status/2137944794470965379",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.lejdd.fr/International/appareils-sovietiques-un-million-de-miliciens-quelles-sont-les-capacites-militaires-de-cuba-192480",
+          "media": "lejdd.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 1096,
+      "aliases": [
+        1096
+      ],
+      "source_count": 1,
+      "story": 1096,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-29 17:12",
+          "url": "https://x.com/le_Parisien/status/2137944882643939535",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1098,
+      "aliases": [
+        1098
+      ],
+      "source_count": 1,
+      "story": 1098,
+      "posts": [
+        {
+          "account": "Fdesouche.com",
+          "published_at": "2026-12-29 17:14",
+          "url": "https://x.com/F_Desouche/status/2137945257534697682",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.fdesouche.com/2026/12/29/dieynaba-diop-ps-nouvelle-france-melenchon-grand-remplacement/",
+          "media": "Fdesouche",
+          "title": "Pour la députée socialiste Dieynaba Diop, la « nouvelle France » de Jean-Luc Mélenchon « accrédite la thèse du “grand remplacement” »",
+          "description": "La députée des Yvelines doute que Jean-Luc Mélenchon puisse réunir au second tour les suffrages des électeurs blancs les plus modestes. Elle défend un retour aux questions sociales.",
+          "published_at": "2026-12-29T16:05:06+00:00"
+        }
+      ]
+    },
+    {
+      "number": 1099,
+      "aliases": [
+        1099
+      ],
+      "source_count": 1,
+      "story": 1099,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-29 17:15",
+          "url": "https://x.com/le_Parisien/status/2137945691720933404",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1100,
+      "aliases": [
+        1100
+      ],
+      "source_count": 1,
+      "story": 1100,
+      "posts": [
+        {
+          "account": "Sud Radio",
+          "published_at": "2026-12-29 17:16",
+          "url": "https://x.com/SudRadio/status/2137945844808573360",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1101,
+      "aliases": [
+        1101
+      ],
+      "source_count": 1,
+      "story": 1101,
+      "posts": [
+        {
+          "account": "Le Point",
+          "published_at": "2026-12-29 17:16",
+          "url": "https://x.com/LePoint/status/2137945906679013863",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1103,
+      "aliases": [
+        1103
+      ],
+      "source_count": 1,
+      "story": 1103,
+      "posts": [
+        {
+          "account": "Fdesouche.com",
+          "published_at": "2026-12-29 17:16",
+          "url": "https://x.com/F_Desouche/status/2137945946373657006",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.fdesouche.com/2026/12/29/clermont-ferrand-resf-subvention-medievales-montferrand/",
+          "media": "Fdesouche",
+          "title": "Clermont-Ferrand (63) – La mairie refuse 6 000 € à Réseau éducation sans frontières et augmente de 50 % la subvention des Médiévales de Montferrand",
+          "description": "RESF 63 conserve ses locaux municipaux. La mairie invoque un dossier incomplet, ce que conteste le collectif. Les Médiévales de Montferrand passent de 20 000 à 30 000 €.",
+          "published_at": "2026-12-29T16:06:35+00:00"
+        }
+      ]
+    },
+    {
+      "number": 1104,
+      "aliases": [
+        1104
+      ],
+      "source_count": 1,
+      "story": 1104,
+      "posts": [
+        {
+          "account": "Boulevard Voltaire",
+          "published_at": "2026-12-29 17:17",
+          "url": "https://x.com/BVoltaire/status/2137946011515359363",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.bvoltaire.fr/cinema-i-play-rocky-comment-est-nee-la-celebre-saga-de-sylvester-stallone/",
+          "media": "Boulevard Voltaire",
+          "title": "[CINÉMA] I Play Rocky, comment est née la célèbre saga de Sylvester Stallone - Boulevard Voltaire",
+          "description": "Plutôt destiné aux cinéphiles, le film de Peter Farrelly laissera de marbre les néophytes…",
+          "published_at": "2026-12-29T16:00:05+00:00"
+        }
+      ]
+    },
+    {
+      "number": 1105,
+      "aliases": [
+        1105
+      ],
+      "source_count": 1,
+      "story": 1105,
+      "posts": [
+        {
+          "account": "Fdesouche.com",
+          "published_at": "2026-12-29 17:18",
+          "url": "https://x.com/F_Desouche/status/2137946245985378746",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.fdesouche.com/2026/12/29/mitterrand-melenchon-affiches-clocher-sermages-gergovie/",
+          "media": "Fdesouche",
+          "title": "François Mitterrand en 1981, Jean-Luc Mélenchon en 2026 – Deux affiches, deux villages, un seul clocher",
+          "description": "Jacques Séguéla raconte pourquoi il tenait à ce que l’église de Sermages reste dans le cadre. Sur l’affiche de Jean-Luc Mélenchon, les maisons s’étagent au pied du plateau de Gergovie.",
+          "published_at": "2026-12-29T16:09:30+00:00"
+        }
+      ]
+    },
+    {
+      "number": 1108,
+      "aliases": [
+        1108
+      ],
+      "source_count": 1,
+      "story": 1108,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-29 17:21",
+          "url": "https://x.com/le_Parisien/status/2137947053456277838",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1109,
+      "aliases": [
+        1109
+      ],
+      "source_count": 1,
+      "story": 1109,
+      "posts": [
+        {
+          "account": "EuroLibertés",
+          "published_at": "2026-12-29 17:21",
+          "url": "https://x.com/euro_libertes/status/2137947109911601312",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://eurolibertes.com/evenements/clint-eastwood-leternite-dun-geant-du-cinema/",
+          "media": "Eurolibertés",
+          "title": "Clint Eastwood, l’éternité d’un géant du cinéma - Eurolibertés",
+          "description": "(article rédigé sans recours à l’Intelligence artificielle) Il est de ces hommes dont le nom dépasse largement les frontières du cinéma. De ces artistes qui, par leur présence, leur talent et leur personnalité, traversent les générations sans jamais perdre de leur éclat. Clint Eastwood est de…",
+          "published_at": "2026-12-29T16:21:15+00:00"
+        }
+      ]
+    },
+    {
+      "number": 1110,
+      "aliases": [
+        1110
+      ],
+      "source_count": 1,
+      "story": 1110,
+      "posts": [
+        {
+          "account": "Fdesouche.com",
+          "published_at": "2026-12-29 17:22",
+          "url": "https://x.com/F_Desouche/status/2137947388128227693",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1112,
+      "aliases": [
+        1112
+      ],
+      "source_count": 1,
+      "story": 1112,
+      "posts": [
+        {
+          "account": "Le Point",
+          "published_at": "2026-12-29 17:24",
+          "url": "https://x.com/LePoint/status/2137947801992544461",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1114,
+      "aliases": [
+        1114
+      ],
+      "source_count": 1,
+      "story": 1114,
+      "posts": [
+        {
+          "account": "L'Observatoire des violences politiques",
+          "published_at": "2026-12-29 17:25",
+          "url": "https://x.com/Observatoire_VP/status/2137948006427320623",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1116,
+      "aliases": [
+        1116
+      ],
+      "source_count": 1,
+      "story": 1116,
+      "posts": [
+        {
+          "account": "Parti National Breton | Strollad Broadel Breizh",
+          "published_at": "2026-12-29 17:26",
+          "url": "https://x.com/pnbsbb/status/2137948269573787849",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://partinationalbreton.com/contact/",
+          "media": "Parti National Breton - Découvrez l'action du PNB pour une Bretagne fière, forte et libre",
+          "title": "Contact - Parti National Breton",
+          "description": "",
+          "published_at": "2025-04-24T07:39:36+00:00"
+        }
+      ]
+    },
+    {
+      "number": 1111,
+      "aliases": [
+        1111,
+        1117
+      ],
+      "source_count": 1,
+      "story": 1111,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-29 17:23",
+          "url": "https://x.com/le_Parisien/status/2137947541287444934",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2026-12-29 17:27",
+          "url": "https://x.com/leparisien_pol/status/2137948610616848455",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1118,
+      "aliases": [
+        1118
+      ],
+      "source_count": 1,
+      "story": 1118,
+      "posts": [
+        {
+          "account": "Une Bonne Droite 🥊",
+          "published_at": "2026-12-29 17:27",
+          "url": "https://x.com/BonneDroite/status/2137948648264650964",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1119,
+      "aliases": [
+        1119
+      ],
+      "source_count": 1,
+      "story": 1119,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-29 17:28",
+          "url": "https://x.com/Europe1/status/2137948873951715336",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1120,
+      "aliases": [
+        1120
+      ],
+      "source_count": 1,
+      "story": 1120,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-29 17:30",
+          "url": "https://x.com/le_Parisien/status/2137949292044173782",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1122,
+      "aliases": [
+        1122
+      ],
+      "source_count": 1,
+      "story": 1122,
+      "posts": [
+        {
+          "account": "Fdesouche.com",
+          "published_at": "2026-12-29 17:30",
+          "url": "https://x.com/F_Desouche/status/2137949431903232414",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.fdesouche.com/2026/12/29/phrase-du-jour-paul-louis-courier-2026-12-29/",
+          "media": "Fdesouche",
+          "title": "Paul-Louis Courier : « Laissez dire, laissez-vous blâmer, condamner, emprisonner, laissez-vous pendre, mais publiez votre pensée. »",
+          "description": "Comment faire taire un écrivain ? En commençant par le flatter.",
+          "published_at": "2026-12-29T16:30:00+00:00"
         }
       ]
     },
@@ -15609,31 +16394,6 @@
       "articles": []
     },
     {
-      "number": 235,
-      "aliases": [
-        235
-      ],
-      "source_count": 1,
-      "story": 235,
-      "posts": [
-        {
-          "account": "Médias-Presse-Info",
-          "published_at": "2026-12-29 10:35",
-          "url": "https://x.com/InfoMdia/status/2137844846362578945",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.medias-presse.info/catholiques-decapites-mozambique-34-retrouves-au/255907/",
-          "media": "medias-presse.info",
-          "title": "34 catholiques retrouvés décapités au Mozambique",
-          "description": "Au moins 34 catholiques décapités au Mozambique après une attaque djihadiste dans une église. Découvrez les détails de ce drame avec MPI.",
-          "published_at": "2026-12-29T09:29:58+00:00"
-        }
-      ]
-    },
-    {
       "number": 236,
       "aliases": [
         236
@@ -17701,6 +18461,125 @@
           "account": "Ministère des Armées et des Anciens combattants",
           "published_at": "2026-12-29 17:00",
           "url": "https://x.com/Armees_Gouv/status/2137941715415953441",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 607,
+      "aliases": [
+        607
+      ],
+      "source_count": 1,
+      "story": 607,
+      "posts": [
+        {
+          "account": "Nicolas Dupont-Aignan",
+          "published_at": "2026-12-29 17:04",
+          "url": "https://x.com/dupontaignan/status/2137942892379296000",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 608,
+      "aliases": [
+        608
+      ],
+      "source_count": 1,
+      "story": 608,
+      "posts": [
+        {
+          "account": "Burdigala Presse",
+          "published_at": "2026-12-29 17:05",
+          "url": "https://x.com/BurdigalaPresse/status/2137943080498237946",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 611,
+      "aliases": [
+        611
+      ],
+      "source_count": 1,
+      "story": 611,
+      "posts": [
+        {
+          "account": "Le Rempart",
+          "published_at": "2026-12-29 17:08",
+          "url": "https://x.com/rempart_media/status/2137943911150559254",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 618,
+      "aliases": [
+        618
+      ],
+      "source_count": 1,
+      "story": 618,
+      "posts": [
+        {
+          "account": "Psyhodelik",
+          "published_at": "2026-12-29 17:11",
+          "url": "https://x.com/Psyhodelikus/status/2137944536425054609",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 619,
+      "aliases": [
+        619
+      ],
+      "source_count": 1,
+      "story": 619,
+      "posts": [
+        {
+          "account": "L'Express",
+          "published_at": "2026-12-29 17:11",
+          "url": "https://x.com/LEXPRESS/status/2137944548928028672",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1097,
+      "aliases": [
+        1097
+      ],
+      "source_count": 1,
+      "story": 1097,
+      "posts": [
+        {
+          "account": "Psyhodelik",
+          "published_at": "2026-12-29 17:12",
+          "url": "https://x.com/Psyhodelikus/status/2137944961022673279",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1107,
+      "aliases": [
+        1107
+      ],
+      "source_count": 1,
+      "story": 1107,
+      "posts": [
+        {
+          "account": "Florian Philippot",
+          "published_at": "2026-12-29 17:20",
+          "url": "https://x.com/f_philippot/status/2137946902364909955",
           "role": "publication"
         }
       ],
