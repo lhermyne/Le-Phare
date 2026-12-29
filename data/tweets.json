@@ -1,14 +1,42 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2026-12-29T02:31:01.630Z",
+  "updated_at": "2026-12-29T03:01:01.520Z",
   "window_hours": 24,
-  "window_start": "2026-12-28T02:31:01.630Z",
+  "window_start": "2026-12-28T03:01:01.520Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": true,
   "possible_gaps": [],
-  "count": 1368,
+  "count": 1370,
   "tweets": [
+    {
+      "number": 31,
+      "id": "2137746025645297842",
+      "created_at": "2026-12-29T03:02:24.000Z",
+      "author": "LeSommierRgis",
+      "author_name": "Régis Le Sommier",
+      "type": "retweet",
+      "text": "🚨🇺🇸🇨🇺 The US military may have to go into Havana to GET ITS OWN DIPLOMATS OUT, a day after bombing the city\n\nCuba has cut ties and ordered them to leave, reportedly within 72 to 96 hours.\n\nThe problem is that there's no easy way out.\n\nUS airlines are banned from Cuban airspace,",
+      "retweeted_author": "MarioNawfal",
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "en",
+      "url": "https://x.com/LeSommierRgis/status/2137746025645297842"
+    },
+    {
+      "number": 30,
+      "id": "2137742584386834687",
+      "created_at": "2026-12-29T02:48:44.000Z",
+      "author": "le_Parisien",
+      "author_name": "Le Parisien",
+      "type": "tweet",
+      "text": "Mécontent du financement provenant de l’État, l’enseignement catholique saisit la justice\n➡️ https://l.leparisien.fr/43HF",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/le_Parisien/status/2137742584386834687"
+    },
     {
       "number": 29,
       "id": "2137735668914868376",
@@ -19163,14 +19191,19 @@
     }
   ],
   "links": {
-    "https://l.lepoint.fr/73g": {
+    "https://l.leparisien.fr/43HF": {
       "attempts": 1,
       "done": false,
       "article": null
     },
-    "https://l.leparisien.fr/N0TH": {
+    "https://l.lepoint.fr/73g": {
       "attempts": 2,
       "done": false,
+      "article": null
+    },
+    "https://l.leparisien.fr/N0TH": {
+      "attempts": 3,
+      "done": true,
       "article": null
     },
     "https://l.leparisien.fr/cGLm": {
@@ -25003,11 +25036,6 @@
         "description": "Dans la capitale libanaise, des explosions ont retenti au beau milieu de la nuit. Le Hezbollah a fait savoir qu’il s’agissait d’une réaction",
         "published_at": "2026-12-28T03:12:16+01:00"
       }
-    },
-    "https://l.lepoint.fr/X4C": {
-      "attempts": 3,
-      "done": true,
-      "article": null
     }
   }
 }

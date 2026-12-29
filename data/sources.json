@@ -3,9 +3,9 @@
   "edition": 8,
   "period_start": "2026-12-28T19:00:00.000Z",
   "period_end": "2026-12-29T07:00:00.000Z",
-  "generated_at": "2026-12-29T02:31:01.630Z",
-  "coverage": "Publications non couvertes du 29/12 de 03 h 31 à 08 h 00.",
-  "post_count": 207,
+  "generated_at": "2026-12-29T03:01:01.520Z",
+  "coverage": "Publications non couvertes du 29/12 de 04 h 01 à 08 h 00.",
+  "post_count": 209,
   "entries": [
     {
       "number": 1358,
@@ -2978,6 +2978,23 @@
       "articles": []
     },
     {
+      "number": 30,
+      "aliases": [
+        30
+      ],
+      "source_count": 1,
+      "story": 30,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-29 03:48",
+          "url": "https://x.com/le_Parisien/status/2137742584386834687",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
       "number": 1333,
       "aliases": [
         1333
@@ -3821,6 +3838,23 @@
           "published_at": "2026-12-29T00:30:56+00:00"
         }
       ]
+    },
+    {
+      "number": 31,
+      "aliases": [
+        31
+      ],
+      "source_count": 1,
+      "story": 31,
+      "posts": [
+        {
+          "account": "Régis Le Sommier",
+          "published_at": "2026-12-29 04:02",
+          "url": "https://x.com/LeSommierRgis/status/2137746025645297842",
+          "role": "publication"
+        }
+      ],
+      "articles": []
     }
   ]
 }
