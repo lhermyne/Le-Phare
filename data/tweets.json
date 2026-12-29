@@ -1,14 +1,28 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2026-12-29T01:31:01.560Z",
+  "updated_at": "2026-12-29T02:01:01.553Z",
   "window_hours": 24,
-  "window_start": "2026-12-28T01:31:01.560Z",
+  "window_start": "2026-12-28T02:01:01.553Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": true,
   "possible_gaps": [],
-  "count": 1371,
+  "count": 1370,
   "tweets": [
+    {
+      "number": 28,
+      "id": "2137727574398718221",
+      "created_at": "2026-12-29T01:49:05.000Z",
+      "author": "le_Parisien",
+      "author_name": "Le Parisien",
+      "type": "tweet",
+      "text": "« On ne m’aura rien épargné » : elle n’a rien touché de l’héritage de ses parents, mais doit pourtant payer 90 000 euros\n➡️ https://l.leparisien.fr/N0TH",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/le_Parisien/status/2137727574398718221"
+    },
     {
       "number": 27,
       "id": "2137721659888902335",
@@ -19174,44 +19188,21 @@
       "quoted_text": null,
       "lang": "fr",
       "url": "https://x.com/LePoint/status/2137373680296669330"
-    },
-    {
-      "number": 37,
-      "id": "2137364743669301329",
-      "created_at": "2026-12-28T01:47:19.000Z",
-      "author": "leparisien_pol",
-      "author_name": "Le Parisien | politique",
-      "type": "tweet",
-      "text": "« Pas la Chine ni la Russie » : Donald Trump estime que le « plus dangereux ennemi » des États-Unis est… sa Banque Centrale\n➡️ https://l.leparisien.fr/jTQI",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/leparisien_pol/status/2137364743669301329"
-    },
-    {
-      "number": 38,
-      "id": "2137364742616256657",
-      "created_at": "2026-12-28T01:47:19.000Z",
-      "author": "le_Parisien",
-      "author_name": "Le Parisien",
-      "type": "tweet",
-      "text": "« Pas la Chine ni la Russie » : Donald Trump estime que le « plus dangereux ennemi » des États-Unis est… sa Banque Centrale\n➡️ https://l.leparisien.fr/pMB0",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/le_Parisien/status/2137364742616256657"
     }
   ],
   "links": {
-    "https://l.leparisien.fr/cGLm": {
+    "https://l.leparisien.fr/N0TH": {
       "attempts": 1,
       "done": false,
       "article": null
     },
+    "https://l.leparisien.fr/cGLm": {
+      "attempts": 2,
+      "done": false,
+      "article": null
+    },
     "https://l.leparisien.fr/Le4o": {
-      "attempts": 1,
+      "attempts": 2,
       "done": false,
       "article": null
     },
@@ -25050,17 +25041,6 @@
       "attempts": 3,
       "done": true,
       "article": null
-    },
-    "https://www.fdesouche.com/2026/05/04/colombey-les-deux-eglises-52-la-boisserie-coeur-intime-du-general-de-gaulle-au-bord-dune-vente-sous-tensions-familiales-et-intervention-de-letat/": {
-      "attempts": 1,
-      "done": true,
-      "article": {
-        "url": "https://www.fdesouche.com/2026/05/04/colombey-les-deux-eglises-52-la-boisserie-coeur-intime-du-general-de-gaulle-au-bord-dune-vente-sous-tensions-familiales-et-intervention-de-letat/",
-        "media": "Fdesouche",
-        "title": "Colombey-les-Deux-Églises (52) : La Boisserie, demeure du général de Gaulle, classée monument historique, restera dans sa famille",
-        "description": "Mise à jour du 28 décembre 2026 La Boisserie restera la propriété des descendants de Charles de Gaulle. La ministre de la Culture, Catherine Pégard, a annoncé le dimanche 27…",
-        "published_at": "2026-12-28T01:06:03+00:00"
-      }
     }
   }
 }
