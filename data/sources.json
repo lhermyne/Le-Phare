@@ -3,9 +3,9 @@
   "edition": 20,
   "period_start": "2026-12-28T19:00:00.000Z",
   "period_end": "2026-12-29T19:00:00.000Z",
-  "generated_at": "2026-12-29T18:31:01.537Z",
-  "coverage": "Publications non couvertes du 29/12 de 19 h 31 à 20 h 00.",
-  "post_count": 1242,
+  "generated_at": "2026-12-29T19:01:01.507Z",
+  "coverage": "",
+  "post_count": 1278,
   "entries": [
     {
       "number": 1047,
@@ -141,6 +141,110 @@
       ]
     },
     {
+      "number": 684,
+      "aliases": [
+        684
+      ],
+      "source_count": 6,
+      "story": 684,
+      "posts": [
+        {
+          "account": "Le Figaro",
+          "published_at": "2026-12-29 18:19",
+          "url": "https://x.com/Le_Figaro/status/2137961669300977889",
+          "role": "publication"
+        },
+        {
+          "account": "Le Figaro",
+          "published_at": "2026-12-29 18:35",
+          "url": "https://x.com/Le_Figaro/status/2137965753793937421",
+          "role": "relais"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.lefigaro.fr/nice/la-figure-du-grand-banditisme-corse-joseph-menconi-abattu-a-cannes-20261229",
+          "media": "Le Figaro",
+          "title": "La figure du grand banditisme corse Joseph Menconi abattu à Cannes",
+          "description": "INFO LE FIGARO - L’homme a été abattu au volant de sa voiture. Le passager, Johann Carta, est blessé. L’auteur des tirs a été interpellé.",
+          "published_at": "2026-12-29T18:13:27+01:00"
+        }
+      ]
+    },
+    {
+      "number": 1147,
+      "aliases": [
+        1147,
+        728,
+        764
+      ],
+      "source_count": 6,
+      "story": 684,
+      "posts": [
+        {
+          "account": "Occidentis",
+          "published_at": "2026-12-29 18:29",
+          "url": "https://x.com/OccidentisMedia/status/2137964176408809806",
+          "role": "publication"
+        },
+        {
+          "account": "Le Point",
+          "published_at": "2026-12-29 19:10",
+          "url": "https://x.com/LePoint/status/2137974650047176974",
+          "role": "publication"
+        },
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-29 19:48",
+          "url": "https://x.com/Europe1/status/2137984038778331545",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/faits-divers/joseph-menconi-figure-du-grand-banditisme-corse-abattu-au-volant-de-sa-voiture-1265521",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 700,
+      "aliases": [
+        700
+      ],
+      "source_count": 6,
+      "story": 684,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-29 18:34",
+          "url": "https://x.com/le_Parisien/status/2137965495764836567",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 719,
+      "aliases": [
+        719
+      ],
+      "source_count": 6,
+      "story": 684,
+      "posts": [
+        {
+          "account": "Le Crayon",
+          "published_at": "2026-12-29 19:03",
+          "url": "https://x.com/lecrayonmedia/status/2137972910912335975",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
       "number": 483,
       "aliases": [
         483
@@ -215,95 +319,6 @@
           "account": "Le Point",
           "published_at": "2026-12-29 15:16",
           "url": "https://x.com/LePoint/status/2137915787604345104",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
-      "number": 684,
-      "aliases": [
-        684
-      ],
-      "source_count": 5,
-      "story": 684,
-      "posts": [
-        {
-          "account": "Le Figaro",
-          "published_at": "2026-12-29 18:19",
-          "url": "https://x.com/Le_Figaro/status/2137961669300977889",
-          "role": "publication"
-        },
-        {
-          "account": "Le Figaro",
-          "published_at": "2026-12-29 18:35",
-          "url": "https://x.com/Le_Figaro/status/2137965753793937421",
-          "role": "relais"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.lefigaro.fr/nice/la-figure-du-grand-banditisme-corse-joseph-menconi-abattu-a-cannes-20261229",
-          "media": "Le Figaro",
-          "title": "La figure du grand banditisme corse Joseph Menconi abattu à Cannes",
-          "description": "INFO LE FIGARO - L’homme a été abattu au volant de sa voiture. Le passager, Johann Carta, est blessé. L’auteur des tirs a été interpellé.",
-          "published_at": "2026-12-29T18:13:27+01:00"
-        }
-      ]
-    },
-    {
-      "number": 1147,
-      "aliases": [
-        1147,
-        728
-      ],
-      "source_count": 5,
-      "story": 684,
-      "posts": [
-        {
-          "account": "Occidentis",
-          "published_at": "2026-12-29 18:29",
-          "url": "https://x.com/OccidentisMedia/status/2137964176408809806",
-          "role": "publication"
-        },
-        {
-          "account": "Le Point",
-          "published_at": "2026-12-29 19:10",
-          "url": "https://x.com/LePoint/status/2137974650047176974",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
-      "number": 700,
-      "aliases": [
-        700
-      ],
-      "source_count": 5,
-      "story": 684,
-      "posts": [
-        {
-          "account": "Le Parisien",
-          "published_at": "2026-12-29 18:34",
-          "url": "https://x.com/le_Parisien/status/2137965495764836567",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
-      "number": 719,
-      "aliases": [
-        719
-      ],
-      "source_count": 5,
-      "story": 684,
-      "posts": [
-        {
-          "account": "Le Crayon",
-          "published_at": "2026-12-29 19:03",
-          "url": "https://x.com/lecrayonmedia/status/2137972910912335975",
           "role": "publication"
         }
       ],
@@ -1125,81 +1140,6 @@
           "title": "",
           "description": "",
           "published_at": null
-        }
-      ]
-    },
-    {
-      "number": 322,
-      "aliases": [
-        322
-      ],
-      "source_count": 3,
-      "story": 322,
-      "posts": [
-        {
-          "account": "CNEWS",
-          "published_at": "2026-12-29 12:06",
-          "url": "https://x.com/CNEWS/status/2137867925537079731",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.cnews.fr/france/2026-12-29/sncf-les-prix-des-billets-geles-en-2027-sur-les-lignes-paris-clermont-ferrand-et",
-          "media": "CNEWS",
-          "title": "SNCF : les prix des billets gelés en 2027 sur les lignes Paris-Clermont-Ferrand et Paris-Orléans-Limoges-Toulouse",
-          "description": "Philippe Tabarot a annoncé ce mardi le gel des tarifs pour les usagers des lignes Paris-Clermont-Ferrand et Paris-Orléans-Limoges-Toulouse.",
-          "published_at": "2026-12-29T11:45:06+01:00"
-        }
-      ]
-    },
-    {
-      "number": 369,
-      "aliases": [
-        369
-      ],
-      "source_count": 3,
-      "story": 322,
-      "posts": [
-        {
-          "account": "Europe 1",
-          "published_at": "2026-12-29 12:51",
-          "url": "https://x.com/Europe1/status/2137879213575151658",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.europe1.fr/societe/les-tarifs-des-trains-intercites-paris-clermont-et-polt-geles-en-2027-pour-la-deuxieme-annee-consecutive-1265203",
-          "media": "europe1.fr",
-          "title": "",
-          "description": "",
-          "published_at": null
-        }
-      ]
-    },
-    {
-      "number": 1115,
-      "aliases": [
-        1115
-      ],
-      "source_count": 3,
-      "story": 322,
-      "posts": [
-        {
-          "account": "Le Parisien",
-          "published_at": "2026-12-29 17:25",
-          "url": "https://x.com/le_Parisien/status/2137948141659779173",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.leparisien.fr/societe/la-sncf-annonce-levolution-des-prix-de-ses-services-pour-2027-15-daugmentation-pour-les-tgv-inoui-29-12-2026-XN4C4BAZU5AY7HOWUHO33PUPMA.php",
-          "media": "leparisien.fr",
-          "title": "La SNCF annonce l’évolution des prix de ses services pour 2027, 1,5 % d’augmentation pour les TGV Inoui",
-          "description": "La société ferroviaire et le ministère des Transports ont détaillé ce mardi 29 décembre l’évolution des tarifs des billets pour l’année à ve",
-          "published_at": "2026-12-29T16:30:44+01:00"
         }
       ]
     },
@@ -3085,6 +3025,56 @@
       ]
     },
     {
+      "number": 322,
+      "aliases": [
+        322
+      ],
+      "source_count": 2,
+      "story": 322,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-29 12:06",
+          "url": "https://x.com/CNEWS/status/2137867925537079731",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.cnews.fr/france/2026-12-29/sncf-les-prix-des-billets-geles-en-2027-sur-les-lignes-paris-clermont-ferrand-et",
+          "media": "CNEWS",
+          "title": "SNCF : les prix des billets gelés en 2027 sur les lignes Paris-Clermont-Ferrand et Paris-Orléans-Limoges-Toulouse",
+          "description": "Philippe Tabarot a annoncé ce mardi le gel des tarifs pour les usagers des lignes Paris-Clermont-Ferrand et Paris-Orléans-Limoges-Toulouse.",
+          "published_at": "2026-12-29T11:45:06+01:00"
+        }
+      ]
+    },
+    {
+      "number": 369,
+      "aliases": [
+        369
+      ],
+      "source_count": 2,
+      "story": 322,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-29 12:51",
+          "url": "https://x.com/Europe1/status/2137879213575151658",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/societe/les-tarifs-des-trains-intercites-paris-clermont-et-polt-geles-en-2027-pour-la-deuxieme-annee-consecutive-1265203",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
       "number": 348,
       "aliases": [
         239,
@@ -3584,6 +3574,56 @@
       "articles": []
     },
     {
+      "number": 1115,
+      "aliases": [
+        1115
+      ],
+      "source_count": 2,
+      "story": 1115,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-29 17:25",
+          "url": "https://x.com/le_Parisien/status/2137948141659779173",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/societe/la-sncf-annonce-levolution-des-prix-de-ses-services-pour-2027-15-daugmentation-pour-les-tgv-inoui-29-12-2026-XN4C4BAZU5AY7HOWUHO33PUPMA.php",
+          "media": "leparisien.fr",
+          "title": "La SNCF annonce l’évolution des prix de ses services pour 2027, 1,5 % d’augmentation pour les TGV Inoui",
+          "description": "La société ferroviaire et le ministère des Transports ont détaillé ce mardi 29 décembre l’évolution des tarifs des billets pour l’année à ve",
+          "published_at": "2026-12-29T16:30:44+01:00"
+        }
+      ]
+    },
+    {
+      "number": 641,
+      "aliases": [
+        641
+      ],
+      "source_count": 2,
+      "story": 1115,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-29 17:44",
+          "url": "https://x.com/CNEWS/status/2137952923514470749",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.cnews.fr/france/2026-12-29/sncf-prix-des-billets-abonnements-voici-ce-qui-va-changer-en-2027-1980577",
+          "media": "CNEWS",
+          "title": "SNCF : prix des billets, abonnements... Voici ce qui va changer en 2027",
+          "description": "Les prix des billets de TGV Inoui vont augmenter de 1,5% en moyenne en 2027, contrairement aux tarifs des Ouigo et des cartes d'abonnement ou de réduction.",
+          "published_at": "2026-12-29T17:33:45+01:00"
+        }
+      ]
+    },
+    {
       "number": 622,
       "aliases": [
         622
@@ -3819,6 +3859,30 @@
           "published_at": "2026-12-28T18:30:03+01:00"
         }
       ]
+    },
+    {
+      "number": 680,
+      "aliases": [
+        680,
+        753
+      ],
+      "source_count": 2,
+      "story": 680,
+      "posts": [
+        {
+          "account": "OMERTA",
+          "published_at": "2026-12-29 18:17",
+          "url": "https://x.com/Omerta_officiel/status/2137961295655698831",
+          "role": "publication"
+        },
+        {
+          "account": "Régis Le Sommier",
+          "published_at": "2026-12-29 19:36",
+          "url": "https://x.com/LeSommierRgis/status/2137981195283550456",
+          "role": "publication"
+        }
+      ],
+      "articles": []
     },
     {
       "number": 913,
@@ -12488,38 +12552,6 @@
       "articles": []
     },
     {
-      "number": 462,
-      "aliases": [
-        462,
-        467
-      ],
-      "source_count": 1,
-      "story": 462,
-      "posts": [
-        {
-          "account": "Le Parisien",
-          "published_at": "2026-12-29 14:51",
-          "url": "https://x.com/le_Parisien/status/2137909474296045630",
-          "role": "publication"
-        },
-        {
-          "account": "Le Parisien | politique",
-          "published_at": "2026-12-29 14:54",
-          "url": "https://x.com/leparisien_pol/status/2137910056825848078",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-lelection-est-trop-importante-pour-que-jen-sois-un-spectateur-affirme-francois-hollande-29-12-2026-K22KJS2DIBF5DLSZFUBI4YBFEI.php",
-          "media": "leparisien.fr",
-          "title": "Présidentielle 2027 : l’élection « est trop importante pour que j’en sois un spectateur », affirme François Hollande",
-          "description": "L’ancien président de la République, aujourd’hui député de Corrèze, affirme vouloir « prendre part au match » de la présidentielle de 2027 s",
-          "published_at": "2026-12-29T14:24:05+01:00"
-        }
-      ]
-    },
-    {
       "number": 469,
       "aliases": [
         469
@@ -15293,31 +15325,6 @@
       "articles": []
     },
     {
-      "number": 641,
-      "aliases": [
-        641
-      ],
-      "source_count": 1,
-      "story": 641,
-      "posts": [
-        {
-          "account": "CNEWS",
-          "published_at": "2026-12-29 17:44",
-          "url": "https://x.com/CNEWS/status/2137952923514470749",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.cnews.fr/france/2026-12-29/sncf-prix-des-billets-abonnements-voici-ce-qui-va-changer-en-2027-1980577",
-          "media": "CNEWS",
-          "title": "SNCF : prix des billets, abonnements... Voici ce qui va changer en 2027",
-          "description": "Les prix des billets de TGV Inoui vont augmenter de 1,5% en moyenne en 2027, contrairement aux tarifs des Ouigo et des cartes d'abonnement ou de réduction.",
-          "published_at": "2026-12-29T17:33:45+01:00"
-        }
-      ]
-    },
-    {
       "number": 645,
       "aliases": [
         645
@@ -15487,6 +15494,12 @@
           "published_at": "2026-12-29 17:59",
           "url": "https://x.com/TribunePop23/status/2137956578691047561",
           "role": "publication"
+        },
+        {
+          "account": "Tribune Populaire🌐",
+          "published_at": "2026-12-29 19:50",
+          "url": "https://x.com/TribunePop23/status/2137984625360490668",
+          "role": "relais"
         }
       ],
       "articles": []
@@ -15783,23 +15796,6 @@
           "published_at": "2026-12-29T17:00:00+01:00"
         }
       ]
-    },
-    {
-      "number": 680,
-      "aliases": [
-        680
-      ],
-      "source_count": 1,
-      "story": 680,
-      "posts": [
-        {
-          "account": "OMERTA",
-          "published_at": "2026-12-29 18:17",
-          "url": "https://x.com/Omerta_officiel/status/2137961295655698831",
-          "role": "publication"
-        }
-      ],
-      "articles": []
     },
     {
       "number": 681,
@@ -16750,7 +16746,7 @@
         1196
       ],
       "source_count": 1,
-      "story": 1194,
+      "story": 1196,
       "posts": [
         {
           "account": "Europe 1",
@@ -16847,6 +16843,331 @@
           "account": "Le Parisien",
           "published_at": "2026-12-29 19:30",
           "url": "https://x.com/le_Parisien/status/2137979658822127916",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 738,
+      "aliases": [
+        738
+      ],
+      "source_count": 1,
+      "story": 738,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-29 19:32",
+          "url": "https://x.com/Europe1/status/2137980118979002834",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 746,
+      "aliases": [
+        746
+      ],
+      "source_count": 1,
+      "story": 746,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-29 19:33",
+          "url": "https://x.com/Europe1/status/2137980227007463507",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/international/cuba-exode-des-habitants-vide-du-pouvoir-que-pourrait-il-se-passer-si-le-regime-castriste-venait-a-chuter-1265404",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 752,
+      "aliases": [
+        752
+      ],
+      "source_count": 1,
+      "story": 752,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-29 19:36",
+          "url": "https://x.com/Europe1/status/2137981171212357643",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 754,
+      "aliases": [
+        754
+      ],
+      "source_count": 1,
+      "story": 754,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-29 19:37",
+          "url": "https://x.com/CNEWS/status/2137981390553571373",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 462,
+      "aliases": [
+        462,
+        467,
+        756
+      ],
+      "source_count": 1,
+      "story": 462,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-29 14:51",
+          "url": "https://x.com/le_Parisien/status/2137909474296045630",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2026-12-29 14:54",
+          "url": "https://x.com/leparisien_pol/status/2137910056825848078",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2026-12-29 19:38",
+          "url": "https://x.com/leparisien_pol/status/2137981645462671539",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-lelection-est-trop-importante-pour-que-jen-sois-un-spectateur-affirme-francois-hollande-29-12-2026-K22KJS2DIBF5DLSZFUBI4YBFEI.php",
+          "media": "leparisien.fr",
+          "title": "Présidentielle 2027 : l’élection « est trop importante pour que j’en sois un spectateur », affirme François Hollande",
+          "description": "L’ancien président de la République, aujourd’hui député de Corrèze, affirme vouloir « prendre part au match » de la présidentielle de 2027 s",
+          "published_at": "2026-12-29T14:24:05+01:00"
+        }
+      ]
+    },
+    {
+      "number": 757,
+      "aliases": [
+        757
+      ],
+      "source_count": 1,
+      "story": 757,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-29 19:39",
+          "url": "https://x.com/le_Parisien/status/2137981878682693819",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 758,
+      "aliases": [
+        758
+      ],
+      "source_count": 1,
+      "story": 758,
+      "posts": [
+        {
+          "account": "Alain Weber",
+          "published_at": "2026-12-29 19:40",
+          "url": "https://x.com/alainpaulweber/status/2137982050959237215",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 759,
+      "aliases": [
+        759
+      ],
+      "source_count": 1,
+      "story": 759,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-29 19:44",
+          "url": "https://x.com/le_Parisien/status/2137983053981200716",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 761,
+      "aliases": [
+        761
+      ],
+      "source_count": 1,
+      "story": 761,
+      "posts": [
+        {
+          "account": "Valeurs actuelles",
+          "published_at": "2026-12-29 19:45",
+          "url": "https://x.com/Valeurs/status/2137983424959058286",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 762,
+      "aliases": [
+        762
+      ],
+      "source_count": 1,
+      "story": 762,
+      "posts": [
+        {
+          "account": "Le Figaro",
+          "published_at": "2026-12-29 19:47",
+          "url": "https://x.com/Le_Figaro/status/2137983740563345788",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.lefigaro.fr/conjoncture/qu-est-ce-que-le-gaesa-ce-puissant-conglomerat-militaire-qui-controle-des-pans-entiers-de-l-economie-cubaine-20261229",
+          "media": "Le Figaro",
+          "title": "Qu’est-ce que le «GAESA», ce puissant conglomérat militaire qui contrôle des pans entiers de l’économie cubaine ?",
+          "description": "Du tourisme aux banques en passant par le commerce et la logistique, ce conglomérat contrôlé par l’armée cubaine est dans le viseur de Donald Trump depuis plusieurs mois.",
+          "published_at": "2026-12-29T19:13:30+01:00"
+        }
+      ]
+    },
+    {
+      "number": 763,
+      "aliases": [
+        763
+      ],
+      "source_count": 1,
+      "story": 763,
+      "posts": [
+        {
+          "account": "ThinkerView",
+          "published_at": "2026-12-29 19:47",
+          "url": "https://x.com/Thinker_View/status/2137983933078032785",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 765,
+      "aliases": [
+        765
+      ],
+      "source_count": 1,
+      "story": 765,
+      "posts": [
+        {
+          "account": "Sud Radio",
+          "published_at": "2026-12-29 19:50",
+          "url": "https://x.com/SudRadio/status/2137984496616218680",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.sudradio.fr/societe/nouvelle-augmentation-du-prix-des-cigarettes-au-1er-janvier",
+          "media": "Sud Radio",
+          "title": "Hausse du prix des cigarettes au 1er janvier 2027",
+          "description": "La hausse prix cigarettes 2027 entrera en vigueur le 1er janvier : jusqu’à +1,40 € sur certains paquets, selon les Douanes.",
+          "published_at": "2026-12-29T14:39:57+00:00"
+        }
+      ]
+    },
+    {
+      "number": 768,
+      "aliases": [
+        768
+      ],
+      "source_count": 1,
+      "story": 768,
+      "posts": [
+        {
+          "account": "Tribune Populaire🌐",
+          "published_at": "2026-12-29 19:50",
+          "url": "https://x.com/TribunePop23/status/2137984625360490668",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 769,
+      "aliases": [
+        769
+      ],
+      "source_count": 1,
+      "story": 769,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-29 19:50",
+          "url": "https://x.com/le_Parisien/status/2137984646147436629",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1204,
+      "aliases": [
+        1204
+      ],
+      "source_count": 1,
+      "story": 1204,
+      "posts": [
+        {
+          "account": "L’Infiltré",
+          "published_at": "2026-12-29 19:58",
+          "url": "https://x.com/linfiltremedia/status/2137986685153509557",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1203,
+      "aliases": [
+        1203,
+        1205
+      ],
+      "source_count": 1,
+      "story": 1203,
+      "posts": [
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2026-12-29 19:58",
+          "url": "https://x.com/leparisien_pol/status/2137986629541261389",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-29 19:59",
+          "url": "https://x.com/le_Parisien/status/2137986975944561078",
           "role": "publication"
         }
       ],
@@ -22038,6 +22359,286 @@
           "account": "Le Crayon",
           "published_at": "2026-12-29 19:14",
           "url": "https://x.com/lecrayonmedia/status/2137975548898873606",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 739,
+      "aliases": [
+        739
+      ],
+      "source_count": 1,
+      "story": 739,
+      "posts": [
+        {
+          "account": "Les Patriotes",
+          "published_at": "2026-12-29 19:32",
+          "url": "https://x.com/_LesPatriotes/status/2137980134263075233",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 741,
+      "aliases": [
+        741
+      ],
+      "source_count": 1,
+      "story": 741,
+      "posts": [
+        {
+          "account": "Les Patriotes",
+          "published_at": "2026-12-29 19:32",
+          "url": "https://x.com/_LesPatriotes/status/2137980154194677806",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 742,
+      "aliases": [
+        742
+      ],
+      "source_count": 1,
+      "story": 742,
+      "posts": [
+        {
+          "account": "Les Patriotes",
+          "published_at": "2026-12-29 19:32",
+          "url": "https://x.com/_LesPatriotes/status/2137980168945676358",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 743,
+      "aliases": [
+        743
+      ],
+      "source_count": 1,
+      "story": 743,
+      "posts": [
+        {
+          "account": "Les Patriotes",
+          "published_at": "2026-12-29 19:32",
+          "url": "https://x.com/_LesPatriotes/status/2137980188030009662",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 744,
+      "aliases": [
+        744
+      ],
+      "source_count": 1,
+      "story": 744,
+      "posts": [
+        {
+          "account": "Les Patriotes",
+          "published_at": "2026-12-29 19:32",
+          "url": "https://x.com/_LesPatriotes/status/2137980208070176845",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 745,
+      "aliases": [
+        745
+      ],
+      "source_count": 1,
+      "story": 745,
+      "posts": [
+        {
+          "account": "Les Patriotes",
+          "published_at": "2026-12-29 19:33",
+          "url": "https://x.com/_LesPatriotes/status/2137980218564620485",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 747,
+      "aliases": [
+        747
+      ],
+      "source_count": 1,
+      "story": 747,
+      "posts": [
+        {
+          "account": "Les Patriotes",
+          "published_at": "2026-12-29 19:33",
+          "url": "https://x.com/_LesPatriotes/status/2137980238676242686",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 748,
+      "aliases": [
+        748
+      ],
+      "source_count": 1,
+      "story": 748,
+      "posts": [
+        {
+          "account": "Damien Rieu",
+          "published_at": "2026-12-29 19:33",
+          "url": "https://x.com/DamienRieu/status/2137980258993455212",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 749,
+      "aliases": [
+        749
+      ],
+      "source_count": 1,
+      "story": 749,
+      "posts": [
+        {
+          "account": "Les Patriotes",
+          "published_at": "2026-12-29 19:33",
+          "url": "https://x.com/_LesPatriotes/status/2137980264529735934",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 750,
+      "aliases": [
+        750
+      ],
+      "source_count": 1,
+      "story": 750,
+      "posts": [
+        {
+          "account": "Les Patriotes",
+          "published_at": "2026-12-29 19:33",
+          "url": "https://x.com/_LesPatriotes/status/2137980284901474808",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 751,
+      "aliases": [
+        751
+      ],
+      "source_count": 1,
+      "story": 751,
+      "posts": [
+        {
+          "account": "Damien Rieu",
+          "published_at": "2026-12-29 19:34",
+          "url": "https://x.com/DamienRieu/status/2137980542796620202",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 755,
+      "aliases": [
+        755
+      ],
+      "source_count": 1,
+      "story": 755,
+      "posts": [
+        {
+          "account": "Jon De Lorraine",
+          "published_at": "2026-12-29 19:37",
+          "url": "https://x.com/jon_delorraine/status/2137981446195237366",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 760,
+      "aliases": [
+        760
+      ],
+      "source_count": 1,
+      "story": 760,
+      "posts": [
+        {
+          "account": "Jon De Lorraine",
+          "published_at": "2026-12-29 19:44",
+          "url": "https://x.com/jon_delorraine/status/2137983210910781848",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 766,
+      "aliases": [
+        766
+      ],
+      "source_count": 1,
+      "story": 766,
+      "posts": [
+        {
+          "account": "Médias-Presse-Info",
+          "published_at": "2026-12-29 19:50",
+          "url": "https://x.com/InfoMdia/status/2137984516417262010",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.medias-presse.info/bd-comtat-venaissin-tome-1-laffrontement-des-royaumes/255946/",
+          "media": "medias-presse.info",
+          "title": "BD Comtat Venaissin – Tome 1 : L'Affrontement des Royaumes",
+          "description": "Découvrez la BD Comtat Venaissin - Tome 1 : L'Affrontement des Royaumes aux Éditions Plein Vent, une fresque historique entre passé et présent.",
+          "published_at": "2026-12-29T18:43:17+00:00"
+        }
+      ]
+    },
+    {
+      "number": 767,
+      "aliases": [
+        767
+      ],
+      "source_count": 1,
+      "story": 767,
+      "posts": [
+        {
+          "account": "Ni Oubli Ni Pardon",
+          "published_at": "2026-12-29 19:50",
+          "url": "https://x.com/NiONiPardon/status/2137984589108826575",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1202,
+      "aliases": [
+        1202
+      ],
+      "source_count": 1,
+      "story": 1202,
+      "posts": [
+        {
+          "account": "Damien Rieu",
+          "published_at": "2026-12-29 19:53",
+          "url": "https://x.com/DamienRieu/status/2137985397082980855",
           "role": "publication"
         }
       ],
