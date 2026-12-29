@@ -3,9 +3,9 @@
   "edition": 8,
   "period_start": "2026-12-28T19:00:00.000Z",
   "period_end": "2026-12-29T07:00:00.000Z",
-  "generated_at": "2026-12-29T06:01:01.507Z",
-  "coverage": "Publications non couvertes du 29/12 de 07 h 01 à 08 h 00.",
-  "post_count": 253,
+  "generated_at": "2026-12-29T06:31:01.501Z",
+  "coverage": "Publications non couvertes du 29/12 de 07 h 31 à 08 h 00.",
+  "post_count": 283,
   "entries": [
     {
       "number": 1358,
@@ -173,6 +173,48 @@
           "published_at": "2026-12-28 22:02",
           "url": "https://x.com/f_philippot/status/2137655439386878030",
           "role": "relais"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 58,
+      "aliases": [
+        58
+      ],
+      "source_count": 2,
+      "story": 58,
+      "posts": [
+        {
+          "account": "Sud Radio",
+          "published_at": "2026-12-29 06:51",
+          "url": "https://x.com/SudRadio/status/2137788683067805948",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.sudradio.fr/sud-radio/attaque-de-cuba-reunion-durgence-du-conseil-de-securite-de-lonu-prevu-ce-mardi",
+          "media": "Sud Radio",
+          "title": "Cuba : le Conseil de sécurité de l'ONU convoqué en urgence",
+          "description": "Après le bombardement américain du port de La Havane à Cuba, le Conseil de sécurité de l'ONU se réunit en urgence ce mardi.",
+          "published_at": "2026-12-29T05:49:16+00:00"
+        }
+      ]
+    },
+    {
+      "number": 82,
+      "aliases": [
+        82
+      ],
+      "source_count": 2,
+      "story": 58,
+      "posts": [
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2026-12-29 07:21",
+          "url": "https://x.com/leparisien_pol/status/2137796048382726158",
+          "role": "publication"
         }
       ],
       "articles": []
@@ -692,40 +734,6 @@
           "account": "CNEWS",
           "published_at": "2026-12-28 20:32",
           "url": "https://x.com/CNEWS/status/2137632901424464236",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
-      "number": 867,
-      "aliases": [
-        867
-      ],
-      "source_count": 1,
-      "story": 803,
-      "posts": [
-        {
-          "account": "CNEWS",
-          "published_at": "2026-12-28 22:24",
-          "url": "https://x.com/CNEWS/status/2137661059825598702",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
-      "number": 875,
-      "aliases": [
-        875
-      ],
-      "source_count": 1,
-      "story": 803,
-      "posts": [
-        {
-          "account": "CNEWS",
-          "published_at": "2026-12-28 22:32",
-          "url": "https://x.com/CNEWS/status/2137663094356644050",
           "role": "publication"
         }
       ],
@@ -1836,6 +1844,40 @@
           "account": "Tribune Populaire🌐",
           "published_at": "2026-12-28 22:24",
           "url": "https://x.com/TribunePop23/status/2137660997892812941",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 867,
+      "aliases": [
+        867
+      ],
+      "source_count": 1,
+      "story": 867,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-28 22:24",
+          "url": "https://x.com/CNEWS/status/2137661059825598702",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 875,
+      "aliases": [
+        875
+      ],
+      "source_count": 1,
+      "story": 867,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-28 22:32",
+          "url": "https://x.com/CNEWS/status/2137663094356644050",
           "role": "publication"
         }
       ],
@@ -3324,6 +3366,38 @@
       ]
     },
     {
+      "number": 48,
+      "aliases": [
+        48,
+        928
+      ],
+      "source_count": 1,
+      "story": 48,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-29 06:02",
+          "url": "https://x.com/le_Parisien/status/2137776229214195828",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2026-12-29 06:27",
+          "url": "https://x.com/leparisien_pol/status/2137782644255392250",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/international/cuba/et-maintenant-29-12-2026-O42S3TK45VBA7OZ7QZGRPSALKQ.php",
+          "media": "leparisien.fr",
+          "title": "Et maintenant ?",
+          "description": "Dix mois après le déclenchement de la guerre contre l’Iran, Donald Trump a annoncé ce lundi que les États-Unis avaient mené une série de fra",
+          "published_at": "2026-12-29T05:09:00+01:00"
+        }
+      ]
+    },
+    {
       "number": 53,
       "aliases": [
         53
@@ -3400,48 +3474,6 @@
       ]
     },
     {
-      "number": 58,
-      "aliases": [
-        58
-      ],
-      "source_count": 1,
-      "story": 58,
-      "posts": [
-        {
-          "account": "Sud Radio",
-          "published_at": "2026-12-29 06:51",
-          "url": "https://x.com/SudRadio/status/2137788683067805948",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.sudradio.fr/sud-radio/attaque-de-cuba-reunion-durgence-du-conseil-de-securite-de-lonu-prevu-ce-mardi",
-          "media": "Sud Radio",
-          "title": "Cuba : le Conseil de sécurité de l'ONU convoqué en urgence",
-          "description": "Après le bombardement américain du port de La Havane à Cuba, le Conseil de sécurité de l'ONU se réunit en urgence ce mardi.",
-          "published_at": "2026-12-29T05:49:16+00:00"
-        }
-      ]
-    },
-    {
-      "number": 59,
-      "aliases": [
-        59
-      ],
-      "source_count": 1,
-      "story": 59,
-      "posts": [
-        {
-          "account": "Le Parisien | politique",
-          "published_at": "2026-12-29 06:52",
-          "url": "https://x.com/leparisien_pol/status/2137788761278972161",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
       "number": 61,
       "aliases": [
         61
@@ -3495,6 +3527,503 @@
           "account": "Le Figaro",
           "published_at": "2026-12-29 07:00",
           "url": "https://x.com/Le_Figaro/status/2137790935224160596",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 64,
+      "aliases": [
+        64
+      ],
+      "source_count": 1,
+      "story": 64,
+      "posts": [
+        {
+          "account": "Yann Vallerie (Breizh-Info)",
+          "published_at": "2026-12-29 07:01",
+          "url": "https://x.com/Breizh_Info/status/2137791208961298923",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 65,
+      "aliases": [
+        65
+      ],
+      "source_count": 1,
+      "story": 65,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-29 07:02",
+          "url": "https://x.com/CNEWS/status/2137791380759957917",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 66,
+      "aliases": [
+        66
+      ],
+      "source_count": 1,
+      "story": 66,
+      "posts": [
+        {
+          "account": "Yann Vallerie (Breizh-Info)",
+          "published_at": "2026-12-29 07:02",
+          "url": "https://x.com/Breizh_Info/status/2137791434636079162",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 59,
+      "aliases": [
+        59,
+        67
+      ],
+      "source_count": 1,
+      "story": 59,
+      "posts": [
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2026-12-29 06:52",
+          "url": "https://x.com/leparisien_pol/status/2137788761278972161",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-29 07:03",
+          "url": "https://x.com/le_Parisien/status/2137791594099302588",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 68,
+      "aliases": [
+        68
+      ],
+      "source_count": 1,
+      "story": 68,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-29 07:05",
+          "url": "https://x.com/Europe1/status/2137792037898404257",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 69,
+      "aliases": [
+        69
+      ],
+      "source_count": 1,
+      "story": 69,
+      "posts": [
+        {
+          "account": "Fdesouche.com",
+          "published_at": "2026-12-29 07:07",
+          "url": "https://x.com/F_Desouche/status/2137792499611521302",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.fdesouche.com/2026/12/29/tours-menaces-tous-les-francais-cellule-dix-mois-de-prison/",
+          "media": "Fdesouche",
+          "title": "Tours (37) – Dix mois de prison pour un homme qui a saccagé sa cellule et menacé de tuer « tous les Français » qu’il croiserait, selon La Nouvelle République",
+          "description": "À Tours, un homme de 27 ans a saccagé sa cellule le jour de Noël. Interpellé à la suite d’une bagarre entre amis, il a été condamné le 28 décembre…",
+          "published_at": "2026-12-29T06:05:00+00:00"
+        }
+      ]
+    },
+    {
+      "number": 70,
+      "aliases": [
+        70
+      ],
+      "source_count": 1,
+      "story": 70,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-29 07:08",
+          "url": "https://x.com/CNEWS/status/2137792874250907751",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 71,
+      "aliases": [
+        71
+      ],
+      "source_count": 1,
+      "story": 71,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-29 07:11",
+          "url": "https://x.com/CNEWS/status/2137793572657094770",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1401,
+      "aliases": [
+        1401
+      ],
+      "source_count": 1,
+      "story": 71,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-29 07:30",
+          "url": "https://x.com/CNEWS/status/2137798346286710871",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 72,
+      "aliases": [
+        72
+      ],
+      "source_count": 1,
+      "story": 72,
+      "posts": [
+        {
+          "account": "Fdesouche.com",
+          "published_at": "2026-12-29 07:14",
+          "url": "https://x.com/F_Desouche/status/2137794270845112380",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.fdesouche.com/2026/12/29/saint-amand-montrond-pretre-frappe-messe-gendarmes-en-civil/",
+          "media": "Fdesouche",
+          "title": "Saint-Amand-Montrond (18) – Un prêtre frappé à la tête à la fin de la messe, deux gendarmes en civil interviennent",
+          "description": "À Saint-Amand-Montrond, deux gendarmes en civil sont intervenus après un coup de poing porté à un prêtre. Le suspect a été entendu librement. Une expertise psychiatrique a été ordonnée.",
+          "published_at": "2026-12-29T06:12:00+00:00"
+        }
+      ]
+    },
+    {
+      "number": 73,
+      "aliases": [
+        73
+      ],
+      "source_count": 1,
+      "story": 73,
+      "posts": [
+        {
+          "account": "OMERTA",
+          "published_at": "2026-12-29 07:15",
+          "url": "https://x.com/Omerta_officiel/status/2137794547203625394",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.omertamedia.fr/produit/omerta-n15-extreme-centre-le-nouveau-casting-du-macronisme/",
+          "media": "Omerta Média",
+          "title": "OMERTA N°15 : Extrême centre - Le nouveau casting du macronisme - Omerta Média",
+          "description": "Disponible en précommande Ils sont en perte de vitesse mais ne lâcheront rien. Poursuivre l’œuvre mondialiste d’Emmanuel Macron à tout prix, l’accélérer et la renforcer. Mais Glucksmann, Philippe et Attal sont à la peine, les pieds nickelés de l’Extreme centre n’y arrivent pas, trop mauvais. David…",
+          "published_at": "2026-12-21T13:24:34+00:00"
+        }
+      ]
+    },
+    {
+      "number": 74,
+      "aliases": [
+        74
+      ],
+      "source_count": 1,
+      "story": 74,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-29 07:15",
+          "url": "https://x.com/CNEWS/status/2137794680473436532",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 75,
+      "aliases": [
+        75
+      ],
+      "source_count": 1,
+      "story": 75,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-29 07:18",
+          "url": "https://x.com/Europe1/status/2137795285023682782",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1394,
+      "aliases": [
+        1394
+      ],
+      "source_count": 1,
+      "story": 75,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-29 07:24",
+          "url": "https://x.com/Europe1/status/2137796792859197825",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 76,
+      "aliases": [
+        76
+      ],
+      "source_count": 1,
+      "story": 76,
+      "posts": [
+        {
+          "account": "Sud Radio",
+          "published_at": "2026-12-29 07:18",
+          "url": "https://x.com/SudRadio/status/2137795282226364766",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 77,
+      "aliases": [
+        77
+      ],
+      "source_count": 1,
+      "story": 77,
+      "posts": [
+        {
+          "account": "Yann Vallerie (Breizh-Info)",
+          "published_at": "2026-12-29 07:18",
+          "url": "https://x.com/Breizh_Info/status/2137795421347164368",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 78,
+      "aliases": [
+        78
+      ],
+      "source_count": 1,
+      "story": 78,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-29 07:19",
+          "url": "https://x.com/Europe1/status/2137795514791846054",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/societe/a-deux-jours-du-reveillon-du-nouvel-an-ou-en-sont-les-reservations-dans-les-restaurants-et-les-traiteurs-1264888",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 79,
+      "aliases": [
+        79
+      ],
+      "source_count": 1,
+      "story": 79,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-29 07:19",
+          "url": "https://x.com/Europe1/status/2137795512065499429",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/international/frappe-americaine-a-cuba-le-regime-castriste-peut-il-tomber-1265023",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 83,
+      "aliases": [
+        83
+      ],
+      "source_count": 1,
+      "story": 83,
+      "posts": [
+        {
+          "account": "Le Point",
+          "published_at": "2026-12-29 07:21",
+          "url": "https://x.com/LePoint/status/2137796064279159128",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 930,
+      "aliases": [
+        930
+      ],
+      "source_count": 1,
+      "story": 930,
+      "posts": [
+        {
+          "account": "Yann Vallerie (Breizh-Info)",
+          "published_at": "2026-12-29 07:21",
+          "url": "https://x.com/Breizh_Info/status/2137796159028777027",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1395,
+      "aliases": [
+        1395
+      ],
+      "source_count": 1,
+      "story": 1395,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-29 07:24",
+          "url": "https://x.com/Europe1/status/2137796896550764674",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1396,
+      "aliases": [
+        1396
+      ],
+      "source_count": 1,
+      "story": 1396,
+      "posts": [
+        {
+          "account": "Yann Vallerie (Breizh-Info)",
+          "published_at": "2026-12-29 07:26",
+          "url": "https://x.com/Breizh_Info/status/2137797378576941493",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1397,
+      "aliases": [
+        1397
+      ],
+      "source_count": 1,
+      "story": 1397,
+      "posts": [
+        {
+          "account": "Fdesouche.com",
+          "published_at": "2026-12-29 07:28",
+          "url": "https://x.com/F_Desouche/status/2137797784417763343",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.fdesouche.com/2026/12/29/lycees-favorises-masse-salariale-classes-preparatoires/",
+          "media": "Fdesouche",
+          "title": "Pourquoi la masse salariale par élève remonte dans les 65 lycées publics les plus favorisés",
+          "description": "Les classes préparatoires et la part plus élevée d’agrégés expliquent en partie ce que révèle l’étude du ministère sur 2 337 lycées publics.",
+          "published_at": "2026-12-29T06:25:00+00:00"
+        }
+      ]
+    },
+    {
+      "number": 1399,
+      "aliases": [
+        1399
+      ],
+      "source_count": 1,
+      "story": 1399,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-29 07:30",
+          "url": "https://x.com/Europe1/status/2137798287096783115",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1400,
+      "aliases": [
+        1400
+      ],
+      "source_count": 1,
+      "story": 1400,
+      "posts": [
+        {
+          "account": "Sud Radio",
+          "published_at": "2026-12-29 07:30",
+          "url": "https://x.com/SudRadio/status/2137798295879553083",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1402,
+      "aliases": [
+        1402
+      ],
+      "source_count": 1,
+      "story": 1402,
+      "posts": [
+        {
+          "account": "Le Figaro",
+          "published_at": "2026-12-29 07:30",
+          "url": "https://x.com/Le_Figaro/status/2137798422711431336",
           "role": "publication"
         }
       ],
