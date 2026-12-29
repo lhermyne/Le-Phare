@@ -575,7 +575,7 @@ let refreshNavigation;
         + '<path d="M5 20h15a2 2 0 0 0 2-2V8h-4M2 4h16v14a2 2 0 0 0 2 2H5a3 3 0 0 1-3-3Z"/>'
         + '<path d="M5 8h10M5 12h4v4H5zM11 12h4m-4 4h4"/></svg>';
       const references = sources.length
-        ? '<details><summary aria-label="' + label + '">' + newspaper + count + arrow + '</summary><div class="links">' + sources.join('') + '</div></details>'
+        ? '<button type="button" class="source-toggle" aria-expanded="false" aria-controls="refs-' + id + '" aria-label="' + label + '">' + newspaper + count + arrow + '</button><div hidden class="links" id="refs-'+id+'">' + sources.join('') + '</div>'
         : '';
       const additions = t.additions.map(item => {
         const label = item.kind === 'correction' ? 'Correction du matin' : 'Mise à jour';
@@ -597,7 +597,7 @@ let refreshNavigation;
       if(phoneLayout.matches&&oldEssentials)mobileEssentialsOpen=oldEssentials.open;
       const essentialsScroll=app.querySelector('.essentials-content')?.scrollTop||0;
       essentialsObserver?.disconnect();
-      const open=new Set([...document.querySelectorAll('article details[open]')].map(n=>n.closest('article').id));
+      const open=new Set([...document.querySelectorAll('article .source-toggle[aria-expanded="true"]')].map(n=>n.closest('article').id));
       const expanded=new Set([...app.querySelectorAll('.expanded:not([hidden])')].map(n=>n.id));
       const topics=new Map(), navItems=[], groups=[];
       view.sections.forEach(s=>{
@@ -750,7 +750,15 @@ let refreshNavigation;
       all.hidden=!buttons.length;
       all.onclick=()=>{const on=buttons.some(b=>b.getAttribute('aria-expanded')==='false');buttons.forEach(b=>set(b,on));adjust()};
       adjust();
-      app.querySelectorAll('article details').forEach(d=>d.open=open.has(d.closest('article').id));
+      app.querySelectorAll('article .source-toggle').forEach(button => {
+        const links = document.getElementById(button.getAttribute('aria-controls'));
+        function setSources(visible) {
+          links.hidden = !visible;
+          button.setAttribute('aria-expanded', String(visible));
+        }
+        setSources(open.has(button.closest('article').id));
+        button.onclick = () => setSources(links.hidden);
+      });
       document.querySelector('nav a[href="#sources"]').onclick=()=>app.querySelector('#sources details').open=true;
       refreshNavigation();
       if(!hasRendered&&location.hash)document.getElementById(location.hash.slice(1))?.scrollIntoView();

@@ -120,10 +120,10 @@ body main>section:nth-of-type(n){padding-top:46px;padding-bottom:32px}
 main>.grid{padding-bottom:25px}
 body main>section:last-child:after{display:none}
 @media(max-width:740px){body main>section:nth-of-type(n){padding-top:36px;padding-bottom:21px}main>.grid{padding-bottom:18px}}
-body .actions details[open] .links{display:flex;flex-flow:row wrap;align-items:baseline;gap:9px 22px;padding:4px 0 12px}
+body .actions .links:not([hidden]){display:flex;flex-flow:row wrap;align-items:baseline;gap:9px 22px;padding:4px 0 12px}
 body .actions .links a{display:inline-block;margin:0;line-height:1.5;padding:3px 0;text-underline-offset:4px}
 .ext{font:normal 1em 'Segoe UI Symbol','Arial Unicode MS',sans-serif;font-variant-emoji:text;white-space:nowrap;vertical-align:baseline}
-@media(max-width:740px){body .actions details[open] .links{gap:5px 19px}body .actions .links a{padding:8px 0}}
+@media(max-width:740px){body .actions .links:not([hidden]){gap:5px 19px}body .actions .links a{padding:8px 0}}
 
 
 body.night main>section:last-child:after{display:none}
@@ -212,7 +212,7 @@ button:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid cur
 /* Les références avec et sans lien partagent la même typographie. */
 body .actions .links .source-ref,#sources .source-ref{font:13px/1.5 'Libre Franklin', Arial,sans-serif;letter-spacing:0;overflow-wrap:anywhere}
 body .actions .links .source-ref{display:inline-block;margin:0;padding:3px 0}
-body .actions details[open] .links{align-items:baseline;gap:8px 20px}
+body .actions .links:not([hidden]){align-items:baseline;gap:8px 20px}
 footer>a[href="#haut"]{margin-left:auto}
 @media(max-width:740px){body .actions .links .source-ref{padding:8px 0}}
 
@@ -291,7 +291,7 @@ button,a,summary{transition:color .16s ease,background-color .16s ease,border-co
   button:hover,summary:hover{color:var(--red)}
 }
 @keyframes ink-reveal{from{opacity:0;transform:translateY(2px)}to{opacity:1;transform:translateY(0)}}
-.expanded:not([hidden]),.actions details[open] .links,#coverage-info:not([hidden]),#sources details[open]>:not(summary){animation:ink-reveal .16s ease-out}
+.expanded:not([hidden]),.actions .links:not([hidden]),#coverage-info:not([hidden]),#sources details[open]>:not(summary){animation:ink-reveal .16s ease-out}
 @media(max-width:740px){.essentials-panel[open] .essentials-content{animation:ink-reveal .16s ease-out}}
 @media(prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
@@ -396,7 +396,7 @@ body main article .actions details:last-child {
   width:100%;
 }
 
-body .actions details[open] .links {
+body .actions .links:not([hidden]) {
   gap:2px 16px;
   padding:0 0 6px;
 }
@@ -627,8 +627,8 @@ body article .tools-share{
 body article .tools-share:hover{color:var(--red)}
 body main article .actions {
   display:grid;
-  grid-template-columns:minmax(0,1fr) 44px minmax(0,1fr);
-  align-items:start;
+  grid-template-columns:auto minmax(36px,1fr) auto;
+  align-items:center;
   gap:0;
 }
 body main article .actions .expanded {
@@ -638,6 +638,7 @@ body main article .actions .expanded {
 body main article .actions .read-toggle[aria-expanded] {
   grid-area:2/1;
   justify-self:start;
+  min-width:0;
   float:none;
   margin:0;
   white-space:normal;
@@ -645,22 +646,36 @@ body main article .actions .read-toggle[aria-expanded] {
 }
 body main article .actions .tools-share {
   grid-area:2/2;
+  place-self:center;
   justify-content:center;
+  width:36px;
+  min-height:36px;
+  height:36px;
 }
 body main article .actions .tools-share span {display:none}
-body main article .actions details:last-child {
-  grid-area:2/1/3/-1;
-  pointer-events:none;
-}
-body main article .actions details:last-child > summary {
-  pointer-events:auto;
+body main article .actions .source-toggle {
+  grid-area:2/3;
+  justify-self:end;
+  display:flex;
+  align-items:center;
   justify-content:flex-end;
-  min-width:min(80px, calc(50% - 26px));
+  min-width:44px;
   min-height:44px;
+  padding:0;
   gap:5px;
   color:var(--red);
+  font:bold 13px 'Libre Franklin',Arial,sans-serif;
 }
-body main article .actions details .links {pointer-events:auto}
+@media(min-width:741px){
+  body main article .actions .source-toggle {font-size:15.6px}
+}
+.actions .source-toggle[aria-expanded=true] .sign {transform:rotate(180deg)}
+body main article .actions .links {
+  grid-column:1/-1;
+  grid-row:3;
+  min-width:0;
+}
+.actions .links[hidden] {display:none}
 body main article .actions .tools-share:focus-visible {outline:2px solid currentColor}
 #sharebox [hidden]{display:none!important}
 #sharebox{box-sizing:border-box;margin:auto;padding:0;width:min(94vw,780px);max-height:94dvh;background:#faf0db url(papier/clair.webp) center/740px;color:#29221b;border:1px solid #392e21;box-shadow:0 16px 72px #1f160a55;overscroll-behavior:contain}
@@ -765,7 +780,7 @@ body .tools-share:focus-visible{outline:2px solid var(--red)}
 #sharebox #share-url{word-break:break-all}
 #sharebox #share-state{font:600 12px/1.4 Arial;color:#75362c}
 #sharebox .menu-tools:has(#direct:not([hidden])) .sendrow:has(#share-native[hidden]){display:none}
-body main article .actions .tools-share svg {width:19px;height:19px}
+
 
 /* Ouvertures de rubrique */
 .columns .opening {margin:9px 0 12px}
