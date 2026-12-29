@@ -3,9 +3,9 @@
   "edition": 8,
   "period_start": "2026-12-29T19:00:00.000Z",
   "period_end": "2026-12-30T07:00:00.000Z",
-  "generated_at": "2026-12-29T23:01:01.676Z",
-  "coverage": "Publications non couvertes du 30/12 de 00 h 01 à 08 h 00.",
-  "post_count": 123,
+  "generated_at": "2026-12-29T23:31:02.080Z",
+  "coverage": "Publications non couvertes du 30/12 de 00 h 31 à 08 h 00.",
+  "post_count": 129,
   "entries": [
     {
       "number": 798,
@@ -1632,7 +1632,15 @@
           "role": "publication"
         }
       ],
-      "articles": []
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/international/cisjordanie-un-adolescent-palestinien-de-16-ans-tue-par-des-tirs-de-larmee-israelienne-29-12-2026-CRAUOS6LEVAXDAWUIAT4UEFJAE.php",
+          "media": "leparisien.fr",
+          "title": "Cisjordanie : un adolescent palestinien de 16 ans tué par des tirs de l’armée israélienne",
+          "description": "Mohammad Moustafa Abdel Latif Massaïd a été touché par des tirs à Toubas, lundi. L’armée affirme avoir éliminé un « terroriste ».",
+          "published_at": "2026-12-29T22:27:15+01:00"
+        }
+      ]
     },
     {
       "number": 869,
@@ -1682,6 +1690,60 @@
           "published_at": "2026-12-29 23:59",
           "url": "https://x.com/le_Parisien/status/2138047236944560161",
           "photo": "https://pbs.twimg.com/media/HaveoHaXsAAKNmg.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 874,
+      "aliases": [
+        874
+      ],
+      "source_count": 1,
+      "story": 874,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-30 00:08",
+          "url": "https://x.com/le_Parisien/status/2138049638615884019",
+          "photo": "https://pbs.twimg.com/media/Havg0CUWwAAEiTj.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 876,
+      "aliases": [
+        876
+      ],
+      "source_count": 1,
+      "story": 876,
+      "posts": [
+        {
+          "account": "Le Point",
+          "published_at": "2026-12-30 00:17",
+          "url": "https://x.com/LePoint/status/2138051874624245913",
+          "photo": "https://pbs.twimg.com/media/Havi2EQXwAAj_ua.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 878,
+      "aliases": [
+        878
+      ],
+      "source_count": 1,
+      "story": 878,
+      "posts": [
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2026-12-30 00:19",
+          "url": "https://x.com/leparisien_pol/status/2138052342993871166",
+          "photo": "https://pbs.twimg.com/media/HavjRb6XoAEyU-v.jpg",
           "role": "publication"
         }
       ],
@@ -2261,6 +2323,57 @@
           "published_at": "2026-12-29 23:55",
           "url": "https://x.com/f_asselineau/status/2138046373685539210",
           "photo": "https://pbs.twimg.com/media/Havd15zXwAA9X8N.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 873,
+      "aliases": [
+        873
+      ],
+      "source_count": 1,
+      "story": 873,
+      "posts": [
+        {
+          "account": "Reprenons le contrôle !",
+          "published_at": "2026-12-30 00:02",
+          "url": "https://x.com/RLC_officiel/status/2138048101390639122",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 875,
+      "aliases": [
+        875
+      ],
+      "source_count": 1,
+      "story": 875,
+      "posts": [
+        {
+          "account": "Thaïs d’Escufon",
+          "published_at": "2026-12-30 00:13",
+          "url": "https://x.com/ThaisEscufon/status/2138050793399791704",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 877,
+      "aliases": [
+        877
+      ],
+      "source_count": 1,
+      "story": 877,
+      "posts": [
+        {
+          "account": "Jon De Lorraine",
+          "published_at": "2026-12-30 00:18",
+          "url": "https://x.com/jon_delorraine/status/2138052056904544329",
           "role": "publication"
         }
       ],
