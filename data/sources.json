@@ -3,9 +3,9 @@
   "edition": 20,
   "period_start": "2026-12-28T19:00:00.000Z",
   "period_end": "2026-12-29T19:00:00.000Z",
-  "generated_at": "2026-12-29T12:21:17.112Z",
-  "coverage": "Publications non couvertes du 29/12 de 13 h 21 à 20 h 00.",
-  "post_count": 771,
+  "generated_at": "2026-12-29T12:31:01.774Z",
+  "coverage": "Publications non couvertes du 29/12 de 13 h 31 à 20 h 00.",
+  "post_count": 783,
   "entries": [
     {
       "number": 1047,
@@ -1601,6 +1601,44 @@
         }
       ],
       "articles": []
+    },
+    {
+      "number": 1000,
+      "aliases": [
+        993,
+        1000
+      ],
+      "source_count": 2,
+      "story": 1000,
+      "posts": [
+        {
+          "account": "Le JDD",
+          "published_at": "2026-12-29 10:58",
+          "url": "https://x.com/leJDD/status/2137850697106252216",
+          "role": "publication"
+        },
+        {
+          "account": "Le JDD",
+          "published_at": "2026-12-29 11:20",
+          "url": "https://x.com/leJDD/status/2137856306656522462",
+          "role": "publication"
+        },
+        {
+          "account": "Florian Philippot",
+          "published_at": "2026-12-29 13:27",
+          "url": "https://x.com/f_philippot/status/2137888167587909769",
+          "role": "relais"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.lejdd.fr/economie/euro-numerique-vers-la-fin-de-largent-liquide-192462",
+          "media": "lejdd.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
     },
     {
       "number": 1015,
@@ -8338,38 +8376,6 @@
       ]
     },
     {
-      "number": 1000,
-      "aliases": [
-        993,
-        1000
-      ],
-      "source_count": 1,
-      "story": 1000,
-      "posts": [
-        {
-          "account": "Le JDD",
-          "published_at": "2026-12-29 10:58",
-          "url": "https://x.com/leJDD/status/2137850697106252216",
-          "role": "publication"
-        },
-        {
-          "account": "Le JDD",
-          "published_at": "2026-12-29 11:20",
-          "url": "https://x.com/leJDD/status/2137856306656522462",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.lejdd.fr/economie/euro-numerique-vers-la-fin-de-largent-liquide-192462",
-          "media": "lejdd.fr",
-          "title": "",
-          "description": "",
-          "published_at": null
-        }
-      ]
-    },
-    {
       "number": 1001,
       "aliases": [
         1001
@@ -10337,6 +10343,131 @@
           "account": "Le Point",
           "published_at": "2026-12-29 13:20",
           "url": "https://x.com/LePoint/status/2137886427858042910",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 411,
+      "aliases": [
+        411
+      ],
+      "source_count": 1,
+      "story": 411,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-29 13:21",
+          "url": "https://x.com/Europe1/status/2137886657256804389",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/international/nigeria-au-moins-41-morts-dans-un-accident-impliquant-un-camion-surcharge-1265218",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 414,
+      "aliases": [
+        414,
+        415
+      ],
+      "source_count": 1,
+      "story": 414,
+      "posts": [
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2026-12-29 13:25",
+          "url": "https://x.com/leparisien_pol/status/2137887696894701926",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-29 13:25",
+          "url": "https://x.com/le_Parisien/status/2137887844118954161",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 418,
+      "aliases": [
+        418
+      ],
+      "source_count": 1,
+      "story": 418,
+      "posts": [
+        {
+          "account": "Florian Philippot",
+          "published_at": "2026-12-29 13:27",
+          "url": "https://x.com/f_philippot/status/2137888167587909769",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.lejdd.fr/economie/euro-numerique-vers-la-fin-de-largent-liquide-192462",
+          "media": "lejdd.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 419,
+      "aliases": [
+        419
+      ],
+      "source_count": 1,
+      "story": 419,
+      "posts": [
+        {
+          "account": "Boulevard Voltaire",
+          "published_at": "2026-12-29 13:28",
+          "url": "https://x.com/BVoltaire/status/2137888571742929206",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 420,
+      "aliases": [
+        420
+      ],
+      "source_count": 1,
+      "story": 420,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-29 13:28",
+          "url": "https://x.com/CNEWS/status/2137888609646608400",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 422,
+      "aliases": [
+        422
+      ],
+      "source_count": 1,
+      "story": 422,
+      "posts": [
+        {
+          "account": "Le Figaro",
+          "published_at": "2026-12-29 13:30",
+          "url": "https://x.com/Le_Figaro/status/2137889004758487454",
           "role": "publication"
         }
       ],
@@ -13634,6 +13765,99 @@
           "account": "Le Crapaud",
           "published_at": "2026-12-29 13:20",
           "url": "https://x.com/Le_Crapaud47/status/2137886389630808567",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 412,
+      "aliases": [
+        412
+      ],
+      "source_count": 1,
+      "story": 412,
+      "posts": [
+        {
+          "account": "Artemis",
+          "published_at": "2026-12-29 13:21",
+          "url": "https://x.com/ArtemisInfos/status/2137886847757930655",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 413,
+      "aliases": [
+        413
+      ],
+      "source_count": 1,
+      "story": 413,
+      "posts": [
+        {
+          "account": "Psyhodelik",
+          "published_at": "2026-12-29 13:24",
+          "url": "https://x.com/Psyhodelikus/status/2137887371328696463",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://psyhodelik.com/billes-gp/",
+          "media": "psyhodelik.com",
+          "title": "Billes GP — Psyhodelik",
+          "description": "Inscris ta bille sur la grille de départ et suis en direct les courses de Psyhodelik sur dix circuits en 3D.",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 416,
+      "aliases": [
+        416
+      ],
+      "source_count": 1,
+      "story": 416,
+      "posts": [
+        {
+          "account": "Damien Rieu",
+          "published_at": "2026-12-29 13:26",
+          "url": "https://x.com/DamienRieu/status/2137887987149177091",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 417,
+      "aliases": [
+        417
+      ],
+      "source_count": 1,
+      "story": 417,
+      "posts": [
+        {
+          "account": "Jon De Lorraine",
+          "published_at": "2026-12-29 13:26",
+          "url": "https://x.com/jon_delorraine/status/2137888049631514671",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 421,
+      "aliases": [
+        421
+      ],
+      "source_count": 1,
+      "story": 421,
+      "posts": [
+        {
+          "account": "Agence France-Presse",
+          "published_at": "2026-12-29 13:30",
+          "url": "https://x.com/afpfr/status/2137888893777125576",
           "role": "publication"
         }
       ],
