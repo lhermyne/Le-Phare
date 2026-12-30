@@ -1,14 +1,74 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2026-12-30T01:01:02.523Z",
+  "updated_at": "2026-12-30T01:31:01.667Z",
   "window_hours": 24,
-  "window_start": "2026-12-29T01:01:02.523Z",
+  "window_start": "2026-12-29T01:31:01.667Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": true,
   "possible_gaps": [],
-  "count": 1222,
+  "count": 1224,
   "tweets": [
+    {
+      "number": 23,
+      "id": "2138082830039060560",
+      "created_at": "2026-12-30T01:20:44.000Z",
+      "author": "le_Parisien",
+      "author_name": "Le Parisien",
+      "type": "tweet",
+      "photo": "https://pbs.twimg.com/media/Hav-_2jXQAEeWoJ.jpg",
+      "text": "L’accès prioritaire aux messages de Trump sur Truth Social, contre 100 000 dollars par mois, est inconstitutionnel, estime un juge américain\n➡️ https://l.leparisien.fr/Xoal",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/le_Parisien/status/2138082830039060560"
+    },
+    {
+      "number": 22,
+      "id": "2138082007934714047",
+      "created_at": "2026-12-30T01:17:28.000Z",
+      "author": "FrDesouche",
+      "author_name": "Pierre Sautarel",
+      "type": "retweet",
+      "original_url": "https://x.com/ou_va_ma_France/status/2137969020133413122",
+      "text": "Un immense merci aux députés européens qui ont publiquement soutenu https://mafrance.app contre la censure dont il fait l'objet :\n- Laurence Trochu @LaurenceTrochu\n- Fabrice Leggeri @FabriceLeggeri\n- Virginie Joron @v_joron\n- Mathilde Androuët @MAndrouet \n- Sarah Knafo",
+      "retweeted_author": "ou_va_ma_France",
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/FrDesouche/status/2138082007934714047"
+    },
+    {
+      "number": 21,
+      "id": "2138081917534716379",
+      "created_at": "2026-12-30T01:17:07.000Z",
+      "author": "leparisien_pol",
+      "author_name": "Le Parisien | politique",
+      "type": "tweet",
+      "photo": "https://pbs.twimg.com/media/Hav-Kz7XwAAgqsa.jpg",
+      "text": "L’accès prioritaire aux messages de Trump sur Truth Social, contre 100 000 dollars par mois, est inconstitutionnel, estime un juge américain\n➡️ https://l.leparisien.fr/8m0M",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/leparisien_pol/status/2138081917534716379"
+    },
+    {
+      "number": 20,
+      "id": "2138078404616564950",
+      "created_at": "2026-12-30T01:03:09.000Z",
+      "author": "LePoint",
+      "author_name": "Le Point",
+      "type": "tweet",
+      "photo": "https://pbs.twimg.com/media/Hav6-SLX0AEusYx.jpg",
+      "text": "💬 Drones à la portée limitée, avions de combat datés… Le chercheur de l’Ifri Léo Péria-Peigné passe au crible les capacités militaires de La Havane, que Donald Trump présente comme une menace directe pour les États-Unis.\n➡️ https://l.lepoint.fr/bbl",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/LePoint/status/2138078404616564950"
+    },
     {
       "number": 19,
       "id": "2138076659156648204",
@@ -17189,46 +17249,44 @@
       "quoted_text": null,
       "lang": "fr",
       "url": "https://x.com/le_Parisien/status/2137727574398718221"
-    },
-    {
-      "number": 27,
-      "id": "2137721659888902335",
-      "created_at": "2026-12-29T01:25:35.000Z",
-      "author": "leparisien_pol",
-      "author_name": "Le Parisien | politique",
-      "type": "tweet",
-      "text": "En Israël, Benyamin Netanyahou ne relâche pas la pression sur le gouvernement de Gadi Eisenkot et appelle à poursuivre les manifestations\n➡️ https://l.leparisien.fr/cGLm",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/leparisien_pol/status/2137721659888902335"
-    },
-    {
-      "number": 26,
-      "id": "2137721196632474086",
-      "created_at": "2026-12-29T01:23:44.000Z",
-      "author": "le_Parisien",
-      "author_name": "Le Parisien",
-      "type": "tweet",
-      "text": "En Israël, Benyamin Netanyahou ne relâche pas la pression sur le gouvernement de Gadi Eisenkot et appelle à poursuivre les manifestations\n➡️ https://l.leparisien.fr/Le4o",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/le_Parisien/status/2137721196632474086"
     }
   ],
   "links": {
-    "https://l.leparisien.fr/AAdd": {
+    "https://l.leparisien.fr/Xoal": {
       "attempts": 1,
+      "done": false,
+      "article": null
+    },
+    "https://mafrance.app": {
+      "attempts": 1,
+      "done": true,
+      "article": null
+    },
+    "https://l.leparisien.fr/8m0M": {
+      "attempts": 1,
+      "done": false,
+      "article": null
+    },
+    "https://l.lepoint.fr/bbl": {
+      "attempts": 1,
+      "done": false,
+      "article": null
+    },
+    "https://l.leparisien.fr/AAdd": {
+      "attempts": 2,
       "done": false,
       "article": null
     },
     "https://l.leparisien.fr/HfFi": {
-      "attempts": 1,
-      "done": false,
-      "article": null
+      "attempts": 2,
+      "done": true,
+      "article": {
+        "url": "https://www.leparisien.fr/international/etats-unis/les-images-inhabituelles-dune-californie-en-pleine-tempete-et-recouverte-de-neige-en-raison-du-phenomene-climatique-el-nino-30-12-2026-4W45KM67LJEBHFTN4SKOEOAU6A.php",
+        "media": "leparisien.fr",
+        "title": "Les images inhabituelles d’une Californie en pleine tempête et recouverte de neige, en raison du phénomène climatique El Niño",
+        "description": "Les effets les plus importants de ces tempêtes, qualifiées d’« implacables » par les services météorologiques américains (NWS), sont attendu",
+        "published_at": "2026-12-30T00:54:00+01:00"
+      }
     },
     "https://www.medias-presse.info/mercredi-30-decembre-mercredi-dans-loctave-de-noel-saint-sabin-eveque-et-martyr-bienheureuse-marguerite-colonna-vierge-deuxieme-ordre-franciscain/254836/": {
       "attempts": 1,
@@ -17242,9 +17300,15 @@
       }
     },
     "https://l.leparisien.fr/38Be": {
-      "attempts": 1,
-      "done": false,
-      "article": null
+      "attempts": 2,
+      "done": true,
+      "article": {
+        "url": "https://www.leparisien.fr/economie/consommation/risque-de-listeriose-du-saumon-fume-vendu-dans-tous-les-intermarche-rappele-en-pleine-periode-des-fetes-29-12-2026-AJGJ5VEYGJEFZHWUKKZVEV7OKA.php",
+        "media": "leparisien.fr",
+        "title": "Risque de listériose : du saumon fumé vendu dans tous les Intermarché rappelé en pleine période des fêtes",
+        "description": "Du saumon fumé Label rouge vendu dans tous les Intermarché de France est concerné par une campagne de rappel. Il peut contenir la listeria,",
+        "published_at": "2026-12-29T16:38:51+01:00"
+      }
     },
     "https://l.leparisien.fr/h1Wj": {
       "attempts": 2,
@@ -17269,8 +17333,8 @@
       }
     },
     "https://l.leparisien.fr/jTVC": {
-      "attempts": 2,
-      "done": false,
+      "attempts": 3,
+      "done": true,
       "article": null
     },
     "https://l.lepoint.fr/OyE": {
@@ -17497,11 +17561,6 @@
         "description": "Des militants comme Manuel Cuesta, Ienelis Delgado ou Berta Soler sont arrêtés ou menacés. Certaines ONG craignent une intensification de la",
         "published_at": "2026-12-29T21:30:09+01:00"
       }
-    },
-    "https://mafrance.app": {
-      "attempts": 1,
-      "done": true,
-      "article": null
     },
     "https://mrf.lu/Gc_FM": {
       "attempts": 1,
@@ -22649,22 +22708,6 @@
       "article": null
     },
     "https://l.leparisien.fr/Le4o": {
-      "attempts": 3,
-      "done": true,
-      "article": null
-    },
-    "https://www.medias-presse.info/mardi-29-decembre-mardi-dans-loctave-de-noel-saint-thomas-becket-dit-de-cantorbery-eveque-et-marty-bienheureux-gerard-cagnoli-de-valence-frere-lai-premier-ordre-franciscain/254628/": {
-      "attempts": 1,
-      "done": true,
-      "article": {
-        "url": "https://www.medias-presse.info/mardi-29-decembre-mardi-dans-loctave-de-noel-saint-thomas-becket-dit-de-cantorbery-eveque-et-marty-bienheureux-gerard-cagnoli-de-valence-frere-lai-premier-ordre-franciscain/254628/",
-        "media": "medias-presse.info",
-        "title": "Mardi 29 décembre - Mardi dans l’octave de Noël - Saint Thomas Becket, dit de Cantorbéry, Évêque et Marty - Bienheureux Gérard Cagnoli de Valence, Frère lai, Premier Ordre Franciscain",
-        "description": "Sanctoral du 29 décembre dans l'octave de Noël, dédié à Saint Thomas Becket, évêque de Cantorbéry et martyr. Tout sur sa vie et la liturgie.",
-        "published_at": "2026-12-29T00:30:56+00:00"
-      }
-    },
-    "https://l.euronews.com/MyLt": {
       "attempts": 3,
       "done": true,
       "article": null
