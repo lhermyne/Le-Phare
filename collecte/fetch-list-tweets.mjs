@@ -10,7 +10,6 @@
  *   - a-lire.txt           seul fichier à faire lire à l'IA, pour l'édition en cours
  *   - sources.json         posts et articles derrière chaque numéro, pour la publication
  *   - tweets.json          tous les tweets de la fenêtre, numérotés, avec leurs articles
- *   - tweets-compact.json  version allégée pour une IA (auteur, heure de Paris, texte)
  *   - gaps.json            bilan des lancements et trous possibles
  *
  * Aucune dépendance : Node.js >= 18. Aucun compte, cookie ni navigateur.
@@ -25,7 +24,6 @@ import { parseArgs } from "node:util";
 
 import { fetchListTimeline, extractListId } from "./lib/syndication.mjs";
 import { createEmptyStore, mergeTimeline, purgeTweets } from "./lib/store.mjs";
-import { buildCompact } from "./lib/compact.mjs";
 import { createEmptyGaps, recordRun } from "./lib/gaps.mjs";
 import { supplementPictures } from "./lib/photos-secours.mjs";
 import { enrichLinks } from "./lib/articles.mjs";
@@ -39,7 +37,7 @@ const SCRIPT_DIR = dirname(fileURLToPath(import.meta.url));
  * @typedef {Object} Options
  * @property {string} listId
  * @property {number} hours
- * @property {{tweets: string, reading: string, sources: string, compact: string, gaps: string, published: string, preferred: string}} paths
+ * @property {{tweets: string, reading: string, sources: string, gaps: string, published: string, preferred: string}} paths
  */
 
 /** @returns {Options} */
@@ -65,7 +63,6 @@ function readOptions() {
             tweets: join(dataDir, "tweets.json"),
             reading: join(dataDir, "a-lire.txt"),
             sources: join(dataDir, "sources.json"),
-            compact: join(dataDir, "tweets-compact.json"),
             gaps: join(dataDir, "gaps.json"),
             published: join(dataDir, "..", "site", "brief.json"),
             preferred: join(dataDir, "..", "redaction", "sources-preferees.txt"),
@@ -97,7 +94,6 @@ async function main() {
 
     purgeTweets(store);
     await writeJson(options.paths.tweets, store);
-    await writeJson(options.paths.compact, buildCompact(store));
     await writeJson(options.paths.gaps, gaps);
 
     console.log(`${merge.newTweets} nouveaux tweets, ${store.count} sur les ${options.hours} dernières heures.`);

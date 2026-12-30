@@ -5,7 +5,7 @@
 | Dossier | À quoi il sert |
 | --- | --- |
 | [site](site/) | Page publique. Le soir, le site lit brief.json. Le matin, update.json complète cette édition. |
-| [data](data/) | Publications brutes, version compacte pour la rédaction et relevés du crawler. |
+| [data](data/) | Publications brutes, fil de rédaction (`a-lire.txt`), sources de publication (`sources.json`) et relevés du crawler. |
 | [collecte](collecte/) | Programme qui récupère les posts de la liste X et les envoie sur GitHub. |
 | [redaction](redaction/) | Brouillon du journal, consignes et sources de vérification. |
 | [scripts/journal](scripts/journal/) | Programmes techniques de validation et de publication, exécutés sans IA. |
@@ -15,6 +15,6 @@ Le bilan du soir couvre les 24 heures précédant 20 h à Paris. Le complément 
 
 Le fichier courant conserve 24 heures de messages. Les anciennes versions restent accessibles dans l’historique public Git.
 
-Le crawler local publie le fil. À 8 h et 20 h, Luna lit le compact unique, vérifie les faits et écrit le brouillon dans le cloud. GitHub contrôle et déploie le journal.
+Le crawler local publie le fil. À 8 h et 20 h, Luna lit `data/a-lire.txt`, vérifie les faits et écrit le brouillon dans le cloud. GitHub vérifie les références dans `data/sources.json` et déploie le journal.
 
 Pour régler l’IA : [ChatGPT web → Planifié → Le Phare](https://chatgpt.com/scheduled?automationId=Automation_b5b611d57ef88191a9f8da2e7736b493&automationSource=cloud) → Modifier la tâche → Avancé. Modèle enregistré : GPT-6 Luna ; effort : Élevé. Une seule tâche couvre 8 h et 20 h à Paris, dans le cloud.

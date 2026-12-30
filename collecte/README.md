@@ -26,7 +26,6 @@ node fetch-list-tweets.mjs --list https://x.com/i/lists/1896274078501126399
 | `a-lire.txt`          | **Pour l'IA** : une ligne par information, pour l'édition en cours                          |
 | `sources.json`        | Pour la publication : posts et articles derrière chaque numéro                              |
 | `tweets.json`         | Pour les programmes : tous les tweets de la fenêtre, numérotés, et leurs articles (`links`) |
-| `tweets-compact.json` | Ancien format, gardé tant que la publication s'en sert : blocs `new` et `context`, avec `author_name`, `published_at` (Paris), `text`    |
 | `gaps.json`           | Bilan de chaque lancement, trous possibles, synthèse sur 24 h et conseil sur la fréquence   |
 
 ### `a-lire.txt` et `sources.json`
@@ -72,48 +71,9 @@ Si `gaps.json` signale des trous, rapprochez les lancements.
 
 `coverage_complete: true` signifie que la fenêtre est entièrement couverte, sans trou.
 
-## Exemple de `tweets-compact.json`
-
-```json
-{
-  "list_name": "Info Patrie France",
-  "timezone": "Europe/Paris",
-  "generated_at": "2026-11-05 23:39",
-  "period": "du 2026-11-04 23:39 au 2026-11-05 23:39",
-  "new_period": "du 2026-11-05 20:00 au 2026-11-05 23:39",
-  "context_period": "du 2026-11-04 23:39 au 2026-11-05 20:00",
-  "coverage_complete": false,
-  "new_count": 94,
-  "context_count": 223,
-  "duplicates_merged": 4,
-  "empty_removed": 0,
-  "new": [
-    {
-      "author_name": "Le Parisien | politique",
-      "published_at": "2026-11-05 21:40",
-      "text": "Budget de l’État 2027 : … ➡️ https://l.leparisien.fr/xxxx",
-      "also_by": ["Le Parisien"]
-    }
-  ],
-  "context": []
-}
-```
-
-- **`new`** : tweets à résumer, depuis le dernier horaire de résumé (8 h ou 20 h, heure de Paris).
-  Pendant les 2 h qui suivent un horaire, `new` couvre encore la période qui vient de se finir :
-  un résumé lancé à 20 h 05 voit donc bien 8 h → 20 h 05.
-- **`context`** : le reste des 24 h, déjà couvert par le résumé précédent, pour signaler les suites.
-- **Doublons** : dans chaque bloc, les tweets au contenu identique (liens exclus) sont fusionnés
-  sur le plus ancien ; `also_by` liste les autres comptes. Les textes de moins de 30 caractères
-  ne sont pas fusionnés.
-- **Tweets vides** (ni texte ni citation) : retirés.
-
-Les retweets commencent par `[Retweet de @auteur]` ; les citations ajoutent `[Cite @auteur] texte cité`
-(tronqué par X à ~280 caractères).
-
 ## Lancement automatique
 
-Les fichiers publiés sont lisibles à l'adresse :
+Le fil de rédaction est accessible à cette adresse :
 
 ```
 https://raw.githubusercontent.com/lhermyne/Le-Phare/main/data/a-lire.txt
