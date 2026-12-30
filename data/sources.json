@@ -3,9 +3,9 @@
   "edition": 8,
   "period_start": "2026-12-29T19:00:00.000Z",
   "period_end": "2026-12-30T07:00:00.000Z",
-  "generated_at": "2026-12-30T04:31:01.672Z",
-  "coverage": "Publications non couvertes du 30/12 de 05 h 31 à 08 h 00.",
-  "post_count": 162,
+  "generated_at": "2026-12-30T05:01:01.837Z",
+  "coverage": "Publications non couvertes du 30/12 de 06 h 01 à 08 h 00.",
+  "post_count": 166,
   "entries": [
     {
       "number": 850,
@@ -2181,6 +2181,49 @@
       "articles": []
     },
     {
+      "number": 37,
+      "aliases": [
+        37
+      ],
+      "source_count": 1,
+      "story": 37,
+      "posts": [
+        {
+          "account": "Causeur.fr",
+          "published_at": "2026-12-30 06:00",
+          "url": "https://x.com/Causeur/status/2138138163444908332",
+          "photo": "https://pbs.twimg.com/media/HawxVEJWIAAltyd.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 38,
+      "aliases": [
+        38
+      ],
+      "source_count": 1,
+      "story": 38,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-30 06:01",
+          "url": "https://x.com/Europe1/status/2138138269111976285",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/societe/assiettes-cassees-valises-vides-et-raisin-a-minuit-ces-traditions-du-nouvel-an-insolites-a-travers-le-monde-1264099",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
       "number": 772,
       "aliases": [
         772
@@ -2951,6 +2994,24 @@
           "published_at": "2026-12-30 05:20",
           "url": "https://x.com/f_asselineau/status/2138128052311712138",
           "photo": "https://pbs.twimg.com/media/HawoIVsW8AAc2VK.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 36,
+      "aliases": [
+        36
+      ],
+      "source_count": 1,
+      "story": 36,
+      "posts": [
+        {
+          "account": "Ni Oubli Ni Pardon",
+          "published_at": "2026-12-30 05:47",
+          "url": "https://x.com/NiONiPardon/status/2138134812221125001",
+          "photo": "https://pbs.twimg.com/media/HawuRkqXAAAYFnb.jpg",
           "role": "publication"
         }
       ],
