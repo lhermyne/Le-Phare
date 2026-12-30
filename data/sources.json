@@ -3,9 +3,9 @@
   "edition": 8,
   "period_start": "2026-12-30T19:00:00.000Z",
   "period_end": "2026-12-31T07:00:00.000Z",
-  "generated_at": "2026-12-30T21:01:01.698Z",
-  "coverage": "Publications non couvertes du 30/12 de 22 h 01 à 31/12 à 08 h 00.",
-  "post_count": 128,
+  "generated_at": "2026-12-30T21:31:01.653Z",
+  "coverage": "Publications non couvertes du 30/12 de 22 h 31 à 31/12 à 08 h 00.",
+  "post_count": 154,
   "entries": [
     {
       "number": 1190,
@@ -31,6 +31,50 @@
         }
       ],
       "articles": []
+    },
+    {
+      "number": 786,
+      "aliases": [
+        786
+      ],
+      "source_count": 2,
+      "story": 786,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-30 20:49",
+          "url": "https://x.com/le_Parisien/status/2138361964753551759",
+          "photo": "https://pbs.twimg.com/media/Haz83zbWQAAYnW-.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1347,
+      "aliases": [
+        1347
+      ],
+      "source_count": 2,
+      "story": 786,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-30 22:26",
+          "url": "https://x.com/CNEWS/status/2138386333861113924",
+          "photo": "https://pbs.twimg.com/media/Ha0TBq7WwAAbn5n.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.cnews.fr/france/2026-12-30/communaute-des-gens-du-voyage-dans-le-morbihan-le-tribunal-ordonne-le-placement",
+          "media": "CNEWS",
+          "title": "Communauté des gens du voyage dans le Morbihan : le tribunal ordonne le placement de l'enfant présumé violenté chez sa tante",
+          "description": "La situation du garçon sera examinée ce mercredi par le juge des enfants.",
+          "published_at": "2026-12-30T20:32:57+01:00"
+        }
+      ]
     },
     {
       "number": 1199,
@@ -822,24 +866,6 @@
       "articles": []
     },
     {
-      "number": 786,
-      "aliases": [
-        786
-      ],
-      "source_count": 1,
-      "story": 786,
-      "posts": [
-        {
-          "account": "Le Parisien",
-          "published_at": "2026-12-30 20:49",
-          "url": "https://x.com/le_Parisien/status/2138361964753551759",
-          "photo": "https://pbs.twimg.com/media/Haz83zbWQAAYnW-.jpg",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
       "number": 787,
       "aliases": [
         787
@@ -1066,7 +1092,15 @@
           "role": "publication"
         }
       ],
-      "articles": []
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/politique/vague-de-cyberattaques-non-letat-nest-pas-depasse-defend-anne-le-henanff-ministre-du-numerique-30-12-2026-CVNHNSG2IVG4DARMAOYT3W5AKQ.php",
+          "media": "leparisien.fr",
+          "title": "Vague de cyberattaques : « Non, l’État n’est pas dépassé », défend Anne Le Hénanff, ministre du Numérique",
+          "description": "EXCLUSIF. Alors que les piratages en ligne prolifèrent ces derniers jours, la ministre déléguée à l’Intelligence artificielle et au Numériqu",
+          "published_at": "2026-12-30T20:33:27+01:00"
+        }
+      ]
     },
     {
       "number": 800,
@@ -1083,7 +1117,15 @@
           "role": "publication"
         }
       ],
-      "articles": []
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/elections/presidentielle/candidat-declare-a-la-presidentielle-teddy-riner-devisse-dans-le-classement-des-personnalites-preferees-des-francais-30-12-2026-A6HFDDK5HNGBVI3GLLQOYA6I4E.php",
+          "media": "leparisien.fr",
+          "title": "Candidat déclaré à la présidentielle, Teddy Riner dévisse dans le classement des personnalités préférées des Français",
+          "description": "Le judoka perd 57 places dans le baromètre Ifop des personnalités préférées des Français paru ce mercredi 30 décembre, et sort même du top 6",
+          "published_at": "2026-12-30T12:55:48+01:00"
+        }
+      ]
     },
     {
       "number": 802,
@@ -1867,6 +1909,279 @@
       "articles": []
     },
     {
+      "number": 815,
+      "aliases": [
+        815
+      ],
+      "source_count": 1,
+      "story": 815,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-30 22:03",
+          "url": "https://x.com/le_Parisien/status/2138380484149190886",
+          "photo": "https://pbs.twimg.com/media/Ha0NtpOXIAAYnOg.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 819,
+      "aliases": [
+        819
+      ],
+      "source_count": 1,
+      "story": 819,
+      "posts": [
+        {
+          "account": "Valeurs actuelles",
+          "published_at": "2026-12-30 22:09",
+          "url": "https://x.com/Valeurs/status/2138382031780495763",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 822,
+      "aliases": [
+        822
+      ],
+      "source_count": 1,
+      "story": 822,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-30 22:12",
+          "url": "https://x.com/Europe1/status/2138382739229262061",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/international/argentine-au-moins-37-morts-la-semaine-de-noel-en-lien-avec-des-chaleurs-extremes-dans-le-nord-ouest-1266271",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 824,
+      "aliases": [
+        824
+      ],
+      "source_count": 1,
+      "story": 824,
+      "posts": [
+        {
+          "account": "Alain Weber",
+          "published_at": "2026-12-30 22:14",
+          "url": "https://x.com/alainpaulweber/status/2138383360309293087",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 825,
+      "aliases": [
+        825
+      ],
+      "source_count": 1,
+      "story": 825,
+      "posts": [
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2026-12-30 22:15",
+          "url": "https://x.com/leparisien_pol/status/2138383522415222854",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1342,
+      "aliases": [
+        1342
+      ],
+      "source_count": 1,
+      "story": 1342,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-30 22:17",
+          "url": "https://x.com/le_Parisien/status/2138384126327865804",
+          "photo": "https://pbs.twimg.com/media/Ha0RBs4XsAAmlA4.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1343,
+      "aliases": [
+        1343
+      ],
+      "source_count": 1,
+      "story": 1343,
+      "posts": [
+        {
+          "account": "Fdesouche.com",
+          "published_at": "2026-12-30 22:20",
+          "url": "https://x.com/F_Desouche/status/2138384642075984112",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.fdesouche.com/2026/12/30/plerin-22-un-crucifix-brise-sur-une-tombe-la-nappe-de-lautel-en-partie-brulee-et-des-cierges-allumes-en-cercle-dans-leglise-saint-pierre-deux-hommes-interpelles/",
+          "media": "Fdesouche",
+          "title": "L'Église et une tombe profanées à Plérin (22) – La connotation anti-religieuse non retenue… un marginal sous OQTF écope de sursis et est assigné à résidence (MàJ)",
+          "description": "À Plérin, l’homme de 23 ans condamné à douze mois de prison avec sursis pour les profanations de l’église Saint-Pierre et d’une tombe a été laissé libre. Sous OQTF, il…",
+          "published_at": "2026-12-30T20:54:03+00:00"
+        }
+      ]
+    },
+    {
+      "number": 1345,
+      "aliases": [
+        1345
+      ],
+      "source_count": 1,
+      "story": 1345,
+      "posts": [
+        {
+          "account": "Fdesouche.com",
+          "published_at": "2026-12-30 22:22",
+          "url": "https://x.com/F_Desouche/status/2138385151058915529",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.fdesouche.com/2026/12/30/saxe-anhalt-ulrich-siegmund-economies-financement-ong/",
+          "media": "Fdesouche",
+          "title": "Allemagne – En Saxe-Anhalt, Ulrich Siegmund (AfD) revendique des économies de l’ordre de centaines de millions d’euros et cite les coupes dans le financement d’ONG",
+          "description": "Ulrich Siegmund, ministre-président de Saxe-Anhalt, affirme ce 30 décembre que son gouvernement a économisé en quelques semaines une somme de l’ordre de centaines de millions d’euros sur l’exercice 2026. L’élu…",
+          "published_at": "2026-12-30T20:45:43+00:00"
+        }
+      ]
+    },
+    {
+      "number": 1346,
+      "aliases": [
+        1346
+      ],
+      "source_count": 1,
+      "story": 1346,
+      "posts": [
+        {
+          "account": "Une Bonne Droite 🥊",
+          "published_at": "2026-12-30 22:24",
+          "url": "https://x.com/BonneDroite/status/2138385638906814917",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1348,
+      "aliases": [
+        1348
+      ],
+      "source_count": 1,
+      "story": 1348,
+      "posts": [
+        {
+          "account": "Cercle Aristote",
+          "published_at": "2026-12-30 22:26",
+          "url": "https://x.com/Cercle_Aristote/status/2138386364974375157",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1350,
+      "aliases": [
+        1350
+      ],
+      "source_count": 1,
+      "story": 1350,
+      "posts": [
+        {
+          "account": "Tribune Populaire🌐",
+          "published_at": "2026-12-30 22:27",
+          "url": "https://x.com/TribunePop23/status/2138386554049769796",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1351,
+      "aliases": [
+        1351
+      ],
+      "source_count": 1,
+      "story": 1351,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-30 22:28",
+          "url": "https://x.com/le_Parisien/status/2138386693002784942",
+          "photo": "https://pbs.twimg.com/media/Ha0TXCNX0AAJs8d.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1353,
+      "aliases": [
+        1353
+      ],
+      "source_count": 1,
+      "story": 1353,
+      "posts": [
+        {
+          "account": "Fdesouche.com",
+          "published_at": "2026-12-30 22:30",
+          "url": "https://x.com/F_Desouche/status/2138387224391499987",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.fdesouche.com/2026/12/30/riposte-laique-parquet-paris-blocage-site-audience-5-janvier/",
+          "media": "Fdesouche",
+          "title": "Le parquet de Paris demande le blocage de Riposte Laïque en France. Le site annonce une audience le 5 janvier",
+          "description": "Le parquet de Paris a saisi le tribunal judiciaire pour que huit fournisseurs d’accès à Internet rendent Riposte Laïque inaccessible en France. Pierre Cassen, fondateur du site, annonce ce 30…",
+          "published_at": "2026-12-30T19:44:21+00:00"
+        }
+      ]
+    },
+    {
+      "number": 1354,
+      "aliases": [
+        1354
+      ],
+      "source_count": 1,
+      "story": 1354,
+      "posts": [
+        {
+          "account": "Le Figaro",
+          "published_at": "2026-12-30 22:30",
+          "url": "https://x.com/Le_Figaro/status/2138387315110129930",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
       "number": 1184,
       "aliases": [
         1184
@@ -1882,31 +2197,6 @@
         }
       ],
       "articles": []
-    },
-    {
-      "number": 743,
-      "aliases": [
-        743
-      ],
-      "source_count": 1,
-      "story": 743,
-      "posts": [
-        {
-          "account": "LCP",
-          "published_at": "2026-12-30 20:06",
-          "url": "https://x.com/LCP/status/2138351020002480376",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://lcp.fr/actualites/budgets-de-l-etat-et-de-la-secu-le-conseil-constitutionnel-valide-l-essentiel-des-deux",
-          "media": "LCP - Assemblée Nationale",
-          "title": "Budgets de l'Etat et de la Sécu: le Conseil constitutionnel valide l'essentiel des deux textes, la \"taxe lapin\" censurée | LCP - Assemblée nationale",
-          "description": "Le Conseil constitutionnel a validé ce mercredi l'essentiel des dispositions du projet de loi de finances (PLF) et du projet de loi de financement de la Sécurité sociale (PLFSS) pour 2027. Figurant dans ce dernier, seule la \"taxe lapin\" a été censurée par les Sages. Les deux textes vont désormais…",
-          "published_at": "2026-12-30T20:01:12+01:00"
-        }
-      ]
     },
     {
       "number": 748,
@@ -2376,6 +2666,203 @@
           "published_at": "2026-12-30 21:54",
           "url": "https://x.com/GilbertCollard/status/2138378302569992212",
           "photo": "https://pbs.twimg.com/media/Ha0Lp5yWQAAZpYk.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 814,
+      "aliases": [
+        814
+      ],
+      "source_count": 1,
+      "story": 814,
+      "posts": [
+        {
+          "account": "Étienne Chouard",
+          "published_at": "2026-12-30 22:02",
+          "url": "https://x.com/Etienne_Chouard/status/2138380313139073463",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.chouard.org/2026/12/30/%e2%9a%a0%ef%b8%8f-un-methaniseur-geant-en-douce-pendant-les-fetes-on-a-jusquau-31-decembre-minuit-pour-dire-non/",
+          "media": "Étienne Chouard - Blog du Plan C",
+          "title": "⚠️ Un méthaniseur géant en douce pendant les fêtes : on a jusqu'au 31 décembre minuit pour dire NON - Étienne Chouard - Blog du Plan C",
+          "description": "Dépossession politique : ⚠️ Un méthaniseur géant en douce pendant les fêtes : on a jusqu'au 31 décembre minuit pour dire NON",
+          "published_at": "2026-12-30T20:54:13+00:00"
+        }
+      ]
+    },
+    {
+      "number": 816,
+      "aliases": [
+        816
+      ],
+      "source_count": 1,
+      "story": 816,
+      "posts": [
+        {
+          "account": "Daniel Conversano ⏩ e/acc 🚀",
+          "published_at": "2026-12-30 22:04",
+          "url": "https://x.com/dannyconversano/status/2138380854741065870",
+          "photo": "https://pbs.twimg.com/media/HazT91CWcAIzO3e.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 817,
+      "aliases": [
+        817
+      ],
+      "source_count": 1,
+      "story": 817,
+      "posts": [
+        {
+          "account": "François Asselineau 🇫🇷",
+          "published_at": "2026-12-30 22:07",
+          "url": "https://x.com/f_asselineau/status/2138381531010015709",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 818,
+      "aliases": [
+        818
+      ],
+      "source_count": 1,
+      "story": 818,
+      "posts": [
+        {
+          "account": "Daniel Conversano ⏩ e/acc 🚀",
+          "published_at": "2026-12-30 22:07",
+          "url": "https://x.com/dannyconversano/status/2138381583857942911",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 820,
+      "aliases": [
+        820
+      ],
+      "source_count": 1,
+      "story": 820,
+      "posts": [
+        {
+          "account": "Gilbert Collard",
+          "published_at": "2026-12-30 22:10",
+          "url": "https://x.com/GilbertCollard/status/2138382321573036183",
+          "photo": "https://pbs.twimg.com/media/Hay-WfZXsAAvDZV.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 821,
+      "aliases": [
+        821
+      ],
+      "source_count": 1,
+      "story": 821,
+      "posts": [
+        {
+          "account": "Daniel Conversano ⏩ e/acc 🚀",
+          "published_at": "2026-12-30 22:12",
+          "url": "https://x.com/dannyconversano/status/2138382630542569590",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 823,
+      "aliases": [
+        823
+      ],
+      "source_count": 1,
+      "story": 823,
+      "posts": [
+        {
+          "account": "Jon De Lorraine",
+          "published_at": "2026-12-30 22:14",
+          "url": "https://x.com/jon_delorraine/status/2138383229694681454",
+          "photo": "https://pbs.twimg.com/media/Ha0QJVFXgAAwxf0.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 826,
+      "aliases": [
+        826
+      ],
+      "source_count": 1,
+      "story": 826,
+      "posts": [
+        {
+          "account": "Jean MESSIHA",
+          "published_at": "2026-12-30 22:16",
+          "url": "https://x.com/JeanMessiha/status/2138383870634438881",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1344,
+      "aliases": [
+        743,
+        1344
+      ],
+      "source_count": 1,
+      "story": 1344,
+      "posts": [
+        {
+          "account": "LCP",
+          "published_at": "2026-12-30 20:06",
+          "url": "https://x.com/LCP/status/2138351020002480376",
+          "role": "publication"
+        },
+        {
+          "account": "LCP",
+          "published_at": "2026-12-30 22:22",
+          "url": "https://x.com/LCP/status/2138385135409971664",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://lcp.fr/actualites/budgets-de-l-etat-et-de-la-secu-le-conseil-constitutionnel-valide-l-essentiel-des-deux",
+          "media": "LCP - Assemblée Nationale",
+          "title": "Budgets de l'Etat et de la Sécu: le Conseil constitutionnel valide l'essentiel des deux textes, la \"taxe lapin\" censurée | LCP - Assemblée nationale",
+          "description": "Le Conseil constitutionnel a validé ce mercredi l'essentiel des dispositions du projet de loi de finances (PLF) et du projet de loi de financement de la Sécurité sociale (PLFSS) pour 2027. Figurant dans ce dernier, seule la \"taxe lapin\" a été censurée par les Sages. Les deux textes vont désormais…",
+          "published_at": "2026-12-30T20:01:12+01:00"
+        }
+      ]
+    },
+    {
+      "number": 1349,
+      "aliases": [
+        1349
+      ],
+      "source_count": 1,
+      "story": 1349,
+      "posts": [
+        {
+          "account": "Gilbert Collard",
+          "published_at": "2026-12-30 22:27",
+          "url": "https://x.com/GilbertCollard/status/2138386490732269792",
+          "photo": "https://pbs.twimg.com/media/Haybx7BWUAAsMMJ.jpg",
           "role": "publication"
         }
       ],
