@@ -1,14 +1,44 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2026-12-30T22:26:46.204Z",
+  "updated_at": "2026-12-30T22:31:01.711Z",
   "window_hours": 24,
-  "window_start": "2026-12-29T22:26:46.204Z",
+  "window_start": "2026-12-29T22:31:01.711Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": true,
   "possible_gaps": [],
   "count": 1345,
   "tweets": [
+    {
+      "number": 855,
+      "id": "2138402332874301924",
+      "created_at": "2026-12-30T22:30:20.000Z",
+      "author": "Le_Figaro",
+      "author_name": "Le Figaro",
+      "type": "tweet",
+      "photo": "https://pbs.twimg.com/media/Ha0hlUsXIAA93oa.jpg",
+      "text": "L’armée ukrainienne tient le front dans le Donbass, mais, à coups de bombes, de missiles et de drones, la Russie étend de plus en plus loin les ravages de la guerre. →https://l.lefigaro.fr/hGml",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/Le_Figaro/status/2138402332874301924"
+    },
+    {
+      "number": 27,
+      "id": "2138402275798188349",
+      "created_at": "2026-12-30T22:30:06.000Z",
+      "author": "marc_vanguard",
+      "author_name": "Marc Vanguard",
+      "type": "retweet",
+      "original_url": "https://x.com/ou_va_ma_France/status/2138333674256916579",
+      "text": "« Où va ma France ? » a été le premier site bloqué. Ce ne sera pas le dernier.\n\nLe parquet de Paris applique désormais la même méthode à d'autres sites : bloquer l'accès sans condamnation pénale, en contournant la loi sur la presse de 1881.\n\nProchaine cible : Riposte Laïque, dont",
+      "retweeted_author": "ou_va_ma_France",
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/marc_vanguard/status/2138402275798188349"
+    },
     {
       "number": 854,
       "id": "2138401974446133553",
@@ -19633,51 +19663,26 @@
       "quoted_text": null,
       "lang": "fr",
       "url": "https://x.com/CNEWS/status/2138040403370659948"
-    },
-    {
-      "number": 867,
-      "id": "2138039680734236914",
-      "created_at": "2026-12-29T22:29:17.000Z",
-      "author": "le_Parisien",
-      "author_name": "Le Parisien",
-      "type": "tweet",
-      "photo": "https://pbs.twimg.com/media/HavXwR_XcAAktwC.jpg",
-      "text": "🔵 INFO LE PARISIEN | Joseph Menconi, figure du grand banditisme corse, abattu à Cannes\n\nCe braqueur était associé au gang criminel dit de la Brise de mer\n➡️ https://l.leparisien.fr/QtRS",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/le_Parisien/status/2138039680734236914"
-    },
-    {
-      "number": 866,
-      "id": "2138039126108578129",
-      "created_at": "2026-12-29T22:27:05.000Z",
-      "author": "alainpaulweber",
-      "author_name": "Alain Weber",
-      "type": "tweet",
-      "photo": "https://pbs.twimg.com/media/HavXQJvXsAAr8G5.jpg",
-      "text": "LES UKRAINIENS SE PAYENT NOTRE TÊTE 😡😡😡 !\n\nKiev et les alliés d'Al-Qaïda : l'inexcusable !\n\nCinquante-huit soldats français sont morts au Sahel, beaucoup sous les coups des djihadistes. \n\nEt l'Ukraine, que nous armons et finançons, a formé aux drones des rebelles maliens",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/alainpaulweber/status/2138039126108578129"
     }
   ],
   "links": {
-    "https://l.lepoint.fr/IVN": {
+    "https://l.lefigaro.fr/hGml": {
       "attempts": 1,
+      "done": false,
+      "article": null
+    },
+    "https://l.lepoint.fr/IVN": {
+      "attempts": 2,
       "done": false,
       "article": null
     },
     "https://l.leparisien.fr/aCh2": {
-      "attempts": 1,
+      "attempts": 2,
       "done": false,
       "article": null
     },
     "https://l.leparisien.fr/Ggm5": {
-      "attempts": 1,
+      "attempts": 2,
       "done": false,
       "article": null
     },
@@ -19693,8 +19698,8 @@
       }
     },
     "https://l.lefigaro.fr/15gu": {
-      "attempts": 2,
-      "done": false,
+      "attempts": 3,
+      "done": true,
       "article": null
     },
     "https://l.leparisien.fr/gyZY": {
@@ -19720,8 +19725,8 @@
       }
     },
     "https://l.valeursactuelles.com/rDj": {
-      "attempts": 2,
-      "done": false,
+      "attempts": 3,
+      "done": true,
       "article": null
     },
     "https://frontieresmedia.fr/dons": {
@@ -25414,49 +25419,6 @@
       }
     },
     "https://l.leparisien.fr/QtRS": {
-      "attempts": 3,
-      "done": true,
-      "article": null
-    },
-    "https://l.leparisien.fr/bO65": {
-      "attempts": 3,
-      "done": true,
-      "article": {
-        "url": "https://www.leparisien.fr/high-tech/cyberattaque-du-cadastre-35-millions-de-proprietaires-potentiellement-pirates-selon-un-site-specialise-29-12-2026-LCDMZNRLDNBNTHCQPHXMXAK6JU.php",
-        "media": "leparisien.fr",
-        "title": "Cyberattaque du cadastre : 35 millions de propriétaires potentiellement piratés, selon un site spécialisé",
-        "description": "Le piratage du plan cadastral du fisc pourrait toucher 81 millions d’enregistrements, dont 35 millions d’identifiants de particuliers.",
-        "published_at": "2026-12-29T22:33:23+01:00"
-      }
-    },
-    "https://mrf.lu/GcYFH": {
-      "attempts": 1,
-      "done": true,
-      "article": {
-        "url": "https://www.cnews.fr/faits-divers/2026-12-29/qui-etait-joseph-menconi-figure-du-banditisme-corse-assassine-cannes",
-        "media": "cnews.fr",
-        "title": "",
-        "description": "",
-        "published_at": null
-      }
-    },
-    "https://l.leparisien.fr/m72H": {
-      "attempts": 3,
-      "done": true,
-      "article": null
-    },
-    "https://l.leparisien.fr/FneG": {
-      "attempts": 2,
-      "done": true,
-      "article": {
-        "url": "https://www.leparisien.fr/international/pourquoi-lintronisation-dun-garcon-de-11-ans-comme-chef-spirituel-du-bouddhisme-mongol-pourrait-irriter-la-chine-29-12-2026-RL5KHNN4UNC4TN6LVPD4NQYPRY.php",
-        "media": "leparisien.fr",
-        "title": "Pourquoi l’intronisation d’un garçon de 11 ans comme chef spirituel du bouddhisme mongol pourrait irriter la Chine",
-        "description": "Né le 4 mai 2015 aux États-Unis avec un frère jumeau, le 10e Jetsun Dhampa Khutughtu est issu d’une lignée qui date du XVIIe siècle.",
-        "published_at": "2026-12-29T22:01:38+01:00"
-      }
-    },
-    "https://l.lepoint.fr/Jlm": {
       "attempts": 3,
       "done": true,
       "article": null

@@ -3,9 +3,9 @@
   "edition": 8,
   "period_start": "2026-12-30T19:00:00.000Z",
   "period_end": "2026-12-31T07:00:00.000Z",
-  "generated_at": "2026-12-30T22:26:46.204Z",
-  "coverage": "Publications non couvertes du 30/12 de 23 h 26 à 31/12 à 08 h 00.",
-  "post_count": 185,
+  "generated_at": "2026-12-30T22:31:01.711Z",
+  "coverage": "Publications non couvertes du 30/12 de 23 h 31 à 31/12 à 08 h 00.",
+  "post_count": 187,
   "entries": [
     {
       "number": 1207,
@@ -2636,6 +2636,41 @@
           "published_at": "2026-12-30 23:28",
           "url": "https://x.com/LePoint/status/2138401974446133553",
           "photo": "https://pbs.twimg.com/media/Ha0hQj1XMAAk9w4.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 27,
+      "aliases": [
+        27
+      ],
+      "source_count": 1,
+      "story": 27,
+      "posts": [
+        {
+          "account": "Marc Vanguard",
+          "published_at": "2026-12-30 23:30",
+          "url": "https://x.com/marc_vanguard/status/2138402275798188349",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 855,
+      "aliases": [
+        855
+      ],
+      "source_count": 1,
+      "story": 855,
+      "posts": [
+        {
+          "account": "Le Figaro",
+          "published_at": "2026-12-30 23:30",
+          "url": "https://x.com/Le_Figaro/status/2138402332874301924",
+          "photo": "https://pbs.twimg.com/media/Ha0hlUsXIAA93oa.jpg",
           "role": "publication"
         }
       ],
