@@ -3,9 +3,9 @@
   "edition": 8,
   "period_start": "2026-12-29T19:00:00.000Z",
   "period_end": "2026-12-30T07:00:00.000Z",
-  "generated_at": "2026-12-30T00:31:01.666Z",
-  "coverage": "Publications non couvertes du 30/12 de 01 h 31 à 08 h 00.",
-  "post_count": 142,
+  "generated_at": "2026-12-30T01:01:02.523Z",
+  "coverage": "Publications non couvertes du 30/12 de 02 h 01 à 08 h 00.",
+  "post_count": 146,
   "entries": [
     {
       "number": 798,
@@ -1911,6 +1911,58 @@
           "role": "publication"
         }
       ],
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/international/ukraine/poutine-prend-plaisir-a-detruire-quelques-heures-avant-la-treve-du-nouvel-an-kiev-visee-par-une-pluie-de-missiles-venus-de-russie-30-12-2026-AYAT4LF63FFQNLDHO4MRWNXJHE.php",
+          "media": "leparisien.fr",
+          "title": "« Poutine prend plaisir à détruire » : quelques heures avant la trêve du Nouvel An, Kiev visée par une pluie de missiles venus de Russie",
+          "description": "Le maire de la capitale ukrainienne, Vitali Klitschko, a indiqué que des frappes avaient été constatées sur deux sites de la rive est du Dni",
+          "published_at": "2026-12-30T00:28:59+01:00"
+        }
+      ]
+    },
+    {
+      "number": 16,
+      "aliases": [
+        16
+      ],
+      "source_count": 1,
+      "story": 16,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-30 01:34",
+          "url": "https://x.com/le_Parisien/status/2138071284437356807",
+          "photo": "https://pbs.twimg.com/media/Hav0fxfW4AANhDE.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 18,
+      "aliases": [
+        18,
+        19
+      ],
+      "source_count": 1,
+      "story": 18,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-30 01:54",
+          "url": "https://x.com/le_Parisien/status/2138076300447281304",
+          "photo": "https://pbs.twimg.com/media/Hav5DyxWoAAq-aE.jpg",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2026-12-30 01:56",
+          "url": "https://x.com/leparisien_pol/status/2138076659156648204",
+          "photo": "https://pbs.twimg.com/media/Hav5YuoW0AAsR-5.jpg",
+          "role": "publication"
+        }
+      ],
       "articles": []
     },
     {
@@ -2610,6 +2662,32 @@
         }
       ],
       "articles": []
+    },
+    {
+      "number": 17,
+      "aliases": [
+        17
+      ],
+      "source_count": 1,
+      "story": 17,
+      "posts": [
+        {
+          "account": "Médias-Presse-Info",
+          "published_at": "2026-12-30 01:35",
+          "url": "https://x.com/InfoMdia/status/2138071335632781455",
+          "photo": "https://pbs.twimg.com/media/Hav0jIEXwAAzmbb.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.medias-presse.info/mercredi-30-decembre-mercredi-dans-loctave-de-noel-saint-sabin-eveque-et-martyr-bienheureuse-marguerite-colonna-vierge-deuxieme-ordre-franciscain/254836/",
+          "media": "medias-presse.info",
+          "title": "Mercredi 30 décembre - Mercredi dans l’octave de Noël - Saint Sabin, Évêque et Martyr - Bienheureuse Marguerite Colonna, Vierge, Deuxième Ordre Franciscain",
+          "description": "Histoire de saint Sabin, évêque et martyr, fêté le 30 décembre, ainsi que les lectures du sanctoral dans l'octave de Noël sur MPI.",
+          "published_at": "2026-12-30T00:30:56+00:00"
+        }
+      ]
     }
   ]
 }
