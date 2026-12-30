@@ -3,9 +3,9 @@
   "edition": 8,
   "period_start": "2026-12-29T19:00:00.000Z",
   "period_end": "2026-12-30T07:00:00.000Z",
-  "generated_at": "2026-12-30T06:01:01.652Z",
-  "coverage": "Publications non couvertes du 30/12 de 07 h 01 à 08 h 00.",
-  "post_count": 193,
+  "generated_at": "2026-12-30T06:31:01.669Z",
+  "coverage": "Publications non couvertes du 30/12 de 07 h 31 à 08 h 00.",
+  "post_count": 214,
   "entries": [
     {
       "number": 850,
@@ -253,6 +253,57 @@
         }
       ],
       "articles": []
+    },
+    {
+      "number": 885,
+      "aliases": [
+        885
+      ],
+      "source_count": 2,
+      "story": 885,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-30 06:57",
+          "url": "https://x.com/Europe1/status/2138152361478484461",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/international/en-direct-attaque-americaine-a-cuba-donald-trump-qualifie-dextremement-bonnes-les-discussions-avec-le-gouvernement-cubain-1265671",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 900,
+      "aliases": [
+        900
+      ],
+      "source_count": 2,
+      "story": 885,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-30 07:29",
+          "url": "https://x.com/CNEWS/status/2138160619396255968",
+          "photo": "https://pbs.twimg.com/media/HaxFvQ0XAAASkJ5.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.cnews.fr/monde/2026-12-30/frappes-americaines-contre-cuba-donald-trump-qualifie-dextremement-bonnes-les",
+          "media": "cnews.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
     },
     {
       "number": 778,
@@ -2472,24 +2523,6 @@
       "articles": []
     },
     {
-      "number": 879,
-      "aliases": [
-        879
-      ],
-      "source_count": 1,
-      "story": 879,
-      "posts": [
-        {
-          "account": "Le Parisien | politique",
-          "published_at": "2026-12-30 06:41",
-          "url": "https://x.com/leparisien_pol/status/2138148374595477810",
-          "photo": "https://pbs.twimg.com/media/Haw6nMCWoAA5OJL.jpg",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
       "number": 880,
       "aliases": [
         880
@@ -2565,31 +2598,6 @@
         }
       ],
       "articles": []
-    },
-    {
-      "number": 885,
-      "aliases": [
-        885
-      ],
-      "source_count": 1,
-      "story": 885,
-      "posts": [
-        {
-          "account": "Europe 1",
-          "published_at": "2026-12-30 06:57",
-          "url": "https://x.com/Europe1/status/2138152361478484461",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.europe1.fr/international/en-direct-attaque-americaine-a-cuba-donald-trump-qualifie-dextremement-bonnes-les-discussions-avec-le-gouvernement-cubain-1265671",
-          "media": "europe1.fr",
-          "title": "",
-          "description": "",
-          "published_at": null
-        }
-      ]
     },
     {
       "number": 887,
@@ -2682,6 +2690,349 @@
           "published_at": "2026-12-30 07:01",
           "url": "https://x.com/Europe1/status/2138153561842384915",
           "photo": "https://pbs.twimg.com/media/Haw_UgOWcAELPvI.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 879,
+      "aliases": [
+        879,
+        53
+      ],
+      "source_count": 1,
+      "story": 879,
+      "posts": [
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2026-12-30 06:41",
+          "url": "https://x.com/leparisien_pol/status/2138148374595477810",
+          "photo": "https://pbs.twimg.com/media/Haw6nMCWoAA5OJL.jpg",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-30 07:10",
+          "url": "https://x.com/le_Parisien/status/2138155806684303596",
+          "photo": "https://pbs.twimg.com/media/HaxBXmWWYAA5hYo.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 55,
+      "aliases": [
+        55
+      ],
+      "source_count": 1,
+      "story": 55,
+      "posts": [
+        {
+          "account": "Sud Radio",
+          "published_at": "2026-12-30 07:13",
+          "url": "https://x.com/SudRadio/status/2138156604579332350",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 56,
+      "aliases": [
+        56
+      ],
+      "source_count": 1,
+      "story": 56,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-30 07:14",
+          "url": "https://x.com/CNEWS/status/2138156824440226161",
+          "photo": "https://pbs.twimg.com/media/HaxCSZ-XAAAJFjw.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.cnews.fr/monde/2026-12-30/cafe-chocolat-cuir-ce-qui-va-changer-en-europe-partir-de-ce-mercredi-1979905",
+          "media": "CNEWS",
+          "title": "Café, chocolat, cuir… Ce qui va changer en Europe à partir de ce mercredi",
+          "description": "Adopté en 2023 puis repoussé à deux reprises, le règlement européen contre la déforestation importée va finalement s’appliquer dès le 30 décembre. Mais qu’est-ce que",
+          "published_at": "2026-12-30T06:16:16+01:00"
+        }
+      ]
+    },
+    {
+      "number": 57,
+      "aliases": [
+        57
+      ],
+      "source_count": 1,
+      "story": 57,
+      "posts": [
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2026-12-30 07:14",
+          "url": "https://x.com/leparisien_pol/status/2138156831939629408",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 58,
+      "aliases": [
+        58
+      ],
+      "source_count": 1,
+      "story": 58,
+      "posts": [
+        {
+          "account": "Le JDD",
+          "published_at": "2026-12-30 07:17",
+          "url": "https://x.com/leJDD/status/2138157394869788965",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.lejdd.fr/culture/john-turturro-a-laffiche-du-polar-the-last-pickpocket-in-new-york-jai-execute-un-numero-dequilibriste-192390",
+          "media": "lejdd.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 59,
+      "aliases": [
+        59
+      ],
+      "source_count": 1,
+      "story": 59,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-30 07:17",
+          "url": "https://x.com/Europe1/status/2138157405858935105",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/politique/budget-2027-le-conseil-constitutionnel-se-prononce-mercredi-apres-onze-recours-1265683",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 60,
+      "aliases": [
+        60
+      ],
+      "source_count": 1,
+      "story": 60,
+      "posts": [
+        {
+          "account": "Le Point",
+          "published_at": "2026-12-30 07:18",
+          "url": "https://x.com/LePoint/status/2138157709585166847",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 61,
+      "aliases": [
+        61
+      ],
+      "source_count": 1,
+      "story": 61,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-30 07:18",
+          "url": "https://x.com/Europe1/status/2138157821065646405",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 894,
+      "aliases": [
+        894
+      ],
+      "source_count": 1,
+      "story": 61,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-30 07:24",
+          "url": "https://x.com/Europe1/status/2138159284969988277",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 62,
+      "aliases": [
+        62
+      ],
+      "source_count": 1,
+      "story": 62,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-30 07:19",
+          "url": "https://x.com/CNEWS/status/2138157926871191776",
+          "photo": "https://pbs.twimg.com/media/HaxDSl5WgAAuoqt.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.cnews.fr/france/2026-12-30/violences-menees-par-des-gens-du-voyages-dans-le-morbihan-le-juge-des-enfants",
+          "media": "CNEWS",
+          "title": "Violences menées par des gens du voyages dans le Morbihan : le juge des enfants reçoit l'enfant placé et ses parents ce mercredi",
+          "description": "La situation du garçon sera examinée ce mercredi par le juge des enfants.",
+          "published_at": "2026-12-30T06:23:05+01:00"
+        }
+      ]
+    },
+    {
+      "number": 63,
+      "aliases": [
+        63
+      ],
+      "source_count": 1,
+      "story": 63,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-30 07:19",
+          "url": "https://x.com/le_Parisien/status/2138158101908037871",
+          "photo": "https://pbs.twimg.com/media/HaxDdWgXMAACSB6.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 892,
+      "aliases": [
+        892
+      ],
+      "source_count": 1,
+      "story": 892,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-30 07:20",
+          "url": "https://x.com/CNEWS/status/2138158161819300282",
+          "photo": "https://pbs.twimg.com/media/HaxDgAXWUAAOEZC.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.cnews.fr/monde/2026-12-30/20-ans-apres-la-pendaison-de-saddam-hussein-ou-en-est-lirak-1980607",
+          "media": "cnews.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 895,
+      "aliases": [
+        895
+      ],
+      "source_count": 1,
+      "story": 895,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-30 07:25",
+          "url": "https://x.com/Europe1/status/2138159425927995670",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 897,
+      "aliases": [
+        897
+      ],
+      "source_count": 1,
+      "story": 897,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-30 07:25",
+          "url": "https://x.com/le_Parisien/status/2138159558715474149",
+          "photo": "https://pbs.twimg.com/media/HaxEyPyWEAE2JxN.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 898,
+      "aliases": [
+        898
+      ],
+      "source_count": 1,
+      "story": 898,
+      "posts": [
+        {
+          "account": "Sud Radio",
+          "published_at": "2026-12-30 07:28",
+          "url": "https://x.com/SudRadio/status/2138160397391663203",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 899,
+      "aliases": [
+        899
+      ],
+      "source_count": 1,
+      "story": 899,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-30 07:29",
+          "url": "https://x.com/Europe1/status/2138160484905845011",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 901,
+      "aliases": [
+        901
+      ],
+      "source_count": 1,
+      "story": 901,
+      "posts": [
+        {
+          "account": "Le Figaro",
+          "published_at": "2026-12-30 07:30",
+          "url": "https://x.com/Le_Figaro/status/2138160783758688369",
           "role": "publication"
         }
       ],
@@ -3498,6 +3849,48 @@
         }
       ],
       "articles": []
+    },
+    {
+      "number": 54,
+      "aliases": [
+        54
+      ],
+      "source_count": 1,
+      "story": 54,
+      "posts": [
+        {
+          "account": "Étienne Chouard",
+          "published_at": "2026-12-30 07:12",
+          "url": "https://x.com/Etienne_Chouard/status/2138156242753482825",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 893,
+      "aliases": [
+        893
+      ],
+      "source_count": 1,
+      "story": 893,
+      "posts": [
+        {
+          "account": "LCP",
+          "published_at": "2026-12-30 07:20",
+          "url": "https://x.com/LCP/status/2138158177212309942",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://lcp.fr/actualites/le-site-internet-de-l-assemblee-nationale-victime-d-une-cyberattaque-447444",
+          "media": "LCP - Assemblée Nationale",
+          "title": "Le site Internet de l’Assemblée nationale victime d’une cyberattaque | LCP - Assemblée nationale",
+          "description": "Le site de l'Assemblée nationale a été la cible d’une cyberattaque dans la nuit de ce mercredi 30 décembre, détournant son site et le rendant inaccessible. L’auteur présumé serait le pirate ayant revendiqué le récent vol de données du cadastre.",
+          "published_at": "2026-12-30T07:00:17+01:00"
+        }
+      ]
     }
   ]
 }
