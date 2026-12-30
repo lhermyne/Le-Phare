@@ -1,13 +1,13 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2026-12-30T02:31:01.741Z",
+  "updated_at": "2026-12-30T03:01:01.663Z",
   "window_hours": 24,
-  "window_start": "2026-12-29T02:31:01.741Z",
+  "window_start": "2026-12-29T03:01:01.663Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": true,
   "possible_gaps": [],
-  "count": 1227,
+  "count": 1226,
   "tweets": [
     {
       "number": 28,
@@ -17280,20 +17280,6 @@
       "quoted_text": null,
       "lang": "en",
       "url": "https://x.com/LeSommierRgis/status/2137746025645297842"
-    },
-    {
-      "number": 30,
-      "id": "2137742584386834687",
-      "created_at": "2026-12-29T02:48:44.000Z",
-      "author": "le_Parisien",
-      "author_name": "Le Parisien",
-      "type": "tweet",
-      "text": "Mécontent du financement provenant de l’État, l’enseignement catholique saisit la justice\n➡️ https://l.leparisien.fr/43HF",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/le_Parisien/status/2137742584386834687"
     }
   ],
   "links": {
@@ -17309,13 +17295,13 @@
       }
     },
     "https://l.leparisien.fr/aChu": {
-      "attempts": 2,
-      "done": false,
+      "attempts": 3,
+      "done": true,
       "article": null
     },
     "https://l.leparisien.fr/Ggmh": {
-      "attempts": 2,
-      "done": false,
+      "attempts": 3,
+      "done": true,
       "article": null
     },
     "https://l.leparisien.fr/Xoal": {
@@ -22743,11 +22729,6 @@
       "article": null
     },
     "https://l.leparisien.fr/43HF": {
-      "attempts": 3,
-      "done": true,
-      "article": null
-    },
-    "https://l.lepoint.fr/73g": {
       "attempts": 3,
       "done": true,
       "article": null
