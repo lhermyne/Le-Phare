@@ -6,7 +6,7 @@ Lis uniquement `data/a-lire.txt` pour le fil. Reprends sa date et son édition (
 
 Une fiche par événement. Privilégie les faits majeurs même isolés et les reprises par des comptes distincts. Une dépêche relayée reste une seule origine. Priorité à la politique française, aux institutions, à la souveraineté, à la sécurité, aux libertés et aux grands faits internationaux. Angle conservateur et souverainiste, ton factuel, sans signature ni avis personnel. Titres explicites. Attribue les déclarations, respecte la présomption d’innocence et précise les incertitudes utiles dans le récit, sans avertissement final systématique.
 
-Repères souples, sans répétition ni remplissage. Résumé autonome de 60 à 80 mots. Détails facultatifs de 30 à 120 mots supplémentaires au total. Complément du matin limité aux nouveautés ou corrections, jusqu’à 120 mots par sujet. Page entière, veille comprise, à 220 mots/min : 8 à 16 min visibles, 32 min maximum avec détails. Préserve les faits importants même très courts.
+Repères souples, sans répétition ni remplissage. Résumé autonome de 60 à 80 mots. Détails souhaitable de 30 à 120 mots supplémentaires au total. Complément du matin limité aux nouveautés ou corrections, jusqu’à 120 mots par sujet. Page entière, veille comprise, à 220 mots/min : 8 à 16 min visibles, 32 min maximum avec détails. Préserve les faits importants même très courts.
 
 ## Rubriques
 
