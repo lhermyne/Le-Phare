@@ -3,9 +3,9 @@
   "edition": 8,
   "period_start": "2026-12-30T19:00:00.000Z",
   "period_end": "2026-12-31T07:00:00.000Z",
-  "generated_at": "2026-12-30T23:01:01.655Z",
-  "coverage": "Publications non couvertes du 31/12 de 00 h 01 à 08 h 00.",
-  "post_count": 204,
+  "generated_at": "2026-12-30T23:31:01.672Z",
+  "coverage": "Publications non couvertes du 31/12 de 00 h 31 à 08 h 00.",
+  "post_count": 212,
   "entries": [
     {
       "number": 1207,
@@ -101,6 +101,70 @@
       ]
     },
     {
+      "number": 1199,
+      "aliases": [
+        1199,
+        806
+      ],
+      "source_count": 3,
+      "story": 1199,
+      "posts": [
+        {
+          "account": "LCP",
+          "published_at": "2026-12-30 21:17",
+          "url": "https://x.com/LCP/status/2138368777767334270",
+          "role": "publication"
+        },
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-30 21:32",
+          "url": "https://x.com/Europe1/status/2138372562753130950",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/police-justice/garantie-emeutes-lex-prefet-de-police-de-paris-didier-lallement-nomme-expert-1266232",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        },
+        {
+          "url": "https://lcp.fr/actualites/garantie-emeutes-l-ex-prefet-didier-lallement-nomme-membre-de-la-commission-dediee",
+          "media": "LCP - Assemblée Nationale",
+          "title": "\"Garantie émeutes\": l'ex-préfet Didier Lallement nommé membre de la commission dédiée | LCP - Assemblée nationale",
+          "description": "L'ancien préfet Didier Lallement \"est nommé au sein de la commission de qualification des émeutes, en qualité d'expert en matière de sécurité publique\", indique un arrêté paru ce mercredi au Journal officiel.",
+          "published_at": "2026-12-30T18:40:13+01:00"
+        }
+      ]
+    },
+    {
+      "number": 871,
+      "aliases": [
+        871
+      ],
+      "source_count": 3,
+      "story": 1199,
+      "posts": [
+        {
+          "account": "Fdesouche.com",
+          "published_at": "2026-12-31 00:18",
+          "url": "https://x.com/F_Desouche/status/2138414478244839659",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.fdesouche.com/2026/12/30/taxe-emeutes-lex-prefet-de-police-de-paris-didier-lallement-nomme-expert/",
+          "media": "Fdesouche",
+          "title": "Taxe émeutes. L’ex-préfet de police de Paris Didier Lallement nommé expert",
+          "description": "Accès direct au MP4 · 24 s Didier Lallement a été préfet de police de Paris de mars 2019 à juillet 2022, une période durant laquelle il a été très…",
+          "published_at": "2026-12-30T20:59:28+00:00"
+        }
+      ]
+    },
+    {
       "number": 1190,
       "aliases": [
         768,
@@ -166,45 +230,6 @@
           "title": "Communauté des gens du voyage dans le Morbihan : le tribunal ordonne le placement de l'enfant présumé violenté chez sa tante",
           "description": "La situation du garçon sera examinée ce mercredi par le juge des enfants.",
           "published_at": "2026-12-30T20:32:57+01:00"
-        }
-      ]
-    },
-    {
-      "number": 1199,
-      "aliases": [
-        1199,
-        806
-      ],
-      "source_count": 2,
-      "story": 1199,
-      "posts": [
-        {
-          "account": "LCP",
-          "published_at": "2026-12-30 21:17",
-          "url": "https://x.com/LCP/status/2138368777767334270",
-          "role": "publication"
-        },
-        {
-          "account": "Europe 1",
-          "published_at": "2026-12-30 21:32",
-          "url": "https://x.com/Europe1/status/2138372562753130950",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.europe1.fr/police-justice/garantie-emeutes-lex-prefet-de-police-de-paris-didier-lallement-nomme-expert-1266232",
-          "media": "europe1.fr",
-          "title": "",
-          "description": "",
-          "published_at": null
-        },
-        {
-          "url": "https://lcp.fr/actualites/garantie-emeutes-l-ex-prefet-didier-lallement-nomme-membre-de-la-commission-dediee",
-          "media": "LCP - Assemblée Nationale",
-          "title": "\"Garantie émeutes\": l'ex-préfet Didier Lallement nommé membre de la commission dédiée | LCP - Assemblée nationale",
-          "description": "L'ancien préfet Didier Lallement \"est nommé au sein de la commission de qualification des émeutes, en qualité d'expert en matière de sécurité publique\", indique un arrêté paru ce mercredi au Journal officiel.",
-          "published_at": "2026-12-30T18:40:13+01:00"
         }
       ]
     },
@@ -2589,6 +2614,12 @@
           "url": "https://x.com/TribunePop23/status/2138400831145922869",
           "photo": "https://pbs.twimg.com/media/Ha0gN5RXsAAJVrh.jpg",
           "role": "relais"
+        },
+        {
+          "account": "Tribune Populaire🌐",
+          "published_at": "2026-12-31 00:06",
+          "url": "https://x.com/TribunePop23/status/2138411422254309736",
+          "role": "relais"
         }
       ],
       "articles": []
@@ -2845,24 +2876,6 @@
       ]
     },
     {
-      "number": 1359,
-      "aliases": [
-        1359
-      ],
-      "source_count": 1,
-      "story": 1359,
-      "posts": [
-        {
-          "account": "Le Parisien",
-          "published_at": "2026-12-30 23:52",
-          "url": "https://x.com/le_Parisien/status/2138407949647118845",
-          "photo": "https://pbs.twimg.com/media/Ha0msYmWoAAJTuZ.jpg",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
       "number": 1362,
       "aliases": [
         1362
@@ -2875,6 +2888,126 @@
           "published_at": "2026-12-31 00:00",
           "url": "https://x.com/Le_Figaro/status/2138409945444094007",
           "photo": "https://pbs.twimg.com/media/Ha0ogcdXYAAevY5.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 2,
+      "aliases": [
+        2
+      ],
+      "source_count": 1,
+      "story": 2,
+      "posts": [
+        {
+          "account": "Alain Weber",
+          "published_at": "2026-12-31 00:04",
+          "url": "https://x.com/alainpaulweber/status/2138410912482468161",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 868,
+      "aliases": [
+        868
+      ],
+      "source_count": 1,
+      "story": 868,
+      "posts": [
+        {
+          "account": "Pierre Sautarel",
+          "published_at": "2026-12-31 00:05",
+          "url": "https://x.com/FrDesouche/status/2138411218440515979",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1359,
+      "aliases": [
+        1359,
+        869
+      ],
+      "source_count": 1,
+      "story": 1359,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-30 23:52",
+          "url": "https://x.com/le_Parisien/status/2138407949647118845",
+          "photo": "https://pbs.twimg.com/media/Ha0msYmWoAAJTuZ.jpg",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2026-12-31 00:06",
+          "url": "https://x.com/leparisien_pol/status/2138411383826051498",
+          "photo": "https://pbs.twimg.com/media/Ha0p0TiWkAIDWNk.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 870,
+      "aliases": [
+        870
+      ],
+      "source_count": 1,
+      "story": 870,
+      "posts": [
+        {
+          "account": "Tribune Populaire🌐",
+          "published_at": "2026-12-31 00:06",
+          "url": "https://x.com/TribunePop23/status/2138411422254309736",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 872,
+      "aliases": [
+        872
+      ],
+      "source_count": 1,
+      "story": 872,
+      "posts": [
+        {
+          "account": "Tribune Populaire🌐",
+          "published_at": "2026-12-31 00:21",
+          "url": "https://x.com/TribunePop23/status/2138415320846991870",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.independent.co.uk/news/children-greece-australia-athens-meta-b3109900.html",
+          "media": "The Independent",
+          "title": "Social media ban for children under 15 goes into effect in Greece on New Year's Day",
+          "description": "A ban on social media accounts for children under 15 goes into effect in Greece on Jan. 1",
+          "published_at": "2026-12-30T05:00:06.000Z"
+        }
+      ]
+    },
+    {
+      "number": 1363,
+      "aliases": [
+        1363
+      ],
+      "source_count": 1,
+      "story": 1363,
+      "posts": [
+        {
+          "account": "Le Point",
+          "published_at": "2026-12-31 00:23",
+          "url": "https://x.com/LePoint/status/2138415758384242892",
+          "photo": "https://pbs.twimg.com/media/Ha0ty3bWIAAFem9.jpg",
           "role": "publication"
         }
       ],
@@ -3830,6 +3963,24 @@
           "published_at": "2026-12-30 23:57",
           "url": "https://x.com/french_report78/status/2138409250770637075",
           "photo": "https://pbs.twimg.com/media/Ha0n4KMXwAAZuUz.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1364,
+      "aliases": [
+        1364
+      ],
+      "source_count": 1,
+      "story": 1364,
+      "posts": [
+        {
+          "account": "French Report",
+          "published_at": "2026-12-31 00:29",
+          "url": "https://x.com/french_report78/status/2138417147927810234",
+          "photo": "https://pbs.twimg.com/media/Ha0vD6BXgAAHno8.jpg",
           "role": "publication"
         }
       ],
