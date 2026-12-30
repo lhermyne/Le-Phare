@@ -3,9 +3,9 @@
   "edition": 20,
   "period_start": "2026-12-29T19:00:00.000Z",
   "period_end": "2026-12-30T19:00:00.000Z",
-  "generated_at": "2026-12-30T13:31:01.669Z",
-  "coverage": "Publications non couvertes du 30/12 de 14 h 31 à 20 h 00.",
-  "post_count": 823,
+  "generated_at": "2026-12-30T14:01:01.651Z",
+  "coverage": "Publications non couvertes du 30/12 de 15 h 01 à 20 h 00.",
+  "post_count": 847,
   "entries": [
     {
       "number": 855,
@@ -2047,6 +2047,42 @@
       ]
     },
     {
+      "number": 1289,
+      "aliases": [
+        1289
+      ],
+      "source_count": 2,
+      "story": 1289,
+      "posts": [
+        {
+          "account": "Le Figaro",
+          "published_at": "2026-12-30 10:30",
+          "url": "https://x.com/Le_Figaro/status/2138206080660353127",
+          "photo": "https://pbs.twimg.com/media/HaxvF1mXIAAGeBZ.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 428,
+      "aliases": [
+        428
+      ],
+      "source_count": 2,
+      "story": 1289,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-30 14:42",
+          "url": "https://x.com/le_Parisien/status/2138269622822715474",
+          "photo": "https://pbs.twimg.com/media/Hayo4nCWoAA37mw.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
       "number": 225,
       "aliases": [
         225
@@ -3120,24 +3156,6 @@
           "published_at": null
         }
       ]
-    },
-    {
-      "number": 824,
-      "aliases": [
-        824
-      ],
-      "source_count": 1,
-      "story": 824,
-      "posts": [
-        {
-          "account": "Le Point",
-          "published_at": "2026-12-29 21:45",
-          "url": "https://x.com/LePoint/status/2138013631782801817",
-          "photo": "https://pbs.twimg.com/media/HavAD_0XcAAnAtk.jpg",
-          "role": "publication"
-        }
-      ],
-      "articles": []
     },
     {
       "number": 825,
@@ -7549,24 +7567,6 @@
       "articles": []
     },
     {
-      "number": 1289,
-      "aliases": [
-        1289
-      ],
-      "source_count": 1,
-      "story": 1289,
-      "posts": [
-        {
-          "account": "Le Figaro",
-          "published_at": "2026-12-30 10:30",
-          "url": "https://x.com/Le_Figaro/status/2138206080660353127",
-          "photo": "https://pbs.twimg.com/media/HaxvF1mXIAAGeBZ.jpg",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
       "number": 209,
       "aliases": [
         209
@@ -11311,6 +11311,316 @@
       "articles": []
     },
     {
+      "number": 424,
+      "aliases": [
+        824,
+        424
+      ],
+      "source_count": 1,
+      "story": 424,
+      "posts": [
+        {
+          "account": "Le Point",
+          "published_at": "2026-12-29 21:45",
+          "url": "https://x.com/LePoint/status/2138013631782801817",
+          "photo": "https://pbs.twimg.com/media/HavAD_0XcAAnAtk.jpg",
+          "role": "publication"
+        },
+        {
+          "account": "Le Point",
+          "published_at": "2026-12-30 14:32",
+          "url": "https://x.com/LePoint/status/2138267075114414350",
+          "photo": "https://pbs.twimg.com/media/HaymkWOW4AAAzaI.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 425,
+      "aliases": [
+        425
+      ],
+      "source_count": 1,
+      "story": 425,
+      "posts": [
+        {
+          "account": "Le Point",
+          "published_at": "2026-12-30 14:35",
+          "url": "https://x.com/LePoint/status/2138267714888114309",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 426,
+      "aliases": [
+        426,
+        427
+      ],
+      "source_count": 1,
+      "story": 426,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-30 14:38",
+          "url": "https://x.com/le_Parisien/status/2138268504570695731",
+          "photo": "https://pbs.twimg.com/media/Hayn3mZWsAAs85B.jpg",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2026-12-30 14:39",
+          "url": "https://x.com/leparisien_pol/status/2138268756300185932",
+          "photo": "https://pbs.twimg.com/media/HayoGH8WQAAF9yr.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 429,
+      "aliases": [
+        429
+      ],
+      "source_count": 1,
+      "story": 429,
+      "posts": [
+        {
+          "account": "ASLA",
+          "published_at": "2026-12-30 14:43",
+          "url": "https://x.com/ASLA_asso/status/2138269677402886172",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 430,
+      "aliases": [
+        430
+      ],
+      "source_count": 1,
+      "story": 430,
+      "posts": [
+        {
+          "account": "Alain Weber",
+          "published_at": "2026-12-30 14:45",
+          "url": "https://x.com/alainpaulweber/status/2138270172246835620",
+          "photo": "https://pbs.twimg.com/media/HaypYyVXwAE1REq.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 431,
+      "aliases": [
+        431
+      ],
+      "source_count": 1,
+      "story": 431,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-30 14:47",
+          "url": "https://x.com/CNEWS/status/2138270665127911751",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 432,
+      "aliases": [
+        432
+      ],
+      "source_count": 1,
+      "story": 432,
+      "posts": [
+        {
+          "account": "Le JDD",
+          "published_at": "2026-12-30 14:48",
+          "url": "https://x.com/leJDD/status/2138271052669091856",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.lejdd.fr/International/cuba-linepuisable-complaisance-de-la-gauche-pour-un-regime-de-terreur-192534",
+          "media": "lejdd.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 433,
+      "aliases": [
+        433
+      ],
+      "source_count": 1,
+      "story": 433,
+      "posts": [
+        {
+          "account": "Jean MESSIHA",
+          "published_at": "2026-12-30 14:48",
+          "url": "https://x.com/JeanMessiha/status/2138271051003932805",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 435,
+      "aliases": [
+        435
+      ],
+      "source_count": 1,
+      "story": 435,
+      "posts": [
+        {
+          "account": "Le Point",
+          "published_at": "2026-12-30 14:51",
+          "url": "https://x.com/LePoint/status/2138271727297638443",
+          "photo": "https://pbs.twimg.com/media/HayqzKfXQAAoWSU.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 436,
+      "aliases": [
+        436
+      ],
+      "source_count": 1,
+      "story": 436,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-30 14:53",
+          "url": "https://x.com/le_Parisien/status/2138272168827912511",
+          "photo": "https://pbs.twimg.com/media/HayrM3eWYAAE2Ot.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 437,
+      "aliases": [
+        437
+      ],
+      "source_count": 1,
+      "story": 437,
+      "posts": [
+        {
+          "account": "Pierre Sautarel",
+          "published_at": "2026-12-30 14:53",
+          "url": "https://x.com/FrDesouche/status/2138272276072329602",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 442,
+      "aliases": [
+        442
+      ],
+      "source_count": 1,
+      "story": 442,
+      "posts": [
+        {
+          "account": "Fdesouche.com",
+          "published_at": "2026-12-30 14:59",
+          "url": "https://x.com/F_Desouche/status/2138273697190367444",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.fdesouche.com/2026/12/30/cinema-16-films-francais-ont-depasse-le-million-dentrees-en-2026-contre-six-en/",
+          "media": "Fdesouche",
+          "title": "Cinéma – 16 films français ont dépassé le million d’entrées en 2026, contre six en 2025",
+          "description": "Selon le président du CNC, les films français représentent plus de 40 % des entrées en salle cette année.",
+          "published_at": "2026-12-30T08:21:05+00:00"
+        }
+      ]
+    },
+    {
+      "number": 443,
+      "aliases": [
+        443
+      ],
+      "source_count": 1,
+      "story": 443,
+      "posts": [
+        {
+          "account": "Le Point",
+          "published_at": "2026-12-30 14:59",
+          "url": "https://x.com/LePoint/status/2138273791348441482",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 444,
+      "aliases": [
+        444
+      ],
+      "source_count": 1,
+      "story": 444,
+      "posts": [
+        {
+          "account": "Une Bonne Droite 🥊",
+          "published_at": "2026-12-30 14:59",
+          "url": "https://x.com/BonneDroite/status/2138273841902174559",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1073,
+      "aliases": [
+        1073
+      ],
+      "source_count": 1,
+      "story": 1073,
+      "posts": [
+        {
+          "account": "ThinkerView",
+          "published_at": "2026-12-30 15:00",
+          "url": "https://x.com/Thinker_View/status/2138274037986189800",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1074,
+      "aliases": [
+        1074
+      ],
+      "source_count": 1,
+      "story": 1074,
+      "posts": [
+        {
+          "account": "Le Figaro",
+          "published_at": "2026-12-30 15:00",
+          "url": "https://x.com/Le_Figaro/status/2138274085750943942",
+          "photo": "https://pbs.twimg.com/media/Hays8YcXIAAUrsf.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
       "number": 772,
       "aliases": [
         772
@@ -14357,23 +14667,6 @@
       "articles": []
     },
     {
-      "number": 368,
-      "aliases": [
-        368
-      ],
-      "source_count": 1,
-      "story": 368,
-      "posts": [
-        {
-          "account": "Régis Le Sommier",
-          "published_at": "2026-12-30 13:20",
-          "url": "https://x.com/LeSommierRgis/status/2138248886502207977",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
       "number": 370,
       "aliases": [
         370
@@ -14386,6 +14679,30 @@
           "published_at": "2026-12-30 13:21",
           "url": "https://x.com/LEXPRESS/status/2138249007457546588",
           "photo": "https://pbs.twimg.com/media/HayWIlaWwAAAtFV.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 368,
+      "aliases": [
+        368,
+        423
+      ],
+      "source_count": 1,
+      "story": 368,
+      "posts": [
+        {
+          "account": "Régis Le Sommier",
+          "published_at": "2026-12-30 13:20",
+          "url": "https://x.com/LeSommierRgis/status/2138248886502207977",
+          "role": "publication"
+        },
+        {
+          "account": "Régis Le Sommier",
+          "published_at": "2026-12-30 13:22",
+          "url": "https://x.com/LeSommierRgis/status/2138249408198361221",
           "role": "publication"
         }
       ],
@@ -14740,6 +15057,75 @@
           "published_at": "2026-12-30 14:28",
           "url": "https://x.com/clement_mci/status/2138265877933879320",
           "photo": "https://pbs.twimg.com/media/HaylMHYW4AA3541.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 434,
+      "aliases": [
+        434
+      ],
+      "source_count": 1,
+      "story": 434,
+      "posts": [
+        {
+          "account": "Damien Rieu",
+          "published_at": "2026-12-30 14:50",
+          "url": "https://x.com/DamienRieu/status/2138271552646860878",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 438,
+      "aliases": [
+        438
+      ],
+      "source_count": 1,
+      "story": 438,
+      "posts": [
+        {
+          "account": "Agence France-Presse",
+          "published_at": "2026-12-30 14:54",
+          "url": "https://x.com/afpfr/status/2138272463666487359",
+          "photo": "https://pbs.twimg.com/media/HayreYtWQAEhPV5.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 440,
+      "aliases": [
+        440
+      ],
+      "source_count": 1,
+      "story": 440,
+      "posts": [
+        {
+          "account": "Daniel Conversano",
+          "published_at": "2026-12-30 14:57",
+          "url": "https://x.com/D_Conversano/status/2138273314460041701",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 441,
+      "aliases": [
+        441
+      ],
+      "source_count": 1,
+      "story": 441,
+      "posts": [
+        {
+          "account": "Jon De Lorraine",
+          "published_at": "2026-12-30 14:58",
+          "url": "https://x.com/jon_delorraine/status/2138273517564985373",
           "role": "publication"
         }
       ],
