@@ -3,9 +3,9 @@
   "edition": 8,
   "period_start": "2026-12-29T19:00:00.000Z",
   "period_end": "2026-12-30T07:00:00.000Z",
-  "generated_at": "2026-12-30T02:01:01.720Z",
-  "coverage": "Publications non couvertes du 30/12 de 03 h 01 à 08 h 00.",
-  "post_count": 153,
+  "generated_at": "2026-12-30T02:31:01.741Z",
+  "coverage": "Publications non couvertes du 30/12 de 03 h 31 à 08 h 00.",
+  "post_count": 155,
   "entries": [
     {
       "number": 798,
@@ -2076,6 +2076,31 @@
       "articles": []
     },
     {
+      "number": 28,
+      "aliases": [
+        28
+      ],
+      "source_count": 1,
+      "story": 28,
+      "posts": [
+        {
+          "account": "Alain Weber",
+          "published_at": "2026-12-30 03:24",
+          "url": "https://x.com/alainpaulweber/status/2138098936313516241",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.jpost.com/international/internationalrussia-ukraine-war/article-919548",
+          "media": "The Jerusalem Post | JPost.com",
+          "title": "Ukraine supplies al-Qaeda-linked rebels in Mali with drones, training | The Jerusalem Post",
+          "description": "Ukraine has been aiding anti-government militias in northern Mali since at least 2024, when Mali cut ties with the country following a devastating ambush enabled by Ukrainian intelligence.",
+          "published_at": null
+        }
+      ]
+    },
+    {
       "number": 772,
       "aliases": [
         772
@@ -2597,6 +2622,23 @@
           "account": "Les Patriotes",
           "published_at": "2026-12-29 22:55",
           "url": "https://x.com/_LesPatriotes/status/2138031216389415057",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 27,
+      "aliases": [
+        27
+      ],
+      "source_count": 1,
+      "story": 27,
+      "posts": [
+        {
+          "account": "French Report",
+          "published_at": "2026-12-29 23:09",
+          "url": "https://x.com/french_report78/status/2138034733733048515",
           "role": "publication"
         }
       ],

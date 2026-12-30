@@ -1,14 +1,28 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2026-12-30T02:01:01.720Z",
+  "updated_at": "2026-12-30T02:31:01.741Z",
   "window_hours": 24,
-  "window_start": "2026-12-29T02:01:01.720Z",
+  "window_start": "2026-12-29T02:31:01.741Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": true,
   "possible_gaps": [],
-  "count": 1226,
+  "count": 1227,
   "tweets": [
+    {
+      "number": 28,
+      "id": "2138098936313516241",
+      "created_at": "2026-12-30T02:24:45.000Z",
+      "author": "alainpaulweber",
+      "author_name": "Alain Weber",
+      "type": "quote",
+      "text": "En tant que \"sponsor\" contraint de l’armée ukrainienne, je me sens tout de même un tantinet cocu !\n\nC’est totalement surréaliste et c’est documenté !",
+      "retweeted_author": null,
+      "quoted_author": "Jerusalem_Post",
+      "quoted_text": "Ukraine has been supplying drones and training al-Qaeda-linked rebels in Mali.\nhttps://www.jpost.com/international/internationalrussia-ukraine-war/article-919548",
+      "lang": "fr",
+      "url": "https://x.com/alainpaulweber/status/2138098936313516241"
+    },
     {
       "number": 26,
       "id": "2138090125213200496",
@@ -620,6 +634,20 @@
       "quoted_text": null,
       "lang": "fr",
       "url": "https://x.com/CNEWS/status/2138036780758639051"
+    },
+    {
+      "number": 27,
+      "id": "2138034733733048515",
+      "created_at": "2026-12-29T22:09:37.000Z",
+      "author": "french_report78",
+      "author_name": "French Report",
+      "type": "quote",
+      "text": "La France entière est en open source.",
+      "retweeted_author": null,
+      "quoted_author": "seblatombe",
+      "quoted_text": "🚨 Piratage du fisc : la cyberattaque contre le cadastre français pourrait être bien plus grave qu’annoncé, de nouveaux éléments obtenus par @FrenchBreaches font état de 35,3 MILLIONS d’identifiants de propriétaires particuliers potentiellement compromis, de 1,75 MILLION",
+      "lang": "fr",
+      "url": "https://x.com/french_report78/status/2138034733733048515"
     },
     {
       "number": 862,
@@ -17266,30 +17294,27 @@
       "quoted_text": null,
       "lang": "fr",
       "url": "https://x.com/le_Parisien/status/2137742584386834687"
-    },
-    {
-      "number": 29,
-      "id": "2137735668914868376",
-      "created_at": "2026-12-29T02:21:15.000Z",
-      "author": "LePoint",
-      "author_name": "Le Point",
-      "type": "tweet",
-      "text": "Qualifiée de hors norme par les acteurs du vignoble, la vendange 2026, commencée mi-août, s’annonce remarquable à plus d’un titre.\n\nPar @Dupont_LePoint\n➡️ https://l.lepoint.fr/73g",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/LePoint/status/2137735668914868376"
     }
   ],
   "links": {
-    "https://l.leparisien.fr/aChu": {
+    "https://www.jpost.com/international/internationalrussia-ukraine-war/article-919548": {
       "attempts": 1,
+      "done": true,
+      "article": {
+        "url": "https://www.jpost.com/international/internationalrussia-ukraine-war/article-919548",
+        "media": "The Jerusalem Post | JPost.com",
+        "title": "Ukraine supplies al-Qaeda-linked rebels in Mali with drones, training | The Jerusalem Post",
+        "description": "Ukraine has been aiding anti-government militias in northern Mali since at least 2024, when Mali cut ties with the country following a devastating ambush enabled by Ukrainian intelligence.",
+        "published_at": null
+      }
+    },
+    "https://l.leparisien.fr/aChu": {
+      "attempts": 2,
       "done": false,
       "article": null
     },
     "https://l.leparisien.fr/Ggmh": {
-      "attempts": 1,
+      "attempts": 2,
       "done": false,
       "article": null
     },
@@ -21144,17 +21169,6 @@
       "done": true,
       "article": null
     },
-    "https://www.jpost.com/international/internationalrussia-ukraine-war/article-919548": {
-      "attempts": 1,
-      "done": true,
-      "article": {
-        "url": "https://www.jpost.com/international/internationalrussia-ukraine-war/article-919548",
-        "media": "The Jerusalem Post | JPost.com",
-        "title": "Ukraine supplies al-Qaeda-linked rebels in Mali with drones, training | The Jerusalem Post",
-        "description": "Ukraine has been aiding anti-government militias in northern Mali since at least 2024, when Mali cut ties with the country following a devastating ambush enabled by Ukrainian intelligence.",
-        "published_at": null
-      }
-    },
     "https://ow.ly/jvi2106LZEf": {
       "attempts": 1,
       "done": true,
@@ -22734,11 +22748,6 @@
       "article": null
     },
     "https://l.lepoint.fr/73g": {
-      "attempts": 3,
-      "done": true,
-      "article": null
-    },
-    "https://l.leparisien.fr/N0TH": {
       "attempts": 3,
       "done": true,
       "article": null
