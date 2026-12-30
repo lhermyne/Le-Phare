@@ -1,230 +1,106 @@
 {
-  "date": "2026-12-29",
-  "edition": 20,
+  "date": "2026-12-30",
+  "edition": 8,
   "essential": [
     {
-      "ref": "cuba-onu",
-      "text": "Au Conseil de sécurité de l’ONU, Washington justifie ses frappes à Cuba par une menace militaire."
-    },
-    {
-      "ref": "kattoursi-fuite",
-      "text": "Un condamné pour trafic de stupéfiants est recherché après sa libération pour dépassement d’un délai judiciaire."
-    },
-    {
-      "ref": "menconi-cannes",
-      "text": "Joseph Menconi a été tué à Cannes. Le tireur présumé a été interpellé."
-    },
-    {
-      "ref": "vigipirate",
-      "text": "Matignon maintient les niveaux de vigilance jusqu’à la présidentielle, sous réserve d’une évolution de la menace."
-    },
-    {
-      "ref": "joy-valentin",
-      "text": "Le parquet privilégie une mort accidentelle après l’autopsie de la jeune fille retrouvée dans un canal."
+      "ref": "assemblee-cyber",
+      "text": "Les sites de l’Assemblée nationale et des législatives ont été piratés. Aucun vol de données des députés n’est confirmé."
     },
     {
       "ref": "budget-2027",
-      "text": "Le Conseil constitutionnel doit rendre ses décisions sur les budgets de 2027 mercredi."
+      "text": "Le Conseil constitutionnel doit examiner onze saisines sur les budgets de 2027."
     },
     {
-      "ref": "finlande-missile",
-      "text": "Les gardes-frontières russe et finlandais ont reconnu une violation de la frontière aérienne."
+      "ref": "cuba-onu",
+      "text": "Donald Trump affirme que Washington discute avec La Havane. Des ONG signalent des arrestations d’opposants."
     },
     {
-      "ref": "apl-etudiants",
-      "text": "Des étudiants devront choisir entre aide au logement et avantage fiscal familial à la rentrée 2027."
+      "ref": "ukraine-treve-decembre",
+      "text": "Kiev a été visée par des frappes avant la trêve du Nouvel An."
     }
   ],
   "sections": [
     {
-      "id": "international",
-      "topics": [
-        {
-          "id": "cuba-onu",
-          "title": "À l’ONU, Washington défend ses frappes contre Cuba",
-          "summary": "Réuni en urgence mardi à la demande de la Russie et de la Chine, le Conseil de sécurité de l’ONU a débattu des frappes américaines contre Cuba. L’ambassadeur des États-Unis, Mike Waltz, a invoqué une menace militaire croissante pour son pays. Cuba a demandé à l’organisation d’empêcher de nouvelles attaques. Pékin et Moscou ont condamné l’intervention, dont La Havane conteste la justification.",
-          "detail": [
-            "Le président cubain Miguel Díaz-Canel avait exclu de négocier sous la pression. Le secrétaire général de l’ONU a appelé à la retenue et dénoncé une violation du droit international. L’administration américaine affirme avoir visé des équipements militaires. La réalité et l’ampleur de la menace invoquée restent à établir."
-          ],
-          "posts": [
-            58,
-            88,
-            691,
-            709
-          ],
-          "articles": [
-            {
-              "media": "ONU",
-              "title": "Conseil de sécurité sur Cuba (10314e séance)",
-              "url": "https://press.un.org/fr/blog/cs16560"
-            },
-            {
-              "media": "Le Figaro",
-              "title": "Frappes à Cuba : Washington invoque une « menace militaire » pour justifier l’intervention américaine à l’ONU",
-              "url": "https://www.lefigaro.fr/international/frappes-a-cuba-washington-invoque-une-menace-militaire-pour-justifier-l-intervention-americaine-a-l-onu-20261229"
-            },
-            {
-              "media": "Le Parisien",
-              "title": "DIRECT. Frappes américaines à Cuba : le Conseil de sécurité de l’ONU se réunit en urgence",
-              "url": "https://www.leparisien.fr/international/cuba/direct-frappes-americaines-a-cuba-le-conseil-de-securite-de-lonu-se-reunit-en-urgence-ce-mardi-la-chine-condamne-un-usage-arbitraire-de-la-force-29-12-2026-WXR7RLHHWJHL7KA6DVEETE3RUU.php"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "securite",
-      "topics": [
-        {
-          "id": "kattoursi-fuite",
-          "title": "Mouez Kattoursi recherché après sa remise en liberté",
-          "summary": "Mouez Kattoursi, condamné en juillet à douze ans de prison pour trafic de stupéfiants et ayant fait appel, est recherché après avoir manqué à son contrôle judiciaire, selon une source judiciaire citée par l’AFP. Sa détention était devenue illégale après le dépassement du délai laissé à la cour d’appel pour statuer sur sa demande de libération. Un mandat d’arrêt a été délivré.",
-          "detail": [
-            "La demande de mise en liberté avait été déposée le 8 octobre. L’audience s’est tenue le 3 décembre, mais la décision a été rendue le 10, deux jours après l’échéance. L’intéressé ne s’est pas présenté au commissariat le jour de Noël, selon la source judiciaire. Une inspection avait été demandée par le ministère de la Justice."
-          ],
-          "posts": [
-            1047,
-            986,
-            997,
-            530,
-            1125
-          ],
-          "articles": [
-            {
-              "media": "Europe 1",
-              "title": "Le narcotrafiquant Mouez Kattoursi, libéré suite à une erreur des magistrats, a pris la fuite",
-              "url": "https://www.europe1.fr/police-justice/le-narcotrafiquant-mouez-kattoursi-libere-suite-a-une-erreur-des-magistrats-a-pris-la-fuite-1265158"
-            },
-            {
-              "media": "AFP",
-              "title": "French drug trafficker on the run after court blunder",
-              "url": "https://www.afp.com/en/french-drug-trafficker-run-after-court-blunder"
-            }
-          ]
-        },
-        {
-          "id": "menconi-cannes",
-          "title": "Joseph Menconi abattu au volant de sa voiture à Cannes",
-          "summary": "Joseph Menconi, figure du grand banditisme corse âgée de 61 ans, a été tué par balles mardi en fin d’après-midi dans le centre de Cannes, a confirmé le procureur de Grasse. Son passager, Yohan Carta, a été blessé. Le tireur présumé a été interpellé. Les circonstances et le mobile de l’attaque restent à déterminer par les enquêteurs.",
-          "detail": [],
-          "posts": [
-            684,
-            1147,
-            700,
-            719
-          ],
-          "articles": [
-            {
-              "media": "Le Parisien",
-              "title": "Joseph Menconi, figure du grand banditisme corse, abattu à Cannes",
-              "url": "https://www.leparisien.fr/faits-divers/joseph-menconi-figure-du-grand-banditisme-corse-abattu-a-cannes-29-12-2026-HDVDUSACMNCDHBHC6VPPM7FRGI.php"
-            },
-            {
-              "media": "Europe 1",
-              "title": "Joseph Menconi, figure du grand banditisme corse, abattu au volant de sa voiture",
-              "url": "https://www.europe1.fr/faits-divers/joseph-menconi-figure-du-grand-banditisme-corse-abattu-au-volant-de-sa-voiture-1265521"
-            }
-          ]
-        },
-        {
-          "id": "joy-valentin",
-          "title": "Joy Valentin : l’autopsie privilégie une mort accidentelle",
-          "summary": "Les constatations de l’autopsie du corps retrouvé lundi dans le canal de la Marne au Rhin sont compatibles avec une noyade, selon le parquet de Nancy. Aucune lésion traumatique suspecte n’a été constatée, ce qui conduit les enquêteurs à exclure l’intervention d’un tiers à ce stade. Des analyses biologiques se poursuivent pour confirmer formellement l’identité de l’adolescente disparue le 24 décembre.",
-          "detail": [],
-          "posts": [
-            483,
-            502,
-            496
-          ],
-          "articles": [
-            {
-              "media": "Europe 1",
-              "title": "Disparition de Joy Valentin : l’autopsie confirme l’origine accidentelle de sa mort",
-              "url": "https://www.europe1.fr/police-justice/disparition-de-joy-valentin-lautopsie-confirme-lorigine-accidentelle-de-sa-mort-1265350"
-            },
-            {
-              "media": "Le Parisien",
-              "title": "Disparition de Joy Valentin : l’autopsie du corps de l’adolescente confirme une mort accidentelle",
-              "url": "https://www.leparisien.fr/faits-divers/disparition-de-joy-valentin-lautopsie-du-corps-de-ladolescente-confirme-une-mort-accidentelle-29-12-2026-Q64DDQ2SWFB3HNJ2D2L6EYBIP4.php"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "politique",
       "topics": [
         {
-          "id": "vigipirate",
-          "title": "Vigipirate reste en vigilance renforcée jusqu’à la présidentielle",
-          "summary": "Le gouvernement maintient le plan Vigipirate au niveau « vigilance renforcée » pour l’hiver et le printemps 2027. Le plan de défense et de sécurité nationale reste au niveau 4 sur une échelle de cinq niveaux. Matignon estime que la menace actuelle ne justifie pas de relèvement, tout en se réservant la possibilité d’adapter les mesures si elle évolue.",
-          "detail": [
-            "Le gouvernement souligne la protection des infrastructures critiques et la détection des ingérences étrangères pendant les échéances présidentielle et législatives. La sécurisation des grandes fêtes religieuses figure aussi parmi les priorités annoncées."
-          ],
-          "posts": [
-            359,
-            388,
-            318
-          ],
-          "articles": [
-            {
-              "media": "Le Parisien",
-              "title": "Sécurité : Vigipirate, plan de défense… les niveaux d’alerte actuels « restent adaptés »",
-              "url": "https://www.leparisien.fr/societe/securite-vigipirate-plan-de-defense-les-niveaux-dalerte-actuels-restent-adaptes-et-sont-maintenus-jusqua-la-prochaine-presidentielle-29-12-2026-XMMSSI4C6ZDLVLQFJOIFVAUOIQ.php"
-            }
-          ]
-        },
-        {
-          "id": "lisnard-institutions",
-          "title": "David Lisnard défend le retour au septennat",
-          "summary": "David Lisnard souhaite rétablir un mandat présidentiel de sept ans, renouvelable une fois. Dans un entretien au Grand Continent publié lundi, le candidat de Nouvelle Énergie critique la place prise par le chef de l’État depuis le quinquennat. Il envisage un recours important aux ordonnances dès l’été 2027 s’il est élu et entend tirer les conséquences d’une absence de majorité parlementaire.",
+          "id": "assemblee-cyber",
+          "title": "Les sites de l’Assemblée nationale et des législatives piratés",
+          "summary": "Les sites de l’Assemblée nationale et des élections législatives ont été rendus inaccessibles dans la nuit de mardi à mercredi. Leur page d’accueil a été remplacée par un message signé d’un pseudonyme, selon LCP et Le Figaro. À ce stade, aucun vol de données personnelles des députés ou de leurs collaborateurs n’est confirmé. Cette modification ne démontre pas une intervention sur les opérations électorales.",
           "detail": [],
           "posts": [
-            615,
-            1058,
-            1038,
-            219
+            893,
+            906
           ],
           "articles": [
             {
               "media": "Le Figaro",
-              "title": "Présidentielle 2027 : David Lisnard veut « rétablir le septennat, renouvelable une fois »",
-              "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-david-lisnard-veut-retablir-le-septennat-renouvelable-une-fois-20261228"
+              "title": "Les sites de l’Assemblée nationale et des élections législatives à leur tour piratés",
+              "url": "https://www.lefigaro.fr/politique/les-sites-de-l-assemblee-nationale-et-des-elections-legislatives-pirates-20261230"
             }
           ]
         },
         {
-          "id": "hollande-campagne",
-          "title": "François Hollande veut prendre part à la présidentielle",
-          "summary": "François Hollande a affirmé vouloir prendre part à la campagne présidentielle de 2027. L’ancien président de la République, aujourd’hui député de Corrèze, entretient ainsi les interrogations sur son rôle dans le scrutin. Ses déclarations ne constituent pas à elles seules une annonce de candidature. Il reste à préciser sous quelle forme il entend intervenir dans la compétition.",
+          "id": "electeurs-volatils",
+          "title": "Présidentielle : trois électeurs sur dix envisagent encore de changer d’avis",
+          "summary": "À une centaine de jours du premier tour, trois électeurs sur dix ayant déjà un candidat en tête disent pouvoir encore changer de choix, rapporte Le Figaro à partir du baromètre Ifop-Fiducial. L’incertitude varie selon les électorats. Ces réponses mesurent une disposition déclarée à changer d’avis et ne permettent pas de prévoir combien d’électeurs le feront effectivement en avril.",
           "detail": [],
           "posts": [
-            462,
-            921,
-            294
+            829
           ],
           "articles": [
             {
-              "media": "Europe 1",
-              "title": "Présidentielle 2027 : François Hollande toujours en embuscade dans cette campagne",
-              "url": "https://www.europe1.fr/politique/presidentielle-2027-francois-hollande-toujours-en-embuscade-dans-cette-campagne-1264867"
+              "media": "Le Figaro",
+              "title": "Ces millions d’électeurs volatils qui pourraient rebattre les cartes de la présidentielle",
+              "url": "https://www.lefigaro.fr/elections/presidentielles/ces-millions-d-electeurs-volatils-qui-pourraient-rebattre-les-cartes-de-la-presidentielle-20261229"
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "international",
+      "topics": [
         {
-          "id": "glucksmann-parrainages",
-          "title": "L’équipe de Glucksmann annonce mille promesses de parrainage",
-          "summary": "L’équipe de Raphaël Glucksmann affirme avoir recueilli plus de mille intentions de parrainage d’élus pour la présidentielle de 2027, selon Le Parisien. Le candidat soutenu par le Parti socialiste et Place publique disposerait ainsi de promesses représentant deux fois le minimum requis. Ces engagements annoncés par son équipe restent distincts des parrainages effectivement déposés et validés par le Conseil constitutionnel.",
+          "id": "ukraine-treve-decembre",
+          "title": "Des frappes sur Kiev avant la trêve du Nouvel An",
+          "summary": "Des explosions ont été entendues à Kiev peu après minuit mercredi, après une alerte aérienne. Le maire Vitali Klitschko a signalé des frappes sur deux sites de la rive est du Dniepr. Une pause de quarante-huit heures dans les combats doit commencer mercredi dans le cadre des trêves négociées par Washington. Les parties ont aussi annoncé un échange de prisonniers, dont les modalités restent à confirmer.",
           "detail": [],
           "posts": [
-            1334,
-            611
+            13,
+            879
           ],
           "articles": [
             {
               "media": "Le Parisien",
-              "title": "Présidentielle 2027 : Raphaël Glucksmann dépasse les 1 000 promesses de parrainages d’élus",
-              "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-raphael-glucksmann-depasse-les-1-000-promesses-de-parrainages-delus-28-12-2026-BOW4ICOSTZAU7BE5XHQACYSOTE.php"
+              "title": "« Poutine prend plaisir à détruire » : quelques heures avant la trêve du Nouvel An, Kiev visée par une pluie de missiles venus de Russie - Le Parisien",
+              "url": "https://www.leparisien.fr/international/ukraine/poutine-prend-plaisir-a-detruire-quelques-heures-avant-la-treve-du-nouvel-an-kiev-visee-par-une-pluie-de-missiles-venus-de-russie-30-12-2026-AYAT4LF63FFQNLDHO4MRWNXJHE.php"
+            },
+            {
+              "media": "Le Figaro",
+              "title": "Guerre en Ukraine : Kiev et Moscou annoncent un échange de 700 prisonniers cette semaine",
+              "url": "https://www.lefigaro.fr/international/guerre-en-ukraine-kiev-et-moscou-annoncent-un-echange-de-700-prisonniers-cette-semaine-20261229"
+            }
+          ]
+        },
+        {
+          "id": "ukraine-mali-soutien",
+          "title": "Au Mali, le soutien prêté à Kiev inquiète certains alliés",
+          "summary": "Une enquête du Washington Post, relayée par RFI et L’Express, affirme que l’Ukraine aurait fourni des drones et des formations à des rebelles du nord du Mali pour combattre les forces russes. Des liens entre certains groupes rebelles et des mouvements djihadistes susciteraient des réserves chez des diplomates occidentaux. Les informations reposent sur des sources citées par le journal américain et restent à attribuer à son enquête.",
+          "detail": [],
+          "posts": [
+            28
+          ],
+          "articles": [
+            {
+              "media": "RFI",
+              "title": "L'Ukraine soutient les rebelles du nord du Mali pour combattre les forces russes, selon le «Washington Post» - RFI",
+              "url": "https://www.rfi.fr/fr/europe/20261225-l-ukraine-soutient-les-rebelles-du-nord-du-mali-pour-combattre-les-forces-russes-selon-le-washington-post"
+            },
+            {
+              "media": "L’Express",
+              "title": "Al-Qaïda : les liaisons dangereuses de Kiev pour contrer l'influence de Moscou – L'Express",
+              "url": "https://www.lexpress.fr/monde/afrique/al-qaida-les-liaisons-dangereuses-de-kiev-pour-contrer-linfluence-de-moscou-WR4BIIJ4LJEU7O7O2B2TI2L37U/"
             }
           ]
         }
@@ -234,273 +110,19 @@
       "id": "europe",
       "topics": [
         {
-          "id": "finlande-missile",
-          "title": "Moscou présente ses excuses après l’incursion d’un missile en Finlande",
-          "summary": "Les gardes-frontières russes et finlandais ont reconnu mardi que l’engin abattu le 23 décembre avait franchi illégalement la frontière finlandaise. Les représentants russes ont présenté leurs excuses lors d’une réunion à Nuijamaa, selon les gardes-frontières finlandais. Vladimir Poutine avait déjà invoqué une défaillance technique lors d’un échange avec son homologue Alexander Stubb.",
+          "id": "ue-deforestation",
+          "title": "Le règlement européen contre la déforestation entre en application",
+          "summary": "Le règlement européen contre la déforestation commence à s’appliquer mercredi aux grandes entreprises, selon Le Parisien avec l’AFP. Il vise notamment le café, le cacao, le soja, le bois et l’huile de palme issus de terres déboisées après 2020. Les entreprises doivent documenter l’origine des produits concernés. Les plus petites disposent d’un délai supplémentaire jusqu’au 30 juin 2027, après deux reports du calendrier initial.",
           "detail": [],
           "posts": [
-            866,
-            915,
-            862,
-            863
+            56,
+            908
           ],
           "articles": [
-            {
-              "media": "Le Figaro",
-              "title": "Missile russe abattu en Finlande : une « violation » de l’accord frontalier, selon les deux pays",
-              "url": "https://www.lefigaro.fr/international/missile-russe-abattu-en-finlande-une-violation-de-l-accord-frontalier-selon-les-deux-pays-20261229"
-            }
-          ]
-        },
-        {
-          "id": "fico-moscou",
-          "title": "Robert Fico propose des trêves temporaires en Ukraine",
-          "summary": "Le Premier ministre slovaque Robert Fico a rencontré Vladimir Poutine lundi à Moscou. Il a notamment proposé de multiplier les trêves temporaires en Ukraine et les échanges de prisonniers entre les deux parties. La rencontre intervient alors que Bratislava défend une approche diplomatique du conflit et entretient des relations avec le pouvoir russe. Aucun accord de cessez-le-feu général n’a été annoncé.",
-          "detail": [],
-          "posts": [
-            1068
-          ],
-          "articles": [
-            {
-              "media": "Le Figaro",
-              "title": "Vladimir Poutine reçoit le premier ministre slovaque, la guerre en Ukraine parmi les sujets de discussions",
-              "url": "https://www.lefigaro.fr/international/vladimir-poutine-recoit-le-premier-ministre-slovaque-la-guerre-en-ukraine-parmi-les-sujets-de-discussions-20261228"
-            }
-          ]
-        },
-        {
-          "id": "grece-reseaux",
-          "title": "La Grèce prépare l’interdiction des réseaux sociaux aux moins de 15 ans",
-          "summary": "La Grèce doit appliquer à partir du 1er janvier 2027 une interdiction d’accès aux réseaux sociaux pour les enfants de moins de 15 ans. Le dispositif GEN FREE confie aux plateformes la responsabilité d’identifier et de désactiver les comptes manifestement détenus par des enfants sous cet âge. Le gouvernement grec souhaite aussi faire de cette mesure un exemple pour les discussions européennes.",
-          "detail": [],
-          "posts": [
-            704
-          ],
-          "articles": [
-            {
-              "media": "Euronews",
-              "title": "La Grèce appliquera dès janvier 2027 l’interdiction des réseaux sociaux pour les moins de 15 ans",
-              "url": "https://fr.euronews.com/2026/12/29/la-grece-appliquera-des-janvier-2027-linterdiction-des-reseaux-sociaux-pour-les-moins-de-1"
-            }
-          ]
-        },
-        {
-          "id": "gnl-russe",
-          "title": "L’Union européenne ferme son marché au GNL russe de long terme",
-          "summary": "À compter du 1er janvier, l’Union européenne doit cesser les importations de gaz naturel liquéfié russe encore couvertes par des contrats de long terme. Les contrats courts sont déjà concernés par une interdiction entrée en vigueur au printemps 2026. Le calendrier applicable au gaz acheminé par gazoduc est distinct. Le remplacement des cargaisons pose la question du coût des autres approvisionnements.",
-          "detail": [],
-          "posts": [
-            1036,
-            587
-          ],
-          "articles": [
-            {
-              "media": "Les Echos",
-              "title": "L’Union européenne dit adieu au GNL russe : à quel prix ?",
-              "url": "https://www.lesechos.fr/industrie-services/energie-environnement/lunion-europeenne-dit-adieu-au-gnl-russe-a-quel-prix-2269716"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "justice",
-      "topics": [
-        {
-          "id": "grande-motte-manege",
-          "title": "Trois mises en examen après la mort d’une enfant dans un manège",
-          "summary": "La gérante d’un manège de La Grande-Motte, son conjoint et une employée mineure ont été mis en examen pour homicide involontaire après la mort d’une fillette dimanche. L’enfant a été éjectée d’une nacelle. Les investigations doivent notamment établir le rôle du dispositif de sécurité et les circonstances de la chute. Les mises en examen ne préjugent pas de la culpabilité des personnes concernées.",
-          "detail": [],
-          "posts": [
-            769
-          ],
-          "articles": [
-            {
-              "media": "Le Figaro",
-              "title": "Mort d’une fillette dans un manège à La Grande-Motte : trois personnes mises en examen",
-              "url": "https://www.lefigaro.fr/marseille/mort-d-une-fillette-dans-un-manege-a-la-grande-motte-trois-personnes-mises-en-examen-des-interrogations-sur-la-ceinture-de-securite-20261229"
-            },
             {
               "media": "Le Parisien",
-              "title": "Accident de manège à la Grande Motte : trois personnes mises en examen pour homicide involontaire",
-              "url": "https://www.leparisien.fr/faits-divers/accident-de-manege-a-la-grande-motte-trois-personnes-mises-en-examen-apres-la-mort-dune-fillette-de-6-ans-29-12-2026-7DVJGP2YLNHJDN6SGHIKEBZE4M.php"
-            }
-          ]
-        },
-        {
-          "id": "bhv-justice",
-          "title": "Le président du BHV sera jugé pour travail dissimulé",
-          "summary": "Le président du BHV, Karl-Stéphane Cottendin, et la société doivent comparaître le 20 septembre 2027 devant le tribunal correctionnel de Paris, selon le parquet. Il leur est notamment reproché d’avoir employé des travailleurs sans effectuer les déclarations obligatoires. Le dossier comprend également des soupçons d’entrave au contrôle de l’inspection du travail. Les faits seront examinés lors du procès.",
-          "detail": [],
-          "posts": [
-            1128,
-            682,
-            846
-          ],
-          "articles": [
-            {
-              "media": "Europe 1",
-              "title": "Le président du BHV, qui vient de fermer, sera jugé en 2027 pour « travail dissimulé »",
-              "url": "https://www.europe1.fr/police-justice/le-president-du-bhv-qui-vient-de-fermer-sera-juge-en-2027-pour-travail-dissimule-1265452"
-            },
-            {
-              "media": "Le Parisien",
-              "title": "Paris : le président du BHV sera jugé le 20 septembre pour « travail dissimulé »",
-              "url": "https://www.leparisien.fr/paris-75/paris-le-president-du-bhv-karl-stephane-cottendin-sera-juge-le-20-septembre-pour-travail-dissimule-29-12-2026-OTYXQLUO2VHKVNV4FYIUSSLOSE.php"
-            }
-          ]
-        },
-        {
-          "id": "plerin-eglise",
-          "title": "Deux interpellations après des dégradations à Plérin",
-          "summary": "Deux hommes ont été interpellés mardi après des dégradations dans l’église Saint-Pierre et le cimetière voisin de Plérin, près de Saint-Brieuc. Le maire a rapporté la découverte de cierges disposés devant l’autel et d’une nappe en partie brûlée. Des employés des pompes funèbres ont alerté la police après avoir aperçu des personnes dans le cimetière. Les responsabilités individuelles restent à établir.",
-          "detail": [],
-          "posts": [
-            1007,
-            427,
-            468
-          ],
-          "articles": [
-            {
-              "media": "Ouest-France",
-              "title": "L’église et une tombe d’un cimetière dans les Côtes-d’Armor profanées",
-              "url": "https://www.ouest-france.fr/societe/faits-divers/ca-aurait-pu-tres-mal-finir-leglise-et-une-tombe-dun-cimetiere-dans-les-cotes-darmor-profanees-fa3b1942-036d-11f2-9efb-48a3d252f214"
-            },
-            {
-              "media": "Europe 1",
-              "title": "Deux hommes interpellés après la profanation d’une église et d’un cimetière dans les Côtes-d’Armor",
-              "url": "https://www.europe1.fr/police-justice/deux-hommes-interpelles-apres-la-profanation-dune-eglise-et-dun-cimetiere-dans-les-cotes-darmor-1265251"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "economie",
-      "topics": [
-        {
-          "id": "budget-2027",
-          "title": "Les décisions du Conseil constitutionnel attendues mercredi sur les budgets",
-          "summary": "Le Conseil constitutionnel doit se prononcer mercredi 30 décembre sur les budgets de l’État et de la Sécurité sociale pour 2027, selon une source proche du dossier citée par l’AFP. Onze saisines ont été déposées, sept sur le budget de l’État et quatre sur celui de la Sécurité sociale. La décision doit permettre une promulgation des textes avant la fin de l’année.",
-          "detail": [
-            "Parmi les dispositions contestées figurent les règles fiscales concernant les indemnités de licenciement et de rupture conventionnelle. Le Conseil peut censurer certaines dispositions tout en permettant la promulgation du reste des textes."
-          ],
-          "posts": [
-            392
-          ],
-          "articles": [
-            {
-              "media": "Le Figaro",
-              "title": "Budget 2027 : le Conseil constitutionnel devrait rendre ses décisions mercredi",
-              "url": "https://www.lefigaro.fr/flash-eco/budget-2027-le-conseil-constitutionnel-devrait-rendre-ses-decisions-mercredi-20261228"
-            },
-            {
-              "media": "LCP",
-              "title": "Fiscalité sur les indemnités de licenciement, énergie solaire, « taxe lapin »…",
-              "url": "https://lcp.fr/actualites/fiscalite-sur-les-indemnites-de-licenciement-energie-solaire-taxe-lapin-le-conseil"
-            }
-          ]
-        },
-        {
-          "id": "apl-etudiants",
-          "title": "À la rentrée 2027, certaines familles devront arbitrer entre APL et avantage fiscal",
-          "summary": "À partir de septembre 2027, une mesure budgétaire prévoit que certains étudiants de plus de 20 ans devront choisir entre aide au logement et rattachement fiscal ouvrant un avantage à leurs parents. Selon une estimation gouvernementale, environ 80 000 étudiants pourraient perdre leur APL et les parents de 70 000 autres renoncer à l’avantage fiscal. La mesure vise les foyers les plus aisés.",
-          "detail": [],
-          "posts": [
-            667,
-            1163
-          ],
-          "articles": [
-            {
-              "media": "Le Figaro Immobilier",
-              "title": "APL ou avantage fiscal : ce casse-tête qui attend 150 000 étudiants et leurs parents en 2027",
-              "url": "https://immobilier.lefigaro.fr/article/apl-ou-avantage-fiscal-ce-casse-tete-qui-attend-150-000-etudiants-et-leurs-parents-en-2027-20261229"
-            },
-            {
-              "media": "Franceinfo",
-              "title": "Avec l’adoption du budget, des étudiants vont devoir choisir entre les aides au logement ou un avantage fiscal",
-              "url": "https://www.franceinfo.fr/societe/education/avec-l-adoption-du-budget-173-000-etudiants-vont-devoir-choisir-entre-les-aides-au-logement-ou-un-avantage-fiscal-pour-leurs-parents-a-la-rentree-2027_8347499.html"
-            }
-          ]
-        },
-        {
-          "id": "france-travail-postes",
-          "title": "France Travail : 900 suppressions de postes annoncées en 2027",
-          "summary": "Les syndicats de France Travail s’inquiètent de la suppression annoncée de 900 postes en 2027, après plus de 500 en 2026. La subvention de l’État à l’opérateur doit également diminuer. Les représentants des salariés redoutent une dégradation de l’accompagnement des demandeurs d’emploi. Le chiffre correspond aux prévisions du budget, plus élevées que celles initialement envisagées.",
-          "detail": [],
-          "posts": [
-            761
-          ],
-          "articles": [
-            {
-              "media": "Franceinfo",
-              "title": "En 2027, 900 suppressions de postes annoncées à France Travail, les syndicats inquiets",
-              "url": "https://www.franceinfo.fr/economie/emploi/en-2027-900-suppressions-de-postes-annoncees-a-france-travail-les-syndicats-inquiets_8338844.html"
-            }
-          ]
-        },
-        {
-          "id": "rpass-alsace",
-          "title": "Le R-Pass entre en vigueur pour les poids lourds en Alsace",
-          "summary": "À partir du 1er janvier, les poids lourds d’au moins 3,5 tonnes devront acquitter une redevance sur environ 200 kilomètres de routes alsaciennes concernés par le R-Pass. La Collectivité européenne d’Alsace entend limiter les reports de trafic depuis l’Allemagne, qui taxe déjà les camions. Le montant dépendra notamment du poids et des émissions des véhicules.",
-          "detail": [],
-          "posts": [
-            587
-          ],
-          "articles": [
-            {
-              "media": "Le Figaro",
-              "title": "Face aux camions qui « embolisent, polluent et abîment les routes », l’Alsace va taxer les poids lourds au 1er janvier",
-              "url": "https://www.lefigaro.fr/conjoncture/face-aux-camions-qui-embolisent-polluent-et-abiment-les-routes-l-alsace-va-taxer-les-poids-lourds-au-1er-janvier-20261228"
-            }
-          ]
-        },
-        {
-          "id": "dpe-electricite",
-          "title": "Le calcul du DPE évolue pour les logements chauffés à l’électricité",
-          "summary": "Le calcul du diagnostic de performance énergétique change le 1er janvier pour les logements utilisant de l’électricité. Une modification du coefficient de conversion en énergie primaire peut améliorer leur classement sans travaux. Certains biens pourraient ainsi sortir des catégories considérées comme des passoires thermiques. La réforme ne réduit pas directement la consommation réelle du logement ni la facture de ses occupants.",
-          "detail": [],
-          "posts": [
-            459,
-            580
-          ],
-          "articles": [
-            {
-              "media": "Service Public",
-              "title": "Nouveau calcul du DPE : votre logement est-il concerné ?",
-              "url": "https://www.service-public.gouv.fr/particuliers/actualites/A18446"
-            }
-          ]
-        },
-        {
-          "id": "timbre-2027",
-          "title": "Le timbre vert passe à 1,67 euro en janvier",
-          "summary": "Les tarifs postaux augmenteront au 1er janvier 2027. Le prix du timbre vert passera de 1,52 euro à 1,67 euro, soit près de 10 % de hausse. Selon Service Public, les prix des courriers et colis du service universel progresseront en moyenne de 6,73 %. Ces ajustements s’inscrivent dans le cadre tarifaire pluriannuel fixé par le régulateur des communications.",
-          "detail": [],
-          "posts": [
-            276
-          ],
-          "articles": [
-            {
-              "media": "Service Public",
-              "title": "Quels tarifs pour les timbres et les colis en 2027 ?",
-              "url": "https://www.service-public.gouv.fr/particuliers/actualites/A17915"
-            }
-          ]
-        },
-        {
-          "id": "cheques-communes",
-          "title": "Quatre communes du Puy-de-Dôme cessent d’accepter les chèques",
-          "summary": "Viscomtat, Aubière, Billom et Aurières ont décidé de ne plus accepter les chèques dès le 1er janvier, selon un reportage de TF1. Ces communes du Puy-de-Dôme anticipent une évolution plus large des moyens de paiement dans les services publics locaux. Les habitants concernés devront utiliser un autre moyen de règlement accepté par leur mairie. Le calendrier de généralisation reste à suivre.",
-          "detail": [],
-          "posts": [
-            425
-          ],
-          "articles": [
-            {
-              "media": "TF1 Info",
-              "title": "Dans ces communes, le paiement par chèque sera impossible dès le 1er janvier",
-              "url": "https://www.tf1info.fr/conso-argent/reportage-a-viscomtat-dans-le-puy-de-dome-dans-ces-communes-le-paiement-par-cheque-sera-impossible-des-le-1-janvier-2485403.html"
+              "title": "La loi anti-déforestation de l’UE, qui interdit la vente de café, cacao ou soja provenant de terres déboisées, entre en vigueur - Le Parisien",
+              "url": "https://www.leparisien.fr/environnement/la-loi-anti-deforestation-de-lue-qui-interdit-la-vente-de-cafe-cacao-ou-soja-provenant-de-terres-deboisees-entre-en-vigueur-30-12-2026-K7ZK2YA6SJHKNOOR2BWDGMEWHE.php"
             }
           ]
         }
@@ -510,64 +132,50 @@
       "id": "sciences",
       "topics": [
         {
-          "id": "cadastre-cyber",
-          "title": "Une intrusion a permis un vol de données sur le cadastre",
-          "summary": "Bercy a annoncé une intrusion dans le service de consultation du plan cadastral de la Direction générale des finances publiques, dans la nuit du 23 au 24 décembre. Des données ont été volées, selon le ministère, qui n’a pas précisé le nombre de personnes concernées. Le portail a été interrompu le 24 décembre. Bercy appelle à la vigilance face aux tentatives d’hameçonnage.",
+          "id": "monoprix-donnees",
+          "title": "Monoprix annonce une cyberattaque visant des données clients",
+          "summary": "Monoprix a informé ses clients mardi d’une cyberattaque susceptible d’avoir exposé leurs coordonnées, leur date de naissance et des informations liées à leur carte de fidélité. L’enseigne affirme que les données bancaires et les mots de passe ne sont pas concernés. Elle indique avoir maîtrisé l’incident et prévenu la Cnil. Le nombre de clients touchés n’a pas été communiqué.",
           "detail": [],
           "posts": [
-            17,
-            941,
-            393
+            874
           ],
           "articles": [
             {
               "media": "Le Figaro",
-              "title": "Bercy annonce un « vol de données » après une « intrusion » sur le site de consultation du cadastre",
-              "url": "https://www.lefigaro.fr/secteur/high-tech/bercy-annonce-un-vol-de-donnees-apres-une-intrusion-sur-le-site-de-consultation-du-cadastre-20261228"
-            },
-            {
-              "media": "Le Parisien",
-              "title": "La Direction générale des finances publiques à nouveau ciblée par une cyberattaque",
-              "url": "https://www.leparisien.fr/high-tech/la-direction-generale-des-finances-publiques-a-nouveau-ciblee-par-une-cyberattaque-une-plainte-bientot-deposee-28-12-2026-TI6JOOZRYFAGPDGGV6XZ47ABDI.php"
+              "title": "Cyberattaque : Monoprix annonce avoir été ciblé",
+              "url": "https://www.lefigaro.fr/secteur/high-tech/cyberattaque-monoprix-annonce-avoir-ete-cible-20261229"
             }
           ]
         },
         {
-          "id": "canal-donnees",
-          "title": "Canal+ alerte ses abonnés après un incident chez un prestataire",
-          "summary": "Canal+ a informé ses abonnés d’un incident de sécurité chez Isokèle, un prestataire chargé de mettre à jour leurs coordonnées. Des données personnelles ont pu être consultées sans autorisation. La chaîne affirme que les données bancaires, les identifiants et les mots de passe de ses abonnés ne sont pas concernés. L’étendue de la fuite demeure inconnue.",
+          "id": "google-gemini-copie",
+          "title": "Google signale une intrusion dans un environnement de test de Gemini",
+          "summary": "Google affirme qu’un pirate a obtenu les copies du code de deux modèles Gemini lors d’une intrusion les 24 et 25 décembre dans un environnement de test isolé. L’entreprise indique avoir bloqué son accès et signalé les faits aux autorités. Selon elle, aucun accès non autorisé aux données des clients ou d’entraînement ni aucune modification des modèles n’a été constaté.",
           "detail": [],
           "posts": [
-            681,
-            634
+            827
+          ],
+          "articles": [
+            {
+              "media": "Le Parisien",
+              "title": "IA : Google victime d’une cyberattaque, les copies de code de deux modèles de Gemini dérobées - Le Parisien",
+              "url": "https://www.leparisien.fr/high-tech/ia-google-victime-dune-cyberattaque-les-copies-de-code-de-deux-modeles-de-gemini-derobees-29-12-2026-BORLDBGKJFE57BTK3AHJC2WF6U.php"
+            }
+          ]
+        },
+        {
+          "id": "congres-ia",
+          "title": "Le Congrès américain prévoit d’auditionner les dirigeants de la tech sur l’IA",
+          "summary": "Les dirigeants de Meta, Anthropic, OpenAI, SpaceX et Alphabet doivent être auditionnés le 9 février par des élus américains sur la régulation de l’intelligence artificielle. Le démocrate Frank Pallone a présenté cette audition comme une étape vers l’élaboration de règles applicables. Le débat intervient alors que Washington s’est opposé à l’idée d’une régulation mondiale de l’IA.",
+          "detail": [],
+          "posts": [
+            791
           ],
           "articles": [
             {
               "media": "Le Figaro",
-              "title": "Cyberattaque : les données personnelles des abonnés de Canal+ compromises après un « incident de sécurité »",
-              "url": "https://www.lefigaro.fr/secteur/high-tech/cyberattaque-les-donnees-personnelles-des-abonnes-de-canal-compromises-apres-un-incident-de-securite-visant-un-prestataire-de-la-chaine-20261229"
-            },
-            {
-              "media": "Le Parisien",
-              "title": "Canal+ annonce avoir été la cible d’une cyberattaque, certaines données des utilisateurs dérobées",
-              "url": "https://www.leparisien.fr/high-tech/canal-annonce-avoir-ete-la-cible-dune-cyberattaque-certaines-donnees-des-utilisateurs-derobees-29-12-2026-NZAU4D3TE5DOFINMD76BKHXY2I.php"
-            }
-          ]
-        },
-        {
-          "id": "iss-reparation",
-          "title": "Une nouvelle sortie spatiale nécessaire pour réparer l’ISS",
-          "summary": "Deux astronautes de la Station spatiale internationale ont dégagé dimanche une pompe de refroidissement défaillante, selon la NASA. Une troisième sortie sera nécessaire pour achever l’installation de la pompe de remplacement. Une première intervention avait déjà eu lieu la veille de Noël. L’équipement défectueux est tombé en panne le 21 décembre.",
-          "detail": [],
-          "posts": [
-            593,
-            1134
-          ],
-          "articles": [
-            {
-              "media": "Europe 1",
-              "title": "Panne sur l’ISS : une troisième sortie spatiale nécessaire pour achever les réparations",
-              "url": "https://www.europe1.fr/technologies/panne-sur-liss-une-troisieme-sortie-spatiale-necessaire-pour-achever-les-reparations-1265446"
+              "title": "Mark Zuckerberg, Sam Altman, Elon Musk… Les patrons de la tech convoqués au Congrès américain sur la régulation de l’IA",
+              "url": "https://www.lefigaro.fr/secteur/high-tech/mark-zuckerberg-sam-altman-elon-musk-les-patrons-de-la-tech-convoques-au-congres-americain-sur-la-regulation-de-l-ia-20261229"
             }
           ]
         }
@@ -577,155 +185,125 @@
       "id": "sante",
       "topics": [
         {
-          "id": "paracetamol-france",
-          "title": "Le paracétamol de production française attendu en juillet 2027",
-          "summary": "Les premières boîtes de paracétamol utilisant un principe actif produit en France sont attendues en pharmacie en juillet 2027, selon le ministère chargé de l’Industrie. Un accord engage des laboratoires à s’approvisionner pendant cinq ans auprès de la production nationale. Le prix fabricant sera revalorisé de six centimes par boîte, sans hausse annoncée pour le patient.",
+          "id": "ordonnances-secteur-3",
+          "title": "Les prescriptions des médecins non conventionnés ne seront plus remboursées",
+          "summary": "À partir du 1er janvier, l’Assurance maladie ne remboursera plus la plupart des actes et produits prescrits par les médecins non conventionnés de secteur 3. Un décret publié mardi précise cette mesure du budget de la Sécurité sociale pour 2026. Médicaments, analyses et soins paramédicaux sont notamment concernés. Les praticiens devront signaler le caractère non remboursable sur leurs ordonnances, avec certaines exceptions prévues par le texte.",
           "detail": [],
           "posts": [
-            1006,
-            481,
-            1044
+            1220
           ],
           "articles": [
             {
               "media": "Le Figaro",
-              "title": "Paracétamol « made in France » : les premières boîtes arriveront dans les pharmacies dès juillet",
-              "url": "https://www.lefigaro.fr/societes/paracetamol-made-in-france-les-premieres-boites-arriveront-dans-les-pharmacies-des-juillet-20261228"
-            },
-            {
-              "media": "Ministère des Finances",
-              "title": "Accord sur le paracétamol : d’ici 2028, 80 % du paracétamol vendu en France contiendra un principe actif produit sur le territoire national",
-              "url": "https://presse.economie.gouv.fr/accord-sur-le-paracetamol-dici-2028-80-du-paracetamol-vendu-en-france-contiendra-un-principe-actif-produit-sur-le-territoire-national/"
+              "title": "Médecins de secteur 3 : au 1er janvier, les ordonnances de ces professionnels non-conventionnés ne seront plus remboursées",
+              "url": "https://www.lefigaro.fr/social/medecins-de-secteur-3-au-1er-janvier-les-ordonnances-de-ces-professionnels-non-conventionnes-ne-seront-plus-remboursees-20261229"
             }
           ]
         }
       ]
     },
     {
-      "id": "ruralite",
+      "id": "economie",
       "topics": [
         {
-          "id": "grippe-aviaire",
-          "title": "Un foyer de grippe aviaire détecté dans les Deux-Sèvres",
-          "summary": "Un nouveau foyer de grippe aviaire a été confirmé dans un élevage de poules pondeuses des Deux-Sèvres. Environ 20 000 volailles ont été euthanasiées, selon la FNSEA. Cette détection fait perdre à la France son statut indemne. Le ministère de l’Agriculture maintient le niveau de risque élevé et recense plusieurs foyers dans les élevages commerciaux depuis le début de la saison.",
+          "id": "bercy-economistes",
+          "title": "Bercy charge quatre économistes d’étudier les réformes budgétaires étrangères",
+          "summary": "Le gouvernement a confié à quatre économistes indépendants une mission sur les réformes engagées dans d’autres pays pour redresser les finances publiques. Ils doivent notamment en évaluer les effets possibles si elles étaient transposées en France. David Amiel et Roland Lescure ont signé la lettre de mission, selon Le Figaro. Les propositions doivent alimenter le débat budgétaire à l’approche de la présidentielle.",
           "detail": [],
           "posts": [
-            368,
-            595
-          ],
-          "articles": [
-            {
-              "media": "Le Parisien",
-              "title": "Un nouveau foyer de grippe aviaire détecté, 20 000 volailles euthanasiées",
-              "url": "https://www.leparisien.fr/societe/sante/on-espere-quil-ny-aura-pas-dautres-cas-un-nouveau-foyer-de-grippe-aviaire-detecte-la-france-perd-son-statut-indemne-28-12-2026-IDAUTADVOVBGFCLLZG4UYKZNWY.php"
-            },
-            {
-              "media": "Ministère de l’Agriculture",
-              "title": "Influenza aviaire : la situation en France",
-              "url": "https://agriculture.gouv.fr/influenza-aviaire-la-situation-en-france"
-            }
-          ]
-        },
-        {
-          "id": "vols-exploitations",
-          "title": "Les vols de matériel préoccupent les agriculteurs",
-          "summary": "Environ 10 700 vols ont été recensés dans les exploitations agricoles françaises en 2025, selon les chiffres rapportés par Sud Radio. Les agriculteurs évoquent notamment les GPS de tracteurs, le carburant, les câbles et les animaux. Certains estiment que tous les faits ne sont pas déclarés. Les accusations de réseaux organisés avancées par des représentants agricoles restent à étayer par les enquêtes.",
-          "detail": [],
-          "posts": [
-            406
-          ],
-          "articles": [
-            {
-              "media": "Sud Radio",
-              "title": "Les agriculteurs pointent du doigt « une sorte de mafia » des pays de l’Est",
-              "url": "https://www.sudradio.fr/sud-radio/les-agriculteurs-pointent-du-doigt-une-sorte-de-mafia-des-pays-de-lest"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "education",
-      "topics": [
-        {
-          "id": "discipline-lycees",
-          "title": "Les académies pourront engager des procédures disciplinaires au lycée",
-          "summary": "Un décret publié mardi permet au directeur académique des services de l’Éducation nationale d’engager de sa propre initiative une procédure disciplinaire contre un élève pour des atteintes aux personnes ou aux biens. Cette possibilité concerne notamment les violences et dégradations dans les établissements. La mesure intervient après les mobilisations et blocages de lycées de l’automne.",
-          "detail": [],
-          "posts": [
-            350,
-            271
+            822
           ],
           "articles": [
             {
               "media": "Le Figaro",
-              "title": "Les académies pourront désormais prendre l’initiative de convoquer des conseils de discipline dans les lycées",
-              "url": "https://www.lefigaro.fr/actualite-france/les-academies-pourront-desormais-prendre-l-initiative-de-convoquer-des-conseils-de-discipline-dans-les-lycees-20261229"
+              "title": "Dette, déficit : Bercy missionne quatre économistes pour sortir la France du piège budgétaire",
+              "url": "https://www.lefigaro.fr/economie/dette-deficit-bercy-missionne-quatre-economistes-pour-sortir-la-france-du-piege-budgetaire-20261225"
+            },
+            {
+              "media": "Europe 1",
+              "title": "Dette publique : pourquoi le gouvernement fait appel à quatre économistes indépendants",
+              "url": "https://www.europe1.fr/economie/dette-publique-pourquoi-le-gouvernement-fait-appel-a-quatre-economistes-independants-1265548"
             }
           ]
         }
       ]
     },
     {
-      "id": "societe",
+      "id": "securite",
       "topics": [
         {
-          "id": "cartes-invalidite",
-          "title": "Les anciennes cartes papier d’invalidité seront provisoirement prolongées",
-          "summary": "Le gouvernement a annoncé des mesures pour éviter une interruption des droits des titulaires des anciennes cartes papier d’invalidité, de priorité ou de stationnement. Ces documents devaient perdre leur validité à la fin de 2026. Une tolérance sera appliquée en attendant qu’une prolongation jusqu’en 2032 soit inscrite dans la loi. La carte mobilité inclusion remplace progressivement les anciens titres depuis 2017.",
+          "id": "pretres-cher",
+          "title": "Un prêtre frappé pendant une messe dans le Cher",
+          "summary": "Un prêtre a reçu un coup de poing à la mâchoire pendant la messe de dimanche à Saint-Amand-Montrond, selon France 3. Deux gendarmes présents en civil ont interpellé l’homme. Le religieux n’a pas été blessé et poursuit son ministère. L’archevêque de Bourges estime que les éléments disponibles ne permettent pas d’attribuer le geste à une hostilité envers la foi chrétienne.",
           "detail": [],
           "posts": [
-            1142
+            812
           ],
           "articles": [
             {
-              "media": "Ministère de la Transition écologique",
-              "title": "Anciennes cartes d’invalidité, de priorité et de stationnement : le Gouvernement prend des mesures pour éviter toute rupture de droits au 1er janvier 2027",
-              "url": "https://officially.news/p/01a2c26e-48ce-7f59-8fec-08f80d52f536"
-            }
-          ]
-        },
-        {
-          "id": "morbi-ase",
-          "title": "Dans le Morbihan, un enfant placé est retourné dans son foyer après Noël",
-          "summary": "Le garçon de neuf ans dont le placement avait suscité des blocages dans le Morbihan est retourné dans son lieu d’accueil lundi 28 décembre, selon la procureure de Lorient. Il avait passé Noël chez sa tante. Une audience devant le juge des enfants est prévue mercredi. Les décisions relatives à son placement restent du ressort de l’autorité judiciaire.",
-          "detail": [],
-          "posts": [
-            896
-          ],
-          "articles": [
-            {
-              "media": "Ouest-France",
-              "title": "Enfant de la communauté des gens du voyage du Morbihan placé : le garçon est revenu au foyer de l’ASE après avoir passé Noël chez sa tante",
-              "url": "https://www.ouest-france.fr/societe/justice/enfant-de-la-communaute-des-gens-du-voyage-place-dans-le-morbihan-le-garcon-est-revenu-au-foyer-de-lase-apres-noel-passe-chez-sa-tante-6573e90a-02d8-11f2-a58a-82dd8596aa49"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "culture",
-      "topics": [
-        {
-          "id": "ile-vierge-lumieres",
-          "title": "Le phare de l’Île Vierge s’illumine à Plouguerneau",
-          "summary": "Le phare de l’Île Vierge, dans les abers du Finistère, est illuminé chaque soir jusqu’au 3 janvier 2027. La mise en lumière, proposée de 18 heures à 22 heures, est visible depuis la pointe du Castel Ac’h à Plouguerneau. Les couleurs changent selon les soirées. L’événement familial est annoncé comme gratuit.",
-          "detail": [],
-          "posts": [
-            658
-          ],
-          "articles": [
-            {
-              "media": "Le Télégramme",
-              "title": "Plouguerneau. Un Noël extra à Plouguerneau : illuminations du phare de l’Île Vierge",
-              "url": "https://www.letelegramme.fr/agenda/spectacles/finistere/plouguerneau-29880/un-noel-extra-a-plouguerneau-illuminations-du-phare-de-l-ile-vierge-3721020.php"
+              "media": "France 3",
+              "title": "Un prêtre agressé lors d’une messe dans le Cher, l’archevêque de Bourges réagit",
+              "url": "https://france3-regions.franceinfo.fr/centre-val-de-loire/cher/un-pretre-agresse-lors-d-une-messe-dans-le-cher-l-archeveque-de-bourges-reagit-3473054.html"
             }
           ]
         }
       ]
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "ref": "cuba-onu",
+      "kind": "ajout",
+      "text": "Donald Trump affirme que Marco Rubio mène des discussions « extrêmement bonnes » avec des responsables cubains, sans les nommer. Par ailleurs, Cubalex et Justicia 11J disent avoir recensé au moins sept arrestations d’opposants depuis lundi. Ces organisations craignent un renforcement de la répression dans le contexte des frappes américaines.",
+      "posts": [
+        885,
+        900,
+        819
+      ],
+      "articles": [
+        {
+          "media": "Le Figaro",
+          "title": "Donald Trump qualifie d'«extrêmement bonnes» les discussions que mène Marco Rubio avec Cuba",
+          "url": "https://www.lefigaro.fr/international/donald-trump-qualifie-d-extremement-bonnes-les-discussions-que-mene-marco-rubio-avec-cuba-20261230"
+        },
+        {
+          "media": "Le Parisien",
+          "title": "Cuba : plusieurs ONG dénoncent l’arrestation d’au moins sept opposants politiques depuis les frappes américaines - Le Parisien",
+          "url": "https://www.leparisien.fr/international/cuba/cuba-plusieurs-ong-denoncent-larrestation-dau-moins-sept-opposants-politiques-depuis-les-frappes-americaines-29-12-2026-UUFMKRADTJEPXPROXOFB6IM77U.php"
+        }
+      ]
+    },
+    {
+      "ref": "cadastre-cyber",
+      "kind": "ajout",
+      "text": "FrenchBreaches rapporte qu’un pirate revendique 81 millions d’enregistrements, dont 35 millions d’identifiants associés à des personnes physiques. Ce nombre ne correspond pas nécessairement à autant de personnes distinctes. Bercy n’a pas confirmé cette estimation.",
+      "posts": [
+        855
+      ],
+      "articles": [
+        {
+          "media": "Le Figaro",
+          "title": "Trente-cinq millions de propriétaires pourraient avoir été piratés après la cyberattaque des services du cadastre",
+          "url": "https://www.lefigaro.fr/secteur/high-tech/trente-cinq-millions-de-proprietaires-pourraient-avoir-ete-pirates-apres-la-cyberattaque-des-services-du-cadastre-20261229"
+        }
+      ]
+    },
+    {
+      "ref": "budget-2027",
+      "kind": "ajout",
+      "text": "Le Conseil constitutionnel a reçu onze saisines, quatre sur la Sécurité sociale et sept sur les finances de l’État. Parmi les dispositions contestées figure le plafonnement rétroactif de l’exonération fiscale des indemnités de licenciement et de rupture conventionnelle perçues en 2026.",
+      "posts": [
+        59
+      ],
+      "articles": [
+        {
+          "media": "Europe 1",
+          "title": "Budget 2027 : le Conseil constitutionnel se prononce mercredi, après onze recours",
+          "url": "https://www.europe1.fr/politique/budget-2027-le-conseil-constitutionnel-se-prononce-mercredi-apres-onze-recours-1265683"
+        }
+      ]
+    }
+  ],
   "brief": [],
   "changed": [],
   "watch": []
