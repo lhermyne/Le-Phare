@@ -3,9 +3,9 @@
   "edition": 20,
   "period_start": "2026-12-29T19:00:00.000Z",
   "period_end": "2026-12-30T19:00:00.000Z",
-  "generated_at": "2026-12-30T14:01:01.651Z",
-  "coverage": "Publications non couvertes du 30/12 de 15 h 01 à 20 h 00.",
-  "post_count": 847,
+  "generated_at": "2026-12-30T14:31:01.709Z",
+  "coverage": "Publications non couvertes du 30/12 de 15 h 31 à 20 h 00.",
+  "post_count": 884,
   "entries": [
     {
       "number": 855,
@@ -13,7 +13,7 @@
         855,
         864
       ],
-      "source_count": 5,
+      "source_count": 6,
       "story": 855,
       "posts": [
         {
@@ -53,9 +53,10 @@
         1227,
         108,
         1245,
-        1257
+        1257,
+        452
       ],
-      "source_count": 5,
+      "source_count": 6,
       "story": 855,
       "posts": [
         {
@@ -83,6 +84,13 @@
           "published_at": "2026-12-30 09:21",
           "url": "https://x.com/lecrayonmedia/status/2138188687850586192",
           "photo": "https://pbs.twimg.com/media/HaxfI7KXYAAgBFN.jpg",
+          "role": "publication"
+        },
+        {
+          "account": "Valeurs actuelles",
+          "published_at": "2026-12-30 15:05",
+          "url": "https://x.com/Valeurs/status/2138275322252452312",
+          "photo": "https://pbs.twimg.com/media/HayuEYQW4AADhXD.jpg",
           "role": "publication"
         }
       ],
@@ -740,6 +748,67 @@
       ]
     },
     {
+      "number": 475,
+      "aliases": [
+        475
+      ],
+      "source_count": 3,
+      "story": 475,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-30 15:25",
+          "url": "https://x.com/Europe1/status/2138280204355154117",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/sante/medicament-contre-le-cancer-du-pancreas-la-haute-autorite-de-sante-favorable-au-remboursement-par-lassurance-maladie-1266037",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 1078,
+      "aliases": [
+        1078
+      ],
+      "source_count": 3,
+      "story": 475,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-30 15:30",
+          "url": "https://x.com/le_Parisien/status/2138281470133494002",
+          "photo": "https://pbs.twimg.com/media/HayzqTdWUAAElBK.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1079,
+      "aliases": [
+        1079
+      ],
+      "source_count": 3,
+      "story": 475,
+      "posts": [
+        {
+          "account": "Le Figaro",
+          "published_at": "2026-12-30 15:30",
+          "url": "https://x.com/Le_Figaro/status/2138281606939128196",
+          "photo": "https://pbs.twimg.com/media/HayzyHlWAAASkeC.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
       "number": 817,
       "aliases": [
         817,
@@ -1279,6 +1348,99 @@
         {
           "url": "https://www.lejdd.fr/Societe/personnalites-tv-preferees-des-francais-la-percee-des-journalistes-de-cnews-en-2026-192540",
           "media": "lejdd.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 908,
+      "aliases": [
+        908
+      ],
+      "source_count": 2,
+      "story": 908,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-30 07:55",
+          "url": "https://x.com/le_Parisien/status/2138167022999748845",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1077,
+      "aliases": [
+        1077
+      ],
+      "source_count": 2,
+      "story": 908,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-30 15:30",
+          "url": "https://x.com/Europe1/status/2138281465829830904",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/environnement/la-loi-anti-deforestation-de-lue-entre-partiellement-en-vigueur-mercredi-1266040",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 88,
+      "aliases": [
+        88
+      ],
+      "source_count": 2,
+      "story": 88,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-30 08:02",
+          "url": "https://x.com/CNEWS/status/2138168881545884118",
+          "photo": "https://pbs.twimg.com/media/HaxNQQYW0AAw7ir.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.cnews.fr/france/2026-12-30/chantage-la-sextape-lex-maire-de-saint-etienne-saura-ce-mercredi-sil-est-remis-en",
+          "media": "CNEWS",
+          "title": "Chantage à la sextape : l'ex-maire de Saint-Etienne saura ce mercredi s'il est remis en liberté",
+          "description": "L'ex-maire de Saint-Etienne, Gaël Perdriau, condamné pour chantage à la sextape sur son premier adjoint, a sollicité sa remise en liberté.",
+          "published_at": "2026-12-30T07:04:00+01:00"
+        }
+      ]
+    },
+    {
+      "number": 451,
+      "aliases": [
+        451
+      ],
+      "source_count": 2,
+      "story": 88,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-30 15:05",
+          "url": "https://x.com/Europe1/status/2138275262110290050",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/police-justice/chantage-a-la-sextape-lancien-maire-de-saint-etienne-gael-perdriau-remis-en-liberte-sous-controle-judiciaire-1266010",
+          "media": "europe1.fr",
           "title": "",
           "description": "",
           "published_at": null
@@ -2321,6 +2483,90 @@
         }
       ],
       "articles": []
+    },
+    {
+      "number": 398,
+      "aliases": [
+        398
+      ],
+      "source_count": 2,
+      "story": 398,
+      "posts": [
+        {
+          "account": "Sud Radio",
+          "published_at": "2026-12-30 13:41",
+          "url": "https://x.com/SudRadio/status/2138254093663547437",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.sudradio.fr/societe/goldman-bardella-zidane-marchand-quelles-sont-les-personnalites-preferees-des-francais",
+          "media": "Sud Radio",
+          "title": "Quelles sont les personnalités préférées des Français ?",
+          "description": "Comme presque chaque année depuis 2013, Jean-Jacques Goldman est la personnalité préférée des Français selon l'Ifop",
+          "published_at": "2026-12-30T12:40:27+00:00"
+        }
+      ]
+    },
+    {
+      "number": 468,
+      "aliases": [
+        468
+      ],
+      "source_count": 2,
+      "story": 398,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-30 15:20",
+          "url": "https://x.com/le_Parisien/status/2138278943778021854",
+          "photo": "https://pbs.twimg.com/media/HayxXOdXcAEx7lI.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 30,
+      "aliases": [
+        30,
+        32,
+        449
+      ],
+      "source_count": 2,
+      "story": 30,
+      "posts": [
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2026-12-30 04:04",
+          "url": "https://x.com/leparisien_pol/status/2138108841069772824",
+          "photo": "https://pbs.twimg.com/media/HawWqEhXoAEch3h.jpg",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-30 05:02",
+          "url": "https://x.com/le_Parisien/status/2138123622120112415",
+          "photo": "https://pbs.twimg.com/media/HawkGfcXMAEF427.jpg",
+          "role": "publication"
+        },
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-30 15:05",
+          "url": "https://x.com/Europe1/status/2138275259308462507",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/technologies/le-patron-de-lia-de-meta-sexcuse-apres-avoir-qualifie-les-humains-dattardes-1266007",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
     },
     {
       "number": 778,
@@ -4040,32 +4286,6 @@
       "articles": []
     },
     {
-      "number": 30,
-      "aliases": [
-        30,
-        32
-      ],
-      "source_count": 1,
-      "story": 30,
-      "posts": [
-        {
-          "account": "Le Parisien | politique",
-          "published_at": "2026-12-30 04:04",
-          "url": "https://x.com/leparisien_pol/status/2138108841069772824",
-          "photo": "https://pbs.twimg.com/media/HawWqEhXoAEch3h.jpg",
-          "role": "publication"
-        },
-        {
-          "account": "Le Parisien",
-          "published_at": "2026-12-30 05:02",
-          "url": "https://x.com/le_Parisien/status/2138123622120112415",
-          "photo": "https://pbs.twimg.com/media/HawkGfcXMAEF427.jpg",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
       "number": 37,
       "aliases": [
         37
@@ -5084,23 +5304,6 @@
       ]
     },
     {
-      "number": 908,
-      "aliases": [
-        908
-      ],
-      "source_count": 1,
-      "story": 908,
-      "posts": [
-        {
-          "account": "Le Parisien",
-          "published_at": "2026-12-30 07:55",
-          "url": "https://x.com/le_Parisien/status/2138167022999748845",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
       "number": 909,
       "aliases": [
         909
@@ -5220,32 +5423,6 @@
         }
       ],
       "articles": []
-    },
-    {
-      "number": 88,
-      "aliases": [
-        88
-      ],
-      "source_count": 1,
-      "story": 88,
-      "posts": [
-        {
-          "account": "CNEWS",
-          "published_at": "2026-12-30 08:02",
-          "url": "https://x.com/CNEWS/status/2138168881545884118",
-          "photo": "https://pbs.twimg.com/media/HaxNQQYW0AAw7ir.jpg",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.cnews.fr/france/2026-12-30/chantage-la-sextape-lex-maire-de-saint-etienne-saura-ce-mercredi-sil-est-remis-en",
-          "media": "CNEWS",
-          "title": "Chantage à la sextape : l'ex-maire de Saint-Etienne saura ce mercredi s'il est remis en liberté",
-          "description": "L'ex-maire de Saint-Etienne, Gaël Perdriau, condamné pour chantage à la sextape sur son premier adjoint, a sollicité sa remise en liberté.",
-          "published_at": "2026-12-30T07:04:00+01:00"
-        }
-      ]
     },
     {
       "number": 92,
@@ -7422,32 +7599,6 @@
       ]
     },
     {
-      "number": 202,
-      "aliases": [
-        202,
-        956
-      ],
-      "source_count": 1,
-      "story": 202,
-      "posts": [
-        {
-          "account": "Le Parisien",
-          "published_at": "2026-12-30 10:15",
-          "url": "https://x.com/le_Parisien/status/2138202317107421664",
-          "photo": "https://pbs.twimg.com/media/Haxrq7-XgAAJj4z.jpg",
-          "role": "publication"
-        },
-        {
-          "account": "Le Parisien | politique",
-          "published_at": "2026-12-30 10:21",
-          "url": "https://x.com/leparisien_pol/status/2138203797898060210",
-          "photo": "https://pbs.twimg.com/media/HaxtBRAWEAAvm26.jpg",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
       "number": 1277,
       "aliases": [
         1277
@@ -7561,24 +7712,6 @@
           "account": "Stourm!",
           "published_at": "2026-12-30 10:30",
           "url": "https://x.com/Stourm39280/status/2138205961953112228",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
-      "number": 209,
-      "aliases": [
-        209
-      ],
-      "source_count": 1,
-      "story": 209,
-      "posts": [
-        {
-          "account": "Le Parisien",
-          "published_at": "2026-12-30 10:31",
-          "url": "https://x.com/le_Parisien/status/2138206382352630200",
-          "photo": "https://pbs.twimg.com/media/HaxvXi2XIAAQ0TI.jpg",
           "role": "publication"
         }
       ],
@@ -10833,31 +10966,6 @@
       "articles": []
     },
     {
-      "number": 398,
-      "aliases": [
-        398
-      ],
-      "source_count": 1,
-      "story": 398,
-      "posts": [
-        {
-          "account": "Sud Radio",
-          "published_at": "2026-12-30 13:41",
-          "url": "https://x.com/SudRadio/status/2138254093663547437",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.sudradio.fr/societe/goldman-bardella-zidane-marchand-quelles-sont-les-personnalites-preferees-des-francais",
-          "media": "Sud Radio",
-          "title": "Quelles sont les personnalités préférées des Français ?",
-          "description": "Comme presque chaque année depuis 2013, Jean-Jacques Goldman est la personnalité préférée des Français selon l'Ifop",
-          "published_at": "2026-12-30T12:40:27+00:00"
-        }
-      ]
-    },
-    {
       "number": 399,
       "aliases": [
         399
@@ -11569,6 +11677,24 @@
       "articles": []
     },
     {
+      "number": 456,
+      "aliases": [
+        456
+      ],
+      "source_count": 1,
+      "story": 443,
+      "posts": [
+        {
+          "account": "Le Point",
+          "published_at": "2026-12-30 15:07",
+          "url": "https://x.com/LePoint/status/2138275744514207883",
+          "photo": "https://pbs.twimg.com/media/Hayuc8XXgAEFgwF.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
       "number": 444,
       "aliases": [
         444
@@ -11615,6 +11741,444 @@
           "published_at": "2026-12-30 15:00",
           "url": "https://x.com/Le_Figaro/status/2138274085750943942",
           "photo": "https://pbs.twimg.com/media/Hays8YcXIAAUrsf.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 445,
+      "aliases": [
+        445
+      ],
+      "source_count": 1,
+      "story": 445,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-30 15:01",
+          "url": "https://x.com/le_Parisien/status/2138274246715449753",
+          "photo": "https://pbs.twimg.com/media/HaytFvDWgAAyUBz.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 446,
+      "aliases": [
+        446
+      ],
+      "source_count": 1,
+      "story": 446,
+      "posts": [
+        {
+          "account": "Boulevard Voltaire",
+          "published_at": "2026-12-30 15:01",
+          "url": "https://x.com/BVoltaire/status/2138274297735004297",
+          "photo": "https://pbs.twimg.com/media/HauRquKW0AAO24n.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.bvoltaire.fr/point-de-vue-cuba-macron-donne-des-lecons-trump-le-renvoie-dans-ses-buts/",
+          "media": "Boulevard Voltaire",
+          "title": "[POINT DE VUE] Cuba : Macron donne des leçons, Trump le renvoie dans ses buts - Boulevard Voltaire",
+          "description": "Notre président a pensé que l’attaque américaine sur Cuba serait pour lui l’occasion parfaite de briller.",
+          "published_at": "2026-12-29T17:06:47+00:00"
+        }
+      ]
+    },
+    {
+      "number": 448,
+      "aliases": [
+        448
+      ],
+      "source_count": 1,
+      "story": 448,
+      "posts": [
+        {
+          "account": "TVL",
+          "published_at": "2026-12-30 15:04",
+          "url": "https://x.com/tvlofficiel/status/2138275117255839814",
+          "photo": "https://pbs.twimg.com/media/Hayt4nIWQAAThmH.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 450,
+      "aliases": [
+        450
+      ],
+      "source_count": 1,
+      "story": 450,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-30 15:05",
+          "url": "https://x.com/Europe1/status/2138275256364134815",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/societe/bercy-credit-mutuel-supermarches-retour-sur-les-nombreuses-cyberattaques-qui-ont-touche-la-france-en-2026-1265974",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 453,
+      "aliases": [
+        453
+      ],
+      "source_count": 1,
+      "story": 453,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-30 15:05",
+          "url": "https://x.com/CNEWS/status/2138275325872128051",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 457,
+      "aliases": [
+        457
+      ],
+      "source_count": 1,
+      "story": 457,
+      "posts": [
+        {
+          "account": "Fdesouche.com",
+          "published_at": "2026-12-30 15:09",
+          "url": "https://x.com/F_Desouche/status/2138276270689391041",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.fdesouche.com/2026/12/30/comment-mistinguett-vedette-du-music-hall-a-alerte-larmee-francaise-de/",
+          "media": "Fdesouche",
+          "title": "Comment Mistinguett, vedette du music-hall, a alerté l’armée française de l’offensive allemande en Champagne en 1918",
+          "description": "Un témoignage du général Gamelin, consigné en 1956, éclaire le rôle de la chanteuse pendant la Grande Guerre.",
+          "published_at": "2026-12-30T08:16:29+00:00"
+        }
+      ]
+    },
+    {
+      "number": 458,
+      "aliases": [
+        458
+      ],
+      "source_count": 1,
+      "story": 458,
+      "posts": [
+        {
+          "account": "Alain Weber",
+          "published_at": "2026-12-30 15:10",
+          "url": "https://x.com/alainpaulweber/status/2138276457935778016",
+          "photo": "https://pbs.twimg.com/media/HayvGpRXoAALdxy.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 202,
+      "aliases": [
+        202,
+        956,
+        460
+      ],
+      "source_count": 1,
+      "story": 202,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-30 10:15",
+          "url": "https://x.com/le_Parisien/status/2138202317107421664",
+          "photo": "https://pbs.twimg.com/media/Haxrq7-XgAAJj4z.jpg",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2026-12-30 10:21",
+          "url": "https://x.com/leparisien_pol/status/2138203797898060210",
+          "photo": "https://pbs.twimg.com/media/HaxtBRAWEAAvm26.jpg",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-30 15:12",
+          "url": "https://x.com/le_Parisien/status/2138276929480630443",
+          "photo": "https://pbs.twimg.com/media/Hayvh8dXAAER0kN.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 461,
+      "aliases": [
+        461
+      ],
+      "source_count": 1,
+      "story": 461,
+      "posts": [
+        {
+          "account": "ThinkerView",
+          "published_at": "2026-12-30 15:12",
+          "url": "https://x.com/Thinker_View/status/2138277155494613432",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 462,
+      "aliases": [
+        462
+      ],
+      "source_count": 1,
+      "story": 462,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-30 15:14",
+          "url": "https://x.com/CNEWS/status/2138277432759062709",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 463,
+      "aliases": [
+        463
+      ],
+      "source_count": 1,
+      "story": 463,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-30 15:15",
+          "url": "https://x.com/Europe1/status/2138277808497406432",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/economie/bourses-tokyo-et-seoul-se-sont-envolees-de-plus-de-20-en-2026-grace-aux-puces-ia-1266013",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 464,
+      "aliases": [
+        464
+      ],
+      "source_count": 1,
+      "story": 464,
+      "posts": [
+        {
+          "account": "Institut ILIADE",
+          "published_at": "2026-12-30 15:16",
+          "url": "https://x.com/InstitutILIADE/status/2138278058851196964",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 465,
+      "aliases": [
+        465
+      ],
+      "source_count": 1,
+      "story": 465,
+      "posts": [
+        {
+          "account": "Alain Weber",
+          "published_at": "2026-12-30 15:18",
+          "url": "https://x.com/alainpaulweber/status/2138278657802006961",
+          "photo": "https://pbs.twimg.com/media/HayxGyGWUAAgzLU.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 466,
+      "aliases": [
+        466
+      ],
+      "source_count": 1,
+      "story": 466,
+      "posts": [
+        {
+          "account": "Institut ILIADE",
+          "published_at": "2026-12-30 15:19",
+          "url": "https://x.com/InstitutILIADE/status/2138278774764404985",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 467,
+      "aliases": [
+        467
+      ],
+      "source_count": 1,
+      "story": 467,
+      "posts": [
+        {
+          "account": "ThinkerView",
+          "published_at": "2026-12-30 15:19",
+          "url": "https://x.com/Thinker_View/status/2138278905023012867",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 470,
+      "aliases": [
+        470
+      ],
+      "source_count": 1,
+      "story": 470,
+      "posts": [
+        {
+          "account": "Le Point",
+          "published_at": "2026-12-30 15:21",
+          "url": "https://x.com/LePoint/status/2138279316811079736",
+          "photo": "https://pbs.twimg.com/media/HayxtBgWkAAJyBc.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 471,
+      "aliases": [
+        471
+      ],
+      "source_count": 1,
+      "story": 471,
+      "posts": [
+        {
+          "account": "Le Média en 4⃣-4⃣-2⃣",
+          "published_at": "2026-12-30 15:22",
+          "url": "https://x.com/LeMediaEn442/status/2138279622295073071",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://lemediaen442.fr/bercy-autorise-la-vente-de-60-millions-de-consommateurs-a-xavier-niel/",
+          "media": "lemediaen442.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 472,
+      "aliases": [
+        472
+      ],
+      "source_count": 1,
+      "story": 472,
+      "posts": [
+        {
+          "account": "Boulevard Voltaire",
+          "published_at": "2026-12-30 15:23",
+          "url": "https://x.com/BVoltaire/status/2138279702708043887",
+          "photo": "https://pbs.twimg.com/media/HayyDm4W8AAERYW.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.bvoltaire.fr/le-foie-gras-un-tresor-national-et-une-tradition-plurimillenaire/",
+          "media": "Boulevard Voltaire",
+          "title": "Le foie gras, un trésor national et une tradition plurimillénaire - Boulevard Voltaire",
+          "description": "Né sur les rives du Nil au temps des pharaons, le foie gras a traversé les siècles avant de s'inviter sur nos tables.",
+          "published_at": "2026-12-30T14:05:53+00:00"
+        }
+      ]
+    },
+    {
+      "number": 473,
+      "aliases": [
+        473
+      ],
+      "source_count": 1,
+      "story": 473,
+      "posts": [
+        {
+          "account": "ThinkerView",
+          "published_at": "2026-12-30 15:23",
+          "url": "https://x.com/Thinker_View/status/2138279895616913544",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 209,
+      "aliases": [
+        209,
+        476
+      ],
+      "source_count": 1,
+      "story": 209,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-30 10:31",
+          "url": "https://x.com/le_Parisien/status/2138206382352630200",
+          "photo": "https://pbs.twimg.com/media/HaxvXi2XIAAQ0TI.jpg",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-30 15:25",
+          "url": "https://x.com/le_Parisien/status/2138280291475284163",
+          "photo": "https://pbs.twimg.com/media/Hayyln9W4AE0j6m.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1076,
+      "aliases": [
+        1076
+      ],
+      "source_count": 1,
+      "story": 1076,
+      "posts": [
+        {
+          "account": "Occidentis",
+          "published_at": "2026-12-30 15:28",
+          "url": "https://x.com/OccidentisMedia/status/2138280984772571591",
           "role": "publication"
         }
       ],
@@ -15126,6 +15690,127 @@
           "account": "Jon De Lorraine",
           "published_at": "2026-12-30 14:58",
           "url": "https://x.com/jon_delorraine/status/2138273517564985373",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 447,
+      "aliases": [
+        447
+      ],
+      "source_count": 1,
+      "story": 447,
+      "posts": [
+        {
+          "account": "Psyhodelik",
+          "published_at": "2026-12-30 15:04",
+          "url": "https://x.com/Psyhodelikus/status/2138274910258471085",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 454,
+      "aliases": [
+        454
+      ],
+      "source_count": 1,
+      "story": 454,
+      "posts": [
+        {
+          "account": "Ministère des Armées et des Anciens combattants",
+          "published_at": "2026-12-30 15:05",
+          "url": "https://x.com/Armees_Gouv/status/2138275381161689529",
+          "photo": "https://pbs.twimg.com/media/Hayqgq-W0AArOWe.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 459,
+      "aliases": [
+        459
+      ],
+      "source_count": 1,
+      "story": 459,
+      "posts": [
+        {
+          "account": "Ni Oubli Ni Pardon",
+          "published_at": "2026-12-30 15:10",
+          "url": "https://x.com/NiONiPardon/status/2138276643131085159",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 469,
+      "aliases": [
+        469
+      ],
+      "source_count": 1,
+      "story": 469,
+      "posts": [
+        {
+          "account": "Médias-Presse-Info",
+          "published_at": "2026-12-30 15:20",
+          "url": "https://x.com/InfoMdia/status/2138278951638167941",
+          "photo": "https://pbs.twimg.com/media/HayxYBxWAAAa9gH.png",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.medias-presse.info/casques-bleus-syrie-larmee-israelienne-tue-des-en-un/255968/",
+          "media": "medias-presse.info",
+          "title": "L'armée israélienne tue des casques bleus en Syrie : un énième \"incident\" sans conséquence",
+          "description": "Quatre casques bleus népalais tués en Syrie par un tir d'artillerie israélien. Un nouvel incident sans conséquence. Découvrez les détails sur MPI.",
+          "published_at": "2026-12-30T14:16:19+00:00"
+        }
+      ]
+    },
+    {
+      "number": 474,
+      "aliases": [
+        474
+      ],
+      "source_count": 1,
+      "story": 474,
+      "posts": [
+        {
+          "account": "LCP",
+          "published_at": "2026-12-30 15:24",
+          "url": "https://x.com/LCP/status/2138279942437953576",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932",
+          "media": "LCP - Assemblée Nationale",
+          "title": "Présidentielle 2027: la liste des candidats déclarés et potentiels | LCP - Assemblée nationale",
+          "description": "A l’approche de la présidentielle 2027, quels sont les candidats déclarés et qui sont ceux qui pourraient encore se présenter ? Candidatures annoncées, ambitions sous conditions et personnalités encore indécises... LCP fait le point sur les prétendants à l’Élysée.",
+          "published_at": "2026-11-10T07:05:01+01:00"
+        }
+      ]
+    },
+    {
+      "number": 1075,
+      "aliases": [
+        1075
+      ],
+      "source_count": 1,
+      "story": 1075,
+      "posts": [
+        {
+          "account": "Le Rempart",
+          "published_at": "2026-12-30 15:26",
+          "url": "https://x.com/rempart_media/status/2138280544991359070",
+          "photo": "https://pbs.twimg.com/media/Hayy0vPWgAAoVtc.jpg",
           "role": "publication"
         }
       ],
