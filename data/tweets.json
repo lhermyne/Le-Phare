@@ -1,9 +1,9 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2026-12-30T01:31:01.667Z",
+  "updated_at": "2026-12-30T01:33:26.424Z",
   "window_hours": 24,
-  "window_start": "2026-12-29T01:31:01.667Z",
+  "window_start": "2026-12-29T01:33:26.424Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": true,
   "possible_gaps": [],
@@ -17253,7 +17253,7 @@
   ],
   "links": {
     "https://l.leparisien.fr/Xoal": {
-      "attempts": 1,
+      "attempts": 2,
       "done": false,
       "article": null
     },
@@ -17263,18 +17263,18 @@
       "article": null
     },
     "https://l.leparisien.fr/8m0M": {
-      "attempts": 1,
+      "attempts": 2,
       "done": false,
       "article": null
     },
     "https://l.lepoint.fr/bbl": {
-      "attempts": 1,
+      "attempts": 2,
       "done": false,
       "article": null
     },
     "https://l.leparisien.fr/AAdd": {
-      "attempts": 2,
-      "done": false,
+      "attempts": 3,
+      "done": true,
       "article": null
     },
     "https://l.leparisien.fr/HfFi": {
@@ -22698,16 +22698,6 @@
       "article": null
     },
     "https://l.leparisien.fr/N0TH": {
-      "attempts": 3,
-      "done": true,
-      "article": null
-    },
-    "https://l.leparisien.fr/cGLm": {
-      "attempts": 3,
-      "done": true,
-      "article": null
-    },
-    "https://l.leparisien.fr/Le4o": {
       "attempts": 3,
       "done": true,
       "article": null
