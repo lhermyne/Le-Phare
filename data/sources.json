@@ -3,10 +3,103 @@
   "edition": 8,
   "period_start": "2026-12-30T19:00:00.000Z",
   "period_end": "2026-12-31T07:00:00.000Z",
-  "generated_at": "2026-12-30T22:01:01.667Z",
-  "coverage": "Publications non couvertes du 30/12 de 23 h 01 à 31/12 à 08 h 00.",
-  "post_count": 173,
+  "generated_at": "2026-12-30T22:26:46.204Z",
+  "coverage": "Publications non couvertes du 30/12 de 23 h 26 à 31/12 à 08 h 00.",
+  "post_count": 185,
   "entries": [
+    {
+      "number": 1207,
+      "aliases": [
+        1207
+      ],
+      "source_count": 3,
+      "story": 1207,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-30 21:25",
+          "url": "https://x.com/le_Parisien/status/2138370925259116545",
+          "photo": "https://pbs.twimg.com/media/Ha0FBUOWEAA9Nel.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1208,
+      "aliases": [
+        1208,
+        1219
+      ],
+      "source_count": 3,
+      "story": 1207,
+      "posts": [
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2026-12-30 21:26",
+          "url": "https://x.com/leparisien_pol/status/2138371097263231300",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-30 21:46",
+          "url": "https://x.com/le_Parisien/status/2138376310833778943",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 828,
+      "aliases": [
+        828
+      ],
+      "source_count": 3,
+      "story": 1207,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-30 22:37",
+          "url": "https://x.com/Europe1/status/2138388919607513587",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/politique/gouvernement-la-ministre-deleguee-chargee-de-lapprentissage-sabrina-roubache-a-presente-sa-demission-1266286",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 1,
+      "aliases": [
+        1
+      ],
+      "source_count": 3,
+      "story": 1207,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-30 23:03",
+          "url": "https://x.com/CNEWS/status/2138395478588793317",
+          "photo": "https://pbs.twimg.com/media/Ha0bV9SWQAAPRNE.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.cnews.fr/france/2026-12-30/sabrina-roubache-ministre-deleguee-lenseignement-professionnel-presente-sa",
+          "media": "CNEWS",
+          "title": "Sabrina Roubache, ministre déléguée à l'Enseignement professionnel, a présenté sa démission à Emmanuel Macron",
+          "description": "Sabrina Roubache, la ministre chargée de l’enseignement et de la formation professionnels et de l’apprentissage, a remis sa démission.",
+          "published_at": "2026-12-30T23:00:37+01:00"
+        }
+      ]
+    },
     {
       "number": 1190,
       "aliases": [
@@ -73,73 +166,6 @@
           "title": "Communauté des gens du voyage dans le Morbihan : le tribunal ordonne le placement de l'enfant présumé violenté chez sa tante",
           "description": "La situation du garçon sera examinée ce mercredi par le juge des enfants.",
           "published_at": "2026-12-30T20:32:57+01:00"
-        }
-      ]
-    },
-    {
-      "number": 1207,
-      "aliases": [
-        1207
-      ],
-      "source_count": 2,
-      "story": 1207,
-      "posts": [
-        {
-          "account": "Le Parisien",
-          "published_at": "2026-12-30 21:25",
-          "url": "https://x.com/le_Parisien/status/2138370925259116545",
-          "photo": "https://pbs.twimg.com/media/Ha0FBUOWEAA9Nel.jpg",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
-      "number": 1208,
-      "aliases": [
-        1208,
-        1219
-      ],
-      "source_count": 2,
-      "story": 1207,
-      "posts": [
-        {
-          "account": "Le Parisien | politique",
-          "published_at": "2026-12-30 21:26",
-          "url": "https://x.com/leparisien_pol/status/2138371097263231300",
-          "role": "publication"
-        },
-        {
-          "account": "Le Parisien",
-          "published_at": "2026-12-30 21:46",
-          "url": "https://x.com/le_Parisien/status/2138376310833778943",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
-      "number": 828,
-      "aliases": [
-        828
-      ],
-      "source_count": 2,
-      "story": 1207,
-      "posts": [
-        {
-          "account": "Europe 1",
-          "published_at": "2026-12-30 22:37",
-          "url": "https://x.com/Europe1/status/2138388919607513587",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.europe1.fr/politique/gouvernement-la-ministre-deleguee-chargee-de-lapprentissage-sabrina-roubache-a-presente-sa-demission-1266286",
-          "media": "europe1.fr",
-          "title": "",
-          "description": "",
-          "published_at": null
         }
       ]
     },
@@ -237,7 +263,15 @@
           "role": "publication"
         }
       ],
-      "articles": []
+      "articles": [
+        {
+          "url": "https://www.lepoint.fr/people/mort-de-philomena-lee-lirlandaise-dont-le-destin-tragique-avait-inspire-un-film-nomme-quatre-fois-XSPECNKQ4RB3ZAUUQZFYSYP2NA/",
+          "media": "lepoint.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
     },
     {
       "number": 1355,
@@ -255,7 +289,15 @@
           "role": "publication"
         }
       ],
-      "articles": []
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/societe/deces-de-la-militante-irlandaise-pour-les-droits-des-personnes-adoptees-qui-a-inspire-le-film-philomena-30-12-2026-2W27A63QCFF67L4GSZRESYE4GM.php",
+          "media": "leparisien.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
     },
     {
       "number": 1185,
@@ -2001,7 +2043,15 @@
           "role": "publication"
         }
       ],
-      "articles": []
+      "articles": [
+        {
+          "url": "https://www.valeursactuelles.com/societe/vols-dans-les-musees-120-millions-deuros-derobes-la-securite-en-question",
+          "media": "Valeurs actuelles",
+          "title": "Vols dans les musées : 120 millions d'euros dérobés, la sécurité en question",
+          "description": "Bijoux, pièces d'or, tableaux… Les vols dans les musées français se multiplient depuis deux ans. La valeur du butin s'élèverait à 120 millions d'euros, auxquels il faut ajouter les coûts engendrés par la sécurisation des établissements.",
+          "published_at": "2026-12-30T20:00:00+00:00"
+        }
+      ]
     },
     {
       "number": 822,
@@ -2060,7 +2110,15 @@
           "role": "publication"
         }
       ],
-      "articles": []
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-la-france-insoumise-a-enregistre-4-000-signataires-supplementaires-sur-son-site-depuis-noel-affirme-antoine-leaument-30-12-2026-HI5UADZ6IBAGXPP23GEFYKT2TA.php",
+          "media": "leparisien.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
     },
     {
       "number": 1342,
@@ -2078,7 +2136,15 @@
           "role": "publication"
         }
       ],
-      "articles": []
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/sports/une-ingratitude-manifeste-ralf-schumacher-marie-a-un-ancien-elu-rn-son-ex-femme-annonce-desheriter-leur-fils-unique-30-12-2026-VL65L5M2TNHG5HQKMG3QLVT5R4.php",
+          "media": "leparisien.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
     },
     {
       "number": 1345,
@@ -2172,7 +2238,15 @@
           "role": "publication"
         }
       ],
-      "articles": []
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/societe/on-est-complet-de-chez-complet-pistes-bondees-accidents-en-serie-les-stations-de-ski-europeennes-au-bord-de-la-saturation-30-12-2026-QDGZT7NFQNFA5JN5ZYGS62F4ZE.php",
+          "media": "leparisien.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
     },
     {
       "number": 1354,
@@ -2189,7 +2263,15 @@
           "role": "publication"
         }
       ],
-      "articles": []
+      "articles": [
+        {
+          "url": "https://www.lefigaro.fr/international/italie-un-homme-de-32-ans-arrete-apres-avoir-saute-du-septieme-etage-de-la-tour-de-pise-en-parachute-20261230",
+          "media": "Le Figaro",
+          "title": "Italie : un homme de 32 ans arrêté après avoir sauté du septième étage de la tour de Pise en parachute",
+          "description": "Les faits se sont produits mardi 29 décembre au matin sous les yeux de nombreux touristes éberlués. Le suspect encourt jusqu’à 10.000 euros d’amende.",
+          "published_at": "2026-12-30T19:42:05+01:00"
+        }
+      ]
     },
     {
       "number": 1343,
@@ -2238,7 +2320,15 @@
           "role": "publication"
         }
       ],
-      "articles": []
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/politique/un-etre-vivant-sensible-a-la-douleur-la-france-insoumise-va-deposer-une-proposition-de-loi-pour-interdire-lebouillantage-des-homards-30-12-2026-GMJAUOH5SVHDTNZEADWTBX6MZA.php",
+          "media": "leparisien.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
     },
     {
       "number": 831,
@@ -2256,7 +2346,15 @@
           "role": "publication"
         }
       ],
-      "articles": []
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/video/actualites/alpes-du-sud-jusqua-80-centimetres-de-neige-attendus-pour-le-nouvel-an-le-departement-appelle-a-la-prudence-et-au-calme-sur-les-routes-30-12-2026-O23B56ICJBDF5LUERUJWKTA2DU.php",
+          "media": "leparisien.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
     },
     {
       "number": 833,
@@ -2341,7 +2439,15 @@
           "role": "publication"
         }
       ],
-      "articles": []
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/high-tech/huawei-a-mis-en-vente-son-site-alsacien-flambant-neuf-de-plus-de-50-000-m2-sa-premiere-usine-hors-de-chine-30-12-2026-6V4YDLI4TVDKLG35A5FW753XHI.php",
+          "media": "leparisien.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
     },
     {
       "number": 838,
@@ -2427,6 +2533,109 @@
           "published_at": "2026-12-30 23:00",
           "url": "https://x.com/Le_Figaro/status/2138394845148336442",
           "photo": "https://pbs.twimg.com/media/Ha0axbeXMAAfRDe.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 846,
+      "aliases": [
+        846
+      ],
+      "source_count": 1,
+      "story": 846,
+      "posts": [
+        {
+          "account": "Une Bonne Droite 🥊",
+          "published_at": "2026-12-30 23:08",
+          "url": "https://x.com/BonneDroite/status/2138396949053141476",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 847,
+      "aliases": [
+        847
+      ],
+      "source_count": 1,
+      "story": 847,
+      "posts": [
+        {
+          "account": "Tribune Populaire🌐",
+          "published_at": "2026-12-30 23:10",
+          "url": "https://x.com/TribunePop23/status/2138397436448030935",
+          "photo": "https://pbs.twimg.com/media/Ha0dIQcWIAAt7zL.jpg",
+          "role": "publication"
+        },
+        {
+          "account": "Tribune Populaire🌐",
+          "published_at": "2026-12-30 23:24",
+          "url": "https://x.com/TribunePop23/status/2138400831145922869",
+          "photo": "https://pbs.twimg.com/media/Ha0gN5RXsAAJVrh.jpg",
+          "role": "relais"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 849,
+      "aliases": [
+        848,
+        849
+      ],
+      "source_count": 1,
+      "story": 849,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-30 23:14",
+          "url": "https://x.com/le_Parisien/status/2138398246188064804",
+          "photo": "https://pbs.twimg.com/media/Ha0d3ghWoAAd0K9.jpg",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2026-12-30 23:16",
+          "url": "https://x.com/leparisien_pol/status/2138398972477645197",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 853,
+      "aliases": [
+        853
+      ],
+      "source_count": 1,
+      "story": 853,
+      "posts": [
+        {
+          "account": "Tribune Populaire🌐",
+          "published_at": "2026-12-30 23:24",
+          "url": "https://x.com/TribunePop23/status/2138400831145922869",
+          "photo": "https://pbs.twimg.com/media/Ha0gN5RXsAAJVrh.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 854,
+      "aliases": [
+        854
+      ],
+      "source_count": 1,
+      "story": 854,
+      "posts": [
+        {
+          "account": "Le Point",
+          "published_at": "2026-12-30 23:28",
+          "url": "https://x.com/LePoint/status/2138401974446133553",
+          "photo": "https://pbs.twimg.com/media/Ha0hQj1XMAAk9w4.jpg",
           "role": "publication"
         }
       ],
@@ -3156,6 +3365,24 @@
       "articles": []
     },
     {
+      "number": 851,
+      "aliases": [
+        851
+      ],
+      "source_count": 1,
+      "story": 827,
+      "posts": [
+        {
+          "account": "Conseil constit",
+          "published_at": "2026-12-30 23:20",
+          "url": "https://x.com/Conseil_constit/status/2138399927726166165",
+          "photo": "https://pbs.twimg.com/media/Ha0fZcaXsAEPwIG.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
       "number": 837,
       "aliases": [
         837
@@ -3184,6 +3411,82 @@
           "account": "Daniel Conversano ⏩ e/acc 🚀",
           "published_at": "2026-12-30 22:55",
           "url": "https://x.com/dannyconversano/status/2138393461980344662",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 844,
+      "aliases": [
+        844
+      ],
+      "source_count": 1,
+      "story": 844,
+      "posts": [
+        {
+          "account": "Bouli ☃️",
+          "published_at": "2026-12-30 23:07",
+          "url": "https://x.com/bouliboulibouli/status/2138396588431323140",
+          "photo": "https://pbs.twimg.com/media/HazsGtdWkAAIhLc.jpg",
+          "role": "publication"
+        },
+        {
+          "account": "Bouli ☃️",
+          "published_at": "2026-12-30 23:07",
+          "url": "https://x.com/bouliboulibouli/status/2138396697239908389",
+          "role": "relais"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 845,
+      "aliases": [
+        845
+      ],
+      "source_count": 1,
+      "story": 845,
+      "posts": [
+        {
+          "account": "Bouli ☃️",
+          "published_at": "2026-12-30 23:07",
+          "url": "https://x.com/bouliboulibouli/status/2138396697239908389",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 850,
+      "aliases": [
+        850
+      ],
+      "source_count": 1,
+      "story": 850,
+      "posts": [
+        {
+          "account": "Le Jarl",
+          "published_at": "2026-12-30 23:19",
+          "url": "https://x.com/le_jarl/status/2138399535059882105",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 852,
+      "aliases": [
+        852
+      ],
+      "source_count": 1,
+      "story": 852,
+      "posts": [
+        {
+          "account": "Jon De Lorraine",
+          "published_at": "2026-12-30 23:23",
+          "url": "https://x.com/jon_delorraine/status/2138400619102622046",
+          "photo": "https://pbs.twimg.com/media/Ha0gB49XsAANM_f.jpg",
           "role": "publication"
         }
       ],
