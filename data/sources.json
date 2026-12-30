@@ -3,9 +3,9 @@
   "edition": 8,
   "period_start": "2026-12-29T19:00:00.000Z",
   "period_end": "2026-12-30T07:00:00.000Z",
-  "generated_at": "2026-12-29T23:31:02.080Z",
-  "coverage": "Publications non couvertes du 30/12 de 00 h 31 à 08 h 00.",
-  "post_count": 129,
+  "generated_at": "2026-12-30T00:01:01.644Z",
+  "coverage": "Publications non couvertes du 30/12 de 01 h 01 à 08 h 00.",
+  "post_count": 136,
   "entries": [
     {
       "number": 798,
@@ -1711,7 +1711,15 @@
           "role": "publication"
         }
       ],
-      "articles": []
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/high-tech/lenseigne-monoprix-elle-aussi-touchee-par-une-cyberattaque-lincident-desormais-maitrise-29-12-2026-VB2RL2S22BA3JKKEOUY2LCPU74.php",
+          "media": "leparisien.fr",
+          "title": "L’enseigne Monoprix elle aussi touchée par une cyberattaque, l’incident « désormais maîtrisé »",
+          "description": "Après E. Leclerc et Canal+, l’enseigne du groupe Plesion est à son tour touchée par un vol de données.",
+          "published_at": "2026-12-29T22:55:18+01:00"
+        }
+      ]
     },
     {
       "number": 876,
@@ -1732,9 +1740,28 @@
       "articles": []
     },
     {
+      "number": 3,
+      "aliases": [
+        3
+      ],
+      "source_count": 1,
+      "story": 3,
+      "posts": [
+        {
+          "account": "Tribune Populaire🌐",
+          "published_at": "2026-12-30 00:32",
+          "url": "https://x.com/TribunePop23/status/2138055604270661851",
+          "photo": "https://pbs.twimg.com/media/HavmNB2WEAIHmdG.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
       "number": 878,
       "aliases": [
-        878
+        878,
+        4
       ],
       "source_count": 1,
       "story": 878,
@@ -1744,6 +1771,75 @@
           "published_at": "2026-12-30 00:19",
           "url": "https://x.com/leparisien_pol/status/2138052342993871166",
           "photo": "https://pbs.twimg.com/media/HavjRb6XoAEyU-v.jpg",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-30 00:33",
+          "url": "https://x.com/le_Parisien/status/2138055764291834282",
+          "photo": "https://pbs.twimg.com/media/HavmYgUW0AAIcB0.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/international/jeprouve-toujours-des-sentiments-positifs-envers-trump-kim-jong-un-affirme-entretenir-dexcellentes-relations-avec-le-president-americain-29-12-2026-CFCHV2MIKJDZFGA62AUZLJBRNY.php",
+          "media": "leparisien.fr",
+          "title": "« J’éprouve toujours des sentiments positifs envers Trump »: Kim Jong Un affirme entretenir d’excellentes relations avec le président américain",
+          "description": "Bien qu’il dit avoir de bons rapports avec Donald Trump, le dirigeant nord-coréen a fermement condamné les frappes américaines de lundi à Cu",
+          "published_at": "2026-12-29T23:36:03+01:00"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "aliases": [
+        6
+      ],
+      "source_count": 1,
+      "story": 6,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-30 00:45",
+          "url": "https://x.com/le_Parisien/status/2138058734131679457",
+          "photo": "https://pbs.twimg.com/media/HavpFXiWAAAZL6G.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 7,
+      "aliases": [
+        7
+      ],
+      "source_count": 1,
+      "story": 7,
+      "posts": [
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2026-12-30 00:53",
+          "url": "https://x.com/leparisien_pol/status/2138060861616861349",
+          "photo": "https://pbs.twimg.com/media/HavrBRuWMAACtAD.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 9,
+      "aliases": [
+        9
+      ],
+      "source_count": 1,
+      "story": 9,
+      "posts": [
+        {
+          "account": "Le Point",
+          "published_at": "2026-12-30 01:01",
+          "url": "https://x.com/LePoint/status/2138062763067150782",
+          "photo": "https://pbs.twimg.com/media/Havsv13WMAAQv9P.jpg",
           "role": "publication"
         }
       ],
@@ -2374,6 +2470,40 @@
           "account": "Jon De Lorraine",
           "published_at": "2026-12-30 00:18",
           "url": "https://x.com/jon_delorraine/status/2138052056904544329",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 5,
+      "aliases": [
+        5
+      ],
+      "source_count": 1,
+      "story": 5,
+      "posts": [
+        {
+          "account": "François Asselineau 🇫🇷",
+          "published_at": "2026-12-30 00:34",
+          "url": "https://x.com/f_asselineau/status/2138056059738587247",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 8,
+      "aliases": [
+        8
+      ],
+      "source_count": 1,
+      "story": 8,
+      "posts": [
+        {
+          "account": "Damien Rieu",
+          "published_at": "2026-12-30 01:00",
+          "url": "https://x.com/DamienRieu/status/2138062530568475029",
           "role": "publication"
         }
       ],
