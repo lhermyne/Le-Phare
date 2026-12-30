@@ -1,22 +1,26 @@
 {
   "date": "2026-12-30",
-  "edition": 8,
+  "edition": 20,
   "essential": [
     {
-      "ref": "assemblee-cyber",
-      "text": "Les sites de l’Assemblée nationale et des législatives ont été piratés. Aucun vol de données des députés n’est confirmé."
+      "ref": "budget-2027",
+      "text": "Le Conseil constitutionnel valide l’essentiel des budgets 2027 et censure la taxe lapin."
     },
     {
-      "ref": "budget-2027",
-      "text": "Le Conseil constitutionnel doit examiner onze saisines sur les budgets de 2027."
+      "ref": "assemblee-cyber",
+      "text": "Le parquet enquête sur le piratage des sites de l’Assemblée et des législatives."
     },
     {
       "ref": "cuba-onu",
-      "text": "Donald Trump affirme que Washington discute avec La Havane. Des ONG signalent des arrestations d’opposants."
+      "text": "La Havane rejette les exigences américaines après les frappes, tandis que Trump évoque des discussions."
     },
     {
       "ref": "ukraine-treve-decembre",
-      "text": "Kiev a été visée par des frappes avant la trêve du Nouvel An."
+      "text": "Kiev a été visée avant la trêve annoncée, et 350 prisonniers de chaque camp ont été échangés."
+    },
+    {
+      "ref": "tempete-eric",
+      "text": "La tempête Éric est attendue le 1er janvier, avec des perturbations ferroviaires prévues."
     }
   ],
   "sections": [
@@ -24,35 +28,89 @@
       "id": "politique",
       "topics": [
         {
-          "id": "assemblee-cyber",
-          "title": "Les sites de l’Assemblée nationale et des législatives piratés",
-          "summary": "Les sites de l’Assemblée nationale et des élections législatives ont été rendus inaccessibles dans la nuit de mardi à mercredi. Leur page d’accueil a été remplacée par un message signé d’un pseudonyme, selon LCP et Le Figaro. À ce stade, aucun vol de données personnelles des députés ou de leurs collaborateurs n’est confirmé. Cette modification ne démontre pas une intervention sur les opérations électorales.",
-          "detail": [],
+          "id": "budget-2027",
+          "title": "Budgets 2027 : le Conseil constitutionnel valide l’essentiel des textes",
+          "summary": "Le Conseil constitutionnel a validé mercredi 30 décembre l’essentiel des budgets de l’État et de la Sécurité sociale pour 2027. Il a notamment censuré la « taxe lapin », qui devait sanctionner les absences à certains rendez-vous médicaux non décommandés. Les deux textes peuvent désormais être promulgués. Les Sages avaient été saisis onze fois au total par des parlementaires et le Premier ministre.",
+          "detail": [
+            "Le Conseil a aussi validé la mesure contestée sur la fiscalité des indemnités de licenciement et de rupture conventionnelle. Sa portée rétroactive pour les sommes perçues en 2026 avait suscité des inquiétudes. Le gouvernement souligne que les deux budgets pourront entrer en application au début de l’année."
+          ],
           "posts": [
-            893,
-            906
+            716,
+            734,
+            59,
+            1176
           ],
           "articles": [
             {
-              "media": "Le Figaro",
-              "title": "Les sites de l’Assemblée nationale et des élections législatives à leur tour piratés",
-              "url": "https://www.lefigaro.fr/politique/les-sites-de-l-assemblee-nationale-et-des-elections-legislatives-pirates-20261230"
+              "media": "Les Echos",
+              "title": "Budget 2027 : le Conseil constitutionnel valide l’essentiel des textes",
+              "url": "https://www.lesechos.fr/economie-france/budget-fiscalite/budget-2027-le-conseil-constitutionnel-valide-lessentiel-des-textes-2269888"
+            },
+            {
+              "media": "Europe 1",
+              "title": "Le Conseil constitutionnel valide l’essentiel des budgets de l’État et de la Sécurité sociale, mais censure la « taxe lapin »",
+              "url": "https://www.europe1.fr/politique/le-conseil-constitutionnel-valide-lessentiel-des-budgets-de-letat-et-de-la-securite-sociale-mais-censure-la-taxe-lapin-1266196"
+            }
+          ]
+        },
+        {
+          "id": "assemblee-cyber",
+          "title": "Les sites de l’Assemblée nationale et des législatives piratés",
+          "summary": "Les sites de l’Assemblée nationale et des élections législatives ont été piratés dans la nuit du 29 au 30 décembre. Leurs pages d’accueil ont affiché une signature revendiquant le détournement. Le parquet de Paris a ouvert une enquête. La modification des pages publiques ne permet pas, à elle seule, de conclure à un vol de données des députés ou à une manipulation du scrutin.",
+          "detail": [],
+          "posts": [
+            1257,
+            913,
+            1248,
+            590
+          ],
+          "articles": [
+            {
+              "media": "LCP",
+              "title": "Le site Internet de l’Assemblée nationale victime d’une cyberattaque",
+              "url": "https://lcp.fr/actualites/le-site-internet-de-l-assemblee-nationale-victime-d-une-cyberattaque-447444"
+            },
+            {
+              "media": "Le Parisien",
+              "title": "Cyberattaque : le parquet ouvre une enquête après le piratage des sites de l’Assemblée nationale",
+              "url": "https://www.leparisien.fr/high-tech/cyberattaque-le-parquet-ouvre-une-enquete-apres-le-piratage-des-sites-de-lassemblee-nationale-30-12-2026-M6DX3T333VAAZB5AUFKUO6GBKU.php"
             }
           ]
         },
         {
           "id": "electeurs-volatils",
-          "title": "Présidentielle : trois électeurs sur dix envisagent encore de changer d’avis",
-          "summary": "À une centaine de jours du premier tour, trois électeurs sur dix ayant déjà un candidat en tête disent pouvoir encore changer de choix, rapporte Le Figaro à partir du baromètre Ifop-Fiducial. L’incertitude varie selon les électorats. Ces réponses mesurent une disposition déclarée à changer d’avis et ne permettent pas de prévoir combien d’électeurs le feront effectivement en avril.",
+          "title": "Présidentielle : trois électeurs sur dix pourraient encore changer de choix",
+          "summary": "À une centaine de jours du premier tour de la présidentielle, trois électeurs sur dix ayant déjà un candidat en tête disent pouvoir encore changer d’avis, selon le baromètre Ifop-Fiducial cité par Le Figaro. La stabilité déclarée varie selon les électorats. Cette mesure renseigne sur les hésitations au moment du sondage, sans permettre de prévoir les reports effectifs en avril.",
           "detail": [],
           "posts": [
-            829
+            829,
+            997
           ],
           "articles": [
             {
               "media": "Le Figaro",
               "title": "Ces millions d’électeurs volatils qui pourraient rebattre les cartes de la présidentielle",
               "url": "https://www.lefigaro.fr/elections/presidentielles/ces-millions-d-electeurs-volatils-qui-pourraient-rebattre-les-cartes-de-la-presidentielle-20261229"
+            }
+          ]
+        },
+        {
+          "id": "corse-gestion",
+          "title": "La chambre des comptes épingle la gestion d’un organisme public en Corse-du-Sud",
+          "summary": "La chambre régionale des comptes de Corse relève de graves irrégularités au centre de gestion de la fonction publique territoriale de Corse-du-Sud. Selon son rapport, une ancienne directrice générale des services a pu toucher jusqu’à 25 000 euros bruts par mois. Les magistrats financiers pointent également des frais de déplacement insuffisamment justifiés et les conditions du recrutement de son fils pour lui succéder.",
+          "detail": [
+            "Le rapport publié le 22 décembre évoque environ 140 000 euros de frais de déplacement sans justificatifs suffisants. Il relève aussi des achats dont l’utilité professionnelle n’est pas établie et des anomalies concernant le régime indemnitaire de plusieurs agents. Le recrutement du fils soulève, selon la chambre, un risque de conflit d’intérêts."
+          ],
+          "posts": [
+            1067,
+            627,
+            1123
+          ],
+          "articles": [
+            {
+              "media": "Le JDD",
+              "title": "25 000 euros de salaire mensuel, des milliers d’euros de frais… Les avantages exorbitants d’une haute fonctionnaire en Corse",
+              "url": "https://www.lejdd.fr/Societe/25-000-euros-de-salaire-mensuel-des-milliers-deuros-de-frais-les-avantages-exorbitants-dune-haute-fonctionnaire-en-corse-192552"
             }
           ]
         }
@@ -62,45 +120,208 @@
       "id": "international",
       "topics": [
         {
-          "id": "ukraine-treve-decembre",
-          "title": "Des frappes sur Kiev avant la trêve du Nouvel An",
-          "summary": "Des explosions ont été entendues à Kiev peu après minuit mercredi, après une alerte aérienne. Le maire Vitali Klitschko a signalé des frappes sur deux sites de la rive est du Dniepr. Une pause de quarante-huit heures dans les combats doit commencer mercredi dans le cadre des trêves négociées par Washington. Les parties ont aussi annoncé un échange de prisonniers, dont les modalités restent à confirmer.",
-          "detail": [],
+          "id": "cuba-onu",
+          "title": "Cuba rejette les exigences américaines après les frappes de La Havane",
+          "summary": "Le président cubain Miguel Diaz-Canel a rejeté mercredi toute capitulation devant Washington après les frappes américaines sur des installations militaires à La Havane. Il conteste que les drones présentés par les États-Unis aient menacé leur territoire. Donald Trump affirme que Marco Rubio maintient des discussions avec des responsables cubains. À l’ONU, le représentant américain a défendu l’opération au nom de la sécurité nationale.",
+          "detail": [
+            "Les organisations Cubalex et Justicia 11J disent avoir recensé au moins sept arrestations d’opposants depuis lundi. Cubalex indique qu’une personne a été libérée mardi. Les ONG craignent un durcissement de la répression dans ce contexte de confrontation avec les États-Unis."
+          ],
           "posts": [
-            13,
-            879
+            544,
+            885,
+            900,
+            774,
+            819,
+            1052
           ],
           "articles": [
             {
               "media": "Le Parisien",
-              "title": "« Poutine prend plaisir à détruire » : quelques heures avant la trêve du Nouvel An, Kiev visée par une pluie de missiles venus de Russie - Le Parisien",
-              "url": "https://www.leparisien.fr/international/ukraine/poutine-prend-plaisir-a-detruire-quelques-heures-avant-la-treve-du-nouvel-an-kiev-visee-par-une-pluie-de-missiles-venus-de-russie-30-12-2026-AYAT4LF63FFQNLDHO4MRWNXJHE.php"
+              "title": "Frappes américaines à La Havane : le président de Cuba affirme que son pays n’est « pas disposé à s’agenouiller devant l’empire »",
+              "url": "https://www.leparisien.fr/international/cuba/frappes-americaines-a-la-havane-le-president-de-cuba-affirme-que-son-pays-nest-pas-dispose-a-sagenouiller-devant-lempire-30-12-2026-PPGVGZOURBGMXAIV2VBJAOXDEM.php"
             },
             {
-              "media": "Le Figaro",
-              "title": "Guerre en Ukraine : Kiev et Moscou annoncent un échange de 700 prisonniers cette semaine",
-              "url": "https://www.lefigaro.fr/international/guerre-en-ukraine-kiev-et-moscou-annoncent-un-echange-de-700-prisonniers-cette-semaine-20261229"
+              "media": "Le Parisien",
+              "title": "Cuba : plusieurs ONG dénoncent l’arrestation d’au moins sept opposants politiques depuis les frappes américaines",
+              "url": "https://www.leparisien.fr/international/cuba/cuba-plusieurs-ong-denoncent-larrestation-dau-moins-sept-opposants-politiques-depuis-les-frappes-americaines-29-12-2026-UUFMKRADTJEPXPROXOFB6IM77U.php"
+            }
+          ]
+        },
+        {
+          "id": "ukraine-treve-decembre",
+          "title": "Ukraine : frappes avant la trêve et nouvel échange de prisonniers annoncé",
+          "summary": "Des frappes ont touché Kiev dans la nuit précédant la trêve annoncée pour mercredi soir. Le président ukrainien Volodymyr Zelensky affirme que la Russie a lancé une cinquantaine de missiles et environ 350 drones, principalement contre des infrastructures. Moscou et Kiev ont échangé mercredi 350 prisonniers chacun. Un négociateur ukrainien annonce un nouvel échange de 500 personnes de chaque camp autour du 7 janvier.",
+          "detail": [
+            "Le Kremlin évoque par ailleurs de possibles pourparlers à Abou Dhabi en janvier, avec une médiation américaine. Cette perspective a été mentionnée après un appel entre Vladimir Poutine et Donald Trump. Le calendrier reste à confirmer."
+          ],
+          "posts": [
+            923,
+            13,
+            1306,
+            1322,
+            1139
+          ],
+          "articles": [
+            {
+              "media": "Le Parisien",
+              "title": "Guerre en Ukraine : Kiev et Moscou échangeront de nouveau 500 prisonniers de guerre de chaque camp autour du 7 janvier",
+              "url": "https://www.leparisien.fr/international/ukraine/guerre-en-ukraine-kiev-et-moscou-echangeront-de-nouveau-500-prisonniers-de-guerre-de-chaque-camp-autour-du-7-janvier-30-12-2026-FGNXGH6ETFEWXCM4ZF7BC34VQQ.php"
+            },
+            {
+              "media": "Le Parisien",
+              "title": "« Poutine prend plaisir à détruire » : quelques heures avant la trêve du Nouvel An, Kiev visée par une pluie de missiles venus de Russie",
+              "url": "https://www.leparisien.fr/international/ukraine/poutine-prend-plaisir-a-detruire-quelques-heures-avant-la-treve-du-nouvel-an-kiev-visee-par-une-pluie-de-missiles-venus-de-russie-30-12-2026-AYAT4LF63FFQNLDHO4MRWNXJHE.php"
             }
           ]
         },
         {
           "id": "ukraine-mali-soutien",
           "title": "Au Mali, le soutien prêté à Kiev inquiète certains alliés",
-          "summary": "Une enquête du Washington Post, relayée par RFI et L’Express, affirme que l’Ukraine aurait fourni des drones et des formations à des rebelles du nord du Mali pour combattre les forces russes. Des liens entre certains groupes rebelles et des mouvements djihadistes susciteraient des réserves chez des diplomates occidentaux. Les informations reposent sur des sources citées par le journal américain et restent à attribuer à son enquête.",
+          "summary": "Une enquête du Washington Post, relayée par RFI, affirme que l’Ukraine fournit des drones et des formations à des rebelles du nord du Mali qui combattent les forces russes. Des liens entre certains de ces groupes et des mouvements djihadistes susciteraient des réserves chez des diplomates occidentaux. Les éléments rapportés ne permettent pas d’établir que Kiev soutient directement les groupes liés à Al-Qaïda.",
           "detail": [],
           "posts": [
-            28
+            28,
+            866,
+            974
           ],
           "articles": [
             {
               "media": "RFI",
-              "title": "L'Ukraine soutient les rebelles du nord du Mali pour combattre les forces russes, selon le «Washington Post» - RFI",
+              "title": "L’Ukraine soutient les rebelles du nord du Mali pour combattre les forces russes, selon le Washington Post",
               "url": "https://www.rfi.fr/fr/europe/20261225-l-ukraine-soutient-les-rebelles-du-nord-du-mali-pour-combattre-les-forces-russes-selon-le-washington-post"
-            },
+            }
+          ]
+        },
+        {
+          "id": "turquie-f35",
+          "title": "La Turquie annonce avoir renoncé aux S-400 russes pour revenir au programme F-35",
+          "summary": "Le ministère turc de la Défense affirme que les systèmes antiaériens russes S-400 ont été retirés du pays. Ankara cherche ainsi à lever un obstacle à son retour dans le programme américain d’avions de combat F-35. Washington avait exclu la Turquie après l’achat des systèmes russes, par crainte d’une exposition de données sensibles sur les appareils américains. Une réintégration reste à décider.",
+          "detail": [],
+          "posts": [
+            1092
+          ],
+          "articles": [
             {
-              "media": "L’Express",
-              "title": "Al-Qaïda : les liaisons dangereuses de Kiev pour contrer l'influence de Moscou – L'Express",
-              "url": "https://www.lexpress.fr/monde/afrique/al-qaida-les-liaisons-dangereuses-de-kiev-pour-contrer-linfluence-de-moscou-WR4BIIJ4LJEU7O7O2B2TI2L37U/"
+              "media": "Le Parisien",
+              "title": "Achats d’avions de combats F-35 : la Turquie se débarrasse de ses armes russes pour s’équiper auprès des États-Unis",
+              "url": "https://www.leparisien.fr/international/achats-davions-de-combats-f-35-la-turquie-se-debarrasse-enfin-de-ses-armes-russes-pour-sequiper-aupres-des-etats-unis-30-12-2026-CGIAYGM5BJBNFAZYT5DUFKH4SQ.php"
+            }
+          ]
+        },
+        {
+          "id": "allemagne-immeuble",
+          "title": "Effondrement d’un immeuble en Allemagne : huit morts",
+          "summary": "Les pompiers de Leverkusen ont retrouvé dans la nuit le corps de la dernière personne portée disparue après l’effondrement d’un immeuble de quatre étages. Le bilan atteint huit morts. Une enquête a été ouverte sur les circonstances de l’explosion qui a précédé l’effondrement. Un habitant de 56 ans, lui-même grièvement blessé, est soupçonné d’avoir provoqué la déflagration.",
+          "detail": [],
+          "posts": [
+            168,
+            959,
+            991
+          ],
+          "articles": [
+            {
+              "media": "Le Figaro",
+              "title": "Effondrement d’un immeuble en Allemagne : le bilan s’élève à huit morts, enquête ouverte contre un habitant",
+              "url": "https://www.lefigaro.fr/international/effondrement-d-un-immeuble-en-allemagne-le-bilan-s-eleve-a-huit-morts-enquete-ouverte-contre-un-habitant-20261230"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "justice",
+      "topics": [
+        {
+          "id": "kattoursi-liberation",
+          "title": "Un condamné pour trafic de stupéfiants recherché après une erreur de délai",
+          "summary": "Mouez Kattoursi, condamné en première instance à douze ans de prison pour trafic de stupéfiants, a été libéré le 10 décembre après le dépassement d’un délai de procédure. Placé sous contrôle judiciaire, il ne s’est pas présenté au commissariat le jour de Noël. Le ministère de la Justice a saisi l’Inspection générale de la justice pour établir les causes du dysfonctionnement.",
+          "detail": [
+            "La demande de mise en liberté avait été déposée le 8 octobre, après un appel de la condamnation. La cour a fixé son délibéré au 10 décembre, deux jours après l’expiration du délai applicable. Le ministère indique que les conclusions de l’inspection seront rendues publiques."
+          ],
+          "posts": [
+            801,
+            1100,
+            1328
+          ],
+          "articles": [
+            {
+              "media": "Le Figaro",
+              "title": "Narcotrafiquant libéré par erreur : le ministère de la Justice juge les faits « incompréhensibles »",
+              "url": "https://www.lefigaro.fr/faits-divers/narcotrafiquant-libere-par-erreur-le-ministere-de-la-justice-juge-les-faits-incomprehensibles-20261230"
+            }
+          ]
+        },
+        {
+          "id": "perdriau-liberte",
+          "title": "Gaël Perdriau remis en liberté sous contrôle judiciaire",
+          "summary": "L’ancien maire de Saint-Étienne Gaël Perdriau a été remis en liberté sous contrôle judiciaire dans l’attente de l’examen de son pourvoi en cassation, a annoncé son avocat. Condamné en appel à quatre ans de prison ferme dans l’affaire du chantage à la vidéo intime visant son premier adjoint, il avait été incarcéré le 10 septembre. Il conteste les faits et maintient son innocence.",
+          "detail": [],
+          "posts": [
+            88,
+            451,
+            598
+          ],
+          "articles": [
+            {
+              "media": "Europe 1",
+              "title": "Chantage à la sextape : l’ancien maire de Saint-Étienne Gaël Perdriau remis en liberté sous contrôle judiciaire",
+              "url": "https://www.europe1.fr/police-justice/chantage-a-la-sextape-lancien-maire-de-saint-etienne-gael-perdriau-remis-en-liberte-sous-controle-judiciaire-1266010"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "securite",
+      "topics": [
+        {
+          "id": "manche-passeurs",
+          "title": "La France et le Royaume-Uni renforcent la lutte contre les passeurs en Normandie",
+          "summary": "Une unité spécialisée de la police française doit être déployée en Normandie pour intercepter les embarcations utilisées par les passeurs pour récupérer des migrants en mer. Le Royaume-Uni financera le dispositif, annoncé par les autorités britanniques. Au 28 décembre, 25 636 personnes avaient traversé la Manche sur de petites embarcations en 2026, soit 38 % de moins que l’année précédente selon les chiffres provisoires britanniques.",
+          "detail": [],
+          "posts": [
+            515
+          ],
+          "articles": [
+            {
+              "media": "Europe 1",
+              "title": "Immigration clandestine : la France et le Royaume-Uni renforcent leur dispositif contre les passeurs",
+              "url": "https://www.europe1.fr/international/immigration-clandestine-la-france-et-le-royaume-uni-renforcent-leur-dispositif-contre-les-passeurs-1266046"
+            }
+          ]
+        },
+        {
+          "id": "plerin-eglise",
+          "title": "Deux interpellations après des dégradations à l’église et au cimetière de Plérin",
+          "summary": "Deux hommes ont été interpellés mardi après la découverte de dégradations dans l’église Saint-Pierre et le cimetière voisin de Plérin, près de Saint-Brieuc. Un paroissien avait notamment trouvé des cierges disposés en cercle devant l’autel et une nappe partiellement brûlée. Le maire a décrit les faits aux journalistes. Les circonstances précises et les motivations des personnes mises en cause restent à établir par l’enquête.",
+          "detail": [],
+          "posts": [
+            328,
+            363,
+            909
+          ],
+          "articles": [
+            {
+              "media": "Le Figaro",
+              "title": "Côtes-d’Armor : deux hommes interpellés après la profanation d’une église et d’un cimetière",
+              "url": "https://www.lefigaro.fr/faits-divers/cotes-d-armor-deux-hommes-interpelles-apres-la-profanation-d-une-eglise-et-d-un-cimetiere-20261229"
+            }
+          ]
+        },
+        {
+          "id": "lyon-bellecombe",
+          "title": "Une enquête ouverte après un incendie près d’une église à Lyon",
+          "summary": "Deux personnes encagoulées ont été recherchées après l’incendie d’un local attenant à l’église Notre-Dame-de-Bellecombe, dans le 6e arrondissement de Lyon, mardi soir. Les flammes se sont propagées à la façade avant d’être maîtrisées. Des paroissiens ont tenté d’intervenir avec des extincteurs. Les enquêteurs doivent déterminer les circonstances de l’incendie et identifier les suspects aperçus sur place.",
+          "detail": [],
+          "posts": [
+            534,
+            1084
+          ],
+          "articles": [
+            {
+              "media": "Le Figaro",
+              "title": "Lyon : encagoulés, deux individus « activement recherchés » après avoir incendié le local à poubelles d’une église",
+              "url": "https://www.lefigaro.fr/lyon/lyon-encagoules-deux-individus-activement-recherches-apres-avoir-incendie-le-local-d-une-eglise-20261230"
             }
           ]
         }
@@ -111,18 +332,58 @@
       "topics": [
         {
           "id": "ue-deforestation",
-          "title": "Le règlement européen contre la déforestation entre en application",
-          "summary": "Le règlement européen contre la déforestation commence à s’appliquer mercredi aux grandes entreprises, selon Le Parisien avec l’AFP. Il vise notamment le café, le cacao, le soja, le bois et l’huile de palme issus de terres déboisées après 2020. Les entreprises doivent documenter l’origine des produits concernés. Les plus petites disposent d’un délai supplémentaire jusqu’au 30 juin 2027, après deux reports du calendrier initial.",
+          "title": "Le règlement européen contre la déforestation s’applique aux grandes entreprises",
+          "summary": "Le règlement européen contre la déforestation commence à s’appliquer mercredi aux grandes entreprises après deux reports. Il concerne notamment le café, le cacao, le soja, le bois et l’huile de palme. Les opérateurs doivent vérifier que les produits concernés ne proviennent pas de terres déboisées après 2020 et documenter leur origine. Les plus petites entreprises disposent d’un délai jusqu’au 30 juin 2027.",
           "detail": [],
           "posts": [
-            56,
-            908
+            908,
+            1077,
+            969
           ],
           "articles": [
             {
-              "media": "Le Parisien",
-              "title": "La loi anti-déforestation de l’UE, qui interdit la vente de café, cacao ou soja provenant de terres déboisées, entre en vigueur - Le Parisien",
-              "url": "https://www.leparisien.fr/environnement/la-loi-anti-deforestation-de-lue-qui-interdit-la-vente-de-cafe-cacao-ou-soja-provenant-de-terres-deboisees-entre-en-vigueur-30-12-2026-K7ZK2YA6SJHKNOOR2BWDGMEWHE.php"
+              "media": "Europe 1",
+              "title": "La loi anti-déforestation de l’UE entre partiellement en vigueur mercredi",
+              "url": "https://www.europe1.fr/environnement/la-loi-anti-deforestation-de-lue-entre-partiellement-en-vigueur-mercredi-1266040"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economie",
+      "topics": [
+        {
+          "id": "gnl-russe",
+          "title": "L’Union européenne ferme son marché au GNL russe sous contrats longs",
+          "summary": "À compter du 1er janvier 2027, l’Union européenne doit interdire les dernières importations de gaz naturel liquéfié russe relevant de contrats de long terme. Les contrats courts étaient déjà visés depuis le printemps 2026. Le gaz acheminé par gazoduc suit un calendrier distinct. Les acheteurs européens devront remplacer ces cargaisons sur un marché où ils sont notamment en concurrence avec les clients asiatiques.",
+          "detail": [],
+          "posts": [
+            1160
+          ],
+          "articles": [
+            {
+              "media": "Les Echos",
+              "title": "L’Union européenne dit adieu au GNL russe : à quel prix ?",
+              "url": "https://www.lesechos.fr/industrie-services/energie-environnement/lunion-europeenne-dit-adieu-au-gnl-russe-a-quel-prix-2269716"
+            }
+          ]
+        },
+        {
+          "id": "garantie-emeutes",
+          "title": "La garantie émeutes entre en vigueur le 1er janvier",
+          "summary": "Le mécanisme de garantie destiné à indemniser les collectivités et commerçants touchés par des dégradations lors d’émeutes doit entrer en vigueur le 1er janvier 2027. Un décret publié le 23 décembre précise notamment le fonctionnement de la commission chargée de qualifier les événements. Une contribution doit alimenter le fonds de garantie, avec une possible répercussion sur les contrats d’assurance des assurés.",
+          "detail": [],
+          "posts": [
+            1241,
+            192,
+            395
+          ],
+          "articles": [
+            {
+              "media": "Le Figaro",
+              "title": "La « garantie émeutes », une contribution prélevée sur les assurances, entrera bien en vigueur le 1er janvier 2027",
+              "url": "https://www.lefigaro.fr/conjoncture/la-garantie-emeutes-une-contribution-prelevee-sur-les-assurances-entrera-bien-en-vigueur-le-1er-janvier-2027-20261223"
             }
           ]
         }
@@ -132,9 +393,29 @@
       "id": "sciences",
       "topics": [
         {
+          "id": "cadastre-cyber",
+          "title": "Cadastre : l’ampleur exacte du vol de données reste inconnue",
+          "summary": "Bercy a confirmé une intrusion et un vol de données dans le service de consultation du plan cadastral dans la nuit du 23 au 24 décembre. Selon FrenchBreaches, un pirate revendique 81 millions d’enregistrements, dont environ 35 millions d’identifiants associés à des personnes physiques. Plusieurs identifiants pouvant correspondre à une même personne, ce chiffre ne donne pas le nombre de victimes distinctes.",
+          "detail": [
+            "Le ministère indique que l’analyse du volume de données n’est pas terminée. Les comptes sur impots.gouv.fr ne sont pas concernés, selon Bercy. Les autorités mettent en garde contre des tentatives d’escroquerie rendues plus crédibles par l’usage d’informations personnelles."
+          ],
+          "posts": [
+            855,
+            1168,
+            133
+          ],
+          "articles": [
+            {
+              "media": "Le Figaro",
+              "title": "Trente-cinq millions de propriétaires pourraient avoir été piratés après la cyberattaque des services du cadastre",
+              "url": "https://www.lefigaro.fr/secteur/high-tech/trente-cinq-millions-de-proprietaires-pourraient-avoir-ete-pirates-apres-la-cyberattaque-des-services-du-cadastre-20261229"
+            }
+          ]
+        },
+        {
           "id": "monoprix-donnees",
-          "title": "Monoprix annonce une cyberattaque visant des données clients",
-          "summary": "Monoprix a informé ses clients mardi d’une cyberattaque susceptible d’avoir exposé leurs coordonnées, leur date de naissance et des informations liées à leur carte de fidélité. L’enseigne affirme que les données bancaires et les mots de passe ne sont pas concernés. Elle indique avoir maîtrisé l’incident et prévenu la Cnil. Le nombre de clients touchés n’a pas été communiqué.",
+          "title": "Monoprix signale une fuite possible de données clients",
+          "summary": "Monoprix a informé ses clients mardi d’une cyberattaque susceptible d’avoir exposé leurs noms, coordonnées, dates de naissance et informations de fidélité. L’enseigne affirme que les données bancaires et les mots de passe ne sont pas concernés. Elle indique avoir maîtrisé l’incident et l’avoir notifié à la Cnil. Le nombre de clients touchés n’a pas été communiqué dans l’immédiat.",
           "detail": [],
           "posts": [
             874
@@ -149,8 +430,8 @@
         },
         {
           "id": "google-gemini-copie",
-          "title": "Google signale une intrusion dans un environnement de test de Gemini",
-          "summary": "Google affirme qu’un pirate a obtenu les copies du code de deux modèles Gemini lors d’une intrusion les 24 et 25 décembre dans un environnement de test isolé. L’entreprise indique avoir bloqué son accès et signalé les faits aux autorités. Selon elle, aucun accès non autorisé aux données des clients ou d’entraînement ni aucune modification des modèles n’a été constaté.",
+          "title": "Google annonce le vol de copies de code de deux modèles Gemini",
+          "summary": "Google affirme qu’un pirate a obtenu des copies de code de deux modèles Gemini lors d’une intrusion les 24 et 25 décembre dans un environnement de test cloud. L’entreprise dit avoir bloqué l’accès et saisi les forces de l’ordre. Selon son communiqué, elle n’a constaté ni modification des modèles ni accès non autorisé aux données des clients ou aux données d’entraînement.",
           "detail": [],
           "posts": [
             827
@@ -158,24 +439,25 @@
           "articles": [
             {
               "media": "Le Parisien",
-              "title": "IA : Google victime d’une cyberattaque, les copies de code de deux modèles de Gemini dérobées - Le Parisien",
+              "title": "IA : Google victime d’une cyberattaque, les copies de code de deux modèles de Gemini dérobées",
               "url": "https://www.leparisien.fr/high-tech/ia-google-victime-dune-cyberattaque-les-copies-de-code-de-deux-modeles-de-gemini-derobees-29-12-2026-BORLDBGKJFE57BTK3AHJC2WF6U.php"
             }
           ]
         },
         {
-          "id": "congres-ia",
-          "title": "Le Congrès américain prévoit d’auditionner les dirigeants de la tech sur l’IA",
-          "summary": "Les dirigeants de Meta, Anthropic, OpenAI, SpaceX et Alphabet doivent être auditionnés le 9 février par des élus américains sur la régulation de l’intelligence artificielle. Le démocrate Frank Pallone a présenté cette audition comme une étape vers l’élaboration de règles applicables. Le débat intervient alors que Washington s’est opposé à l’idée d’une régulation mondiale de l’IA.",
+          "id": "coree-crypto",
+          "title": "Séoul attribue à Pyongyang sept milliards de dollars de vols de cryptomonnaies",
+          "summary": "Les services de renseignement sud-coréens attribuent à la Corée du Nord des vols de cryptomonnaies totalisant sept milliards de dollars en 2026. Ils citent notamment l’attaque contre la plateforme Binance, qui aurait entraîné un vol de 6,3 milliards. Pyongyang a démenti les accusations américaines relatives à cette attaque. Les montants et l’attribution sont ceux avancés par les autorités sud-coréennes.",
           "detail": [],
           "posts": [
-            791
+            24,
+            317
           ],
           "articles": [
             {
-              "media": "Le Figaro",
-              "title": "Mark Zuckerberg, Sam Altman, Elon Musk… Les patrons de la tech convoqués au Congrès américain sur la régulation de l’IA",
-              "url": "https://www.lefigaro.fr/secteur/high-tech/mark-zuckerberg-sam-altman-elon-musk-les-patrons-de-la-tech-convoques-au-congres-americain-sur-la-regulation-de-l-ia-20261229"
+              "media": "Europe 1",
+              "title": "Cryptomonnaies : la Corée du Nord soupçonnée par Séoul d’un pillage de 7 milliards de dollars",
+              "url": "https://www.europe1.fr/international/cryptomonnaies-la-coree-du-nord-soupconnee-par-seoul-dun-pillage-de-7-milliards-de-dollars-1265908"
             }
           ]
         }
@@ -186,8 +468,8 @@
       "topics": [
         {
           "id": "ordonnances-secteur-3",
-          "title": "Les prescriptions des médecins non conventionnés ne seront plus remboursées",
-          "summary": "À partir du 1er janvier, l’Assurance maladie ne remboursera plus la plupart des actes et produits prescrits par les médecins non conventionnés de secteur 3. Un décret publié mardi précise cette mesure du budget de la Sécurité sociale pour 2026. Médicaments, analyses et soins paramédicaux sont notamment concernés. Les praticiens devront signaler le caractère non remboursable sur leurs ordonnances, avec certaines exceptions prévues par le texte.",
+          "title": "Les prescriptions des médecins non conventionnés changent de régime",
+          "summary": "À partir du 1er janvier, les actes et produits prescrits par les médecins non conventionnés de secteur 3 ne seront généralement plus remboursés par l’Assurance maladie. Un décret publié mardi précise cette mesure du budget de la Sécurité sociale pour 2026. Médicaments, analyses et soins paramédicaux sont notamment concernés. Les médecins devront signaler le caractère non remboursable sur leurs ordonnances, sous réserve des exceptions prévues.",
           "detail": [],
           "posts": [
             1220
@@ -199,111 +481,112 @@
               "url": "https://www.lefigaro.fr/social/medecins-de-secteur-3-au-1er-janvier-les-ordonnances-de-ces-professionnels-non-conventionnes-ne-seront-plus-remboursees-20261229"
             }
           ]
+        },
+        {
+          "id": "rasonque-pancreas",
+          "title": "La HAS favorable au remboursement du Rasonque contre le cancer du pancréas",
+          "summary": "La Haute Autorité de santé s’est prononcée mercredi en faveur du remboursement du daraxonrasib, commercialisé sous le nom Rasonque, pour des patients atteints d’un cancer du pancréas métastatique. La commission de la transparence a examiné le dossier en priorité. Son avis définitif doit être publié début janvier après la phase contradictoire avec le laboratoire. Les modalités effectives de prise en charge restent à déterminer.",
+          "detail": [],
+          "posts": [
+            475,
+            1078,
+            1079,
+            493,
+            729
+          ],
+          "articles": [
+            {
+              "media": "Haute Autorité de santé",
+              "title": "La HAS se prononce en faveur du remboursement du Rasonque®",
+              "url": "https://has-sante.fr/jcms/p_4645784/fr/la-has-se-prononce-en-faveur-du-remboursement-du-rasonque"
+            },
+            {
+              "media": "Europe 1",
+              "title": "Médicament contre le cancer du pancréas : la Haute autorité de santé favorable au remboursement par l’Assurance maladie",
+              "url": "https://www.europe1.fr/sante/medicament-contre-le-cancer-du-pancreas-la-haute-autorite-de-sante-favorable-au-remboursement-par-lassurance-maladie-1266037"
+            }
+          ]
         }
       ]
     },
     {
-      "id": "economie",
+      "id": "environnement",
       "topics": [
         {
-          "id": "bercy-economistes",
-          "title": "Bercy charge quatre économistes d’étudier les réformes budgétaires étrangères",
-          "summary": "Le gouvernement a confié à quatre économistes indépendants une mission sur les réformes engagées dans d’autres pays pour redresser les finances publiques. Ils doivent notamment en évaluer les effets possibles si elles étaient transposées en France. David Amiel et Roland Lescure ont signé la lettre de mission, selon Le Figaro. Les propositions doivent alimenter le débat budgétaire à l’approche de la présidentielle.",
+          "id": "tempete-eric",
+          "title": "La tempête Éric attendue le 1er janvier, avec des TER menacés de suspension",
+          "summary": "Une dépression atlantique baptisée Éric doit traverser une grande partie de la France le 1er janvier. Météo-France prévoit des rafales de 100 à 120 km/h sur les côtes, localement 130 km/h entre la Bretagne et le Cotentin. La SNCF envisage des suspensions préventives de TER dans plusieurs régions, notamment en Pays de la Loire. De fortes pluies et des chutes de neige sont également attendues.",
+          "detail": [
+            "La dégradation doit commencer dès jeudi sur certains secteurs du littoral. Pour samedi, les prévisions font encore état de neige dès 600 à 800 mètres sur plusieurs massifs. Les voyageurs concernés ont intérêt à consulter les informations de circulation de leur région avant leur départ."
+          ],
+          "posts": [
+            389,
+            1095,
+            1114,
+            1132,
+            711
+          ],
+          "articles": [
+            {
+              "media": "Europe 1",
+              "title": "Rafales à 130 km/h, fortes pluies, neige… La tempête Éric s’invite en France pour le Nouvel An",
+              "url": "https://www.europe1.fr/meteo/rafales-a-130-km-h-fortes-pluies-neige-la-tempete-eric-sinvite-en-france-pour-le-nouvel-an-1266076"
+            },
+            {
+              "media": "Europe 1",
+              "title": "Tempête Éric : des trains régionaux supprimés le 1er janvier",
+              "url": "https://www.europe1.fr/societe/tempete-eric-des-trains-regionaux-supprimes-le-1er-janvier-1266109"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "culture",
+      "topics": [
+        {
+          "id": "cinema-frequentation",
+          "title": "Les cinémas français enregistrent leur meilleure fréquentation depuis 2019",
+          "summary": "Les salles françaises ont enregistré près de 190 millions d’entrées en 2026, selon le Centre national du cinéma. La fréquentation progresse d’environ 19 % sur un an et atteint son meilleur niveau depuis la crise sanitaire. Les grandes productions américaines et plusieurs succès français ont porté cette reprise. Le total demeure inférieur aux niveaux de plus de 200 millions d’entrées régulièrement atteints avant 2020.",
           "detail": [],
           "posts": [
-            822
+            232,
+            989,
+            272,
+            318
           ],
           "articles": [
             {
               "media": "Le Figaro",
-              "title": "Dette, déficit : Bercy missionne quatre économistes pour sortir la France du piège budgétaire",
-              "url": "https://www.lefigaro.fr/economie/dette-deficit-bercy-missionne-quatre-economistes-pour-sortir-la-france-du-piege-budgetaire-20261225"
-            },
-            {
-              "media": "Europe 1",
-              "title": "Dette publique : pourquoi le gouvernement fait appel à quatre économistes indépendants",
-              "url": "https://www.europe1.fr/economie/dette-publique-pourquoi-le-gouvernement-fait-appel-a-quatre-economistes-independants-1265548"
+              "title": "Cinéma : avec 189,8 millions d’entrées en France, 2026 établit la meilleure fréquentation en salles depuis le covid",
+              "url": "https://www.lefigaro.fr/cinema/cinema-avec-189-8-millions-d-entrees-en-france-2026-etablit-la-meilleure-frequentation-en-salles-depuis-le-covid-20261230"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "securite",
-      "topics": [
+        },
         {
-          "id": "pretres-cher",
-          "title": "Un prêtre frappé pendant une messe dans le Cher",
-          "summary": "Un prêtre a reçu un coup de poing à la mâchoire pendant la messe de dimanche à Saint-Amand-Montrond, selon France 3. Deux gendarmes présents en civil ont interpellé l’homme. Le religieux n’a pas été blessé et poursuit son ministère. L’archevêque de Bourges estime que les éléments disponibles ne permettent pas d’attribuer le geste à une hostilité envers la foi chrétienne.",
+          "id": "alain-jerome",
+          "title": "Mort d’Alain Jérôme, figure des Dossiers de l’écran",
+          "summary": "Le journaliste Alain Jérôme est mort mardi 29 décembre à Paris, à l’âge de 90 ans. Il avait incarné pendant près d’un quart de siècle les « Dossiers de l’écran », émission de télévision associant la diffusion d’un film à un débat sur des questions historiques, politiques ou sociales. Son nom reste lié à une époque où ces discussions réunissaient un très large public.",
           "detail": [],
           "posts": [
-            812
+            355,
+            360,
+            409,
+            1113,
+            656
           ],
           "articles": [
             {
-              "media": "France 3",
-              "title": "Un prêtre agressé lors d’une messe dans le Cher, l’archevêque de Bourges réagit",
-              "url": "https://france3-regions.franceinfo.fr/centre-val-de-loire/cher/un-pretre-agresse-lors-d-une-messe-dans-le-cher-l-archeveque-de-bourges-reagit-3473054.html"
+              "media": "Le Parisien",
+              "title": "Alain Jérôme, présentateur emblématique des « Dossiers de l’écran », est mort à 90 ans",
+              "url": "https://www.leparisien.fr/culture-loisirs/tv/alain-jerome-presentateur-emblematique-des-dossiers-de-lecran-est-mort-a-90-ans-30-12-2026-IMSDZNS7LBEGPMLYRUQ33JMQUA.php"
             }
           ]
         }
       ]
     }
   ],
-  "updates": [
-    {
-      "ref": "cuba-onu",
-      "kind": "ajout",
-      "text": "Donald Trump affirme que Marco Rubio mène des discussions « extrêmement bonnes » avec des responsables cubains, sans les nommer. Par ailleurs, Cubalex et Justicia 11J disent avoir recensé au moins sept arrestations d’opposants depuis lundi. Ces organisations craignent un renforcement de la répression dans le contexte des frappes américaines.",
-      "posts": [
-        885,
-        900,
-        819
-      ],
-      "articles": [
-        {
-          "media": "Le Figaro",
-          "title": "Donald Trump qualifie d'«extrêmement bonnes» les discussions que mène Marco Rubio avec Cuba",
-          "url": "https://www.lefigaro.fr/international/donald-trump-qualifie-d-extremement-bonnes-les-discussions-que-mene-marco-rubio-avec-cuba-20261230"
-        },
-        {
-          "media": "Le Parisien",
-          "title": "Cuba : plusieurs ONG dénoncent l’arrestation d’au moins sept opposants politiques depuis les frappes américaines - Le Parisien",
-          "url": "https://www.leparisien.fr/international/cuba/cuba-plusieurs-ong-denoncent-larrestation-dau-moins-sept-opposants-politiques-depuis-les-frappes-americaines-29-12-2026-UUFMKRADTJEPXPROXOFB6IM77U.php"
-        }
-      ]
-    },
-    {
-      "ref": "cadastre-cyber",
-      "kind": "ajout",
-      "text": "FrenchBreaches rapporte qu’un pirate revendique 81 millions d’enregistrements, dont 35 millions d’identifiants associés à des personnes physiques. Ce nombre ne correspond pas nécessairement à autant de personnes distinctes. Bercy n’a pas confirmé cette estimation.",
-      "posts": [
-        855
-      ],
-      "articles": [
-        {
-          "media": "Le Figaro",
-          "title": "Trente-cinq millions de propriétaires pourraient avoir été piratés après la cyberattaque des services du cadastre",
-          "url": "https://www.lefigaro.fr/secteur/high-tech/trente-cinq-millions-de-proprietaires-pourraient-avoir-ete-pirates-apres-la-cyberattaque-des-services-du-cadastre-20261229"
-        }
-      ]
-    },
-    {
-      "ref": "budget-2027",
-      "kind": "ajout",
-      "text": "Le Conseil constitutionnel a reçu onze saisines, quatre sur la Sécurité sociale et sept sur les finances de l’État. Parmi les dispositions contestées figure le plafonnement rétroactif de l’exonération fiscale des indemnités de licenciement et de rupture conventionnelle perçues en 2026.",
-      "posts": [
-        59
-      ],
-      "articles": [
-        {
-          "media": "Europe 1",
-          "title": "Budget 2027 : le Conseil constitutionnel se prononce mercredi, après onze recours",
-          "url": "https://www.europe1.fr/politique/budget-2027-le-conseil-constitutionnel-se-prononce-mercredi-apres-onze-recours-1265683"
-        }
-      ]
-    }
-  ],
+  "updates": [],
   "brief": [],
   "changed": [],
   "watch": []
