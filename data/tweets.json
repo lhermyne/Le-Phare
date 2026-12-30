@@ -1,14 +1,29 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2026-12-30T03:31:01.645Z",
+  "updated_at": "2026-12-30T04:01:01.681Z",
   "window_hours": 24,
-  "window_start": "2026-12-29T03:31:01.645Z",
+  "window_start": "2026-12-29T04:01:01.681Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": true,
   "possible_gaps": [],
-  "count": 1225,
+  "count": 1223,
   "tweets": [
+    {
+      "number": 31,
+      "id": "2138122916965531741",
+      "created_at": "2026-12-30T04:00:02.000Z",
+      "author": "SudRadio",
+      "author_name": "Sud Radio",
+      "type": "tweet",
+      "photo": "https://pbs.twimg.com/media/Haut3vwXEAASarA.jpg",
+      "text": "🔴🇨🇺 #Cuba : le droit international protège-t-il « les tyrans contre les peuples », comme l’affirme Sarah Knafo ?\n\n📻 Vos réactions seront reprises dans le #GrandMatin avec Jean-François Achilli de 7h à 10h. Réagissez en commentaires !",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/SudRadio/status/2138122916965531741"
+    },
     {
       "number": 30,
       "id": "2138108841069772824",
@@ -17226,58 +17241,16 @@
       "quoted_text": null,
       "lang": "en",
       "url": "https://x.com/Cercle_Aristote/status/2137761060606157093"
-    },
-    {
-      "number": 36,
-      "id": "2137760521076035741",
-      "created_at": "2026-12-29T04:00:00.000Z",
-      "author": "SudRadio",
-      "author_name": "Sud Radio",
-      "type": "tweet",
-      "text": "🇨🇺 Attaque de #Cuba : Donald Trump va-t-il trop loin ?  \n\n💬Votre avis nous intéresse dans le #GrandMatin avec @JFAchilli. Réagissez en commentaires !\n\n📻https://sudradio.fr",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/SudRadio/status/2137760521076035741"
-    },
-    {
-      "number": 35,
-      "id": "2137759348743098426",
-      "created_at": "2026-12-29T03:55:21.000Z",
-      "author": "le_Parisien",
-      "author_name": "Le Parisien",
-      "type": "tweet",
-      "text": "« La Havane est loin de disposer des mêmes ressources que Téhéran » : le secteur pétrolier doute des justifications de Donald Trump\n➡️ https://l.leparisien.fr/aChN",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/le_Parisien/status/2137759348743098426"
-    },
-    {
-      "number": 34,
-      "id": "2137757776256377093",
-      "created_at": "2026-12-29T03:49:06.000Z",
-      "author": "Cercle_Aristote",
-      "author_name": "Cercle Aristote",
-      "type": "retweet",
-      "text": "Nous soutenir avec un meilleur lien : Amitiés à tous \n\nhttps://cerclearistote.fr/nous-soutenir/",
-      "retweeted_author": "rougeyronpierre",
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/Cercle_Aristote/status/2137757776256377093"
     }
   ],
   "links": {
     "https://l.leparisien.fr/nDMb": {
-      "attempts": 1,
+      "attempts": 2,
       "done": false,
       "article": null
     },
     "https://l.leparisien.fr/EJ8T": {
-      "attempts": 1,
+      "attempts": 2,
       "done": false,
       "article": null
     },
@@ -22720,11 +22693,6 @@
         "description": "",
         "published_at": null
       }
-    },
-    "https://l.leparisien.fr/EJ88": {
-      "attempts": 3,
-      "done": true,
-      "article": null
     }
   }
 }
