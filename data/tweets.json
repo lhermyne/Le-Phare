@@ -1,14 +1,44 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2026-12-30T03:01:01.663Z",
+  "updated_at": "2026-12-30T03:31:01.645Z",
   "window_hours": 24,
-  "window_start": "2026-12-29T03:01:01.663Z",
+  "window_start": "2026-12-29T03:31:01.645Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": true,
   "possible_gaps": [],
-  "count": 1226,
+  "count": 1225,
   "tweets": [
+    {
+      "number": 30,
+      "id": "2138108841069772824",
+      "created_at": "2026-12-30T03:04:06.000Z",
+      "author": "leparisien_pol",
+      "author_name": "Le Parisien | politique",
+      "type": "tweet",
+      "photo": "https://pbs.twimg.com/media/HawWqEhXoAEch3h.jpg",
+      "text": "« On est tellement stupides » : après avoir qualifié les humains « d’attardés », le directeur de l’IA chez Meta contraint de s’excuser\n➡️ https://l.leparisien.fr/nDMb",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/leparisien_pol/status/2138108841069772824"
+    },
+    {
+      "number": 29,
+      "id": "2138108576858255646",
+      "created_at": "2026-12-30T03:03:03.000Z",
+      "author": "le_Parisien",
+      "author_name": "Le Parisien",
+      "type": "tweet",
+      "photo": "https://pbs.twimg.com/media/HawWal5XMAAnOMD.jpg",
+      "text": "«Pour moi, ils s’étaient mis d’accord» : l’incroyable confidence d’un joueur du Sénégal sur la finale de la CAN 2025 contre le Maroc ➡️ https://l.leparisien.fr/EJ8T",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/le_Parisien/status/2138108576858255646"
+    },
     {
       "number": 28,
       "id": "2138098936313516241",
@@ -17238,51 +17268,19 @@
       "quoted_text": null,
       "lang": "fr",
       "url": "https://x.com/Cercle_Aristote/status/2137757776256377093"
-    },
-    {
-      "number": 33,
-      "id": "2137750760645447972",
-      "created_at": "2026-12-29T03:21:13.000Z",
-      "author": "leparisien_pol",
-      "author_name": "Le Parisien | politique",
-      "type": "tweet",
-      "text": "« La Havane est loin de disposer des mêmes ressources que Téhéran » : le secteur pétrolier doute des justifications de Donald Trump\n➡️ https://l.leparisien.fr/EJ88",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/leparisien_pol/status/2137750760645447972"
-    },
-    {
-      "number": 32,
-      "id": "2137749535099125811",
-      "created_at": "2026-12-29T03:16:21.000Z",
-      "author": "alainpaulweber",
-      "author_name": "Alain Weber",
-      "type": "tweet",
-      "text": "CIA en Ukraine : douze bases secrètes face à la Russie !\n\nBien avant l’invasion de 2022, les services américains disposaient en Ukraine de bases d’écoute de  la Russie. \n\nIngérence pour les uns, aide demandée par Kiev pour les plus malhonnêtes… \n\nLe 25 février 2024, le New York",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/alainpaulweber/status/2137749535099125811"
-    },
-    {
-      "number": 31,
-      "id": "2137746025645297842",
-      "created_at": "2026-12-29T03:02:24.000Z",
-      "author": "LeSommierRgis",
-      "author_name": "Régis Le Sommier",
-      "type": "retweet",
-      "text": "🚨🇺🇸🇨🇺 The US military may have to go into Havana to GET ITS OWN DIPLOMATS OUT, a day after bombing the city\n\nCuba has cut ties and ordered them to leave, reportedly within 72 to 96 hours.\n\nThe problem is that there's no easy way out.\n\nUS airlines are banned from Cuban airspace,",
-      "retweeted_author": "MarioNawfal",
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "en",
-      "url": "https://x.com/LeSommierRgis/status/2137746025645297842"
     }
   ],
   "links": {
+    "https://l.leparisien.fr/nDMb": {
+      "attempts": 1,
+      "done": false,
+      "article": null
+    },
+    "https://l.leparisien.fr/EJ8T": {
+      "attempts": 1,
+      "done": false,
+      "article": null
+    },
     "https://www.jpost.com/international/internationalrussia-ukraine-war/article-919548": {
       "attempts": 1,
       "done": true,
@@ -22724,11 +22722,6 @@
       }
     },
     "https://l.leparisien.fr/EJ88": {
-      "attempts": 3,
-      "done": true,
-      "article": null
-    },
-    "https://l.leparisien.fr/43HF": {
       "attempts": 3,
       "done": true,
       "article": null
