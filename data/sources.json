@@ -3,9 +3,9 @@
   "edition": 8,
   "period_start": "2026-12-30T19:00:00.000Z",
   "period_end": "2026-12-31T07:00:00.000Z",
-  "generated_at": "2026-12-31T05:01:01.691Z",
-  "coverage": "Publications non couvertes du 31/12 de 06 h 01 à 08 h 00.",
-  "post_count": 261,
+  "generated_at": "2026-12-31T05:31:01.642Z",
+  "coverage": "Publications non couvertes du 31/12 de 06 h 31 à 08 h 00.",
+  "post_count": 267,
   "entries": [
     {
       "number": 1207,
@@ -366,6 +366,57 @@
           "title": "",
           "description": "",
           "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 874,
+      "aliases": [
+        874
+      ],
+      "source_count": 2,
+      "story": 874,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-31 00:33",
+          "url": "https://x.com/le_Parisien/status/2138418184352846097",
+          "photo": "https://pbs.twimg.com/media/Ha0wAGsXsAEiB0b.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/environnement/climat/tempete-eric-la-liste-des-ter-supprimes-par-la-sncf-dans-certaines-regions-le-1er-janvier-30-12-2026-4JVUQHRZBZDARC74PENAUSCXVE.php",
+          "media": "leparisien.fr",
+          "title": "Tempête Éric : la liste des TER supprimés par la SNCF dans certaines régions le 1er janvier",
+          "description": "Le SNCF annonce ce mercredi que le réseau ferroviaire dans plusieurs régions sera perturbé en fin de semaine et ce, en raison de rafales pou",
+          "published_at": "2026-12-30T17:19:51+01:00"
+        }
+      ]
+    },
+    {
+      "number": 1376,
+      "aliases": [
+        1376
+      ],
+      "source_count": 2,
+      "story": 874,
+      "posts": [
+        {
+          "account": "Sud Radio",
+          "published_at": "2026-12-31 06:19",
+          "url": "https://x.com/SudRadio/status/2138505330703393236",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.sudradio.fr/societe/la-tempete-eric-attendue-vendredi-des-trains-deja-supprimes",
+          "media": "Sud Radio",
+          "title": "Tempête Eric : la SNCF supprime des trains",
+          "description": "Météo-France alerte sur la tempête Eric : la SNCF annonce des trains supprimés et des lignes interrompues vendredi et samedi.",
+          "published_at": "2026-12-31T04:13:05+00:00"
         }
       ]
     },
@@ -3043,32 +3094,6 @@
       "articles": []
     },
     {
-      "number": 874,
-      "aliases": [
-        874
-      ],
-      "source_count": 1,
-      "story": 874,
-      "posts": [
-        {
-          "account": "Le Parisien",
-          "published_at": "2026-12-31 00:33",
-          "url": "https://x.com/le_Parisien/status/2138418184352846097",
-          "photo": "https://pbs.twimg.com/media/Ha0wAGsXsAEiB0b.jpg",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.leparisien.fr/environnement/climat/tempete-eric-la-liste-des-ter-supprimes-par-la-sncf-dans-certaines-regions-le-1er-janvier-30-12-2026-4JVUQHRZBZDARC74PENAUSCXVE.php",
-          "media": "leparisien.fr",
-          "title": "Tempête Éric : la liste des TER supprimés par la SNCF dans certaines régions le 1er janvier",
-          "description": "Le SNCF annonce ce mercredi que le réseau ferroviaire dans plusieurs régions sera perturbé en fin de semaine et ce, en raison de rafales pou",
-          "published_at": "2026-12-30T17:19:51+01:00"
-        }
-      ]
-    },
-    {
       "number": 875,
       "aliases": [
         875
@@ -3634,6 +3659,84 @@
           "published_at": "2026-12-30T10:00:00+00:00"
         }
       ]
+    },
+    {
+      "number": 37,
+      "aliases": [
+        37
+      ],
+      "source_count": 1,
+      "story": 37,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-31 06:13",
+          "url": "https://x.com/CNEWS/status/2138503909513535979",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1377,
+      "aliases": [
+        1377
+      ],
+      "source_count": 1,
+      "story": 1377,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-31 06:20",
+          "url": "https://x.com/Europe1/status/2138505437305606197",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/politique/europe-ukraine-bilan-ce-quemmanuel-macron-devrait-dire-pour-ses-derniers-voeux-1266277",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 1378,
+      "aliases": [
+        1378
+      ],
+      "source_count": 1,
+      "story": 1378,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-31 06:20",
+          "url": "https://x.com/le_Parisien/status/2138505541664354814",
+          "photo": "https://pbs.twimg.com/media/Ha1_c-PW8AEscuV.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1379,
+      "aliases": [
+        1379
+      ],
+      "source_count": 1,
+      "story": 1379,
+      "posts": [
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2026-12-31 06:29",
+          "url": "https://x.com/leparisien_pol/status/2138507862385307971",
+          "photo": "https://pbs.twimg.com/media/Ha2BkFBXAAAApY-.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
     },
     {
       "number": 1184,
