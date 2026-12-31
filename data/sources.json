@@ -3,9 +3,9 @@
   "edition": 20,
   "period_start": "2026-12-30T19:00:00.000Z",
   "period_end": "2026-12-31T19:00:00.000Z",
-  "generated_at": "2026-12-31T09:31:01.696Z",
-  "coverage": "Publications non couvertes du 31/12 de 10 h 31 à 20 h 00.",
-  "post_count": 580,
+  "generated_at": "2026-12-31T10:01:01.681Z",
+  "coverage": "Publications non couvertes du 31/12 de 11 h 01 à 20 h 00.",
+  "post_count": 617,
   "entries": [
     {
       "number": 1207,
@@ -146,6 +146,96 @@
           "published_at": "2026-12-30T23:00:37+01:00"
         }
       ]
+    },
+    {
+      "number": 38,
+      "aliases": [
+        38
+      ],
+      "source_count": 5,
+      "story": 38,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-31 06:35",
+          "url": "https://x.com/Europe1/status/2138509213974376617",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/police-justice/reveillon-du-nouvel-an-pres-de-90000-policiers-et-gendarmes-mobilises-face-aux-risques-de-violences-1266133",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 121,
+      "aliases": [
+        1419,
+        121,
+        179
+      ],
+      "source_count": 5,
+      "story": 38,
+      "posts": [
+        {
+          "account": "Le Figaro",
+          "published_at": "2026-12-31 09:30",
+          "url": "https://x.com/Le_Figaro/status/2138553349116932556",
+          "photo": "https://pbs.twimg.com/media/Ha2q7thXcAAB9bX.jpg",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-31 09:32",
+          "url": "https://x.com/le_Parisien/status/2138553968775033258",
+          "photo": "https://pbs.twimg.com/media/Ha2rfuaXcAEqAt5.jpg",
+          "role": "publication"
+        },
+        {
+          "account": "Sud Radio",
+          "published_at": "2026-12-31 10:31",
+          "url": "https://x.com/SudRadio/status/2138568817051934829",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/societe/reveillon-du-nouvel-an-93-000-policiers-et-gendarmes-mobilises-en-france-ce-jeudi-soir-31-12-2026-O7ZNR7VNDVC2BI2EBK3KCJUIRA.php",
+          "media": "leparisien.fr",
+          "title": "Réveillon du Nouvel An : 93 000 policiers et gendarmes mobilisés en France ce jeudi soir, annonce Laurent Nuñez",
+          "description": "Le ministre de l’Intérieur Laurent Nuñez a dévoilé ce jeudi un important dispositif de sécurité dans tout le pays pour le réveillon du Nouve",
+          "published_at": "2026-12-31T08:40:59+01:00"
+        },
+        {
+          "url": "https://www.sudradio.fr/societe/saint-sylvestre-93-000-policiers-et-gendarmes-mobilises-annonce-nunez",
+          "media": "Sud Radio",
+          "title": "Nuñez mobilise 93.000 policiers et gendarmes pour le Nouvel-An",
+          "description": "Pour la sécurité du Nouvel-An, Laurent Nuñez annonce 93.000 policiers et gendarmes, des contrôles dans les gares et des mortiers saisis.",
+          "published_at": "2026-12-31T08:35:27+00:00"
+        }
+      ]
+    },
+    {
+      "number": 206,
+      "aliases": [
+        206
+      ],
+      "source_count": 5,
+      "story": 38,
+      "posts": [
+        {
+          "account": "Le Point",
+          "published_at": "2026-12-31 10:50",
+          "url": "https://x.com/LePoint/status/2138573526999138759",
+          "role": "publication"
+        }
+      ],
+      "articles": []
     },
     {
       "number": 901,
@@ -436,23 +526,49 @@
       ]
     },
     {
-      "number": 38,
+      "number": 39,
       "aliases": [
-        38
+        39
       ],
       "source_count": 3,
-      "story": 38,
+      "story": 39,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-31 06:37",
+          "url": "https://x.com/le_Parisien/status/2138509821465055476",
+          "photo": "https://pbs.twimg.com/media/Ha2DWE4XUAAiyBr.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 196,
+      "aliases": [
+        45,
+        196
+      ],
+      "source_count": 3,
+      "story": 39,
       "posts": [
         {
           "account": "Europe 1",
-          "published_at": "2026-12-31 06:35",
-          "url": "https://x.com/Europe1/status/2138509213974376617",
+          "published_at": "2026-12-31 06:50",
+          "url": "https://x.com/Europe1/status/2138512987027652667",
+          "role": "publication"
+        },
+        {
+          "account": "Le Figaro",
+          "published_at": "2026-12-31 10:45",
+          "url": "https://x.com/Le_Figaro/status/2138572209841152266",
+          "photo": "https://pbs.twimg.com/media/Ha28FcCWMAEohw8.jpg",
           "role": "publication"
         }
       ],
       "articles": [
         {
-          "url": "https://www.europe1.fr/police-justice/reveillon-du-nouvel-an-pres-de-90000-policiers-et-gendarmes-mobilises-face-aux-risques-de-violences-1266133",
+          "url": "https://www.europe1.fr/meteo/tempete-eric-six-departements-places-en-vigilance-orange-ce-vendredi-1266361",
           "media": "europe1.fr",
           "title": "",
           "description": "",
@@ -461,30 +577,29 @@
       ]
     },
     {
-      "number": 121,
+      "number": 183,
       "aliases": [
-        1419,
-        121
+        183
       ],
       "source_count": 3,
-      "story": 38,
+      "story": 39,
       "posts": [
         {
-          "account": "Le Figaro",
-          "published_at": "2026-12-31 09:30",
-          "url": "https://x.com/Le_Figaro/status/2138553349116932556",
-          "photo": "https://pbs.twimg.com/media/Ha2q7thXcAAB9bX.jpg",
-          "role": "publication"
-        },
-        {
-          "account": "Le Parisien",
-          "published_at": "2026-12-31 09:32",
-          "url": "https://x.com/le_Parisien/status/2138553968775033258",
-          "photo": "https://pbs.twimg.com/media/Ha2rfuaXcAEqAt5.jpg",
+          "account": "Europe 1",
+          "published_at": "2026-12-31 10:36",
+          "url": "https://x.com/Europe1/status/2138569863413076426",
           "role": "publication"
         }
       ],
-      "articles": []
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/societe/tempete-eric-56-departements-en-vigilance-orange-1266514",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
     },
     {
       "number": 77,
@@ -1258,100 +1373,6 @@
         {
           "url": "https://www.cnews.fr/people/2026-12-31/nick-park-le-createur-de-wallace-et-gromit-fait-chevalier-par-charles-iii-1981249",
           "media": "cnews.fr",
-          "title": "",
-          "description": "",
-          "published_at": null
-        }
-      ]
-    },
-    {
-      "number": 1371,
-      "aliases": [
-        1371,
-        32
-      ],
-      "source_count": 2,
-      "story": 1371,
-      "posts": [
-        {
-          "account": "Le Parisien",
-          "published_at": "2026-12-31 05:23",
-          "url": "https://x.com/le_Parisien/status/2138491183508619664",
-          "photo": "https://pbs.twimg.com/media/Ha1yZXEX0AAccl7.jpg",
-          "role": "publication"
-        },
-        {
-          "account": "Le Parisien | politique",
-          "published_at": "2026-12-31 05:32",
-          "url": "https://x.com/leparisien_pol/status/2138493523846660312",
-          "photo": "https://pbs.twimg.com/media/Ha10hRgXMAAUxEE.jpg",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
-      "number": 1271,
-      "aliases": [
-        1271
-      ],
-      "source_count": 2,
-      "story": 1371,
-      "posts": [
-        {
-          "account": "Europe 1",
-          "published_at": "2026-12-31 10:26",
-          "url": "https://x.com/Europe1/status/2138567345647898868",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.europe1.fr/international/trois-jours-avant-larrivee-des-democrates-au-congres-donald-trump-va-t-il-encore-frapper-cuba-1266466",
-          "media": "europe1.fr",
-          "title": "",
-          "description": "",
-          "published_at": null
-        }
-      ]
-    },
-    {
-      "number": 39,
-      "aliases": [
-        39
-      ],
-      "source_count": 2,
-      "story": 39,
-      "posts": [
-        {
-          "account": "Le Parisien",
-          "published_at": "2026-12-31 06:37",
-          "url": "https://x.com/le_Parisien/status/2138509821465055476",
-          "photo": "https://pbs.twimg.com/media/Ha2DWE4XUAAiyBr.jpg",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
-      "number": 45,
-      "aliases": [
-        45
-      ],
-      "source_count": 2,
-      "story": 39,
-      "posts": [
-        {
-          "account": "Europe 1",
-          "published_at": "2026-12-31 06:50",
-          "url": "https://x.com/Europe1/status/2138512987027652667",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.europe1.fr/meteo/tempete-eric-six-departements-places-en-vigilance-orange-ce-vendredi-1266361",
-          "media": "europe1.fr",
           "title": "",
           "description": "",
           "published_at": null
@@ -3982,31 +4003,6 @@
       "articles": []
     },
     {
-      "number": 849,
-      "aliases": [
-        848,
-        849
-      ],
-      "source_count": 1,
-      "story": 849,
-      "posts": [
-        {
-          "account": "Le Parisien",
-          "published_at": "2026-12-30 23:14",
-          "url": "https://x.com/le_Parisien/status/2138398246188064804",
-          "photo": "https://pbs.twimg.com/media/Ha0d3ghWoAAd0K9.jpg",
-          "role": "publication"
-        },
-        {
-          "account": "Le Parisien | politique",
-          "published_at": "2026-12-30 23:16",
-          "url": "https://x.com/leparisien_pol/status/2138398972477645197",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
       "number": 853,
       "aliases": [
         853
@@ -4620,6 +4616,32 @@
       "articles": []
     },
     {
+      "number": 1371,
+      "aliases": [
+        1371,
+        32
+      ],
+      "source_count": 1,
+      "story": 1371,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-31 05:23",
+          "url": "https://x.com/le_Parisien/status/2138491183508619664",
+          "photo": "https://pbs.twimg.com/media/Ha1yZXEX0AAccl7.jpg",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2026-12-31 05:32",
+          "url": "https://x.com/leparisien_pol/status/2138493523846660312",
+          "photo": "https://pbs.twimg.com/media/Ha10hRgXMAAUxEE.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
       "number": 772,
       "aliases": [
         772,
@@ -5106,31 +5128,6 @@
       "articles": []
     },
     {
-      "number": 53,
-      "aliases": [
-        53
-      ],
-      "source_count": 1,
-      "story": 879,
-      "posts": [
-        {
-          "account": "Europe 1",
-          "published_at": "2026-12-31 07:35",
-          "url": "https://x.com/Europe1/status/2138524311971348514",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.europe1.fr/societe/credit-mutuel-banque-populaire-face-aux-multiples-cyberattaques-contre-le-milieu-bancaire-votre-argent-est-il-encore-en-securite-1266394",
-          "media": "europe1.fr",
-          "title": "",
-          "description": "",
-          "published_at": null
-        }
-      ]
-    },
-    {
       "number": 882,
       "aliases": [
         882
@@ -5334,6 +5331,31 @@
         }
       ],
       "articles": []
+    },
+    {
+      "number": 53,
+      "aliases": [
+        53
+      ],
+      "source_count": 1,
+      "story": 53,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-31 07:35",
+          "url": "https://x.com/Europe1/status/2138524311971348514",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/societe/credit-mutuel-banque-populaire-face-aux-multiples-cyberattaques-contre-le-milieu-bancaire-votre-argent-est-il-encore-en-securite-1266394",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
     },
     {
       "number": 54,
@@ -7417,6 +7439,24 @@
       "articles": []
     },
     {
+      "number": 184,
+      "aliases": [
+        184
+      ],
+      "source_count": 1,
+      "story": 168,
+      "posts": [
+        {
+          "account": "Le Point",
+          "published_at": "2026-12-31 10:38",
+          "url": "https://x.com/LePoint/status/2138570506290839574",
+          "photo": "https://pbs.twimg.com/media/Ha26iXVWoAASOow.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
       "number": 169,
       "aliases": [
         169
@@ -7651,6 +7691,31 @@
       "articles": []
     },
     {
+      "number": 1271,
+      "aliases": [
+        1271
+      ],
+      "source_count": 1,
+      "story": 1271,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-31 10:26",
+          "url": "https://x.com/Europe1/status/2138567345647898868",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/international/trois-jours-avant-larrivee-des-democrates-au-congres-donald-trump-va-t-il-encore-frapper-cuba-1266466",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
       "number": 1272,
       "aliases": [
         1272
@@ -7662,23 +7727,6 @@
           "account": "Pierre Sautarel",
           "published_at": "2026-12-31 10:27",
           "url": "https://x.com/FrDesouche/status/2138567828512878662",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
-      "number": 1275,
-      "aliases": [
-        1275
-      ],
-      "source_count": 1,
-      "story": 1275,
-      "posts": [
-        {
-          "account": "Le Parisien | politique",
-          "published_at": "2026-12-31 10:29",
-          "url": "https://x.com/leparisien_pol/status/2138568155932864992",
           "role": "publication"
         }
       ],
@@ -7714,6 +7762,476 @@
           "published_at": "2026-12-31 10:30",
           "url": "https://x.com/Le_Figaro/status/2138568431016304796",
           "photo": "https://pbs.twimg.com/media/Ha24prlWEAAuWGB.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 180,
+      "aliases": [
+        180
+      ],
+      "source_count": 1,
+      "story": 180,
+      "posts": [
+        {
+          "account": "Pierre Sautarel",
+          "published_at": "2026-12-31 10:31",
+          "url": "https://x.com/FrDesouche/status/2138568823934693621",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 181,
+      "aliases": [
+        181
+      ],
+      "source_count": 1,
+      "story": 181,
+      "posts": [
+        {
+          "account": "Revue éléments",
+          "published_at": "2026-12-31 10:32",
+          "url": "https://x.com/Revue_elements/status/2138568878720708861",
+          "photo": "https://pbs.twimg.com/media/Has8NpzWUAE1sL8.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 182,
+      "aliases": [
+        182
+      ],
+      "source_count": 1,
+      "story": 182,
+      "posts": [
+        {
+          "account": "Sud Radio",
+          "published_at": "2026-12-31 10:35",
+          "url": "https://x.com/SudRadio/status/2138569604028911790",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 185,
+      "aliases": [
+        185
+      ],
+      "source_count": 1,
+      "story": 185,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-31 10:39",
+          "url": "https://x.com/le_Parisien/status/2138570683978514516",
+          "photo": "https://pbs.twimg.com/media/Ha26svNW0AE7K4k.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 187,
+      "aliases": [
+        187
+      ],
+      "source_count": 1,
+      "story": 187,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-31 10:40",
+          "url": "https://x.com/CNEWS/status/2138570950803140983",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 188,
+      "aliases": [
+        188
+      ],
+      "source_count": 1,
+      "story": 188,
+      "posts": [
+        {
+          "account": "Alain Weber",
+          "published_at": "2026-12-31 10:41",
+          "url": "https://x.com/alainpaulweber/status/2138571255922172162",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://tvmag.lefigaro.fr/programme-tv/actu-tele/cyril-hanouna-elu-animateur-prefere-j-aime-la-france-et-les-francais-20261230",
+          "media": "TV Magazine",
+          "title": "Cyril Hanouna, élu animateur préféré : « J’aime la France et les Français »",
+          "description": "ENTRETIEN EXCLUSIF - Pour la première fois, l’animateur du groupe M6 est élu animateur préféré des Français dans notre sondage de référence. Il se livre en exclusivité et sans langue de bois dans un grand entretien vérité.",
+          "published_at": "2026-12-30T07:30:04+01:00"
+        }
+      ]
+    },
+    {
+      "number": 189,
+      "aliases": [
+        189
+      ],
+      "source_count": 1,
+      "story": 189,
+      "posts": [
+        {
+          "account": "ThinkerView",
+          "published_at": "2026-12-31 10:42",
+          "url": "https://x.com/Thinker_View/status/2138571362428207191",
+          "photo": "https://pbs.twimg.com/media/Ha27PtHWoAA7ek-.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 190,
+      "aliases": [
+        190
+      ],
+      "source_count": 1,
+      "story": 190,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-31 10:42",
+          "url": "https://x.com/CNEWS/status/2138571416731590765",
+          "photo": "https://pbs.twimg.com/media/Ha27W8XXcAAPR4G.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.cnews.fr/france/2026-12-31/orages-voici-les-deux-departements-places-en-vigilance-jaune-ce-vendredi-1981354",
+          "media": "CNEWS",
+          "title": "Orages : voici les deux départements placés en vigilance jaune ce vendredi",
+          "description": "Pour cette première journée de l'année 2027, deux départements ont été placés en vigilance jaune orage par Météo-France. Voici lesquels.",
+          "published_at": "2026-12-31T09:44:26+01:00"
+        }
+      ]
+    },
+    {
+      "number": 191,
+      "aliases": [
+        191
+      ],
+      "source_count": 1,
+      "story": 191,
+      "posts": [
+        {
+          "account": "Le JDD",
+          "published_at": "2026-12-31 10:42",
+          "url": "https://x.com/leJDD/status/2138571445361905822",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.lejdd.fr/Societe/operation-dintimidation-de-la-population-un-pere-de-famille-tue-au-hasard-en-pleine-rue-a-valence-192564",
+          "media": "lejdd.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 192,
+      "aliases": [
+        192
+      ],
+      "source_count": 1,
+      "story": 192,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-31 10:42",
+          "url": "https://x.com/Europe1/status/2138571511006908642",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/societe/jai-encore-leurs-visages-en-memoire-un-an-apres-lincendie-du-constellation-a-crans-montana-le-drame-reste-dans-toutes-les-tetes-1266493",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 194,
+      "aliases": [
+        194
+      ],
+      "source_count": 1,
+      "story": 194,
+      "posts": [
+        {
+          "account": "Cercle Aristote",
+          "published_at": "2026-12-31 10:44",
+          "url": "https://x.com/Cercle_Aristote/status/2138572040760447469",
+          "photo": "https://pbs.twimg.com/media/Ha2776MXAAAFJVL.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 195,
+      "aliases": [
+        195
+      ],
+      "source_count": 1,
+      "story": 195,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-31 10:44",
+          "url": "https://x.com/Europe1/status/2138572106270912950",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 198,
+      "aliases": [
+        198
+      ],
+      "source_count": 1,
+      "story": 198,
+      "posts": [
+        {
+          "account": "Le Point",
+          "published_at": "2026-12-31 10:45",
+          "url": "https://x.com/LePoint/status/2138572223858213050",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 201,
+      "aliases": [
+        201
+      ],
+      "source_count": 1,
+      "story": 201,
+      "posts": [
+        {
+          "account": "Boulevard Voltaire",
+          "published_at": "2026-12-31 10:47",
+          "url": "https://x.com/BVoltaire/status/2138572637676679677",
+          "photo": "https://pbs.twimg.com/media/Ha28eciWkAATkAE.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.bvoltaire.fr/tribune-les-dix-piteuses-de-la-macronie-la-vertigineuse-trajectoire-des-deficits-2-3/",
+          "media": "Boulevard Voltaire",
+          "title": "[TRIBUNE] Les Dix Piteuses de la Macronie : la vertigineuse trajectoire des déficits (2/3) - Boulevard Voltaire",
+          "description": "Les chiffres de 2026 sont révélateurs d'un renoncement.",
+          "published_at": "2026-12-31T09:30:08+00:00"
+        }
+      ]
+    },
+    {
+      "number": 202,
+      "aliases": [
+        202
+      ],
+      "source_count": 1,
+      "story": 202,
+      "posts": [
+        {
+          "account": "Cercle Aristote",
+          "published_at": "2026-12-31 10:48",
+          "url": "https://x.com/Cercle_Aristote/status/2138572893089083617",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 849,
+      "aliases": [
+        848,
+        849,
+        203
+      ],
+      "source_count": 1,
+      "story": 849,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-30 23:14",
+          "url": "https://x.com/le_Parisien/status/2138398246188064804",
+          "photo": "https://pbs.twimg.com/media/Ha0d3ghWoAAd0K9.jpg",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2026-12-30 23:16",
+          "url": "https://x.com/leparisien_pol/status/2138398972477645197",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2026-12-31 10:48",
+          "url": "https://x.com/leparisien_pol/status/2138572922184675494",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1275,
+      "aliases": [
+        1275,
+        204
+      ],
+      "source_count": 1,
+      "story": 1275,
+      "posts": [
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2026-12-31 10:29",
+          "url": "https://x.com/leparisien_pol/status/2138568155932864992",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-31 10:48",
+          "url": "https://x.com/le_Parisien/status/2138573082038034654",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 207,
+      "aliases": [
+        207
+      ],
+      "source_count": 1,
+      "story": 207,
+      "posts": [
+        {
+          "account": "Sud Radio",
+          "published_at": "2026-12-31 10:52",
+          "url": "https://x.com/SudRadio/status/2138573958450761905",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.sudradio.fr/societe/samu-urgences-de-france-greve-a-partir-du-4-janvier-pour-obtenir-plus-de-moyens",
+          "media": "Sud Radio",
+          "title": "Les urgentistes appellent à une grève nationale dès le 4 ...",
+          "description": "Le Samu-Urgences de France, syndicat des urgentistes, appelle à une \"grève nationale\" à partir du 4 janvier et \"sans limitation de durée\".",
+          "published_at": "2026-12-31T08:33:56+00:00"
+        }
+      ]
+    },
+    {
+      "number": 208,
+      "aliases": [
+        208
+      ],
+      "source_count": 1,
+      "story": 208,
+      "posts": [
+        {
+          "account": "Sud Radio",
+          "published_at": "2026-12-31 10:54",
+          "url": "https://x.com/SudRadio/status/2138574580214104575",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 224,
+      "aliases": [
+        224
+      ],
+      "source_count": 1,
+      "story": 224,
+      "posts": [
+        {
+          "account": "Radio Courtoisie",
+          "published_at": "2026-12-31 10:56",
+          "url": "https://x.com/radiocourtoisie/status/2138574986226852256",
+          "photo": "https://pbs.twimg.com/media/Ha2-nQ7WEAAi730.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 956,
+      "aliases": [
+        956
+      ],
+      "source_count": 1,
+      "story": 956,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-31 10:58",
+          "url": "https://x.com/le_Parisien/status/2138575532514234685",
+          "photo": "https://pbs.twimg.com/media/Ha2_G4-XsAAMs6B.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1277,
+      "aliases": [
+        1277
+      ],
+      "source_count": 1,
+      "story": 1277,
+      "posts": [
+        {
+          "account": "Sud Radio",
+          "published_at": "2026-12-31 10:59",
+          "url": "https://x.com/SudRadio/status/2138575838702362635",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1278,
+      "aliases": [
+        1278
+      ],
+      "source_count": 1,
+      "story": 1278,
+      "posts": [
+        {
+          "account": "Le Point",
+          "published_at": "2026-12-31 10:59",
+          "url": "https://x.com/LePoint/status/2138575889734730049",
+          "photo": "https://pbs.twimg.com/media/Ha2_bg9XsAAuCpb.jpg",
           "role": "publication"
         }
       ],
@@ -10405,6 +10923,110 @@
           "account": "French Report",
           "published_at": "2026-12-31 10:29",
           "url": "https://x.com/french_report78/status/2138568335583580434",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 186,
+      "aliases": [
+        186
+      ],
+      "source_count": 1,
+      "story": 186,
+      "posts": [
+        {
+          "account": "Gilbert Collard",
+          "published_at": "2026-12-31 10:39",
+          "url": "https://x.com/GilbertCollard/status/2138570764055933005",
+          "photo": "https://pbs.twimg.com/media/Ha26xkyWsAIXquB.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 193,
+      "aliases": [
+        193
+      ],
+      "source_count": 1,
+      "story": 193,
+      "posts": [
+        {
+          "account": "Comité Trump France",
+          "published_at": "2026-12-31 10:43",
+          "url": "https://x.com/TrumpFrance/status/2138571766888792201",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 199,
+      "aliases": [
+        199
+      ],
+      "source_count": 1,
+      "story": 199,
+      "posts": [
+        {
+          "account": "Jean-Yves Le Gallou",
+          "published_at": "2026-12-31 10:46",
+          "url": "https://x.com/jylgallou/status/2138572430599991761",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 200,
+      "aliases": [
+        200
+      ],
+      "source_count": 1,
+      "story": 200,
+      "posts": [
+        {
+          "account": "Comité Trump France",
+          "published_at": "2026-12-31 10:46",
+          "url": "https://x.com/TrumpFrance/status/2138572523306401895",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 955,
+      "aliases": [
+        955
+      ],
+      "source_count": 1,
+      "story": 955,
+      "posts": [
+        {
+          "account": "Le Crayon",
+          "published_at": "2026-12-31 10:57",
+          "url": "https://x.com/lecrayonmedia/status/2138575379153519032",
+          "photo": "https://pbs.twimg.com/media/Ha2-72IWwAE8OHF.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1279,
+      "aliases": [
+        1279
+      ],
+      "source_count": 1,
+      "story": 1279,
+      "posts": [
+        {
+          "account": "Jordan Bardella",
+          "published_at": "2026-12-31 11:00",
+          "url": "https://x.com/J_Bardella/status/2138575929303568822",
           "role": "publication"
         }
       ],
