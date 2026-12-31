@@ -3,9 +3,9 @@
   "edition": 8,
   "period_start": "2026-12-30T19:00:00.000Z",
   "period_end": "2026-12-31T07:00:00.000Z",
-  "generated_at": "2026-12-31T03:01:01.715Z",
-  "coverage": "Publications non couvertes du 31/12 de 04 h 01 à 08 h 00.",
-  "post_count": 239,
+  "generated_at": "2026-12-31T03:31:01.630Z",
+  "coverage": "Publications non couvertes du 31/12 de 04 h 31 à 08 h 00.",
+  "post_count": 241,
   "entries": [
     {
       "number": 1207,
@@ -3356,9 +3356,36 @@
       "articles": []
     },
     {
+      "number": 20,
+      "aliases": [
+        20,
+        21
+      ],
+      "source_count": 1,
+      "story": 20,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-31 03:50",
+          "url": "https://x.com/le_Parisien/status/2138467789010571686",
+          "photo": "https://pbs.twimg.com/media/Ha1dHc_WMAAqBTm.jpg",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2026-12-31 04:12",
+          "url": "https://x.com/leparisien_pol/status/2138473448137723969",
+          "photo": "https://pbs.twimg.com/media/Ha1iQwsWAAEaNX6.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
       "number": 19,
       "aliases": [
-        19
+        19,
+        22
       ],
       "source_count": 1,
       "story": 19,
@@ -3369,23 +3396,12 @@
           "url": "https://x.com/leparisien_pol/status/2138467593321345246",
           "photo": "https://pbs.twimg.com/media/Ha1c8CdXIAAerZv.jpg",
           "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
-      "number": 20,
-      "aliases": [
-        20
-      ],
-      "source_count": 1,
-      "story": 20,
-      "posts": [
+        },
         {
           "account": "Le Parisien",
-          "published_at": "2026-12-31 03:50",
-          "url": "https://x.com/le_Parisien/status/2138467789010571686",
-          "photo": "https://pbs.twimg.com/media/Ha1dHc_WMAAqBTm.jpg",
+          "published_at": "2026-12-31 04:15",
+          "url": "https://x.com/le_Parisien/status/2138474011600236793",
+          "photo": "https://pbs.twimg.com/media/Ha1ix1-XQAEwPSX.jpg",
           "role": "publication"
         }
       ],

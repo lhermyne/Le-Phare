@@ -1,14 +1,44 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2026-12-31T03:01:01.715Z",
+  "updated_at": "2026-12-31T03:31:01.630Z",
   "window_hours": 24,
-  "window_start": "2026-12-30T03:01:01.715Z",
+  "window_start": "2026-12-30T03:31:01.630Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": true,
   "possible_gaps": [],
   "count": 1360,
   "tweets": [
+    {
+      "number": 22,
+      "id": "2138474011600236793",
+      "created_at": "2026-12-31T03:15:09.000Z",
+      "author": "le_Parisien",
+      "author_name": "Le Parisien",
+      "type": "tweet",
+      "photo": "https://pbs.twimg.com/media/Ha1ix1-XQAEwPSX.jpg",
+      "text": "Lando Norris, le créateur de Wallace et Gromit… La très riche cuvée des Britanniques décorés par le roi Charles III pour le Nouvel An\n➡️ https://l.leparisien.fr/sVsM",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/le_Parisien/status/2138474011600236793"
+    },
+    {
+      "number": 21,
+      "id": "2138473448137723969",
+      "created_at": "2026-12-31T03:12:55.000Z",
+      "author": "leparisien_pol",
+      "author_name": "Le Parisien | politique",
+      "type": "tweet",
+      "photo": "https://pbs.twimg.com/media/Ha1iQwsWAAEaNX6.jpg",
+      "text": "Donald Trump envisagerait une nouvelle salve de frappes… en Iran, alors que les négociations sont au point mort\n➡️ https://l.leparisien.fr/43HV",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/leparisien_pol/status/2138473448137723969"
+    },
     {
       "number": 20,
       "id": "2138467789010571686",
@@ -19854,46 +19884,26 @@
       "quoted_text": null,
       "lang": "fr",
       "url": "https://x.com/SudRadio/status/2138122916965531741"
-    },
-    {
-      "number": 30,
-      "id": "2138108841069772824",
-      "created_at": "2026-12-30T03:04:06.000Z",
-      "author": "leparisien_pol",
-      "author_name": "Le Parisien | politique",
-      "type": "tweet",
-      "photo": "https://pbs.twimg.com/media/HawWqEhXoAEch3h.jpg",
-      "text": "« On est tellement stupides » : après avoir qualifié les humains « d’attardés », le directeur de l’IA chez Meta contraint de s’excuser\n➡️ https://l.leparisien.fr/nDMb",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/leparisien_pol/status/2138108841069772824"
-    },
-    {
-      "number": 29,
-      "id": "2138108576858255646",
-      "created_at": "2026-12-30T03:03:03.000Z",
-      "author": "le_Parisien",
-      "author_name": "Le Parisien",
-      "type": "tweet",
-      "photo": "https://pbs.twimg.com/media/HawWal5XMAAnOMD.jpg",
-      "text": "«Pour moi, ils s’étaient mis d’accord» : l’incroyable confidence d’un joueur du Sénégal sur la finale de la CAN 2025 contre le Maroc ➡️ https://l.leparisien.fr/EJ8T",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/le_Parisien/status/2138108576858255646"
     }
   ],
   "links": {
-    "https://l.leparisien.fr/pMys": {
+    "https://l.leparisien.fr/sVsM": {
       "attempts": 1,
       "done": false,
       "article": null
     },
-    "https://l.leparisien.fr/gyZ4": {
+    "https://l.leparisien.fr/43HV": {
       "attempts": 1,
+      "done": false,
+      "article": null
+    },
+    "https://l.leparisien.fr/pMys": {
+      "attempts": 2,
+      "done": false,
+      "article": null
+    },
+    "https://l.leparisien.fr/gyZ4": {
+      "attempts": 2,
       "done": false,
       "article": null
     },
