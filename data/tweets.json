@@ -1,14 +1,29 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2026-12-31T02:01:01.673Z",
+  "updated_at": "2026-12-31T02:31:02.525Z",
   "window_hours": 24,
-  "window_start": "2026-12-30T02:01:01.673Z",
+  "window_start": "2026-12-30T02:31:02.525Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": true,
   "possible_gaps": [],
-  "count": 1357,
+  "count": 1358,
   "tweets": [
+    {
+      "number": 18,
+      "id": "2138460598677680354",
+      "created_at": "2026-12-31T02:21:52.000Z",
+      "author": "alainpaulweber",
+      "author_name": "Alain Weber",
+      "type": "retweet",
+      "original_url": "https://x.com/GWGoldnadel/status/2138409576995467649",
+      "text": "Les médias publics @franceinfo et @franceinter cachent systématiquement ce genre d’information, préférant reprendre la propagande du Hamas.Tout comme ils cachent la mort des chrétiens assassinés en Afrique. Je décris en détail ce biais idéologique dans \nVérités sur le Mensonge",
+      "retweeted_author": "GWGoldnadel",
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/alainpaulweber/status/2138460598677680354"
+    },
     {
       "number": 16,
       "id": "2138453971907825681",
@@ -245,6 +260,21 @@
       "quoted_text": "Coup de froid en Lepénie ! Trois Français sur quatre sont contre l'application de la priorité nationale, le dogme fondateur du lepénisme qui reste au cœur du programme du RN. Révélés par une enquête de la Fondation Jean-Jaurès, ces chiffres ont plongé le parti d’extrême droite",
       "lang": "fr",
       "url": "https://x.com/RLC_officiel/status/2138424281943916608"
+    },
+    {
+      "number": 17,
+      "id": "2138423882969498061",
+      "created_at": "2026-12-30T23:55:58.000Z",
+      "author": "F_Desouche",
+      "author_name": "Fdesouche.com",
+      "type": "retweet",
+      "original_url": "https://x.com/F_Desouche/status/2138384642075984112",
+      "text": "L'Église et une tombe profanées à Plérin (22) – La connotation anti-religieuse non retenue… un marginal sous OQTF écope de sursis et est assigné à résidence (MàJ)\nhttps://www.fdesouche.com/2026/12/30/plerin-22-un-crucifix-brise-sur-une-tombe-la-nappe-de-lautel-en-partie-brulee-et-des-cierges-allumes-en-cercle-dans-leglise-saint-pierre-deux-hommes-interpelles/",
+      "retweeted_author": "F_Desouche",
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/F_Desouche/status/2138423882969498061"
     },
     {
       "number": 1365,
@@ -19824,31 +19854,17 @@
       "quoted_text": null,
       "lang": "fr",
       "url": "https://x.com/le_Parisien/status/2138108576858255646"
-    },
-    {
-      "number": 28,
-      "id": "2138098936313516241",
-      "created_at": "2026-12-30T02:24:45.000Z",
-      "author": "alainpaulweber",
-      "author_name": "Alain Weber",
-      "type": "quote",
-      "text": "En tant que \"sponsor\" contraint de l’armée ukrainienne, je me sens tout de même un tantinet cocu !\n\nC’est totalement surréaliste et c’est documenté !",
-      "retweeted_author": null,
-      "quoted_author": "Jerusalem_Post",
-      "quoted_text": "Ukraine has been supplying drones and training al-Qaeda-linked rebels in Mali.\nhttps://www.jpost.com/international/internationalrussia-ukraine-war/article-919548",
-      "lang": "fr",
-      "url": "https://x.com/alainpaulweber/status/2138098936313516241"
     }
   ],
   "links": {
     "https://l.leparisien.fr/Ggmw": {
-      "attempts": 1,
+      "attempts": 2,
       "done": false,
       "article": null
     },
     "https://l.leparisien.fr/UpO4": {
-      "attempts": 2,
-      "done": false,
+      "attempts": 3,
+      "done": true,
       "article": null
     },
     "https://www.medias-presse.info/jeudi-31-decembre-jeudi-dans-loctave-de-noel-saint-sylvestre-pape-et-confesseur-saint-gaspard-del-bufalo-pretre-predicateur-fondateur-des-missionnaires-du-precieux-sang/254838/": {
@@ -19866,6 +19882,17 @@
       "attempts": 3,
       "done": true,
       "article": null
+    },
+    "https://www.fdesouche.com/2026/12/30/plerin-22-un-crucifix-brise-sur-une-tombe-la-nappe-de-lautel-en-partie-brulee-et-des-cierges-allumes-en-cercle-dans-leglise-saint-pierre-deux-hommes-interpelles/": {
+      "attempts": 1,
+      "done": true,
+      "article": {
+        "url": "https://www.fdesouche.com/2026/12/30/plerin-22-un-crucifix-brise-sur-une-tombe-la-nappe-de-lautel-en-partie-brulee-et-des-cierges-allumes-en-cercle-dans-leglise-saint-pierre-deux-hommes-interpelles/",
+        "media": "Fdesouche",
+        "title": "L'Église et une tombe profanées à Plérin (22) – La connotation anti-religieuse non retenue… un marginal sous OQTF écope de sursis et est assigné à résidence (MàJ)",
+        "description": "À Plérin, l’homme de 23 ans condamné à douze mois de prison avec sursis pour les profanations de l’église Saint-Pierre et d’une tombe a été laissé libre. Sous OQTF, il…",
+        "published_at": "2026-12-30T20:54:03+00:00"
+      }
     },
     "https://next.ink/276200/les-altruistes-efficaces-ont-raison-sur-presque-tout-avance-le-patron-de-lia-de-meta/": {
       "attempts": 1,
@@ -20127,17 +20154,6 @@
       "attempts": 1,
       "done": true,
       "article": null
-    },
-    "https://www.fdesouche.com/2026/12/30/plerin-22-un-crucifix-brise-sur-une-tombe-la-nappe-de-lautel-en-partie-brulee-et-des-cierges-allumes-en-cercle-dans-leglise-saint-pierre-deux-hommes-interpelles/": {
-      "attempts": 1,
-      "done": true,
-      "article": {
-        "url": "https://www.fdesouche.com/2026/12/30/plerin-22-un-crucifix-brise-sur-une-tombe-la-nappe-de-lautel-en-partie-brulee-et-des-cierges-allumes-en-cercle-dans-leglise-saint-pierre-deux-hommes-interpelles/",
-        "media": "Fdesouche",
-        "title": "L'Église et une tombe profanées à Plérin (22) – La connotation anti-religieuse non retenue… un marginal sous OQTF écope de sursis et est assigné à résidence (MàJ)",
-        "description": "À Plérin, l’homme de 23 ans condamné à douze mois de prison avec sursis pour les profanations de l’église Saint-Pierre et d’une tombe a été laissé libre. Sous OQTF, il…",
-        "published_at": "2026-12-30T20:54:03+00:00"
-      }
     },
     "https://ow.ly/Tbte106M2E8": {
       "attempts": 1,
@@ -25563,16 +25579,6 @@
       "article": null
     },
     "https://l.leparisien.fr/EJ8T": {
-      "attempts": 3,
-      "done": true,
-      "article": null
-    },
-    "https://l.leparisien.fr/aChu": {
-      "attempts": 3,
-      "done": true,
-      "article": null
-    },
-    "https://l.leparisien.fr/Ggmh": {
       "attempts": 3,
       "done": true,
       "article": null

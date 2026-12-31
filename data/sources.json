@@ -3,9 +3,9 @@
   "edition": 8,
   "period_start": "2026-12-30T19:00:00.000Z",
   "period_end": "2026-12-31T07:00:00.000Z",
-  "generated_at": "2026-12-31T02:01:01.673Z",
-  "coverage": "Publications non couvertes du 31/12 de 03 h 01 à 08 h 00.",
-  "post_count": 235,
+  "generated_at": "2026-12-31T02:31:02.525Z",
+  "coverage": "Publications non couvertes du 31/12 de 03 h 31 à 08 h 00.",
+  "post_count": 237,
   "entries": [
     {
       "number": 1207,
@@ -2383,38 +2383,6 @@
       ]
     },
     {
-      "number": 1343,
-      "aliases": [
-        1343,
-        829
-      ],
-      "source_count": 1,
-      "story": 1343,
-      "posts": [
-        {
-          "account": "Fdesouche.com",
-          "published_at": "2026-12-30 22:20",
-          "url": "https://x.com/F_Desouche/status/2138384642075984112",
-          "role": "publication"
-        },
-        {
-          "account": "Pierre Sautarel",
-          "published_at": "2026-12-30 22:43",
-          "url": "https://x.com/FrDesouche/status/2138390532023894377",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.fdesouche.com/2026/12/30/plerin-22-un-crucifix-brise-sur-une-tombe-la-nappe-de-lautel-en-partie-brulee-et-des-cierges-allumes-en-cercle-dans-leglise-saint-pierre-deux-hommes-interpelles/",
-          "media": "Fdesouche",
-          "title": "L'Église et une tombe profanées à Plérin (22) – La connotation anti-religieuse non retenue… un marginal sous OQTF écope de sursis et est assigné à résidence (MàJ)",
-          "description": "À Plérin, l’homme de 23 ans condamné à douze mois de prison avec sursis pour les profanations de l’église Saint-Pierre et d’une tombe a été laissé libre. Sous OQTF, il…",
-          "published_at": "2026-12-30T20:54:03+00:00"
-        }
-      ]
-    },
-    {
       "number": 830,
       "aliases": [
         830
@@ -3191,6 +3159,45 @@
       ]
     },
     {
+      "number": 1343,
+      "aliases": [
+        1343,
+        829,
+        17
+      ],
+      "source_count": 1,
+      "story": 1343,
+      "posts": [
+        {
+          "account": "Fdesouche.com",
+          "published_at": "2026-12-30 22:20",
+          "url": "https://x.com/F_Desouche/status/2138384642075984112",
+          "role": "publication"
+        },
+        {
+          "account": "Pierre Sautarel",
+          "published_at": "2026-12-30 22:43",
+          "url": "https://x.com/FrDesouche/status/2138390532023894377",
+          "role": "publication"
+        },
+        {
+          "account": "Fdesouche.com",
+          "published_at": "2026-12-31 00:55",
+          "url": "https://x.com/F_Desouche/status/2138423882969498061",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.fdesouche.com/2026/12/30/plerin-22-un-crucifix-brise-sur-une-tombe-la-nappe-de-lautel-en-partie-brulee-et-des-cierges-allumes-en-cercle-dans-leglise-saint-pierre-deux-hommes-interpelles/",
+          "media": "Fdesouche",
+          "title": "L'Église et une tombe profanées à Plérin (22) – La connotation anti-religieuse non retenue… un marginal sous OQTF écope de sursis et est assigné à résidence (MàJ)",
+          "description": "À Plérin, l’homme de 23 ans condamné à douze mois de prison avec sursis pour les profanations de l’église Saint-Pierre et d’une tombe a été laissé libre. Sous OQTF, il…",
+          "published_at": "2026-12-30T20:54:03+00:00"
+        }
+      ]
+    },
+    {
       "number": 1367,
       "aliases": [
         1367
@@ -3326,6 +3333,23 @@
           "account": "Alain Weber",
           "published_at": "2026-12-31 02:55",
           "url": "https://x.com/alainpaulweber/status/2138453971907825681",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 18,
+      "aliases": [
+        18
+      ],
+      "source_count": 1,
+      "story": 18,
+      "posts": [
+        {
+          "account": "Alain Weber",
+          "published_at": "2026-12-31 03:21",
+          "url": "https://x.com/alainpaulweber/status/2138460598677680354",
           "role": "publication"
         }
       ],
