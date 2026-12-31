@@ -3,9 +3,9 @@
   "edition": 8,
   "period_start": "2026-12-30T19:00:00.000Z",
   "period_end": "2026-12-31T07:00:00.000Z",
-  "generated_at": "2026-12-31T02:31:02.525Z",
-  "coverage": "Publications non couvertes du 31/12 de 03 h 31 à 08 h 00.",
-  "post_count": 237,
+  "generated_at": "2026-12-31T03:01:01.715Z",
+  "coverage": "Publications non couvertes du 31/12 de 04 h 01 à 08 h 00.",
+  "post_count": 239,
   "entries": [
     {
       "number": 1207,
@@ -3350,6 +3350,42 @@
           "account": "Alain Weber",
           "published_at": "2026-12-31 03:21",
           "url": "https://x.com/alainpaulweber/status/2138460598677680354",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 19,
+      "aliases": [
+        19
+      ],
+      "source_count": 1,
+      "story": 19,
+      "posts": [
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2026-12-31 03:49",
+          "url": "https://x.com/leparisien_pol/status/2138467593321345246",
+          "photo": "https://pbs.twimg.com/media/Ha1c8CdXIAAerZv.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 20,
+      "aliases": [
+        20
+      ],
+      "source_count": 1,
+      "story": 20,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-31 03:50",
+          "url": "https://x.com/le_Parisien/status/2138467789010571686",
+          "photo": "https://pbs.twimg.com/media/Ha1dHc_WMAAqBTm.jpg",
           "role": "publication"
         }
       ],
