@@ -3,9 +3,9 @@
   "edition": 20,
   "period_start": "2026-12-30T19:00:00.000Z",
   "period_end": "2026-12-31T19:00:00.000Z",
-  "generated_at": "2026-12-31T16:01:01.666Z",
-  "coverage": "Publications non couvertes du 31/12 de 17 h 01 à 20 h 00.",
-  "post_count": 1146,
+  "generated_at": "2026-12-31T16:31:01.710Z",
+  "coverage": "Publications non couvertes du 31/12 de 17 h 31 à 20 h 00.",
+  "post_count": 1197,
   "entries": [
     {
       "number": 1207,
@@ -195,15 +195,16 @@
       ]
     },
     {
-      "number": 451,
+      "number": 562,
       "aliases": [
         1069,
         451,
         473,
-        485
+        485,
+        562
       ],
       "source_count": 7,
-      "story": 451,
+      "story": 562,
       "posts": [
         {
           "account": "Europe 1",
@@ -230,6 +231,12 @@
           "published_at": "2026-12-31 16:07",
           "url": "https://x.com/leJDD/status/2138653163477471636",
           "role": "publication"
+        },
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-31 17:11",
+          "url": "https://x.com/CNEWS/status/2138669389226422347",
+          "role": "publication"
         }
       ],
       "articles": [
@@ -255,7 +262,7 @@
         450
       ],
       "source_count": 7,
-      "story": 451,
+      "story": 562,
       "posts": [
         {
           "account": "Fdesouche.com",
@@ -279,179 +286,12 @@
         468
       ],
       "source_count": 7,
-      "story": 451,
+      "story": 562,
       "posts": [
         {
           "account": "Occidentis",
           "published_at": "2026-12-31 15:45",
           "url": "https://x.com/OccidentisMedia/status/2138647861147689414",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
-      "number": 477,
-      "aliases": [
-        477
-      ],
-      "source_count": 7,
-      "story": 451,
-      "posts": [
-        {
-          "account": "Fdesouche.com",
-          "published_at": "2026-12-31 16:01",
-          "url": "https://x.com/F_Desouche/status/2138651764979007957",
-          "photo": "https://pbs.twimg.com/media/Ha4EZunWIAA4au-.jpg",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.fdesouche.com/2026/12/31/un-homme-hurle-allah-akbar-dans-la-cathedrale-de-strasbourg-et-provoque-la-panique-ledifice-evacue-et-un-perimetre-de-securite-mis-en-place-lindividu-non-arme-rapidement-interpelle/",
-          "media": "Fdesouche",
-          "title": "Un homme de 51 ans connu de la police interpellé après avoir hurlé « Allah akbar » dans la cathédrale de Strasbourg et provoqué la panique. Un autre individu arrêté plus tôt pour des faits similaires à l'église Saint-Jean. Pas de lien à ce stade (MàJ)",
-          "description": "D’après deux sources policières interrogées par BFMTV, la piste privilégiée par les enquêteurs est celle d’un acte commis sous l’impulsion de troubles psychiatriques. Le suspect, âgé de 51 ans, a…",
-          "published_at": "2026-12-31T14:36:57+00:00"
-        }
-      ]
-    },
-    {
-      "number": 506,
-      "aliases": [
-        506
-      ],
-      "source_count": 7,
-      "story": 451,
-      "posts": [
-        {
-          "account": "Sud Radio",
-          "published_at": "2026-12-31 16:21",
-          "url": "https://x.com/SudRadio/status/2138656881476542604",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.sudradio.fr/societe/strasbourg-un-homme-interpelle-apres-avoir-crie-allah-akbar-dans-la-cathedrale-3",
-          "media": "Sud Radio",
-          "title": "Cris « Allah akbar » à Strasbourg : deux gardes à vue",
-          "description": "Deux hommes sont en garde à vue après des cris « Allah akbar » dans la cathédrale et l’église Saint-Jean à Strasbourg. Aucun blessé ni objet dangereux.",
-          "published_at": "2026-12-31T15:07:27+00:00"
-        }
-      ]
-    },
-    {
-      "number": 38,
-      "aliases": [
-        38
-      ],
-      "source_count": 6,
-      "story": 38,
-      "posts": [
-        {
-          "account": "Europe 1",
-          "published_at": "2026-12-31 06:35",
-          "url": "https://x.com/Europe1/status/2138509213974376617",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.europe1.fr/police-justice/reveillon-du-nouvel-an-pres-de-90000-policiers-et-gendarmes-mobilises-face-aux-risques-de-violences-1266133",
-          "media": "europe1.fr",
-          "title": "",
-          "description": "",
-          "published_at": null
-        }
-      ]
-    },
-    {
-      "number": 121,
-      "aliases": [
-        1419,
-        121,
-        179
-      ],
-      "source_count": 6,
-      "story": 38,
-      "posts": [
-        {
-          "account": "Le Figaro",
-          "published_at": "2026-12-31 09:30",
-          "url": "https://x.com/Le_Figaro/status/2138553349116932556",
-          "photo": "https://pbs.twimg.com/media/Ha2q7thXcAAB9bX.jpg",
-          "role": "publication"
-        },
-        {
-          "account": "Le Parisien",
-          "published_at": "2026-12-31 09:32",
-          "url": "https://x.com/le_Parisien/status/2138553968775033258",
-          "photo": "https://pbs.twimg.com/media/Ha2rfuaXcAEqAt5.jpg",
-          "role": "publication"
-        },
-        {
-          "account": "Sud Radio",
-          "published_at": "2026-12-31 10:31",
-          "url": "https://x.com/SudRadio/status/2138568817051934829",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.leparisien.fr/societe/reveillon-du-nouvel-an-93-000-policiers-et-gendarmes-mobilises-en-france-ce-jeudi-soir-31-12-2026-O7ZNR7VNDVC2BI2EBK3KCJUIRA.php",
-          "media": "leparisien.fr",
-          "title": "Réveillon du Nouvel An : 93 000 policiers et gendarmes mobilisés en France ce jeudi soir, annonce Laurent Nuñez",
-          "description": "Le ministre de l’Intérieur Laurent Nuñez a dévoilé ce jeudi un important dispositif de sécurité dans tout le pays pour le réveillon du Nouve",
-          "published_at": "2026-12-31T08:40:59+01:00"
-        },
-        {
-          "url": "https://www.sudradio.fr/societe/saint-sylvestre-93-000-policiers-et-gendarmes-mobilises-annonce-nunez",
-          "media": "Sud Radio",
-          "title": "Nuñez mobilise 93.000 policiers et gendarmes pour le Nouvel-An",
-          "description": "Pour la sécurité du Nouvel-An, Laurent Nuñez annonce 93.000 policiers et gendarmes, des contrôles dans les gares et des mortiers saisis.",
-          "published_at": "2026-12-31T08:35:27+00:00"
-        }
-      ]
-    },
-    {
-      "number": 206,
-      "aliases": [
-        206
-      ],
-      "source_count": 6,
-      "story": 38,
-      "posts": [
-        {
-          "account": "Le Point",
-          "published_at": "2026-12-31 10:50",
-          "url": "https://x.com/LePoint/status/2138573526999138759",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.lepoint.fr/societe/93-000-policiers-et-gendarmes-controles-de-flux-laurent-nunez-annonce-un-dispositif-tres-renforce-AAQT76UXBVAYBDAQUNB36YCEDE/",
-          "media": "lepoint.fr",
-          "title": "",
-          "description": "",
-          "published_at": null
-        }
-      ]
-    },
-    {
-      "number": 368,
-      "aliases": [
-        368
-      ],
-      "source_count": 6,
-      "story": 38,
-      "posts": [
-        {
-          "account": "Occidentis",
-          "published_at": "2026-12-31 13:56",
-          "url": "https://x.com/OccidentisMedia/status/2138620315727212607",
-          "photo": "https://pbs.twimg.com/media/Ha3n1yFXAAEIE0M.jpg",
           "role": "publication"
         }
       ],
@@ -713,6 +553,97 @@
           "published_at": "2026-12-31T10:27:38+00:00"
         }
       ]
+    },
+    {
+      "number": 38,
+      "aliases": [
+        38
+      ],
+      "source_count": 5,
+      "story": 38,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-31 06:35",
+          "url": "https://x.com/Europe1/status/2138509213974376617",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/police-justice/reveillon-du-nouvel-an-pres-de-90000-policiers-et-gendarmes-mobilises-face-aux-risques-de-violences-1266133",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 121,
+      "aliases": [
+        1419,
+        121,
+        179
+      ],
+      "source_count": 5,
+      "story": 38,
+      "posts": [
+        {
+          "account": "Le Figaro",
+          "published_at": "2026-12-31 09:30",
+          "url": "https://x.com/Le_Figaro/status/2138553349116932556",
+          "photo": "https://pbs.twimg.com/media/Ha2q7thXcAAB9bX.jpg",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-31 09:32",
+          "url": "https://x.com/le_Parisien/status/2138553968775033258",
+          "photo": "https://pbs.twimg.com/media/Ha2rfuaXcAEqAt5.jpg",
+          "role": "publication"
+        },
+        {
+          "account": "Sud Radio",
+          "published_at": "2026-12-31 10:31",
+          "url": "https://x.com/SudRadio/status/2138568817051934829",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/societe/reveillon-du-nouvel-an-93-000-policiers-et-gendarmes-mobilises-en-france-ce-jeudi-soir-31-12-2026-O7ZNR7VNDVC2BI2EBK3KCJUIRA.php",
+          "media": "leparisien.fr",
+          "title": "Réveillon du Nouvel An : 93 000 policiers et gendarmes mobilisés en France ce jeudi soir, annonce Laurent Nuñez",
+          "description": "Le ministre de l’Intérieur Laurent Nuñez a dévoilé ce jeudi un important dispositif de sécurité dans tout le pays pour le réveillon du Nouve",
+          "published_at": "2026-12-31T08:40:59+01:00"
+        },
+        {
+          "url": "https://www.sudradio.fr/societe/saint-sylvestre-93-000-policiers-et-gendarmes-mobilises-annonce-nunez",
+          "media": "Sud Radio",
+          "title": "Nuñez mobilise 93.000 policiers et gendarmes pour le Nouvel-An",
+          "description": "Pour la sécurité du Nouvel-An, Laurent Nuñez annonce 93.000 policiers et gendarmes, des contrôles dans les gares et des mortiers saisis.",
+          "published_at": "2026-12-31T08:35:27+00:00"
+        }
+      ]
+    },
+    {
+      "number": 368,
+      "aliases": [
+        368
+      ],
+      "source_count": 5,
+      "story": 38,
+      "posts": [
+        {
+          "account": "Occidentis",
+          "published_at": "2026-12-31 13:56",
+          "url": "https://x.com/OccidentisMedia/status/2138620315727212607",
+          "photo": "https://pbs.twimg.com/media/Ha3n1yFXAAEIE0M.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
     },
     {
       "number": 901,
@@ -1483,6 +1414,83 @@
           "account": "Damien Rieu",
           "published_at": "2026-12-31 09:22",
           "url": "https://x.com/DamienRieu/status/2138551380268699851",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 191,
+      "aliases": [
+        191
+      ],
+      "source_count": 3,
+      "story": 191,
+      "posts": [
+        {
+          "account": "Le JDD",
+          "published_at": "2026-12-31 10:42",
+          "url": "https://x.com/leJDD/status/2138571445361905822",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.lejdd.fr/Societe/operation-dintimidation-de-la-population-un-pere-de-famille-tue-au-hasard-en-pleine-rue-a-valence-192564",
+          "media": "lejdd.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 1424,
+      "aliases": [
+        1424
+      ],
+      "source_count": 3,
+      "story": 191,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-31 11:25",
+          "url": "https://x.com/CNEWS/status/2138582429996646850",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1063,
+      "aliases": [
+        1063
+      ],
+      "source_count": 3,
+      "story": 191,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-31 15:22",
+          "url": "https://x.com/CNEWS/status/2138641969005924462",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 545,
+      "aliases": [
+        545
+      ],
+      "source_count": 3,
+      "story": 191,
+      "posts": [
+        {
+          "account": "Valeurs actuelles",
+          "published_at": "2026-12-31 17:04",
+          "url": "https://x.com/Valeurs/status/2138667505510219794",
+          "photo": "https://pbs.twimg.com/media/Ha4SwblWQAEwrzI.jpg",
           "role": "publication"
         }
       ],
@@ -2537,6 +2545,57 @@
       "articles": []
     },
     {
+      "number": 934,
+      "aliases": [
+        934
+      ],
+      "source_count": 2,
+      "story": 934,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-31 08:51",
+          "url": "https://x.com/CNEWS/status/2138543542850965740",
+          "photo": "https://pbs.twimg.com/media/Ha2iAamXUAEAyuT.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.cnews.fr/france/2026-12-31/nouvel-2027-laurent-nunez-annonce-un-dispositif-massif-avec-93000-forces-de",
+          "media": "CNEWS",
+          "title": "Nouvel An 2027 : Laurent Nuñez annonce un dispositif massif avec 93.000 forces de l'ordre déployées en France",
+          "description": "Laurent Nuñez a annoncé ce jeudi un dispositif policier «supérieur à celui de l’année dernière» pour la soirée du Nouvel An 2027 avec 93.000 forces de l’ordre",
+          "published_at": "2026-12-31T08:46:36+01:00"
+        }
+      ]
+    },
+    {
+      "number": 206,
+      "aliases": [
+        206
+      ],
+      "source_count": 2,
+      "story": 934,
+      "posts": [
+        {
+          "account": "Le Point",
+          "published_at": "2026-12-31 10:50",
+          "url": "https://x.com/LePoint/status/2138573526999138759",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.lepoint.fr/societe/93-000-policiers-et-gendarmes-controles-de-flux-laurent-nunez-annonce-un-dispositif-tres-renforce-AAQT76UXBVAYBDAQUNB36YCEDE/",
+          "media": "lepoint.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
       "number": 103,
       "aliases": [
         103
@@ -2917,6 +2976,73 @@
       "articles": []
     },
     {
+      "number": 1262,
+      "aliases": [
+        1262
+      ],
+      "source_count": 2,
+      "story": 1262,
+      "posts": [
+        {
+          "account": "Le JDD",
+          "published_at": "2026-12-31 09:59",
+          "url": "https://x.com/leJDD/status/2138560551189926362",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.lejdd.fr/politique/presidentielle-le-pen-et-lisnard-juges-les-plus-aptes-a-redresser-la-france-selon-un-sondage-192558",
+          "media": "lejdd.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 150,
+      "aliases": [
+        150
+      ],
+      "source_count": 2,
+      "story": 1262,
+      "posts": [
+        {
+          "account": "Le JDD",
+          "published_at": "2026-12-31 10:03",
+          "url": "https://x.com/leJDD/status/2138561637929951428",
+          "photo": "https://pbs.twimg.com/media/Ha2yeTTWgAEaMH7.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 439,
+      "aliases": [
+        439,
+        1060
+      ],
+      "source_count": 2,
+      "story": 1262,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-31 15:15",
+          "url": "https://x.com/le_Parisien/status/2138640123075965120",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2026-12-31 15:21",
+          "url": "https://x.com/leparisien_pol/status/2138641608136663244",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
       "number": 1343,
       "aliases": [
         1343,
@@ -3099,65 +3225,6 @@
           "account": "Europe 1",
           "published_at": "2026-12-31 11:17",
           "url": "https://x.com/Europe1/status/2138580411290714188",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
-      "number": 191,
-      "aliases": [
-        191
-      ],
-      "source_count": 2,
-      "story": 191,
-      "posts": [
-        {
-          "account": "Le JDD",
-          "published_at": "2026-12-31 10:42",
-          "url": "https://x.com/leJDD/status/2138571445361905822",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.lejdd.fr/Societe/operation-dintimidation-de-la-population-un-pere-de-famille-tue-au-hasard-en-pleine-rue-a-valence-192564",
-          "media": "lejdd.fr",
-          "title": "",
-          "description": "",
-          "published_at": null
-        }
-      ]
-    },
-    {
-      "number": 1424,
-      "aliases": [
-        1424
-      ],
-      "source_count": 2,
-      "story": 191,
-      "posts": [
-        {
-          "account": "CNEWS",
-          "published_at": "2026-12-31 11:25",
-          "url": "https://x.com/CNEWS/status/2138582429996646850",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
-      "number": 1063,
-      "aliases": [
-        1063
-      ],
-      "source_count": 2,
-      "story": 191,
-      "posts": [
-        {
-          "account": "CNEWS",
-          "published_at": "2026-12-31 15:22",
-          "url": "https://x.com/CNEWS/status/2138641969005924462",
           "role": "publication"
         }
       ],
@@ -3417,6 +3484,49 @@
       "articles": []
     },
     {
+      "number": 998,
+      "aliases": [
+        998
+      ],
+      "source_count": 2,
+      "story": 998,
+      "posts": [
+        {
+          "account": "Le Figaro",
+          "published_at": "2026-12-31 12:15",
+          "url": "https://x.com/Le_Figaro/status/2138594900916474112",
+          "photo": "https://pbs.twimg.com/media/Ha3QuSUWwAAJeYb.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 544,
+      "aliases": [
+        544
+      ],
+      "source_count": 2,
+      "story": 998,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-31 17:03",
+          "url": "https://x.com/Europe1/status/2138667268418457698",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/societe/tempete-eric-trains-a-larret-routes-sous-surveillances-a-quoi-sattendre-dans-les-transports-ce-1er-janvier-1266760",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
       "number": 1418,
       "aliases": [
         1418,
@@ -3632,6 +3742,56 @@
       "articles": []
     },
     {
+      "number": 1070,
+      "aliases": [
+        1070
+      ],
+      "source_count": 2,
+      "story": 1070,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-31 15:27",
+          "url": "https://x.com/Europe1/status/2138643143910125650",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/economie/allocations-chomage-suspension-fraude-delais-de-recours-ce-que-prevoit-la-nouvelle-loi-entree-en-vigueur-1266703",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 566,
+      "aliases": [
+        566
+      ],
+      "source_count": 2,
+      "story": 1070,
+      "posts": [
+        {
+          "account": "Le JDD",
+          "published_at": "2026-12-31 17:15",
+          "url": "https://x.com/leJDD/status/2138670339802505677",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.lejdd.fr/Societe/fraude-aux-allocations-chomage-france-travail-pourra-desormais-couper-les-versements-pendant-trois-mois-192594",
+          "media": "lejdd.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
       "number": 830,
       "aliases": [
         830,
@@ -3811,6 +3971,49 @@
         }
       ],
       "articles": []
+    },
+    {
+      "number": 547,
+      "aliases": [
+        547
+      ],
+      "source_count": 2,
+      "story": 547,
+      "posts": [
+        {
+          "account": "Assemblée nationale",
+          "published_at": "2026-12-31 17:06",
+          "url": "https://x.com/AssembleeNat/status/2138668135293018616",
+          "photo": "https://pbs.twimg.com/media/Ha4SiNVXEAEfafz.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 557,
+      "aliases": [
+        557
+      ],
+      "source_count": 2,
+      "story": 547,
+      "posts": [
+        {
+          "account": "LCP",
+          "published_at": "2026-12-31 17:08",
+          "url": "https://x.com/LCP/status/2138668655982280846",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://lcp.fr/actualites/piratage-du-site-de-l-assemblee-nationale-l-institution-porte-plainte-une-enquete",
+          "media": "LCP - Assemblée Nationale",
+          "title": "Piratage du site de l'Assemblée nationale: l'institution porte plainte, une enquête ouverte | LCP - Assemblée nationale",
+          "description": "Victime d'une cyberattaque dans la nuit du 29 au 30 décembre, l'Assemblée nationale annonce avoir porté plainte et qu'une enquête est ouverte par le parquet de Paris. L'institution assure qu'aucune information sensible concernant les députés n'a été dérobée.",
+          "published_at": "2026-12-31T16:48:06+01:00"
+        }
+      ]
     },
     {
       "number": 1185,
@@ -6612,6 +6815,31 @@
       ]
     },
     {
+      "number": 165,
+      "aliases": [
+        165
+      ],
+      "source_count": 1,
+      "story": 1377,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-31 10:11",
+          "url": "https://x.com/Europe1/status/2138563607029833997",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/politique/pour-ses-derniers-mois-a-lelysee-emmanuel-macron-dit-vivre-dans-le-deni-du-jour-dapres-1266433",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
       "number": 1378,
       "aliases": [
         1378
@@ -7116,6 +7344,23 @@
           "account": "CNEWS",
           "published_at": "2026-12-31 07:30",
           "url": "https://x.com/CNEWS/status/2138523274678079620",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1087,
+      "aliases": [
+        1087
+      ],
+      "source_count": 1,
+      "story": 1399,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-31 17:21",
+          "url": "https://x.com/CNEWS/status/2138671877266477057",
           "role": "publication"
         }
       ],
@@ -7783,32 +8028,6 @@
         }
       ],
       "articles": []
-    },
-    {
-      "number": 934,
-      "aliases": [
-        934
-      ],
-      "source_count": 1,
-      "story": 934,
-      "posts": [
-        {
-          "account": "CNEWS",
-          "published_at": "2026-12-31 08:51",
-          "url": "https://x.com/CNEWS/status/2138543542850965740",
-          "photo": "https://pbs.twimg.com/media/Ha2iAamXUAEAyuT.jpg",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.cnews.fr/france/2026-12-31/nouvel-2027-laurent-nunez-annonce-un-dispositif-massif-avec-93000-forces-de",
-          "media": "CNEWS",
-          "title": "Nouvel An 2027 : Laurent Nuñez annonce un dispositif massif avec 93.000 forces de l'ordre déployées en France",
-          "description": "Laurent Nuñez a annoncé ce jeudi un dispositif policier «supérieur à celui de l’année dernière» pour la soirée du Nouvel An 2027 avec 93.000 forces de l’ordre",
-          "published_at": "2026-12-31T08:46:36+01:00"
-        }
-      ]
     },
     {
       "number": 937,
@@ -8742,49 +8961,6 @@
       "articles": []
     },
     {
-      "number": 1262,
-      "aliases": [
-        1262
-      ],
-      "source_count": 1,
-      "story": 1262,
-      "posts": [
-        {
-          "account": "Le JDD",
-          "published_at": "2026-12-31 09:59",
-          "url": "https://x.com/leJDD/status/2138560551189926362",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.lejdd.fr/politique/presidentielle-le-pen-et-lisnard-juges-les-plus-aptes-a-redresser-la-france-selon-un-sondage-192558",
-          "media": "lejdd.fr",
-          "title": "",
-          "description": "",
-          "published_at": null
-        }
-      ]
-    },
-    {
-      "number": 150,
-      "aliases": [
-        150
-      ],
-      "source_count": 1,
-      "story": 1262,
-      "posts": [
-        {
-          "account": "Le JDD",
-          "published_at": "2026-12-31 10:03",
-          "url": "https://x.com/leJDD/status/2138561637929951428",
-          "photo": "https://pbs.twimg.com/media/Ha2yeTTWgAEaMH7.jpg",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
       "number": 1264,
       "aliases": [
         1264
@@ -8962,31 +9138,6 @@
         {
           "url": "https://lemediaen442.fr/kering-luca-de-meo-gucci-clients-vaches-a-traire/",
           "media": "lemediaen442.fr",
-          "title": "",
-          "description": "",
-          "published_at": null
-        }
-      ]
-    },
-    {
-      "number": 165,
-      "aliases": [
-        165
-      ],
-      "source_count": 1,
-      "story": 165,
-      "posts": [
-        {
-          "account": "Europe 1",
-          "published_at": "2026-12-31 10:11",
-          "url": "https://x.com/Europe1/status/2138563607029833997",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.europe1.fr/politique/pour-ses-derniers-mois-a-lelysee-emmanuel-macron-dit-vivre-dans-le-deni-du-jour-dapres-1266433",
-          "media": "europe1.fr",
           "title": "",
           "description": "",
           "published_at": null
@@ -9396,6 +9547,32 @@
           "title": "Orages : voici les deux départements placés en vigilance jaune ce vendredi",
           "description": "Pour cette première journée de l'année 2027, deux départements ont été placés en vigilance jaune orage par Météo-France. Voici lesquels.",
           "published_at": "2026-12-31T09:44:26+01:00"
+        }
+      ]
+    },
+    {
+      "number": 546,
+      "aliases": [
+        546
+      ],
+      "source_count": 1,
+      "story": 190,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-31 17:05",
+          "url": "https://x.com/CNEWS/status/2138667783420362778",
+          "photo": "https://pbs.twimg.com/media/Ha4S_rqWcAA_If4.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.cnews.fr/france/2026-12-31/vents-violents-voici-les-52-departements-en-vigilance-orange-et-les-39-en-alerte",
+          "media": "CNEWS",
+          "title": "Vents violents : voici les 52 départements en vigilance orange et les 39 en alerte jaune ce vendredi",
+          "description": "L'institut national de météorologie a placé 52 départements en vigilance orange pour vents violents, ce vendredi 1er janvier. 39 sont placés en alerte jaune.",
+          "published_at": "2026-12-31T16:57:11+01:00"
         }
       ]
     },
@@ -11181,24 +11358,6 @@
           "account": "Le Point",
           "published_at": "2026-12-31 12:14",
           "url": "https://x.com/LePoint/status/2138594681260761177",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
-      "number": 998,
-      "aliases": [
-        998
-      ],
-      "source_count": 1,
-      "story": 998,
-      "posts": [
-        {
-          "account": "Le Figaro",
-          "published_at": "2026-12-31 12:15",
-          "url": "https://x.com/Le_Figaro/status/2138594900916474112",
-          "photo": "https://pbs.twimg.com/media/Ha3QuSUWwAAJeYb.jpg",
           "role": "publication"
         }
       ],
@@ -13570,30 +13729,6 @@
       "articles": []
     },
     {
-      "number": 439,
-      "aliases": [
-        439,
-        1060
-      ],
-      "source_count": 1,
-      "story": 439,
-      "posts": [
-        {
-          "account": "Le Parisien",
-          "published_at": "2026-12-31 15:15",
-          "url": "https://x.com/le_Parisien/status/2138640123075965120",
-          "role": "publication"
-        },
-        {
-          "account": "Le Parisien | politique",
-          "published_at": "2026-12-31 15:21",
-          "url": "https://x.com/leparisien_pol/status/2138641608136663244",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
       "number": 1061,
       "aliases": [
         1061
@@ -13730,31 +13865,6 @@
         }
       ],
       "articles": []
-    },
-    {
-      "number": 1070,
-      "aliases": [
-        1070
-      ],
-      "source_count": 1,
-      "story": 1070,
-      "posts": [
-        {
-          "account": "Europe 1",
-          "published_at": "2026-12-31 15:27",
-          "url": "https://x.com/Europe1/status/2138643143910125650",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.europe1.fr/economie/allocations-chomage-suspension-fraude-delais-de-recours-ce-que-prevoit-la-nouvelle-loi-entree-en-vigueur-1266703",
-          "media": "europe1.fr",
-          "title": "",
-          "description": "",
-          "published_at": null
-        }
-      ]
     },
     {
       "number": 1073,
@@ -14217,6 +14327,32 @@
       ]
     },
     {
+      "number": 477,
+      "aliases": [
+        477
+      ],
+      "source_count": 1,
+      "story": 477,
+      "posts": [
+        {
+          "account": "Fdesouche.com",
+          "published_at": "2026-12-31 16:01",
+          "url": "https://x.com/F_Desouche/status/2138651764979007957",
+          "photo": "https://pbs.twimg.com/media/Ha4EZunWIAA4au-.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.fdesouche.com/2026/12/31/un-homme-hurle-allah-akbar-dans-la-cathedrale-de-strasbourg-et-provoque-la-panique-ledifice-evacue-et-un-perimetre-de-securite-mis-en-place-lindividu-non-arme-rapidement-interpelle/",
+          "media": "Fdesouche",
+          "title": "Un homme de 51 ans connu de la police interpellé après avoir hurlé « Allah akbar » dans la cathédrale de Strasbourg et provoqué la panique. Un autre individu arrêté plus tôt pour des faits similaires à l'église Saint-Jean. Pas de lien à ce stade (MàJ)",
+          "description": "D’après deux sources policières interrogées par BFMTV, la piste privilégiée par les enquêteurs est celle d’un acte commis sous l’impulsion de troubles psychiatriques. Le suspect, âgé de 51 ans, a…",
+          "published_at": "2026-12-31T14:36:57+00:00"
+        }
+      ]
+    },
+    {
       "number": 479,
       "aliases": [
         479
@@ -14503,6 +14639,56 @@
           "title": "",
           "description": "",
           "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 506,
+      "aliases": [
+        506
+      ],
+      "source_count": 1,
+      "story": 506,
+      "posts": [
+        {
+          "account": "Sud Radio",
+          "published_at": "2026-12-31 16:21",
+          "url": "https://x.com/SudRadio/status/2138656881476542604",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.sudradio.fr/societe/strasbourg-un-homme-interpelle-apres-avoir-crie-allah-akbar-dans-la-cathedrale-3",
+          "media": "Sud Radio",
+          "title": "Cris « Allah akbar » à Strasbourg : deux gardes à vue",
+          "description": "Deux hommes sont en garde à vue après des cris « Allah akbar » dans la cathédrale et l’église Saint-Jean à Strasbourg. Aucun blessé ni objet dangereux.",
+          "published_at": "2026-12-31T15:07:27+00:00"
+        }
+      ]
+    },
+    {
+      "number": 1089,
+      "aliases": [
+        1089
+      ],
+      "source_count": 1,
+      "story": 506,
+      "posts": [
+        {
+          "account": "Sud Radio",
+          "published_at": "2026-12-31 17:23",
+          "url": "https://x.com/SudRadio/status/2138672373394190379",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.sudradio.fr/societe/panique-a-strasbourg-apres-un-cri-allah-akbar-dans-la-cathedrale",
+          "media": "Sud Radio",
+          "title": "Strasbourg : 2 hommes interpellés après avoir crié « Allah ...",
+          "description": "À Strasbourg, un cri « Allah akbar » dans la cathédrale a provoqué un mouvement de foule. Deux hommes sont en garde à vue.",
+          "published_at": "2026-12-31T16:22:28+00:00"
         }
       ]
     },
@@ -15163,6 +15349,388 @@
           "published_at": "2026-12-31 17:00",
           "url": "https://x.com/Le_Figaro/status/2138666610059600124",
           "photo": "https://pbs.twimg.com/media/Ha4R8Y2WoAA2yXB.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 541,
+      "aliases": [
+        541
+      ],
+      "source_count": 1,
+      "story": 541,
+      "posts": [
+        {
+          "account": "Causeur.fr",
+          "published_at": "2026-12-31 17:01",
+          "url": "https://x.com/Causeur/status/2138666809351872522",
+          "photo": "https://pbs.twimg.com/media/Ha4SIPeW0AA8zR7.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 543,
+      "aliases": [
+        543
+      ],
+      "source_count": 1,
+      "story": 543,
+      "posts": [
+        {
+          "account": "Boulevard Voltaire",
+          "published_at": "2026-12-31 17:02",
+          "url": "https://x.com/BVoltaire/status/2138667158687318049",
+          "photo": "https://pbs.twimg.com/media/HayYpnwWYAANq_S.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.bvoltaire.fr/la-campagne-britannique-raciste-luniversite-de-leicester-remet-ca/",
+          "media": "Boulevard Voltaire",
+          "title": "La campagne britannique raciste ? L’université de Leicester remet ça ! - Boulevard Voltaire",
+          "description": "Les universitaires menacent les ruraux de la police et d’« un déclin démographique et économique » s'ils ne s'amendent.",
+          "published_at": "2026-12-30T12:15:41+00:00"
+        }
+      ]
+    },
+    {
+      "number": 549,
+      "aliases": [
+        549
+      ],
+      "source_count": 1,
+      "story": 549,
+      "posts": [
+        {
+          "account": "Une Bonne Droite 🥊",
+          "published_at": "2026-12-31 17:07",
+          "url": "https://x.com/BonneDroite/status/2138668251324596252",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 551,
+      "aliases": [
+        551
+      ],
+      "source_count": 1,
+      "story": 551,
+      "posts": [
+        {
+          "account": "Le Média en 4⃣-4⃣-2⃣",
+          "published_at": "2026-12-31 17:07",
+          "url": "https://x.com/LeMediaEn442/status/2138668418278764990",
+          "photo": "https://pbs.twimg.com/media/Ha4Tk8nX0AAQtWY.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://lemediaen442.fr/huees-sifflets-et-revers-diplomatiques-dix-ans-dhumiliations-pour-emmanuel-macron/",
+          "media": "lemediaen442.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 559,
+      "aliases": [
+        559
+      ],
+      "source_count": 1,
+      "story": 559,
+      "posts": [
+        {
+          "account": "Valeurs actuelles",
+          "published_at": "2026-12-31 17:10",
+          "url": "https://x.com/Valeurs/status/2138669076473905614",
+          "photo": "https://pbs.twimg.com/media/Ha4UL6FXMAActql.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 564,
+      "aliases": [
+        564
+      ],
+      "source_count": 1,
+      "story": 564,
+      "posts": [
+        {
+          "account": "Le Point",
+          "published_at": "2026-12-31 17:14",
+          "url": "https://x.com/LePoint/status/2138670192041595168",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 565,
+      "aliases": [
+        565
+      ],
+      "source_count": 1,
+      "story": 565,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-31 17:14",
+          "url": "https://x.com/le_Parisien/status/2138670228007428546",
+          "photo": "https://pbs.twimg.com/media/Ha4VO_JXQAABWd0.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 567,
+      "aliases": [
+        567
+      ],
+      "source_count": 1,
+      "story": 567,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-31 17:15",
+          "url": "https://x.com/CNEWS/status/2138670385025384800",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 568,
+      "aliases": [
+        568
+      ],
+      "source_count": 1,
+      "story": 568,
+      "posts": [
+        {
+          "account": "Sud Radio",
+          "published_at": "2026-12-31 17:15",
+          "url": "https://x.com/SudRadio/status/2138670444496703960",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.sudradio.fr/societe/migrants-un-reveillon-solidaire-a-rebours-de-la-parole-xenophobe-qui-se-libere-associations",
+          "media": "Sud Radio",
+          "title": "Bayonne : un réveillon solidaire en soutien aux migrants",
+          "description": "À Bayonne, le réveillon solidaire à Bayonne en est à sa 7e édition, avec repas et concerts au profit d’associations d’aide aux personnes migrantes.",
+          "published_at": "2026-12-31T15:15:14+00:00"
+        }
+      ]
+    },
+    {
+      "number": 1083,
+      "aliases": [
+        1083
+      ],
+      "source_count": 1,
+      "story": 1083,
+      "posts": [
+        {
+          "account": "Le JDD",
+          "published_at": "2026-12-31 17:19",
+          "url": "https://x.com/leJDD/status/2138671382347108567",
+          "photo": "https://pbs.twimg.com/media/Ha4WSA9XQAAVaSM.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1084,
+      "aliases": [
+        1084
+      ],
+      "source_count": 1,
+      "story": 1084,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-31 17:20",
+          "url": "https://x.com/le_Parisien/status/2138671687835246938",
+          "photo": "https://pbs.twimg.com/media/Ha4WkBaXQAA-4cr.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1085,
+      "aliases": [
+        1085
+      ],
+      "source_count": 1,
+      "story": 1085,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-31 17:20",
+          "url": "https://x.com/Europe1/status/2138671764288766180",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1086,
+      "aliases": [
+        1086
+      ],
+      "source_count": 1,
+      "story": 1086,
+      "posts": [
+        {
+          "account": "Sud Radio",
+          "published_at": "2026-12-31 17:21",
+          "url": "https://x.com/SudRadio/status/2138671781925777768",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1088,
+      "aliases": [
+        1088
+      ],
+      "source_count": 1,
+      "story": 1088,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-31 17:22",
+          "url": "https://x.com/CNEWS/status/2138672087480869284",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1090,
+      "aliases": [
+        1090
+      ],
+      "source_count": 1,
+      "story": 1090,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-31 17:23",
+          "url": "https://x.com/Europe1/status/2138672441358463442",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/societe/cyberattaque-le-site-qui-gere-les-papiers-didentite-suspendu-apres-un-vol-de-donnees-annonce-le-ministere-de-linterieur-1266781",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 1092,
+      "aliases": [
+        1092
+      ],
+      "source_count": 1,
+      "story": 1092,
+      "posts": [
+        {
+          "account": "L'Observatoire des violences politiques",
+          "published_at": "2026-12-31 17:25",
+          "url": "https://x.com/Observatoire_VP/status/2138672781407510723",
+          "photo": "https://pbs.twimg.com/media/Ha4Po3WWEAAjRCH.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1093,
+      "aliases": [
+        1093
+      ],
+      "source_count": 1,
+      "story": 1093,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-31 17:28",
+          "url": "https://x.com/le_Parisien/status/2138673725855728007",
+          "photo": "https://pbs.twimg.com/media/Ha4YaiWXQAAioiW.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1305,
+      "aliases": [
+        1305
+      ],
+      "source_count": 1,
+      "story": 1305,
+      "posts": [
+        {
+          "account": "ThinkerView",
+          "published_at": "2026-12-31 17:29",
+          "url": "https://x.com/Thinker_View/status/2138673822949953597",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1306,
+      "aliases": [
+        1306
+      ],
+      "source_count": 1,
+      "story": 1306,
+      "posts": [
+        {
+          "account": "ThinkerView",
+          "published_at": "2026-12-31 17:29",
+          "url": "https://x.com/Thinker_View/status/2138673866910093449",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1308,
+      "aliases": [
+        1308
+      ],
+      "source_count": 1,
+      "story": 1308,
+      "posts": [
+        {
+          "account": "Le Point",
+          "published_at": "2026-12-31 17:30",
+          "url": "https://x.com/LePoint/status/2138674189401993638",
+          "photo": "https://pbs.twimg.com/media/Ha4Y1ZRXIAAG9TK.jpg",
           "role": "publication"
         }
       ],
@@ -19122,24 +19690,6 @@
       ]
     },
     {
-      "number": 1038,
-      "aliases": [
-        1038
-      ],
-      "source_count": 1,
-      "story": 1038,
-      "posts": [
-        {
-          "account": "Les Patriotes",
-          "published_at": "2026-12-31 13:28",
-          "url": "https://x.com/_LesPatriotes/status/2138613175259963654",
-          "photo": "https://pbs.twimg.com/media/Ha2uU5AWEAA2C4H.jpg",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
       "number": 1039,
       "aliases": [
         1039
@@ -19693,23 +20243,6 @@
       "articles": []
     },
     {
-      "number": 1057,
-      "aliases": [
-        1057
-      ],
-      "source_count": 1,
-      "story": 1057,
-      "posts": [
-        {
-          "account": "Agence France-Presse",
-          "published_at": "2026-12-31 15:00",
-          "url": "https://x.com/afpfr/status/2138636456763523564",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
       "number": 434,
       "aliases": [
         434
@@ -20045,60 +20578,6 @@
       "articles": []
     },
     {
-      "number": 761,
-      "aliases": [
-        761,
-        764,
-        488,
-        491,
-        492
-      ],
-      "source_count": 1,
-      "story": 761,
-      "posts": [
-        {
-          "account": "Les Patriotes",
-          "published_at": "2026-12-30 20:22",
-          "url": "https://x.com/_LesPatriotes/status/2138355034966663521",
-          "role": "publication"
-        },
-        {
-          "account": "Les Patriotes",
-          "published_at": "2026-12-30 20:22",
-          "url": "https://x.com/_LesPatriotes/status/2138355105682600273",
-          "photo": "https://pbs.twimg.com/media/HazUUqkW0AAJudi.jpg",
-          "role": "publication"
-        },
-        {
-          "account": "Les Patriotes",
-          "published_at": "2026-12-31 16:11",
-          "url": "https://x.com/_LesPatriotes/status/2138654408128786481",
-          "role": "publication"
-        },
-        {
-          "account": "Les Patriotes",
-          "published_at": "2026-12-31 16:12",
-          "url": "https://x.com/_LesPatriotes/status/2138654462193680774",
-          "role": "publication"
-        },
-        {
-          "account": "Les Patriotes",
-          "published_at": "2026-12-31 16:12",
-          "url": "https://x.com/_LesPatriotes/status/2138654477821542733",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://les-patriotes.fr/frexit-au-coeur-de-la-campagne-presidentielle/",
-          "media": "Les Patriotes",
-          "title": "Le Frexit au cœur de la campagne présidentielle !",
-          "description": "C’est en janvier 2027 que le vrai débat de l’élection présidentielle française va démarrer. Après la mise en appétit de l’automne, bien peu convaincante, c’est véritablement en janvier que tout va se…",
-          "published_at": "2026-12-30T09:25:07+00:00"
-        }
-      ]
-    },
-    {
       "number": 493,
       "aliases": [
         493
@@ -20303,6 +20782,318 @@
           "published_at": "2026-12-31 16:34",
           "url": "https://x.com/Interieur_Gouv/status/2138660063371772034",
           "photo": "https://pbs.twimg.com/media/Ha4L-45XMAEwjLy.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1057,
+      "aliases": [
+        1057,
+        540
+      ],
+      "source_count": 1,
+      "story": 1057,
+      "posts": [
+        {
+          "account": "Agence France-Presse",
+          "published_at": "2026-12-31 15:00",
+          "url": "https://x.com/afpfr/status/2138636456763523564",
+          "role": "publication"
+        },
+        {
+          "account": "Agence France-Presse",
+          "published_at": "2026-12-31 17:01",
+          "url": "https://x.com/afpfr/status/2138666795296866358",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 542,
+      "aliases": [
+        542
+      ],
+      "source_count": 1,
+      "story": 542,
+      "posts": [
+        {
+          "account": "France Elects 🇫🇷",
+          "published_at": "2026-12-31 17:01",
+          "url": "https://x.com/FRElects/status/2138666834769703172",
+          "photo": "https://pbs.twimg.com/media/Ha4SJntXwAAnGXT.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 548,
+      "aliases": [
+        548
+      ],
+      "source_count": 1,
+      "story": 548,
+      "posts": [
+        {
+          "account": "François Asselineau 🇫🇷",
+          "published_at": "2026-12-31 17:06",
+          "url": "https://x.com/f_asselineau/status/2138668154259685415",
+          "photo": "https://pbs.twimg.com/media/Ha4TWagWEAAQWjs.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 552,
+      "aliases": [
+        552
+      ],
+      "source_count": 1,
+      "story": 552,
+      "posts": [
+        {
+          "account": "Les Patriotes",
+          "published_at": "2026-12-31 17:07",
+          "url": "https://x.com/_LesPatriotes/status/2138668427333992712",
+          "photo": "https://pbs.twimg.com/media/Ha3VCgvWAAA_4aa.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 553,
+      "aliases": [
+        553
+      ],
+      "source_count": 1,
+      "story": 553,
+      "posts": [
+        {
+          "account": "Les Patriotes",
+          "published_at": "2026-12-31 17:07",
+          "url": "https://x.com/_LesPatriotes/status/2138668493658812808",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 761,
+      "aliases": [
+        761,
+        764,
+        488,
+        491,
+        492,
+        554
+      ],
+      "source_count": 1,
+      "story": 761,
+      "posts": [
+        {
+          "account": "Les Patriotes",
+          "published_at": "2026-12-30 20:22",
+          "url": "https://x.com/_LesPatriotes/status/2138355034966663521",
+          "role": "publication"
+        },
+        {
+          "account": "Les Patriotes",
+          "published_at": "2026-12-30 20:22",
+          "url": "https://x.com/_LesPatriotes/status/2138355105682600273",
+          "photo": "https://pbs.twimg.com/media/HazUUqkW0AAJudi.jpg",
+          "role": "publication"
+        },
+        {
+          "account": "Les Patriotes",
+          "published_at": "2026-12-31 16:11",
+          "url": "https://x.com/_LesPatriotes/status/2138654408128786481",
+          "role": "publication"
+        },
+        {
+          "account": "Les Patriotes",
+          "published_at": "2026-12-31 16:12",
+          "url": "https://x.com/_LesPatriotes/status/2138654462193680774",
+          "role": "publication"
+        },
+        {
+          "account": "Les Patriotes",
+          "published_at": "2026-12-31 16:12",
+          "url": "https://x.com/_LesPatriotes/status/2138654477821542733",
+          "role": "publication"
+        },
+        {
+          "account": "Les Patriotes",
+          "published_at": "2026-12-31 17:08",
+          "url": "https://x.com/_LesPatriotes/status/2138668536100782160",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://les-patriotes.fr/frexit-au-coeur-de-la-campagne-presidentielle/",
+          "media": "Les Patriotes",
+          "title": "Le Frexit au cœur de la campagne présidentielle !",
+          "description": "C’est en janvier 2027 que le vrai débat de l’élection présidentielle française va démarrer. Après la mise en appétit de l’automne, bien peu convaincante, c’est véritablement en janvier que tout va se…",
+          "published_at": "2026-12-30T09:25:07+00:00"
+        }
+      ]
+    },
+    {
+      "number": 555,
+      "aliases": [
+        555
+      ],
+      "source_count": 1,
+      "story": 555,
+      "posts": [
+        {
+          "account": "Les Patriotes",
+          "published_at": "2026-12-31 17:08",
+          "url": "https://x.com/_LesPatriotes/status/2138668561098842252",
+          "photo": "https://pbs.twimg.com/media/Ha0yDTVXUAAPYnA.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 556,
+      "aliases": [
+        556
+      ],
+      "source_count": 1,
+      "story": 556,
+      "posts": [
+        {
+          "account": "Les Patriotes",
+          "published_at": "2026-12-31 17:08",
+          "url": "https://x.com/_LesPatriotes/status/2138668616803295613",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1038,
+      "aliases": [
+        1038,
+        558
+      ],
+      "source_count": 1,
+      "story": 1038,
+      "posts": [
+        {
+          "account": "Les Patriotes",
+          "published_at": "2026-12-31 13:28",
+          "url": "https://x.com/_LesPatriotes/status/2138613175259963654",
+          "photo": "https://pbs.twimg.com/media/Ha2uU5AWEAA2C4H.jpg",
+          "role": "publication"
+        },
+        {
+          "account": "Les Patriotes",
+          "published_at": "2026-12-31 17:08",
+          "url": "https://x.com/_LesPatriotes/status/2138668696738615444",
+          "photo": "https://pbs.twimg.com/media/Ha2uh3NX0AA8rt_.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 560,
+      "aliases": [
+        560
+      ],
+      "source_count": 1,
+      "story": 560,
+      "posts": [
+        {
+          "account": "French Report",
+          "published_at": "2026-12-31 17:10",
+          "url": "https://x.com/french_report78/status/2138669165494009905",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 563,
+      "aliases": [
+        563
+      ],
+      "source_count": 1,
+      "story": 563,
+      "posts": [
+        {
+          "account": "Florian Philippot",
+          "published_at": "2026-12-31 17:12",
+          "url": "https://x.com/f_philippot/status/2138669611503452195",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 571,
+      "aliases": [
+        571
+      ],
+      "source_count": 1,
+      "story": 571,
+      "posts": [
+        {
+          "account": "Les Patriotes",
+          "published_at": "2026-12-31 17:16",
+          "url": "https://x.com/_LesPatriotes/status/2138670598591070278",
+          "photo": "https://pbs.twimg.com/media/Ha3KURbXoAA15zP.png",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://soutien.les-patriotes.fr/soutien-2027",
+          "media": "soutien.les-patriotes.fr",
+          "title": "Élections 2027 : soutenez Les Patriotes - Les Patriotes",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 1091,
+      "aliases": [
+        1091
+      ],
+      "source_count": 1,
+      "story": 1091,
+      "posts": [
+        {
+          "account": "ISSEP",
+          "published_at": "2026-12-31 17:24",
+          "url": "https://x.com/ISSEP_France/status/2138672749006696683",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1309,
+      "aliases": [
+        1309
+      ],
+      "source_count": 1,
+      "story": 1309,
+      "posts": [
+        {
+          "account": "Damien Rieu",
+          "published_at": "2026-12-31 17:30",
+          "url": "https://x.com/DamienRieu/status/2138674204014735725",
+          "photo": "https://pbs.twimg.com/media/Ha3r4UkWcAArGwU.jpg",
           "role": "publication"
         }
       ],
