@@ -3,9 +3,9 @@
   "edition": 20,
   "period_start": "2026-12-30T19:00:00.000Z",
   "period_end": "2026-12-31T19:00:00.000Z",
-  "generated_at": "2026-12-31T18:01:01.717Z",
-  "coverage": "Publications non couvertes du 31/12 de 19 h 01 à 20 h 00.",
-  "post_count": 1334,
+  "generated_at": "2026-12-31T18:31:01.754Z",
+  "coverage": "Publications non couvertes du 31/12 de 19 h 31 à 20 h 00.",
+  "post_count": 1367,
   "entries": [
     {
       "number": 1207,
@@ -466,7 +466,8 @@
       "aliases": [
         1419,
         121,
-        179
+        179,
+        662
       ],
       "source_count": 5,
       "story": 38,
@@ -489,6 +490,12 @@
           "account": "Sud Radio",
           "published_at": "2026-12-31 10:31",
           "url": "https://x.com/SudRadio/status/2138568817051934829",
+          "role": "publication"
+        },
+        {
+          "account": "Sud Radio",
+          "published_at": "2026-12-31 19:05",
+          "url": "https://x.com/SudRadio/status/2138697948058010108",
           "role": "publication"
         }
       ],
@@ -1886,6 +1893,23 @@
       "articles": []
     },
     {
+      "number": 675,
+      "aliases": [
+        675
+      ],
+      "source_count": 3,
+      "story": 191,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-31 19:18",
+          "url": "https://x.com/CNEWS/status/2138701422443028513",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
       "number": 967,
       "aliases": [
         183,
@@ -2591,6 +2615,56 @@
         }
       ],
       "articles": []
+    },
+    {
+      "number": 1377,
+      "aliases": [
+        1377
+      ],
+      "source_count": 2,
+      "story": 1377,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-31 06:20",
+          "url": "https://x.com/Europe1/status/2138505437305606197",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/politique/europe-ukraine-bilan-ce-quemmanuel-macron-devrait-dire-pour-ses-derniers-voeux-1266277",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 1108,
+      "aliases": [
+        1108
+      ],
+      "source_count": 2,
+      "story": 1377,
+      "posts": [
+        {
+          "account": "Le JDD",
+          "published_at": "2026-12-31 18:23",
+          "url": "https://x.com/leJDD/status/2138687399978758198",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.lejdd.fr/politique/nouvel-an-2027-emmanuel-macron-adresse-ses-derniers-voeux-a-la-nation-192561",
+          "media": "lejdd.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
     },
     {
       "number": 1380,
@@ -4001,7 +4075,9 @@
     {
       "number": 629,
       "aliases": [
-        629
+        629,
+        660,
+        661
       ],
       "source_count": 2,
       "story": 1048,
@@ -4011,6 +4087,61 @@
           "published_at": "2026-12-31 18:35",
           "url": "https://x.com/leparisien_pol/status/2138690403713040529",
           "photo": "https://pbs.twimg.com/media/Ha4nlL1XIAA4_Si.jpg",
+          "role": "publication"
+        },
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-31 19:04",
+          "url": "https://x.com/Europe1/status/2138697788053487835",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-31 19:04",
+          "url": "https://x.com/le_Parisien/status/2138697908018930060",
+          "photo": "https://pbs.twimg.com/media/Ha4uaJ-WcAEqb0R.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/politique/en-direct-voeux-demmanuel-macron-suivez-lallocution-de-president-de-la-republique-1266787",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 1049,
+      "aliases": [
+        1049
+      ],
+      "source_count": 2,
+      "story": 1049,
+      "posts": [
+        {
+          "account": "Agence France-Presse",
+          "published_at": "2026-12-31 14:52",
+          "url": "https://x.com/afpfr/status/2138634416075272651",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 656,
+      "aliases": [
+        656
+      ],
+      "source_count": 2,
+      "story": 1049,
+      "posts": [
+        {
+          "account": "Le Figaro",
+          "published_at": "2026-12-31 19:01",
+          "url": "https://x.com/Le_Figaro/status/2138696983032529255",
           "role": "publication"
         }
       ],
@@ -4235,6 +4366,123 @@
         }
       ],
       "articles": []
+    },
+    {
+      "number": 619,
+      "aliases": [
+        619,
+        655
+      ],
+      "source_count": 2,
+      "story": 619,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-31 18:07",
+          "url": "https://x.com/CNEWS/status/2138683352018300976",
+          "photo": "https://pbs.twimg.com/media/Ha4hKX-XsAAqefK.jpg",
+          "role": "publication"
+        },
+        {
+          "account": "Régis Le Sommier",
+          "published_at": "2026-12-31 18:17",
+          "url": "https://x.com/LeSommierRgis/status/2138686040734888080",
+          "photo": "https://pbs.twimg.com/media/Ha4hKX-XsAAqefK.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.cnews.fr/monde/2026-12-31/casinos-mafia-quand-la-havane-etait-le-las-vegas-de-cuba-1981669",
+          "media": "cnews.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 659,
+      "aliases": [
+        304,
+        659
+      ],
+      "source_count": 2,
+      "story": 659,
+      "posts": [
+        {
+          "account": "Boulevard Voltaire",
+          "published_at": "2026-12-31 12:39",
+          "url": "https://x.com/BVoltaire/status/2138600819993825441",
+          "photo": "https://pbs.twimg.com/media/Ha3WHIRWAAEEJKO.jpg",
+          "role": "publication"
+        },
+        {
+          "account": "Fdesouche.com",
+          "published_at": "2026-12-31 19:03",
+          "url": "https://x.com/F_Desouche/status/2138697682629595155",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.bvoltaire.fr/breve-le-communiste-ian-brossat-favorable-a-la-requisition-du-batiment-du-bhv/",
+          "media": "Boulevard Voltaire",
+          "title": "[BRÈVE] Le communiste Ian Brossat « favorable à la réquisition » du bâtiment du BHV - Boulevard Voltaire",
+          "description": "Le sénateur PCF de Paris souhaite y faire de l'hébergement d'urgence.",
+          "published_at": "2026-12-31T11:22:04+00:00"
+        }
+      ]
+    },
+    {
+      "number": 667,
+      "aliases": [
+        667
+      ],
+      "source_count": 2,
+      "story": 667,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-31 19:09",
+          "url": "https://x.com/Europe1/status/2138699007354441900",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/police-justice/cyberattaques-contre-parcoursup-lassemblee-nationale-et-le-cadastre-la-piste-dun-meme-acteur-malveillant-privilegiee-1266844",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 672,
+      "aliases": [
+        672
+      ],
+      "source_count": 2,
+      "story": 667,
+      "posts": [
+        {
+          "account": "LCP",
+          "published_at": "2026-12-31 19:16",
+          "url": "https://x.com/LCP/status/2138700785412174335",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://lcp.fr/actualites/cyberattaques-les-enqueteurs-sur-la-piste-d-un-auteur-commun-deux-sites-publics",
+          "media": "LCP - Assemblée Nationale",
+          "title": "Cyberattaques: les enquêteurs sur la piste d’un auteur commun, deux sites publics temporairement fermés | LCP - Assemblée nationale",
+          "description": "Le parquet de Paris soupçonne un même auteur derrière les cyberattaques ayant visé l’Assemblée nationale, Parcoursup, le cadastre et France Titres (ex-ANTS). Les quatre attaques font désormais l’objet d’une enquête commune. Face à la multiplication de ces actions, le ministère de l’Intérieur a…",
+          "published_at": "2026-12-31T19:02:09+01:00"
+        }
+      ]
     },
     {
       "number": 852,
@@ -7206,31 +7454,6 @@
       "articles": []
     },
     {
-      "number": 1377,
-      "aliases": [
-        1377
-      ],
-      "source_count": 1,
-      "story": 1377,
-      "posts": [
-        {
-          "account": "Europe 1",
-          "published_at": "2026-12-31 06:20",
-          "url": "https://x.com/Europe1/status/2138505437305606197",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.europe1.fr/politique/europe-ukraine-bilan-ce-quemmanuel-macron-devrait-dire-pour-ses-derniers-voeux-1266277",
-          "media": "europe1.fr",
-          "title": "",
-          "description": "",
-          "published_at": null
-        }
-      ]
-    },
-    {
       "number": 1378,
       "aliases": [
         1378
@@ -10069,6 +10292,24 @@
       ]
     },
     {
+      "number": 682,
+      "aliases": [
+        682
+      ],
+      "source_count": 1,
+      "story": 198,
+      "posts": [
+        {
+          "account": "Le Point",
+          "published_at": "2026-12-31 19:28",
+          "url": "https://x.com/LePoint/status/2138703772670927007",
+          "photo": "https://pbs.twimg.com/media/Ha4zvcRXoAASd16.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
       "number": 201,
       "aliases": [
         201
@@ -12229,32 +12470,6 @@
         }
       ],
       "articles": []
-    },
-    {
-      "number": 304,
-      "aliases": [
-        304
-      ],
-      "source_count": 1,
-      "story": 304,
-      "posts": [
-        {
-          "account": "Boulevard Voltaire",
-          "published_at": "2026-12-31 12:39",
-          "url": "https://x.com/BVoltaire/status/2138600819993825441",
-          "photo": "https://pbs.twimg.com/media/Ha3WHIRWAAEEJKO.jpg",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.bvoltaire.fr/breve-le-communiste-ian-brossat-favorable-a-la-requisition-du-batiment-du-bhv/",
-          "media": "Boulevard Voltaire",
-          "title": "[BRÈVE] Le communiste Ian Brossat « favorable à la réquisition » du bâtiment du BHV - Boulevard Voltaire",
-          "description": "Le sénateur PCF de Paris souhaite y faire de l'hébergement d'urgence.",
-          "published_at": "2026-12-31T11:22:04+00:00"
-        }
-      ]
     },
     {
       "number": 307,
@@ -16626,32 +16841,6 @@
       "articles": []
     },
     {
-      "number": 619,
-      "aliases": [
-        619
-      ],
-      "source_count": 1,
-      "story": 619,
-      "posts": [
-        {
-          "account": "CNEWS",
-          "published_at": "2026-12-31 18:07",
-          "url": "https://x.com/CNEWS/status/2138683352018300976",
-          "photo": "https://pbs.twimg.com/media/Ha4hKX-XsAAqefK.jpg",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.cnews.fr/monde/2026-12-31/casinos-mafia-quand-la-havane-etait-le-las-vegas-de-cuba-1981669",
-          "media": "cnews.fr",
-          "title": "",
-          "description": "",
-          "published_at": null
-        }
-      ]
-    },
-    {
       "number": 1096,
       "aliases": [
         1096
@@ -16721,31 +16910,6 @@
       "articles": []
     },
     {
-      "number": 1108,
-      "aliases": [
-        1108
-      ],
-      "source_count": 1,
-      "story": 1108,
-      "posts": [
-        {
-          "account": "Le JDD",
-          "published_at": "2026-12-31 18:23",
-          "url": "https://x.com/leJDD/status/2138687399978758198",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.lejdd.fr/politique/nouvel-an-2027-emmanuel-macron-adresse-ses-derniers-voeux-a-la-nation-192561",
-          "media": "lejdd.fr",
-          "title": "",
-          "description": "",
-          "published_at": null
-        }
-      ]
-    },
-    {
       "number": 1109,
       "aliases": [
         1109
@@ -16763,6 +16927,31 @@
       "articles": [
         {
           "url": "https://www.europe1.fr/politique/emmanuel-macron-le-pari-quil-fait-cest-detre-regrette-une-fois-quil-aura-quitte-lelysee-estime-arnaud-benedetti-1266796",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 683,
+      "aliases": [
+        683
+      ],
+      "source_count": 1,
+      "story": 1109,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-31 19:29",
+          "url": "https://x.com/Europe1/status/2138703996621631902",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/politique/le-grand-echec-demmanuel-macron-cest-quil-na-pas-su-apaiser-le-pays-estime-arnaud-benedetti-1266817",
           "media": "europe1.fr",
           "title": "",
           "description": "",
@@ -17429,6 +17618,343 @@
           "account": "Sud Radio",
           "published_at": "2026-12-31 19:00",
           "url": "https://x.com/SudRadio/status/2138696695223599304",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 657,
+      "aliases": [
+        657
+      ],
+      "source_count": 1,
+      "story": 657,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-31 19:01",
+          "url": "https://x.com/CNEWS/status/2138697181750079882",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 658,
+      "aliases": [
+        658
+      ],
+      "source_count": 1,
+      "story": 658,
+      "posts": [
+        {
+          "account": "Institut ILIADE",
+          "published_at": "2026-12-31 19:03",
+          "url": "https://x.com/InstitutILIADE/status/2138697538421104962",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.dominiquevenner.fr/2026/12/31/le-defi-des-civilisations/",
+          "media": "www.dominiquevenner.fr",
+          "title": "Le défi des civilisations | www.dominiquevenner.fr",
+          "description": "En cette fin d’année, nous vous proposons un texte de Dominique Venner intitulé « Le défi des civilisations » tiré du livre « Grandeur et décadences de l’Europe » (Via Romana, 2021) où il est question de ce que nous sommes, de l’universalisme et de mémoire oubliée.",
+          "published_at": "2026-12-31T17:33:26+00:00"
+        }
+      ]
+    },
+    {
+      "number": 664,
+      "aliases": [
+        664
+      ],
+      "source_count": 1,
+      "story": 664,
+      "posts": [
+        {
+          "account": "Franc-Tireur",
+          "published_at": "2026-12-31 19:05",
+          "url": "https://x.com/franctireurmag/status/2138698045147746594",
+          "photo": "https://pbs.twimg.com/media/Ha4ugDqWEAEGMg2.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.franc-tireur.fr/pierre-perret-je-me-suis-toujours-moque-des-outrances",
+          "media": "franc-tireur.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 665,
+      "aliases": [
+        665
+      ],
+      "source_count": 1,
+      "story": 665,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-31 19:06",
+          "url": "https://x.com/CNEWS/status/2138698354066432006",
+          "photo": "https://pbs.twimg.com/media/Ha4uzqwWQAAx9kN.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.cnews.fr/france/2026-12-31/la-place-qui-sera-la-mienne-francois-hollande-t-il-encore-annonce-sa-candidature",
+          "media": "CNEWS",
+          "title": "«La place qui sera la mienne» : François Hollande a-t-il encore annoncé sa candidature à la présidentielle sans le dire ?",
+          "description": "Dans une vidéo diffusée ce jeudi, François Hollande a laissé planer le doute sur une éventuelle candidature pour les présidentielles 2027.",
+          "published_at": "2026-12-31T18:45:03+01:00"
+        }
+      ]
+    },
+    {
+      "number": 666,
+      "aliases": [
+        666
+      ],
+      "source_count": 1,
+      "story": 666,
+      "posts": [
+        {
+          "account": "Le Point",
+          "published_at": "2026-12-31 19:08",
+          "url": "https://x.com/LePoint/status/2138698713963053504",
+          "photo": "https://pbs.twimg.com/media/Ha4vI9uWgAEUfb6.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 671,
+      "aliases": [
+        671
+      ],
+      "source_count": 1,
+      "story": 671,
+      "posts": [
+        {
+          "account": "Alain Weber",
+          "published_at": "2026-12-31 19:15",
+          "url": "https://x.com/alainpaulweber/status/2138700531572871301",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 673,
+      "aliases": [
+        673
+      ],
+      "source_count": 1,
+      "story": 673,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-31 19:16",
+          "url": "https://x.com/le_Parisien/status/2138700912310763665",
+          "photo": "https://pbs.twimg.com/media/Ha4xJEwWYAAqE1P.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 668,
+      "aliases": [
+        668,
+        674
+      ],
+      "source_count": 1,
+      "story": 668,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-31 19:09",
+          "url": "https://x.com/le_Parisien/status/2138699193808240761",
+          "photo": "https://pbs.twimg.com/media/Ha4vk-YWYAAgpVX.jpg",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2026-12-31 19:18",
+          "url": "https://x.com/leparisien_pol/status/2138701324468334792",
+          "photo": "https://pbs.twimg.com/media/Ha4xg9eWEAAFd-p.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/international/ukraine/je-ne-demanderai-plus-rien-au-pere-noel-en-ukraine-le-miracle-du-nouvel-an-pour-des-centaines-de-prisonniers-de-guerre-31-12-2026-KLPVLVCGLNB6BDQZ4JUBKVWQWE.php",
+          "media": "leparisien.fr",
+          "title": "« Je ne demanderai plus rien au Père Noël » : en Ukraine, le miracle du Nouvel An pour des centaines de prisonniers de guerre",
+          "description": "À quelques heures du passage à la nouvelle année, 352 prisonniers de guerre ukrainiens ont retrouvé leur pays, à l’issue d’un échange histor",
+          "published_at": "2026-12-31T18:14:00+01:00"
+        }
+      ]
+    },
+    {
+      "number": 676,
+      "aliases": [
+        676
+      ],
+      "source_count": 1,
+      "story": 676,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-31 19:19",
+          "url": "https://x.com/le_Parisien/status/2138701704925233194",
+          "photo": "https://pbs.twimg.com/media/Ha4x3RbXkAAAlC9.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 679,
+      "aliases": [
+        679
+      ],
+      "source_count": 1,
+      "story": 679,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-31 19:26",
+          "url": "https://x.com/le_Parisien/status/2138703346441544137",
+          "photo": "https://pbs.twimg.com/media/Ha4zWt2WIAAXcZJ.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 680,
+      "aliases": [
+        680
+      ],
+      "source_count": 1,
+      "story": 680,
+      "posts": [
+        {
+          "account": "Fdesouche.com",
+          "published_at": "2026-12-31 19:26",
+          "url": "https://x.com/F_Desouche/status/2138703418386784657",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 681,
+      "aliases": [
+        681
+      ],
+      "source_count": 1,
+      "story": 681,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-31 19:27",
+          "url": "https://x.com/CNEWS/status/2138703577774227919",
+          "photo": "https://pbs.twimg.com/media/Ha4zjt4W0AApBaf.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.cnews.fr/vie-numerique/2026-12-31/un-meme-acteur-malveillant-serait-derriere-les-cyberattaques-de-parcoursup",
+          "media": "cnews.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 684,
+      "aliases": [
+        684
+      ],
+      "source_count": 1,
+      "story": 684,
+      "posts": [
+        {
+          "account": "Tribune Populaire🌐",
+          "published_at": "2026-12-31 19:29",
+          "url": "https://x.com/TribunePop23/status/2138704106978222533",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 685,
+      "aliases": [
+        685
+      ],
+      "source_count": 1,
+      "story": 685,
+      "posts": [
+        {
+          "account": "AgoraVox",
+          "published_at": "2026-12-31 19:29",
+          "url": "https://x.com/agoravox/status/2138704171738009973",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.agoravox.fr/actualites/politique/article/pour-une-monarchie-federale-274878",
+          "media": "AgoraVox",
+          "title": "Pour une monarchie fédérale : reconstruire l'État français sans défaire la Nation",
+          "description": "La France traverse une crise institutionnelle profonde. L'affaiblissement de l'autorité publique, la concentration excessive des (...)",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 686,
+      "aliases": [
+        686
+      ],
+      "source_count": 1,
+      "story": 686,
+      "posts": [
+        {
+          "account": "Tribune Populaire🌐",
+          "published_at": "2026-12-31 19:30",
+          "url": "https://x.com/TribunePop23/status/2138704247537721761",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 687,
+      "aliases": [
+        687
+      ],
+      "source_count": 1,
+      "story": 687,
+      "posts": [
+        {
+          "account": "Le Figaro",
+          "published_at": "2026-12-31 19:30",
+          "url": "https://x.com/Le_Figaro/status/2138704406958997839",
+          "photo": "https://pbs.twimg.com/media/Ha40UZ0WAAAGQ04.jpg",
           "role": "publication"
         }
       ],
@@ -21892,23 +22418,6 @@
       "articles": []
     },
     {
-      "number": 1049,
-      "aliases": [
-        1049
-      ],
-      "source_count": 1,
-      "story": 1049,
-      "posts": [
-        {
-          "account": "Agence France-Presse",
-          "published_at": "2026-12-31 14:52",
-          "url": "https://x.com/afpfr/status/2138634416075272651",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
       "number": 1052,
       "aliases": [
         1052
@@ -23408,6 +23917,94 @@
           "published_at": "2026-12-31 19:00",
           "url": "https://x.com/afpfr/status/2138696819248906567",
           "photo": "https://pbs.twimg.com/media/Ha4tbJNXcAEhR1s.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 663,
+      "aliases": [
+        663
+      ],
+      "source_count": 1,
+      "story": 663,
+      "posts": [
+        {
+          "account": "Psyhodelik",
+          "published_at": "2026-12-31 19:05",
+          "url": "https://x.com/Psyhodelikus/status/2138697982635855983",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 669,
+      "aliases": [
+        669
+      ],
+      "source_count": 1,
+      "story": 669,
+      "posts": [
+        {
+          "account": "Ni Oubli Ni Pardon",
+          "published_at": "2026-12-31 19:10",
+          "url": "https://x.com/NiONiPardon/status/2138699331150512488",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 670,
+      "aliases": [
+        670
+      ],
+      "source_count": 1,
+      "story": 670,
+      "posts": [
+        {
+          "account": "Eric Ciotti",
+          "published_at": "2026-12-31 19:13",
+          "url": "https://x.com/eciotti/status/2138700176038543415",
+          "photo": "https://pbs.twimg.com/media/Ha4wZCxWoAAr8CI.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 677,
+      "aliases": [
+        677
+      ],
+      "source_count": 1,
+      "story": 677,
+      "posts": [
+        {
+          "account": "Eric Ciotti",
+          "published_at": "2026-12-31 19:23",
+          "url": "https://x.com/eciotti/status/2138702698014715962",
+          "photo": "https://pbs.twimg.com/media/Ha4yw46WoAELW8b.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 678,
+      "aliases": [
+        678
+      ],
+      "source_count": 1,
+      "story": 678,
+      "posts": [
+        {
+          "account": "Le Rempart",
+          "published_at": "2026-12-31 19:26",
+          "url": "https://x.com/rempart_media/status/2138703306100764821",
+          "photo": "https://pbs.twimg.com/media/Ha4zUrMXAAAqH8D.jpg",
           "role": "publication"
         }
       ],
