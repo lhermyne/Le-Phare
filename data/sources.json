@@ -3,9 +3,9 @@
   "edition": 8,
   "period_start": "2026-12-30T19:00:00.000Z",
   "period_end": "2026-12-31T07:00:00.000Z",
-  "generated_at": "2026-12-31T05:31:01.642Z",
-  "coverage": "Publications non couvertes du 31/12 de 06 h 31 à 08 h 00.",
-  "post_count": 267,
+  "generated_at": "2026-12-31T06:01:02.289Z",
+  "coverage": "Publications non couvertes du 31/12 de 07 h 01 à 08 h 00.",
+  "post_count": 278,
   "entries": [
     {
       "number": 1207,
@@ -370,57 +370,6 @@
       ]
     },
     {
-      "number": 874,
-      "aliases": [
-        874
-      ],
-      "source_count": 2,
-      "story": 874,
-      "posts": [
-        {
-          "account": "Le Parisien",
-          "published_at": "2026-12-31 00:33",
-          "url": "https://x.com/le_Parisien/status/2138418184352846097",
-          "photo": "https://pbs.twimg.com/media/Ha0wAGsXsAEiB0b.jpg",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.leparisien.fr/environnement/climat/tempete-eric-la-liste-des-ter-supprimes-par-la-sncf-dans-certaines-regions-le-1er-janvier-30-12-2026-4JVUQHRZBZDARC74PENAUSCXVE.php",
-          "media": "leparisien.fr",
-          "title": "Tempête Éric : la liste des TER supprimés par la SNCF dans certaines régions le 1er janvier",
-          "description": "Le SNCF annonce ce mercredi que le réseau ferroviaire dans plusieurs régions sera perturbé en fin de semaine et ce, en raison de rafales pou",
-          "published_at": "2026-12-30T17:19:51+01:00"
-        }
-      ]
-    },
-    {
-      "number": 1376,
-      "aliases": [
-        1376
-      ],
-      "source_count": 2,
-      "story": 874,
-      "posts": [
-        {
-          "account": "Sud Radio",
-          "published_at": "2026-12-31 06:19",
-          "url": "https://x.com/SudRadio/status/2138505330703393236",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.sudradio.fr/societe/la-tempete-eric-attendue-vendredi-des-trains-deja-supprimes",
-          "media": "Sud Radio",
-          "title": "Tempête Eric : la SNCF supprime des trains",
-          "description": "Météo-France alerte sur la tempête Eric : la SNCF annonce des trains supprimés et des lignes interrompues vendredi et samedi.",
-          "published_at": "2026-12-31T04:13:05+00:00"
-        }
-      ]
-    },
-    {
       "number": 1344,
       "aliases": [
         743,
@@ -458,6 +407,72 @@
           "published_at": "2026-12-30T20:01:12+01:00"
         }
       ]
+    },
+    {
+      "number": 39,
+      "aliases": [
+        39
+      ],
+      "source_count": 2,
+      "story": 39,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-31 06:37",
+          "url": "https://x.com/le_Parisien/status/2138509821465055476",
+          "photo": "https://pbs.twimg.com/media/Ha2DWE4XUAAiyBr.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 45,
+      "aliases": [
+        45
+      ],
+      "source_count": 2,
+      "story": 39,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-31 06:50",
+          "url": "https://x.com/Europe1/status/2138512987027652667",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/meteo/tempete-eric-six-departements-places-en-vigilance-orange-ce-vendredi-1266361",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 1380,
+      "aliases": [
+        1380
+      ],
+      "source_count": 2,
+      "story": 1380,
+      "posts": [
+        {
+          "account": "Le Figaro",
+          "published_at": "2026-12-31 07:01",
+          "url": "https://x.com/Le_Figaro/status/2138515812998869363",
+          "role": "publication"
+        },
+        {
+          "account": "Clément Macchi",
+          "published_at": "2026-12-30 20:07",
+          "url": "https://x.com/clement_mci/status/2138351366841962823",
+          "role": "relais"
+        }
+      ],
+      "articles": []
     },
     {
       "number": 1185,
@@ -3094,6 +3109,32 @@
       "articles": []
     },
     {
+      "number": 874,
+      "aliases": [
+        874
+      ],
+      "source_count": 1,
+      "story": 874,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-31 00:33",
+          "url": "https://x.com/le_Parisien/status/2138418184352846097",
+          "photo": "https://pbs.twimg.com/media/Ha0wAGsXsAEiB0b.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/environnement/climat/tempete-eric-la-liste-des-ter-supprimes-par-la-sncf-dans-certaines-regions-le-1er-janvier-30-12-2026-4JVUQHRZBZDARC74PENAUSCXVE.php",
+          "media": "leparisien.fr",
+          "title": "Tempête Éric : la liste des TER supprimés par la SNCF dans certaines régions le 1er janvier",
+          "description": "Le SNCF annonce ce mercredi que le réseau ferroviaire dans plusieurs régions sera perturbé en fin de semaine et ce, en raison de rafales pou",
+          "published_at": "2026-12-30T17:19:51+01:00"
+        }
+      ]
+    },
+    {
       "number": 875,
       "aliases": [
         875
@@ -3615,7 +3656,15 @@
           "role": "publication"
         }
       ],
-      "articles": []
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/international/etats-unis/la-situation-est-complexe-les-etats-unis-suggerent-aux-americains-a-cuba-de-limiter-leur-visibilite-en-public-ou-de-quitter-lile-31-12-2026-W74QMDZPQJAVLJUIHYMSQTVRHU.php",
+          "media": "leparisien.fr",
+          "title": "« La situation est complexe » : les États-Unis suggèrent aux Américains à Cuba de « limiter leur visibilité en public » ou « de quitter » l’île",
+          "description": "Les États-Unis ont frappé lundi des sites militaro-industriels dans la zone portuaire de La Havane, affirmant que Cuba développait des drone",
+          "published_at": "2026-12-31T05:03:31+01:00"
+        }
+      ]
     },
     {
       "number": 1374,
@@ -3678,6 +3727,31 @@
       "articles": []
     },
     {
+      "number": 1376,
+      "aliases": [
+        1376
+      ],
+      "source_count": 1,
+      "story": 1376,
+      "posts": [
+        {
+          "account": "Sud Radio",
+          "published_at": "2026-12-31 06:19",
+          "url": "https://x.com/SudRadio/status/2138505330703393236",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.sudradio.fr/societe/la-tempete-eric-attendue-vendredi-des-trains-deja-supprimes",
+          "media": "Sud Radio",
+          "title": "Tempête Eric : la SNCF supprime des trains",
+          "description": "Météo-France alerte sur la tempête Eric : la SNCF annonce des trains supprimés et des lignes interrompues vendredi et samedi.",
+          "published_at": "2026-12-31T04:13:05+00:00"
+        }
+      ]
+    },
+    {
       "number": 1377,
       "aliases": [
         1377
@@ -3721,9 +3795,104 @@
       "articles": []
     },
     {
+      "number": 38,
+      "aliases": [
+        38
+      ],
+      "source_count": 1,
+      "story": 38,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-31 06:35",
+          "url": "https://x.com/Europe1/status/2138509213974376617",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/police-justice/reveillon-du-nouvel-an-pres-de-90000-policiers-et-gendarmes-mobilises-face-aux-risques-de-violences-1266133",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 40,
+      "aliases": [
+        40
+      ],
+      "source_count": 1,
+      "story": 40,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-31 06:41",
+          "url": "https://x.com/CNEWS/status/2138510809101693184",
+          "photo": "https://pbs.twimg.com/media/Ha2EPFDW8AAm9Vz.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.cnews.fr/france/2026-12-31/camopi-maripasoula-quel-est-le-programme-du-reveillon-de-sebastien-lecornu-avec",
+          "media": "CNEWS",
+          "title": "Camopi, Maripasoula... Quel est le programme du réveillon de Sébastien Lecornu avec les militaires en Guyane ?",
+          "description": "Sébastien Lecornu se rendra le 31 décembre en Guyane. Il doit passer le réveillon auprès de militaires engagés dans la lutte contre l'orpaillage illégal.",
+          "published_at": "2026-12-31T06:10:09+01:00"
+        }
+      ]
+    },
+    {
+      "number": 41,
+      "aliases": [
+        41
+      ],
+      "source_count": 1,
+      "story": 41,
+      "posts": [
+        {
+          "account": "Le Point",
+          "published_at": "2026-12-31 06:41",
+          "url": "https://x.com/LePoint/status/2138510877074890893",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 42,
+      "aliases": [
+        42
+      ],
+      "source_count": 1,
+      "story": 42,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-31 06:42",
+          "url": "https://x.com/CNEWS/status/2138511074378871040",
+          "photo": "https://pbs.twimg.com/media/Ha2EeiXXIAAz0P0.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.cnews.fr/questions-du-jour/2026-12-31/avez-vous-peur-de-sortir-dans-la-rue-pour-feter-le-nouvel",
+          "media": "cnews.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
       "number": 1379,
       "aliases": [
-        1379
+        1379,
+        43
       ],
       "source_count": 1,
       "story": 1379,
@@ -3733,6 +3902,72 @@
           "published_at": "2026-12-31 06:29",
           "url": "https://x.com/leparisien_pol/status/2138507862385307971",
           "photo": "https://pbs.twimg.com/media/Ha2BkFBXAAAApY-.jpg",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-31 06:43",
+          "url": "https://x.com/le_Parisien/status/2138511237151605145",
+          "photo": "https://pbs.twimg.com/media/Ha2EofdX0AALmQR.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 44,
+      "aliases": [
+        44
+      ],
+      "source_count": 1,
+      "story": 44,
+      "posts": [
+        {
+          "account": "Sud Radio",
+          "published_at": "2026-12-31 06:44",
+          "url": "https://x.com/SudRadio/status/2138511585337286742",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.sudradio.fr/societe/entre-bilan-et-defis-a-venir-macron-prononce-des-derniers-voeux-du-nouvel-an",
+          "media": "Sud Radio",
+          "title": "Macron prononce ses derniers vœux et évoque les défis à venir",
+          "description": "Dans ses derniers vœux de Macron, le chef de l’État revient sur son bilan et fixe les défis à venir, à trois mois de la présidentielle.",
+          "published_at": "2026-12-31T01:18:35+00:00"
+        }
+      ]
+    },
+    {
+      "number": 46,
+      "aliases": [
+        46
+      ],
+      "source_count": 1,
+      "story": 46,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-31 06:54",
+          "url": "https://x.com/CNEWS/status/2138514077517255109",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 47,
+      "aliases": [
+        47
+      ],
+      "source_count": 1,
+      "story": 47,
+      "posts": [
+        {
+          "account": "Fdesouche.com",
+          "published_at": "2026-12-31 07:00",
+          "url": "https://x.com/F_Desouche/status/2138515707507736659",
           "role": "publication"
         }
       ],
