@@ -3,9 +3,9 @@
   "edition": 8,
   "period_start": "2026-12-30T19:00:00.000Z",
   "period_end": "2026-12-31T07:00:00.000Z",
-  "generated_at": "2026-12-31T06:31:01.654Z",
-  "coverage": "Publications non couvertes du 31/12 de 07 h 31 à 08 h 00.",
-  "post_count": 314,
+  "generated_at": "2026-12-31T07:01:01.681Z",
+  "coverage": "",
+  "post_count": 336,
   "entries": [
     {
       "number": 1207,
@@ -532,6 +532,46 @@
         }
       ],
       "articles": []
+    },
+    {
+      "number": 887,
+      "aliases": [
+        887,
+        55,
+        56
+      ],
+      "source_count": 2,
+      "story": 887,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-31 07:20",
+          "url": "https://x.com/Europe1/status/2138520613576695891",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-31 07:38",
+          "url": "https://x.com/le_Parisien/status/2138525277873660399",
+          "photo": "https://pbs.twimg.com/media/Ha2RZw0XEAAm56K.jpg",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2026-12-31 07:40",
+          "url": "https://x.com/leparisien_pol/status/2138525707323965516",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/politique/budget-2027-le-texte-officiellement-promulgue-au-journal-officiel-1266385",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
     },
     {
       "number": 1185,
@@ -2523,31 +2563,6 @@
       ]
     },
     {
-      "number": 830,
-      "aliases": [
-        830
-      ],
-      "source_count": 1,
-      "story": 830,
-      "posts": [
-        {
-          "account": "Le Parisien | politique",
-          "published_at": "2026-12-30 22:43",
-          "url": "https://x.com/leparisien_pol/status/2138390583987273854",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.leparisien.fr/politique/un-etre-vivant-sensible-a-la-douleur-la-france-insoumise-va-deposer-une-proposition-de-loi-pour-interdire-lebouillantage-des-homards-30-12-2026-GMJAUOH5SVHDTNZEADWTBX6MZA.php",
-          "media": "leparisien.fr",
-          "title": "",
-          "description": "",
-          "published_at": null
-        }
-      ]
-    },
-    {
       "number": 831,
       "aliases": [
         831
@@ -4152,6 +4167,31 @@
       "articles": []
     },
     {
+      "number": 53,
+      "aliases": [
+        53
+      ],
+      "source_count": 1,
+      "story": 879,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-31 07:35",
+          "url": "https://x.com/Europe1/status/2138524311971348514",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/societe/credit-mutuel-banque-populaire-face-aux-multiples-cyberattaques-contre-le-milieu-bancaire-votre-argent-est-il-encore-en-securite-1266394",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
       "number": 882,
       "aliases": [
         882
@@ -4218,31 +4258,6 @@
         }
       ],
       "articles": []
-    },
-    {
-      "number": 887,
-      "aliases": [
-        887
-      ],
-      "source_count": 1,
-      "story": 887,
-      "posts": [
-        {
-          "account": "Europe 1",
-          "published_at": "2026-12-31 07:20",
-          "url": "https://x.com/Europe1/status/2138520613576695891",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.europe1.fr/politique/budget-2027-le-texte-officiellement-promulgue-au-journal-officiel-1266385",
-          "media": "europe1.fr",
-          "title": "",
-          "description": "",
-          "published_at": null
-        }
-      ]
     },
     {
       "number": 885,
@@ -4376,6 +4391,229 @@
           "account": "CNEWS",
           "published_at": "2026-12-31 07:30",
           "url": "https://x.com/CNEWS/status/2138523274678079620",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 54,
+      "aliases": [
+        54
+      ],
+      "source_count": 1,
+      "story": 54,
+      "posts": [
+        {
+          "account": "Alain Weber",
+          "published_at": "2026-12-31 07:38",
+          "url": "https://x.com/alainpaulweber/status/2138525059463479478",
+          "photo": "https://pbs.twimg.com/media/Ha2RNDXXUAAaNVP.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 57,
+      "aliases": [
+        57
+      ],
+      "source_count": 1,
+      "story": 57,
+      "posts": [
+        {
+          "account": "Ligne Droite • La matinale de RC",
+          "published_at": "2026-12-31 07:45",
+          "url": "https://x.com/Ligne__Droite/status/2138526819381018683",
+          "photo": "https://pbs.twimg.com/media/HaO2xS5XAAAIzR2.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 59,
+      "aliases": [
+        59
+      ],
+      "source_count": 1,
+      "story": 59,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-31 07:47",
+          "url": "https://x.com/Europe1/status/2138527381929259284",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 61,
+      "aliases": [
+        61
+      ],
+      "source_count": 1,
+      "story": 61,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-31 07:48",
+          "url": "https://x.com/le_Parisien/status/2138527684099543172",
+          "photo": "https://pbs.twimg.com/media/Ha2Tl0TW8AEjg4B.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 892,
+      "aliases": [
+        892
+      ],
+      "source_count": 1,
+      "story": 892,
+      "posts": [
+        {
+          "account": "Stourm!",
+          "published_at": "2026-12-31 07:51",
+          "url": "https://x.com/Stourm39280/status/2138528400025460980",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 893,
+      "aliases": [
+        893
+      ],
+      "source_count": 1,
+      "story": 893,
+      "posts": [
+        {
+          "account": "Sud Radio",
+          "published_at": "2026-12-31 07:53",
+          "url": "https://x.com/SudRadio/status/2138529071424209212",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 894,
+      "aliases": [
+        894
+      ],
+      "source_count": 1,
+      "story": 894,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-31 07:55",
+          "url": "https://x.com/Europe1/status/2138529346205663306",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/international/frappe-americaine-sur-cuba-les-etats-unis-conseillent-a-leurs-ressortissants-denvisager-de-quitter-lile-1266376",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 895,
+      "aliases": [
+        895
+      ],
+      "source_count": 1,
+      "story": 895,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-31 07:55",
+          "url": "https://x.com/CNEWS/status/2138529509066330596",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 830,
+      "aliases": [
+        830,
+        896
+      ],
+      "source_count": 1,
+      "story": 830,
+      "posts": [
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2026-12-30 22:43",
+          "url": "https://x.com/leparisien_pol/status/2138390583987273854",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-31 07:56",
+          "url": "https://x.com/le_Parisien/status/2138529749588697098",
+          "photo": "https://pbs.twimg.com/media/Ha2VeF4WoAA7A34.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/politique/un-etre-vivant-sensible-a-la-douleur-la-france-insoumise-va-deposer-une-proposition-de-loi-pour-interdire-lebouillantage-des-homards-30-12-2026-GMJAUOH5SVHDTNZEADWTBX6MZA.php",
+          "media": "leparisien.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 898,
+      "aliases": [
+        898
+      ],
+      "source_count": 1,
+      "story": 898,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-31 07:59",
+          "url": "https://x.com/CNEWS/status/2138530482547528105",
+          "photo": "https://pbs.twimg.com/media/Ha2WINcXoAAGiPA.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.cnews.fr/monde/2026-12-31/nouvel-2027-que-faut-il-attendre-du-discours-tres-attendu-de-vladimir-poutine",
+          "media": "cnews.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 899,
+      "aliases": [
+        899
+      ],
+      "source_count": 1,
+      "story": 899,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-31 07:59",
+          "url": "https://x.com/Europe1/status/2138530507524644865",
           "role": "publication"
         }
       ],
@@ -5758,6 +5996,160 @@
           "account": "Les Patriotes",
           "published_at": "2026-12-31 07:32",
           "url": "https://x.com/_LesPatriotes/status/2138523641176379591",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 58,
+      "aliases": [
+        58
+      ],
+      "source_count": 1,
+      "story": 58,
+      "posts": [
+        {
+          "account": "Daniel Conversano",
+          "published_at": "2026-12-31 07:46",
+          "url": "https://x.com/D_Conversano/status/2138527182137762009",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 60,
+      "aliases": [
+        60
+      ],
+      "source_count": 1,
+      "story": 60,
+      "posts": [
+        {
+          "account": "Damien Rieu",
+          "published_at": "2026-12-31 07:48",
+          "url": "https://x.com/DamienRieu/status/2138527676591636628",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.ledauphine.com/faits-divers-justice/2026/12/30/thierry-pere-de-famille-tue-au-hasard-a-valence-par-un-commando-recrute-pour-intimider",
+          "media": "ledauphine.com",
+          "title": "Drôme. Thierry, père de famille, tué au hasard en pleine rue à Valence par un commando recruté pour « intimider »",
+          "description": "Trois jeunes hommes de 18 à 21 ans et domiciliés à Toulouse, sont déférés ce mercredi 30 décembre au soir au parquet de Valence.",
+          "published_at": "2026-12-30T17:30:00Z"
+        }
+      ]
+    },
+    {
+      "number": 62,
+      "aliases": [
+        62
+      ],
+      "source_count": 1,
+      "story": 62,
+      "posts": [
+        {
+          "account": "Régis Le Sommier",
+          "published_at": "2026-12-31 07:48",
+          "url": "https://x.com/LeSommierRgis/status/2138527742945583239",
+          "photo": "https://pbs.twimg.com/media/Ha19twJXwAEUHsR.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 63,
+      "aliases": [
+        63
+      ],
+      "source_count": 1,
+      "story": 63,
+      "posts": [
+        {
+          "account": "Régis Le Sommier",
+          "published_at": "2026-12-31 07:50",
+          "url": "https://x.com/LeSommierRgis/status/2138528130310848569",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.wsj.com/world/how-ukrainian-special-forces-ended-up-aiding-sudanese-rebels-accused-of-massacre-0b79e479?st=UaTi1c",
+          "media": "wsj.com",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 889,
+      "aliases": [
+        889
+      ],
+      "source_count": 1,
+      "story": 889,
+      "posts": [
+        {
+          "account": "Régis Le Sommier",
+          "published_at": "2026-12-31 07:50",
+          "url": "https://x.com/LeSommierRgis/status/2138528163516867039",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 890,
+      "aliases": [
+        890
+      ],
+      "source_count": 1,
+      "story": 890,
+      "posts": [
+        {
+          "account": "Régis Le Sommier",
+          "published_at": "2026-12-31 07:50",
+          "url": "https://x.com/LeSommierRgis/status/2138528180080398633",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 891,
+      "aliases": [
+        891
+      ],
+      "source_count": 1,
+      "story": 891,
+      "posts": [
+        {
+          "account": "Régis Le Sommier",
+          "published_at": "2026-12-31 07:50",
+          "url": "https://x.com/LeSommierRgis/status/2138528196572463602",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 897,
+      "aliases": [
+        897
+      ],
+      "source_count": 1,
+      "story": 897,
+      "posts": [
+        {
+          "account": "L'Express",
+          "published_at": "2026-12-31 07:58",
+          "url": "https://x.com/LEXPRESS/status/2138530150904172675",
+          "photo": "https://pbs.twimg.com/media/Ha2V1MPXkAA0jlS.jpg",
           "role": "publication"
         }
       ],
