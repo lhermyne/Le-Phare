@@ -3,9 +3,9 @@
   "edition": 8,
   "period_start": "2026-12-30T19:00:00.000Z",
   "period_end": "2026-12-31T07:00:00.000Z",
-  "generated_at": "2026-12-31T01:01:01.695Z",
-  "coverage": "Publications non couvertes du 31/12 de 02 h 01 à 08 h 00.",
-  "post_count": 230,
+  "generated_at": "2026-12-31T01:31:01.656Z",
+  "coverage": "Publications non couvertes du 31/12 de 02 h 31 à 08 h 00.",
+  "post_count": 232,
   "entries": [
     {
       "number": 1207,
@@ -359,6 +359,45 @@
           "title": "",
           "description": "",
           "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 1344,
+      "aliases": [
+        743,
+        1344,
+        12
+      ],
+      "source_count": 2,
+      "story": 1344,
+      "posts": [
+        {
+          "account": "LCP",
+          "published_at": "2026-12-30 20:06",
+          "url": "https://x.com/LCP/status/2138351020002480376",
+          "role": "publication"
+        },
+        {
+          "account": "LCP",
+          "published_at": "2026-12-30 22:22",
+          "url": "https://x.com/LCP/status/2138385135409971664",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2026-12-31 02:09",
+          "url": "https://x.com/leparisien_pol/status/2138442469666935237",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://lcp.fr/actualites/budgets-de-l-etat-et-de-la-secu-le-conseil-constitutionnel-valide-l-essentiel-des-deux",
+          "media": "LCP - Assemblée Nationale",
+          "title": "Budgets de l'Etat et de la Sécu: le Conseil constitutionnel valide l'essentiel des deux textes, la \"taxe lapin\" censurée | LCP - Assemblée nationale",
+          "description": "Le Conseil constitutionnel a validé ce mercredi l'essentiel des dispositions du projet de loi de finances (PLF) et du projet de loi de financement de la Sécurité sociale (PLFSS) pour 2027. Figurant dans ce dernier, seule la \"taxe lapin\" a été censurée par les Sages. Les deux textes vont désormais…",
+          "published_at": "2026-12-30T20:01:12+01:00"
         }
       ]
     },
@@ -3240,6 +3279,24 @@
       "articles": []
     },
     {
+      "number": 13,
+      "aliases": [
+        13
+      ],
+      "source_count": 1,
+      "story": 13,
+      "posts": [
+        {
+          "account": "Pierre Sautarel",
+          "published_at": "2026-12-31 02:27",
+          "url": "https://x.com/FrDesouche/status/2138446839708012647",
+          "photo": "https://pbs.twimg.com/media/HayzZQ5WUAIYcPf.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
       "number": 1184,
       "aliases": [
         1184
@@ -3875,38 +3932,6 @@
         }
       ],
       "articles": []
-    },
-    {
-      "number": 1344,
-      "aliases": [
-        743,
-        1344
-      ],
-      "source_count": 1,
-      "story": 1344,
-      "posts": [
-        {
-          "account": "LCP",
-          "published_at": "2026-12-30 20:06",
-          "url": "https://x.com/LCP/status/2138351020002480376",
-          "role": "publication"
-        },
-        {
-          "account": "LCP",
-          "published_at": "2026-12-30 22:22",
-          "url": "https://x.com/LCP/status/2138385135409971664",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://lcp.fr/actualites/budgets-de-l-etat-et-de-la-secu-le-conseil-constitutionnel-valide-l-essentiel-des-deux",
-          "media": "LCP - Assemblée Nationale",
-          "title": "Budgets de l'Etat et de la Sécu: le Conseil constitutionnel valide l'essentiel des deux textes, la \"taxe lapin\" censurée | LCP - Assemblée nationale",
-          "description": "Le Conseil constitutionnel a validé ce mercredi l'essentiel des dispositions du projet de loi de finances (PLF) et du projet de loi de financement de la Sécurité sociale (PLFSS) pour 2027. Figurant dans ce dernier, seule la \"taxe lapin\" a été censurée par les Sages. Les deux textes vont désormais…",
-          "published_at": "2026-12-30T20:01:12+01:00"
-        }
-      ]
     },
     {
       "number": 1349,
