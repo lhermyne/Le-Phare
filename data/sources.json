@@ -3,9 +3,9 @@
   "edition": 20,
   "period_start": "2026-12-30T19:00:00.000Z",
   "period_end": "2026-12-31T19:00:00.000Z",
-  "generated_at": "2026-12-31T18:38:24.442Z",
-  "coverage": "Publications non couvertes du 31/12 de 19 h 38 à 20 h 00.",
-  "post_count": 1372,
+  "generated_at": "2026-12-31T19:01:01.811Z",
+  "coverage": "",
+  "post_count": 1388,
   "entries": [
     {
       "number": 1207,
@@ -2113,6 +2113,64 @@
       ]
     },
     {
+      "number": 667,
+      "aliases": [
+        667,
+        699
+      ],
+      "source_count": 3,
+      "story": 667,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-31 19:09",
+          "url": "https://x.com/Europe1/status/2138699007354441900",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-31 19:46",
+          "url": "https://x.com/le_Parisien/status/2138708441346736511",
+          "photo": "https://pbs.twimg.com/media/Ha43_UHWcAArQqw.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/police-justice/cyberattaques-contre-parcoursup-lassemblee-nationale-et-le-cadastre-la-piste-dun-meme-acteur-malveillant-privilegiee-1266844",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 672,
+      "aliases": [
+        672
+      ],
+      "source_count": 3,
+      "story": 667,
+      "posts": [
+        {
+          "account": "LCP",
+          "published_at": "2026-12-31 19:16",
+          "url": "https://x.com/LCP/status/2138700785412174335",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://lcp.fr/actualites/cyberattaques-les-enqueteurs-sur-la-piste-d-un-auteur-commun-deux-sites-publics",
+          "media": "LCP - Assemblée Nationale",
+          "title": "Cyberattaques: les enquêteurs sur la piste d’un auteur commun, deux sites publics temporairement fermés | LCP - Assemblée nationale",
+          "description": "Le parquet de Paris soupçonne un même auteur derrière les cyberattaques ayant visé l’Assemblée nationale, Parcoursup, le cadastre et France Titres (ex-ANTS). Les quatre attaques font désormais l’objet d’une enquête commune. Face à la multiplication de ces actions, le ministère de l’Intérieur a…",
+          "published_at": "2026-12-31T19:02:09+01:00"
+        }
+      ]
+    },
+    {
       "number": 71,
       "aliases": [
         71
@@ -2170,6 +2228,37 @@
           "published_at": "2026-12-31 12:08",
           "url": "https://x.com/Cercle_Aristote/status/2138593016268902526",
           "role": "relais"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1310,
+      "aliases": [
+        1310,
+        621,
+        700
+      ],
+      "source_count": 3,
+      "story": 1310,
+      "posts": [
+        {
+          "account": "Marine Le Pen",
+          "published_at": "2026-12-31 17:52",
+          "url": "https://x.com/MLP_officiel/status/2138679711890850045",
+          "role": "publication"
+        },
+        {
+          "account": "Tanguy David",
+          "published_at": "2026-12-31 18:12",
+          "url": "https://x.com/tanguy_france/status/2138684667708506513",
+          "role": "publication"
+        },
+        {
+          "account": "Eric Ciotti",
+          "published_at": "2026-12-31 19:46",
+          "url": "https://x.com/eciotti/status/2138708475261907177",
+          "role": "publication"
         }
       ],
       "articles": []
@@ -4408,6 +4497,65 @@
       ]
     },
     {
+      "number": 650,
+      "aliases": [
+        650
+      ],
+      "source_count": 2,
+      "story": 650,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-31 18:52",
+          "url": "https://x.com/CNEWS/status/2138694724131131570",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 696,
+      "aliases": [
+        696
+      ],
+      "source_count": 2,
+      "story": 650,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-31 19:42",
+          "url": "https://x.com/CNEWS/status/2138707493953892718",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 697,
+      "aliases": [
+        697
+      ],
+      "source_count": 2,
+      "story": 650,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-31 19:44",
+          "url": "https://x.com/Europe1/status/2138707802621202496",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/politique/emmanuel-macron-a-un-cote-schtroumpf-a-lunettes-estime-gabrielle-cluzel-1266823",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
       "number": 659,
       "aliases": [
         304,
@@ -4437,56 +4585,6 @@
           "title": "[BRÈVE] Le communiste Ian Brossat « favorable à la réquisition » du bâtiment du BHV - Boulevard Voltaire",
           "description": "Le sénateur PCF de Paris souhaite y faire de l'hébergement d'urgence.",
           "published_at": "2026-12-31T11:22:04+00:00"
-        }
-      ]
-    },
-    {
-      "number": 667,
-      "aliases": [
-        667
-      ],
-      "source_count": 2,
-      "story": 667,
-      "posts": [
-        {
-          "account": "Europe 1",
-          "published_at": "2026-12-31 19:09",
-          "url": "https://x.com/Europe1/status/2138699007354441900",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.europe1.fr/police-justice/cyberattaques-contre-parcoursup-lassemblee-nationale-et-le-cadastre-la-piste-dun-meme-acteur-malveillant-privilegiee-1266844",
-          "media": "europe1.fr",
-          "title": "",
-          "description": "",
-          "published_at": null
-        }
-      ]
-    },
-    {
-      "number": 672,
-      "aliases": [
-        672
-      ],
-      "source_count": 2,
-      "story": 667,
-      "posts": [
-        {
-          "account": "LCP",
-          "published_at": "2026-12-31 19:16",
-          "url": "https://x.com/LCP/status/2138700785412174335",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://lcp.fr/actualites/cyberattaques-les-enqueteurs-sur-la-piste-d-un-auteur-commun-deux-sites-publics",
-          "media": "LCP - Assemblée Nationale",
-          "title": "Cyberattaques: les enquêteurs sur la piste d’un auteur commun, deux sites publics temporairement fermés | LCP - Assemblée nationale",
-          "description": "Le parquet de Paris soupçonne un même auteur derrière les cyberattaques ayant visé l’Assemblée nationale, Parcoursup, le cadastre et France Titres (ex-ANTS). Les quatre attaques font désormais l’objet d’une enquête commune. Face à la multiplication de ces actions, le ministère de l’Intérieur a…",
-          "published_at": "2026-12-31T19:02:09+01:00"
         }
       ]
     },
@@ -4653,30 +4751,6 @@
           "published_at": "2026-12-31T16:48:06+01:00"
         }
       ]
-    },
-    {
-      "number": 1310,
-      "aliases": [
-        1310,
-        621
-      ],
-      "source_count": 2,
-      "story": 1310,
-      "posts": [
-        {
-          "account": "Marine Le Pen",
-          "published_at": "2026-12-31 17:52",
-          "url": "https://x.com/MLP_officiel/status/2138679711890850045",
-          "role": "publication"
-        },
-        {
-          "account": "Tanguy David",
-          "published_at": "2026-12-31 18:12",
-          "url": "https://x.com/tanguy_france/status/2138684667708506513",
-          "role": "publication"
-        }
-      ],
-      "articles": []
     },
     {
       "number": 590,
@@ -17450,23 +17524,6 @@
       "articles": []
     },
     {
-      "number": 650,
-      "aliases": [
-        650
-      ],
-      "source_count": 1,
-      "story": 650,
-      "posts": [
-        {
-          "account": "CNEWS",
-          "published_at": "2026-12-31 18:52",
-          "url": "https://x.com/CNEWS/status/2138694724131131570",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
       "number": 651,
       "aliases": [
         959,
@@ -18102,6 +18159,151 @@
           "published_at": "2026-12-31 19:35",
           "url": "https://x.com/le_Parisien/status/2138705656664436749",
           "photo": "https://pbs.twimg.com/media/Ha41dIcW4AAR58y.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 698,
+      "aliases": [
+        698
+      ],
+      "source_count": 1,
+      "story": 698,
+      "posts": [
+        {
+          "account": "Le Point",
+          "published_at": "2026-12-31 19:46",
+          "url": "https://x.com/LePoint/status/2138708271506624723",
+          "photo": "https://pbs.twimg.com/media/Ha431WQWwAAs6U0.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 701,
+      "aliases": [
+        701
+      ],
+      "source_count": 1,
+      "story": 701,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-31 19:49",
+          "url": "https://x.com/Europe1/status/2138709243372904578",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 703,
+      "aliases": [
+        703
+      ],
+      "source_count": 1,
+      "story": 703,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-31 19:52",
+          "url": "https://x.com/Europe1/status/2138709801668403376",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 704,
+      "aliases": [
+        704
+      ],
+      "source_count": 1,
+      "story": 704,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-31 19:56",
+          "url": "https://x.com/CNEWS/status/2138710794086801514",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 705,
+      "aliases": [
+        705,
+        706
+      ],
+      "source_count": 1,
+      "story": 705,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-31 19:56",
+          "url": "https://x.com/le_Parisien/status/2138711008848068883",
+          "photo": "https://pbs.twimg.com/media/Ha46UxsWkAAx4GS.jpg",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2026-12-31 19:58",
+          "url": "https://x.com/leparisien_pol/status/2138711412570734940",
+          "photo": "https://pbs.twimg.com/media/Ha46sJWXYAAAiGE.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://podcasts.leparisien.fr/le-parisien-code-source/202612311615-presidentielle-quel-avenir-judiciaire-pour-marine-le-pen",
+          "media": "Le Parisien",
+          "title": "Présidentielle : quel avenir judiciaire pour Marine Le Pen ?",
+          "description": "Marine Le Pen a été condamnée en appel pour détournement de fonds publics le 7 juillet 2026. Les magistrats ont prononcé à l’encontre de la candidate du ...",
+          "published_at": "2026-12-31 16:15:51"
+        }
+      ]
+    },
+    {
+      "number": 707,
+      "aliases": [
+        707
+      ],
+      "source_count": 1,
+      "story": 707,
+      "posts": [
+        {
+          "account": "Le Média en 4⃣-4⃣-2⃣",
+          "published_at": "2026-12-31 19:59",
+          "url": "https://x.com/LeMediaEn442/status/2138711630984745138",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://lemediaen442.fr/israel-rn-bardella-le-pen-revirement-lapid/",
+          "media": "lemediaen442.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 708,
+      "aliases": [
+        708
+      ],
+      "source_count": 1,
+      "story": 708,
+      "posts": [
+        {
+          "account": "Occidentis",
+          "published_at": "2026-12-31 19:59",
+          "url": "https://x.com/OccidentisMedia/status/2138711653462270028",
           "role": "publication"
         }
       ],
@@ -24170,6 +24372,41 @@
           "published_at": "2026-12-31 19:31",
           "url": "https://x.com/NiONiPardon/status/2138704501397742054",
           "photo": "https://pbs.twimg.com/media/Ha40aLDW8AEwoJO.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 695,
+      "aliases": [
+        695
+      ],
+      "source_count": 1,
+      "story": 695,
+      "posts": [
+        {
+          "account": "Eric Ciotti",
+          "published_at": "2026-12-31 19:42",
+          "url": "https://x.com/eciotti/status/2138707359606210693",
+          "photo": "https://pbs.twimg.com/media/Ha43AZoWgAAJFue.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 702,
+      "aliases": [
+        702
+      ],
+      "source_count": 1,
+      "story": 702,
+      "posts": [
+        {
+          "account": "Ni Oubli Ni Pardon",
+          "published_at": "2026-12-31 19:50",
+          "url": "https://x.com/NiONiPardon/status/2138709397874290987",
           "role": "publication"
         }
       ],
