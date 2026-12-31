@@ -3,16 +3,16 @@
   "edition": 8,
   "period_start": "2026-12-30T19:00:00.000Z",
   "period_end": "2026-12-31T07:00:00.000Z",
-  "generated_at": "2026-12-31T06:01:02.289Z",
-  "coverage": "Publications non couvertes du 31/12 de 07 h 01 à 08 h 00.",
-  "post_count": 278,
+  "generated_at": "2026-12-31T06:31:01.654Z",
+  "coverage": "Publications non couvertes du 31/12 de 07 h 31 à 08 h 00.",
+  "post_count": 314,
   "entries": [
     {
       "number": 1207,
       "aliases": [
         1207
       ],
-      "source_count": 3,
+      "source_count": 4,
       "story": 1207,
       "posts": [
         {
@@ -32,7 +32,7 @@
         1219,
         25
       ],
-      "source_count": 3,
+      "source_count": 4,
       "story": 1207,
       "posts": [
         {
@@ -59,15 +59,23 @@
     {
       "number": 828,
       "aliases": [
-        828
+        828,
+        1398
       ],
-      "source_count": 3,
+      "source_count": 4,
       "story": 1207,
       "posts": [
         {
           "account": "Europe 1",
           "published_at": "2026-12-30 22:37",
           "url": "https://x.com/Europe1/status/2138388919607513587",
+          "role": "publication"
+        },
+        {
+          "account": "Le Figaro",
+          "published_at": "2026-12-31 07:30",
+          "url": "https://x.com/Le_Figaro/status/2138523180453315069",
+          "photo": "https://pbs.twimg.com/media/Ha2PfiKW0AAgJz2.jpg",
           "role": "publication"
         }
       ],
@@ -86,7 +94,7 @@
       "aliases": [
         1
       ],
-      "source_count": 3,
+      "source_count": 4,
       "story": 1207,
       "posts": [
         {
@@ -448,6 +456,57 @@
           "title": "",
           "description": "",
           "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 40,
+      "aliases": [
+        40
+      ],
+      "source_count": 2,
+      "story": 40,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-31 06:41",
+          "url": "https://x.com/CNEWS/status/2138510809101693184",
+          "photo": "https://pbs.twimg.com/media/Ha2EPFDW8AAm9Vz.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.cnews.fr/france/2026-12-31/camopi-maripasoula-quel-est-le-programme-du-reveillon-de-sebastien-lecornu-avec",
+          "media": "CNEWS",
+          "title": "Camopi, Maripasoula... Quel est le programme du réveillon de Sébastien Lecornu avec les militaires en Guyane ?",
+          "description": "Sébastien Lecornu se rendra le 31 décembre en Guyane. Il doit passer le réveillon auprès de militaires engagés dans la lutte contre l'orpaillage illégal.",
+          "published_at": "2026-12-31T06:10:09+01:00"
+        }
+      ]
+    },
+    {
+      "number": 1381,
+      "aliases": [
+        1381
+      ],
+      "source_count": 2,
+      "story": 40,
+      "posts": [
+        {
+          "account": "Sud Radio",
+          "published_at": "2026-12-31 07:22",
+          "url": "https://x.com/SudRadio/status/2138521076334268692",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.sudradio.fr/societe/lecornu-en-guyane-pour-le-reveillon-aupres-des-forces-armees",
+          "media": "Sud Radio",
+          "title": "Lecornu en Guyane pour le réveillon avec les forces armées",
+          "description": "Attendu jeudi, Sébastien Lecornu doit passer le réveillon en Guyane avec militaires et gendarmes mobilisés contre l’orpaillage illégal.",
+          "published_at": "2026-12-31T00:57:13+00:00"
         }
       ]
     },
@@ -1250,6 +1309,32 @@
         }
       ],
       "articles": []
+    },
+    {
+      "number": 50,
+      "aliases": [
+        50
+      ],
+      "source_count": 1,
+      "story": 791,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-31 07:03",
+          "url": "https://x.com/CNEWS/status/2138516489745396188",
+          "photo": "https://pbs.twimg.com/media/Ha2JZupWcAAPEsk.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.cnews.fr/monde/2026-12-31/crans-montana-un-apres-lincendie-ou-en-est-lenquete-1981114",
+          "media": "cnews.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
     },
     {
       "number": 793,
@@ -3792,7 +3877,15 @@
           "role": "publication"
         }
       ],
-      "articles": []
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/societe/a-partir-du-1er-janvier-vous-garer-sur-ces-emplacements-de-stationnement-vous-exposera-a-une-amende-de-135-euros-31-12-2026-CELUDGQ2GZFLLMIWNBJIF43VGQ.php",
+          "media": "leparisien.fr",
+          "title": "À partir du 1er janvier 2027, vous garer près des passages piéton pourra vous valoir une amende de 135 euros",
+          "description": "À compter du 1er janvier, garer sa voiture à moins de cinq mètres d’un passage piéton exposera les automobilistes à une amende de 135 euros,",
+          "published_at": "2026-12-31T05:32:00+01:00"
+        }
+      ]
     },
     {
       "number": 38,
@@ -3816,32 +3909,6 @@
           "title": "",
           "description": "",
           "published_at": null
-        }
-      ]
-    },
-    {
-      "number": 40,
-      "aliases": [
-        40
-      ],
-      "source_count": 1,
-      "story": 40,
-      "posts": [
-        {
-          "account": "CNEWS",
-          "published_at": "2026-12-31 06:41",
-          "url": "https://x.com/CNEWS/status/2138510809101693184",
-          "photo": "https://pbs.twimg.com/media/Ha2EPFDW8AAm9Vz.jpg",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.cnews.fr/france/2026-12-31/camopi-maripasoula-quel-est-le-programme-du-reveillon-de-sebastien-lecornu-avec",
-          "media": "CNEWS",
-          "title": "Camopi, Maripasoula... Quel est le programme du réveillon de Sébastien Lecornu avec les militaires en Guyane ?",
-          "description": "Sébastien Lecornu se rendra le 31 décembre en Guyane. Il doit passer le réveillon auprès de militaires engagés dans la lutte contre l'orpaillage illégal.",
-          "published_at": "2026-12-31T06:10:09+01:00"
         }
       ]
     },
@@ -3912,7 +3979,15 @@
           "role": "publication"
         }
       ],
-      "articles": []
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/international/xi-jinping-souhaite-maintenir-des-echanges-etroits-avec-le-president-poutine-la-chine-et-la-russie-main-dans-la-main-en-2027-31-12-2026-VRDBLIKCGVDILOBKDNABMWKIRE.php",
+          "media": "leparisien.fr",
+          "title": "« Xi Jinping souhaite maintenir des échanges étroits avec le président Poutine » : la Chine et la Russie main dans la main en 2027",
+          "description": "Les présidents russe et chinois mettent régulièrement en avant leur union et leur vision partagée d’un monde multipolaire, visant à contrer",
+          "published_at": "2026-12-31T05:37:57+01:00"
+        }
+      ]
     },
     {
       "number": 44,
@@ -3968,6 +4043,339 @@
           "account": "Fdesouche.com",
           "published_at": "2026-12-31 07:00",
           "url": "https://x.com/F_Desouche/status/2138515707507736659",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 49,
+      "aliases": [
+        49
+      ],
+      "source_count": 1,
+      "story": 49,
+      "posts": [
+        {
+          "account": "Alain Weber",
+          "published_at": "2026-12-31 07:03",
+          "url": "https://x.com/alainpaulweber/status/2138516491368817066",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 51,
+      "aliases": [
+        51
+      ],
+      "source_count": 1,
+      "story": 51,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-31 07:05",
+          "url": "https://x.com/Europe1/status/2138516763490882013",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/societe/strasbourg-des-milliers-de-places-de-parking-gratuites-pour-eviter-les-voitures-incendiees-1266268",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 52,
+      "aliases": [
+        52
+      ],
+      "source_count": 1,
+      "story": 52,
+      "posts": [
+        {
+          "account": "Fdesouche.com",
+          "published_at": "2026-12-31 07:05",
+          "url": "https://x.com/F_Desouche/status/2138516781941592075",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.fdesouche.com/2026/12/31/marseille-13-une-ardoise-vente-de-feux-dartifice-attire-lattention-dune-patrouille-463-mortiers-saisis-dans-larriere-boutique-du/",
+          "media": "Fdesouche",
+          "title": "Marseille (13) – Une ardoise « Vente de feux d’artifice » attire l’attention d’une patrouille, 463 mortiers saisis dans l’arrière-boutique d’une épicerie",
+          "description": "Route des Camoins, dans le 11ᵉ arrondissement, les policiers ont découvert 463 mortiers d’artifice de catégorie F2. Le gérant a expliqué qu’il ignorait l’interdiction préfectorale.",
+          "published_at": "2026-12-31T06:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "number": 84,
+      "aliases": [
+        84
+      ],
+      "source_count": 1,
+      "story": 84,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-31 07:05",
+          "url": "https://x.com/le_Parisien/status/2138516964473798875",
+          "photo": "https://pbs.twimg.com/media/Ha2J1yfXYAAy3EK.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 879,
+      "aliases": [
+        879
+      ],
+      "source_count": 1,
+      "story": 879,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-31 07:09",
+          "url": "https://x.com/Europe1/status/2138517765883359671",
+          "photo": "https://pbs.twimg.com/media/Ha2KjTUW0AAstfm.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 882,
+      "aliases": [
+        882
+      ],
+      "source_count": 1,
+      "story": 882,
+      "posts": [
+        {
+          "account": "Sud Radio",
+          "published_at": "2026-12-31 07:15",
+          "url": "https://x.com/SudRadio/status/2138519292328984747",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 883,
+      "aliases": [
+        883
+      ],
+      "source_count": 1,
+      "story": 883,
+      "posts": [
+        {
+          "account": "Le Point",
+          "published_at": "2026-12-31 07:16",
+          "url": "https://x.com/LePoint/status/2138519544582853046",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 884,
+      "aliases": [
+        884
+      ],
+      "source_count": 1,
+      "story": 884,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-31 07:16",
+          "url": "https://x.com/Europe1/status/2138519651730538833",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 886,
+      "aliases": [
+        886
+      ],
+      "source_count": 1,
+      "story": 884,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-31 07:18",
+          "url": "https://x.com/Europe1/status/2138520058603184215",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 887,
+      "aliases": [
+        887
+      ],
+      "source_count": 1,
+      "story": 887,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-31 07:20",
+          "url": "https://x.com/Europe1/status/2138520613576695891",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/politique/budget-2027-le-texte-officiellement-promulgue-au-journal-officiel-1266385",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 885,
+      "aliases": [
+        885,
+        888
+      ],
+      "source_count": 1,
+      "story": 885,
+      "posts": [
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2026-12-31 07:17",
+          "url": "https://x.com/leparisien_pol/status/2138519997181812985",
+          "photo": "https://pbs.twimg.com/media/Ha2MmajWwAA9Bsi.jpg",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-31 07:20",
+          "url": "https://x.com/le_Parisien/status/2138520637954044390",
+          "photo": "https://pbs.twimg.com/media/Ha2NLp_WsAAlxWT.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1382,
+      "aliases": [
+        1382
+      ],
+      "source_count": 1,
+      "story": 1382,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-31 07:23",
+          "url": "https://x.com/Europe1/status/2138521463099412815",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1384,
+      "aliases": [
+        1384
+      ],
+      "source_count": 1,
+      "story": 1384,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-31 07:24",
+          "url": "https://x.com/Europe1/status/2138521668452602191",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1385,
+      "aliases": [
+        1385
+      ],
+      "source_count": 1,
+      "story": 1385,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-31 07:26",
+          "url": "https://x.com/CNEWS/status/2138522241906180571",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1386,
+      "aliases": [
+        1386
+      ],
+      "source_count": 1,
+      "story": 1386,
+      "posts": [
+        {
+          "account": "Le Média en 4⃣-4⃣-2⃣",
+          "published_at": "2026-12-31 07:28",
+          "url": "https://x.com/LeMediaEn442/status/2138522768589074826",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://lemediaen442.fr/intelligence-artificielle-claude-inspectait-en-secret-les-ordinateurs-de-ses-utilisateurs-anthropic-retire-son-mouchard/",
+          "media": "lemediaen442.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 1394,
+      "aliases": [
+        1394
+      ],
+      "source_count": 1,
+      "story": 1394,
+      "posts": [
+        {
+          "account": "Observatoire du journalisme (Ojim)",
+          "published_at": "2026-12-31 07:30",
+          "url": "https://x.com/ojim_france/status/2138523049737458143",
+          "photo": "https://pbs.twimg.com/media/HazRyGuW4AAKumw.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1399,
+      "aliases": [
+        1399
+      ],
+      "source_count": 1,
+      "story": 1399,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-31 07:30",
+          "url": "https://x.com/CNEWS/status/2138523274678079620",
           "role": "publication"
         }
       ],
@@ -5130,6 +5538,226 @@
           "published_at": "2026-12-31 05:50",
           "url": "https://x.com/NiONiPardon/status/2138497954423976022",
           "photo": "https://pbs.twimg.com/media/Ha14jjAWcAAYKRz.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 48,
+      "aliases": [
+        48
+      ],
+      "source_count": 1,
+      "story": 48,
+      "posts": [
+        {
+          "account": "Gendarmerie nationale",
+          "published_at": "2026-12-31 07:03",
+          "url": "https://x.com/Gendarmerie/status/2138516484880314737",
+          "photo": "https://pbs.twimg.com/media/Ha2JQpiXMAAF3t2.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 880,
+      "aliases": [
+        880
+      ],
+      "source_count": 1,
+      "story": 880,
+      "posts": [
+        {
+          "account": "Ni Oubli Ni Pardon",
+          "published_at": "2026-12-31 07:12",
+          "url": "https://x.com/NiONiPardon/status/2138518579675103455",
+          "photo": "https://pbs.twimg.com/media/Ha2JUjIW8AA085Z.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 881,
+      "aliases": [
+        881
+      ],
+      "source_count": 1,
+      "story": 881,
+      "posts": [
+        {
+          "account": "French Report",
+          "published_at": "2026-12-31 07:13",
+          "url": "https://x.com/french_report78/status/2138518766128447765",
+          "photo": "https://pbs.twimg.com/media/Ha0rjiuW0AA7EIn.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1383,
+      "aliases": [
+        1383
+      ],
+      "source_count": 1,
+      "story": 1383,
+      "posts": [
+        {
+          "account": "Aldo Sterone",
+          "published_at": "2026-12-31 07:24",
+          "url": "https://x.com/AldoSterone111/status/2138521568745500800",
+          "photo": "https://pbs.twimg.com/media/Ha2NTaAWcAA7Rmi.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1387,
+      "aliases": [
+        1387
+      ],
+      "source_count": 1,
+      "story": 1387,
+      "posts": [
+        {
+          "account": "Les Patriotes",
+          "published_at": "2026-12-31 07:29",
+          "url": "https://x.com/_LesPatriotes/status/2138522795554533556",
+          "photo": "https://pbs.twimg.com/media/Ha16InkW8AAp6v5.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://les-patriotes.fr/frexit-au-coeur-de-la-campagne-presidentielle/",
+          "media": "Les Patriotes",
+          "title": "Le Frexit au cœur de la campagne présidentielle !",
+          "description": "C’est en janvier 2027 que le vrai débat de l’élection présidentielle française va démarrer. Après la mise en appétit de l’automne, bien peu convaincante, c’est véritablement en janvier que tout va se…",
+          "published_at": "2026-12-30T09:25:07+00:00"
+        }
+      ]
+    },
+    {
+      "number": 1389,
+      "aliases": [
+        1389
+      ],
+      "source_count": 1,
+      "story": 1389,
+      "posts": [
+        {
+          "account": "Les Patriotes",
+          "published_at": "2026-12-31 07:29",
+          "url": "https://x.com/_LesPatriotes/status/2138522835786014784",
+          "photo": "https://pbs.twimg.com/media/Ha112_EXcAAHKvo.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1390,
+      "aliases": [
+        1390
+      ],
+      "source_count": 1,
+      "story": 1390,
+      "posts": [
+        {
+          "account": "Les Patriotes",
+          "published_at": "2026-12-31 07:29",
+          "url": "https://x.com/_LesPatriotes/status/2138522856594043378",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1393,
+      "aliases": [
+        1393
+      ],
+      "source_count": 1,
+      "story": 1393,
+      "posts": [
+        {
+          "account": "Les Patriotes",
+          "published_at": "2026-12-31 07:29",
+          "url": "https://x.com/_LesPatriotes/status/2138522949367795792",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1395,
+      "aliases": [
+        1395
+      ],
+      "source_count": 1,
+      "story": 1395,
+      "posts": [
+        {
+          "account": "Jon De Lorraine",
+          "published_at": "2026-12-31 07:30",
+          "url": "https://x.com/jon_delorraine/status/2138523047716065713",
+          "photo": "https://pbs.twimg.com/media/Ha075AuWsAAmREh.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1396,
+      "aliases": [
+        1396
+      ],
+      "source_count": 1,
+      "story": 1396,
+      "posts": [
+        {
+          "account": "Aldo Sterone",
+          "published_at": "2026-12-31 07:30",
+          "url": "https://x.com/AldoSterone111/status/2138523053877567632",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1397,
+      "aliases": [
+        1397
+      ],
+      "source_count": 1,
+      "story": 1397,
+      "posts": [
+        {
+          "account": "Le Figaro Culture",
+          "published_at": "2026-12-31 07:30",
+          "url": "https://x.com/Figaro_Culture/status/2138523164174930233",
+          "photo": "https://pbs.twimg.com/media/Ha2Pe0ZXIAA7pLH.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1400,
+      "aliases": [
+        1400
+      ],
+      "source_count": 1,
+      "story": 1400,
+      "posts": [
+        {
+          "account": "Les Patriotes",
+          "published_at": "2026-12-31 07:32",
+          "url": "https://x.com/_LesPatriotes/status/2138523641176379591",
           "role": "publication"
         }
       ],

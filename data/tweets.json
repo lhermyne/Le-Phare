@@ -1,14 +1,545 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2026-12-31T06:01:02.289Z",
+  "updated_at": "2026-12-31T06:31:01.654Z",
   "window_hours": 24,
-  "window_start": "2026-12-30T06:01:02.289Z",
+  "window_start": "2026-12-30T06:31:01.654Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": true,
   "possible_gaps": [],
-  "count": 1364,
+  "count": 1376,
   "tweets": [
+    {
+      "number": 1400,
+      "id": "2138523641176379591",
+      "created_at": "2026-12-31T06:32:22.000Z",
+      "author": "_LesPatriotes",
+      "author_name": "Les Patriotes",
+      "type": "retweet",
+      "original_url": "https://x.com/LaureAngeOrange/status/2138372504628707829",
+      "text": "METTONS LE FREXIT AU CŒUR DE LA CAMPAGNE PRESIDENTIELLE !\n\"...C’est notre mobilisation collective qui donnera suffisamment de force au Frexit pour s’imposer dans le débat de la présidentielle, malgré la censure et la propagande!\nNous sommes + nbreux & + forts qu’eux. En avant!\"⤵️",
+      "retweeted_author": "LaureAngeOrange",
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/_LesPatriotes/status/2138523641176379591"
+    },
+    {
+      "number": 1399,
+      "id": "2138523274678079620",
+      "created_at": "2026-12-31T06:30:55.000Z",
+      "author": "CNEWS",
+      "author_name": "CNEWS",
+      "type": "tweet",
+      "text": "«Pour la Saint-Sylvestre, les inquiétudes sont multiples», souligne Rudy Manna, délégué national de la communication de l'UNSA Police, dans #LaMatinale\n\nToute l'info est à retrouver sur https://cnews.fr",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/CNEWS/status/2138523274678079620"
+    },
+    {
+      "number": 1398,
+      "id": "2138523180453315069",
+      "created_at": "2026-12-31T06:30:32.000Z",
+      "author": "Le_Figaro",
+      "author_name": "Le Figaro",
+      "type": "tweet",
+      "photo": "https://pbs.twimg.com/media/Ha2PfiKW0AAgJz2.jpg",
+      "text": "La ministre déléguée chargée de l’Apprentissage, Sabrina Roubache, a présenté sa démission ➡️ https://l.lefigaro.fr/x9qp",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/Le_Figaro/status/2138523180453315069"
+    },
+    {
+      "number": 1397,
+      "id": "2138523164174930233",
+      "created_at": "2026-12-31T06:30:28.000Z",
+      "author": "Figaro_Culture",
+      "author_name": "Le Figaro Culture",
+      "type": "tweet",
+      "photo": "https://pbs.twimg.com/media/Ha2Pe0ZXIAA7pLH.jpg",
+      "text": "Une nouvelle «affaire Thélyson Orélien» ? →https://l.lefigaro.fr/DDAp",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/Figaro_Culture/status/2138523164174930233"
+    },
+    {
+      "number": 1396,
+      "id": "2138523053877567632",
+      "created_at": "2026-12-31T06:30:02.000Z",
+      "author": "AldoSterone111",
+      "author_name": "Aldo Sterone",
+      "type": "tweet",
+      "text": "Une pub faisant une satire sur l'état du Royaume-Uni a été interdite ! \n\n\"Tout va bien\". Elle montre l'inflation, la grisaille, le froid, la décrépitude... \"Ça aurait pu être pire si le frigo était vide\".",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/AldoSterone111/status/2138523053877567632"
+    },
+    {
+      "number": 1394,
+      "id": "2138523049737458143",
+      "created_at": "2026-12-31T06:30:01.000Z",
+      "author": "ojim_france",
+      "author_name": "Observatoire du journalisme (Ojim)",
+      "type": "tweet",
+      "photo": "https://pbs.twimg.com/media/HazRyGuW4AAKumw.jpg",
+      "text": "🚨Qui possède les médias français ? L'ACRIMED diffuse la liste des grandes fortunes qui possèdent les médias français. Une grande partie des médias qui attaquent \"l'emprise\" du groupe Bolloré se révèle également appartenir à des milliardaires.",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/ojim_france/status/2138523049737458143"
+    },
+    {
+      "number": 1395,
+      "id": "2138523047716065713",
+      "created_at": "2026-12-31T06:30:01.000Z",
+      "author": "jon_delorraine",
+      "author_name": "Jon De Lorraine",
+      "type": "tweet",
+      "photo": "https://pbs.twimg.com/media/Ha075AuWsAAmREh.jpg",
+      "text": "🔴🇫🇷 ALERTE INFO – Thierry, 51 ans, père d'une petite fille, a été tué au hasard en pleine rue à Valence par un commando recruté pour ouvrir le feu à l'arme automatique. Selon le procureur, l'objectif était d'\"intimider la population\" sur fond de narcotrafic.\n\nIl était simplement",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/jon_delorraine/status/2138523047716065713"
+    },
+    {
+      "number": 1393,
+      "id": "2138522949367795792",
+      "created_at": "2026-12-31T06:29:37.000Z",
+      "author": "_LesPatriotes",
+      "author_name": "Les Patriotes",
+      "type": "retweet",
+      "original_url": "https://x.com/LIreLand1984/status/2138316580261859567",
+      "text": "Les sanctions de l'UE contre la Russie, c'est nous mettre une balle dans le pied notamment pour nos entreprises et de nous soumettre aux USA a qui on achète bien trop cher. Merci de partager massivement ⤵️\n#Frexit\nhttps://youtu.be/3YhYc4h6pk4?si=YfbaOaujg0PDcILg",
+      "retweeted_author": "LIreLand1984",
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/_LesPatriotes/status/2138522949367795792"
+    },
+    {
+      "number": 1392,
+      "id": "2138522886310699256",
+      "created_at": "2026-12-31T06:29:22.000Z",
+      "author": "_LesPatriotes",
+      "author_name": "Les Patriotes",
+      "type": "retweet",
+      "photo": "https://pbs.twimg.com/media/Hayr3xzXsAAo8uT.png",
+      "original_url": "https://x.com/FrancoisDESCAM7/status/2138273127339635141",
+      "text": "➡️  https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf✊",
+      "retweeted_author": "FrancoisDESCAM7",
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "qme",
+      "url": "https://x.com/_LesPatriotes/status/2138522886310699256"
+    },
+    {
+      "number": 1391,
+      "id": "2138522873912246332",
+      "created_at": "2026-12-31T06:29:19.000Z",
+      "author": "_LesPatriotes",
+      "author_name": "Les Patriotes",
+      "type": "retweet",
+      "original_url": "https://x.com/SZYCH1/status/2138256992477007986",
+      "text": "",
+      "retweeted_author": "SZYCH1",
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "zxx",
+      "url": "https://x.com/_LesPatriotes/status/2138522873912246332"
+    },
+    {
+      "number": 1390,
+      "id": "2138522856594043378",
+      "created_at": "2026-12-31T06:29:15.000Z",
+      "author": "_LesPatriotes",
+      "author_name": "Les Patriotes",
+      "type": "retweet",
+      "original_url": "https://x.com/62PATRIOTES/status/2138213158196060396",
+      "text": "LÉGISLATIVES à la proportionnelle.\n\nSi le BLOC SOUVERAINISTE se fait,\nAU MOINS 15 DÉPUTÉS PRO-FREXIT (un groupe) seront élus !\n\nVotes, prises de parole, visibilité médiatique, motions de censure et de destitution, commissions d’enquête… Tout changerait !\nhttps://youtu.be/kweTgtz6Nr4",
+      "retweeted_author": "62PATRIOTES",
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/_LesPatriotes/status/2138522856594043378"
+    },
+    {
+      "number": 1389,
+      "id": "2138522835786014784",
+      "created_at": "2026-12-31T06:29:10.000Z",
+      "author": "_LesPatriotes",
+      "author_name": "Les Patriotes",
+      "type": "retweet",
+      "photo": "https://pbs.twimg.com/media/Ha112_EXcAAHKvo.jpg",
+      "original_url": "https://x.com/LesPatriotes21/status/2138494993396318227",
+      "text": "🔶 📢 Pénurie de gaz : séisme en France le 1er janvier 2027 ! 😲\n\nhttps://youtube.com/watch?v=3YhYc4h6pk4&is=7Omkmg0bbH1D27d3",
+      "retweeted_author": "LesPatriotes21",
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/_LesPatriotes/status/2138522835786014784"
+    },
+    {
+      "number": 1388,
+      "id": "2138522813644353671",
+      "created_at": "2026-12-31T06:29:05.000Z",
+      "author": "_LesPatriotes",
+      "author_name": "Les Patriotes",
+      "type": "retweet",
+      "photo": "https://pbs.twimg.com/media/Ha2FGgDXMAABbam.jpg",
+      "original_url": "https://x.com/LesPatriotes21/status/2138511752048366036",
+      "text": "🔶 AUJOURD'HUI AVANT MINUIT, pour BÉNÉFICIER d’une déduction fiscale des 2/3 sur votre adhésion/ré-adhésion ou don aux Patriotes !\n\nEt rejoindre ou soutenir le plus grand mouvement souverainiste de France, qui n’a AUCUNE aide publique pour mener ses actions concrètes et financer",
+      "retweeted_author": "LesPatriotes21",
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/_LesPatriotes/status/2138522813644353671"
+    },
+    {
+      "number": 1387,
+      "id": "2138522795554533556",
+      "created_at": "2026-12-31T06:29:00.000Z",
+      "author": "_LesPatriotes",
+      "author_name": "Les Patriotes",
+      "type": "retweet",
+      "photo": "https://pbs.twimg.com/media/Ha16InkW8AAp6v5.jpg",
+      "original_url": "https://x.com/LesPatriotes21/status/2138499693399134391",
+      "text": "🔶 📢  APPEL NATIONAL ! - « Mettons le Frexit au 🧡 de la campagne présidentielle ! »\n\nPour ✍🏼 et relayer : https://les-patriotes.fr/frexit-au-coeur-de-la-campagne-presidentielle/   🇫🇷\n\n« Le Frexit au cœur de la campagne présidentielle !\n\nC’est en janvier 2027 que le vrai débat de l’élection présidentielle française va",
+      "retweeted_author": "LesPatriotes21",
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/_LesPatriotes/status/2138522795554533556"
+    },
+    {
+      "number": 1386,
+      "id": "2138522768589074826",
+      "created_at": "2026-12-31T06:28:54.000Z",
+      "author": "LeMediaEn442",
+      "author_name": "Le Média en 4⃣-4⃣-2⃣",
+      "type": "tweet",
+      "text": "Intelligence artificielle : Claude inspectait en secret les ordinateurs de ses utilisateurs, Anthropic retire son mouchard https://lemediaen442.fr/intelligence-artificielle-claude-inspectait-en-secret-les-ordinateurs-de-ses-utilisateurs-anthropic-retire-son-mouchard/\n\nVous demandiez à Claude de travailler sur votre ordinateur, Anthropic en profitait pour inspecter votre machine.",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/LeMediaEn442/status/2138522768589074826"
+    },
+    {
+      "number": 1385,
+      "id": "2138522241906180571",
+      "created_at": "2026-12-31T06:26:48.000Z",
+      "author": "CNEWS",
+      "author_name": "CNEWS",
+      "type": "tweet",
+      "text": "«En 2027, il y aura énormément d'acteurs qui feront un appel massif à l'épargne mondiale», prévient Philippe Béchade, économiste, dans #LaMatinale\n\nToute l'info est à retrouver sur https://cnews.fr",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/CNEWS/status/2138522241906180571"
+    },
+    {
+      "number": 1384,
+      "id": "2138521668452602191",
+      "created_at": "2026-12-31T06:24:32.000Z",
+      "author": "Europe1",
+      "author_name": "Europe 1",
+      "type": "tweet",
+      "text": "Quand l'écologiste Sandrine Rousseau proposait de renommer les steaks \"cadavres d’animaux\"\n\n➡️ Écoutez l'édito de @Laurent7Tessier dans #Europe1Matin #Europe1",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/Europe1/status/2138521668452602191"
+    },
+    {
+      "number": 1383,
+      "id": "2138521568745500800",
+      "created_at": "2026-12-31T06:24:08.000Z",
+      "author": "AldoSterone111",
+      "author_name": "Aldo Sterone",
+      "type": "tweet",
+      "photo": "https://pbs.twimg.com/media/Ha2NTaAWcAA7Rmi.jpg",
+      "text": "Au Mexique, la police prend des photos avec les criminels en tournant le dos.",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/AldoSterone111/status/2138521568745500800"
+    },
+    {
+      "number": 1382,
+      "id": "2138521463099412815",
+      "created_at": "2026-12-31T06:23:43.000Z",
+      "author": "Europe1",
+      "author_name": "Europe 1",
+      "type": "tweet",
+      "text": "Allemagne : le frein à la dette, une règle d’or constitutionnelle\n\n➡️ Écoutez l’édito éco d'Agnès Verdier Molinié sur #Europe1",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/Europe1/status/2138521463099412815"
+    },
+    {
+      "number": 1381,
+      "id": "2138521076334268692",
+      "created_at": "2026-12-31T06:22:11.000Z",
+      "author": "SudRadio",
+      "author_name": "Sud Radio",
+      "type": "tweet",
+      "text": "🇫🇷 Sébastien Lecornu est attendu en Guyane pour le réveillon avec les forces armées \n\nhttps://www.sudradio.fr/societe/lecornu-en-guyane-pour-le-reveillon-aupres-des-forces-armees",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/SudRadio/status/2138521076334268692"
+    },
+    {
+      "number": 888,
+      "id": "2138520637954044390",
+      "created_at": "2026-12-31T06:20:26.000Z",
+      "author": "le_Parisien",
+      "author_name": "Le Parisien",
+      "type": "tweet",
+      "photo": "https://pbs.twimg.com/media/Ha2NLp_WsAAlxWT.jpg",
+      "text": "« Elle vaut toujours la peine d’être vécue » : aux États-Unis, la Route 66 désormais protégée par une loi signée par Donald Trump\n➡️ https://l.leparisien.fr/2lz3",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/le_Parisien/status/2138520637954044390"
+    },
+    {
+      "number": 887,
+      "id": "2138520613576695891",
+      "created_at": "2026-12-31T06:20:20.000Z",
+      "author": "Europe1",
+      "author_name": "Europe 1",
+      "type": "tweet",
+      "text": "Budget 2027 : le texte officiellement promulgué au Journal officiel https://ow.ly/HStb106M3oq",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/Europe1/status/2138520613576695891"
+    },
+    {
+      "number": 886,
+      "id": "2138520058603184215",
+      "created_at": "2026-12-31T06:18:08.000Z",
+      "author": "Europe1",
+      "author_name": "Europe 1",
+      "type": "tweet",
+      "text": "Cyberattaques : \"La vague risque d'être assez violente en 2027\", présage Clément Domingo, alias SaxX, “hacker éthique”, dans #Europe1Matin #Europe1",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/Europe1/status/2138520058603184215"
+    },
+    {
+      "number": 885,
+      "id": "2138519997181812985",
+      "created_at": "2026-12-31T06:17:53.000Z",
+      "author": "leparisien_pol",
+      "author_name": "Le Parisien | politique",
+      "type": "tweet",
+      "photo": "https://pbs.twimg.com/media/Ha2MmajWwAA9Bsi.jpg",
+      "text": "« Elle vaut toujours la peine d’être vécue » : aux États-Unis, la Route 66 désormais protégée par une loi signée par Donald Trump\n➡️ https://l.leparisien.fr/quUO",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/leparisien_pol/status/2138519997181812985"
+    },
+    {
+      "number": 884,
+      "id": "2138519651730538833",
+      "created_at": "2026-12-31T06:16:31.000Z",
+      "author": "Europe1",
+      "author_name": "Europe 1",
+      "type": "tweet",
+      "text": "Cyberattaques : \"C'est une manière de ridiculiser nos institutions en France\", déclare Clément Domingo, alias SaxX, “hacker éthique”, dans #Europe1Matin #Europe1",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/Europe1/status/2138519651730538833"
+    },
+    {
+      "number": 883,
+      "id": "2138519544582853046",
+      "created_at": "2026-12-31T06:16:05.000Z",
+      "author": "LePoint",
+      "author_name": "Le Point",
+      "type": "tweet",
+      "text": "IA : et si le plus grand danger venait de ceux qui prétendent sauver l’humanité ? La mise en garde de Steven Pinker https://l.lepoint.fr/Gf2",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/LePoint/status/2138519544582853046"
+    },
+    {
+      "number": 882,
+      "id": "2138519292328984747",
+      "created_at": "2026-12-31T06:15:05.000Z",
+      "author": "SudRadio",
+      "author_name": "Sud Radio",
+      "type": "tweet",
+      "text": "👑Épiphanie : \"La galette des rois, ça prolonge les fêtes !\"\n\n🗣️Frédéric Alvergnas (champion de France de la galette 2024) : \"J'ai de la demande toute l'année ! Je fabrique des galettes jusqu'en juillet !\" #GrandMatin\n\n📻 https://sudradio.fr",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/SudRadio/status/2138519292328984747"
+    },
+    {
+      "number": 881,
+      "id": "2138518766128447765",
+      "created_at": "2026-12-31T06:13:00.000Z",
+      "author": "french_report78",
+      "author_name": "French Report",
+      "type": "tweet",
+      "photo": "https://pbs.twimg.com/media/Ha0rjiuW0AA7EIn.jpg",
+      "text": "🔴🇫🇷 INSOLITE | Un frère et une sœur français développent un « stérilet pour homme », un implant contraceptif d’un centimètre destiné à être inséré dans le scrotum.\n\nLeur invention a remporté le Grand Prix du concours d’innovation i-Lab 2026 de Bpifrance. \n\n(Libération)",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/french_report78/status/2138518766128447765"
+    },
+    {
+      "number": 880,
+      "id": "2138518579675103455",
+      "created_at": "2026-12-31T06:12:15.000Z",
+      "author": "NiONiPardon",
+      "author_name": "Ni Oubli Ni Pardon",
+      "type": "retweet",
+      "photo": "https://pbs.twimg.com/media/Ha2JUjIW8AA085Z.jpg",
+      "original_url": "https://x.com/AgretDenis/status/2138516390470447280",
+      "text": "Le top.\nAprès la culpabilité sur les non vaccinés covid maintenant ca serait la faute des non vaccinés grippe.\nAllez vous faire foutre avec vos arguments de merde.\nLes vaccins grippe causent des myocardites fulminantes, des troubles du rythme cardiaque etc....comme les autres",
+      "retweeted_author": "AgretDenis",
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/NiONiPardon/status/2138518579675103455"
+    },
+    {
+      "number": 879,
+      "id": "2138517765883359671",
+      "created_at": "2026-12-31T06:09:01.000Z",
+      "author": "Europe1",
+      "author_name": "Europe 1",
+      "type": "tweet",
+      "photo": "https://pbs.twimg.com/media/Ha2KjTUW0AAstfm.jpg",
+      "text": "🔵 [LA QUESTION DU JOUR] : Avec les cyber-attaques en série, pensez-vous que votre argent est en sécurité à la banque ?\n\nRépondez ici 👉 https://ow.ly/bCve50Ybq9T",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/Europe1/status/2138517765883359671"
+    },
+    {
+      "number": 84,
+      "id": "2138516964473798875",
+      "created_at": "2026-12-31T06:05:50.000Z",
+      "author": "le_Parisien",
+      "author_name": "Le Parisien",
+      "type": "tweet",
+      "photo": "https://pbs.twimg.com/media/Ha2J1yfXYAAy3EK.jpg",
+      "text": "« Il se heurte à un mur » : ils préparent un réveillon solidaire malgré le refus d’installation de leur église évangélique à Éragny\n➡️ https://l.leparisien.fr/Le41",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/le_Parisien/status/2138516964473798875"
+    },
+    {
+      "number": 52,
+      "id": "2138516781941592075",
+      "created_at": "2026-12-31T06:05:07.000Z",
+      "author": "F_Desouche",
+      "author_name": "Fdesouche.com",
+      "type": "tweet",
+      "text": "Marseille (13) – Une ardoise « Vente de feux d’artifice » attire l’attention d’une patrouille, 463 mortiers saisis dans l’arrière-boutique d’une épicerie\nhttps://www.fdesouche.com/2026/12/31/marseille-13-une-ardoise-vente-de-feux-dartifice-attire-lattention-dune-patrouille-463-mortiers-saisis-dans-larriere-boutique-du/",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/F_Desouche/status/2138516781941592075"
+    },
+    {
+      "number": 51,
+      "id": "2138516763490882013",
+      "created_at": "2026-12-31T06:05:02.000Z",
+      "author": "Europe1",
+      "author_name": "Europe 1",
+      "type": "tweet",
+      "text": "Strasbourg : des milliers de places de parking gratuites pour éviter les voitures incendiées https://ow.ly/8Z3F106M3o5",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/Europe1/status/2138516763490882013"
+    },
+    {
+      "number": 49,
+      "id": "2138516491368817066",
+      "created_at": "2026-12-31T06:03:57.000Z",
+      "author": "alainpaulweber",
+      "author_name": "Alain Weber",
+      "type": "retweet",
+      "original_url": "https://x.com/AnneSicard1/status/2138196023960809506",
+      "text": "❗️Où va une France dont l’institution judiciaire interdit aux Français de voir le réel à partir de données publiques et vérifiables?\n\nJ’apporte mon soutien au site @ou_va_ma_France et vais saisir les ministres de la Justice et du numérique sur cette décision de censure qui menace",
+      "retweeted_author": "AnneSicard1",
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/alainpaulweber/status/2138516491368817066"
+    },
+    {
+      "number": 50,
+      "id": "2138516489745396188",
+      "created_at": "2026-12-31T06:03:57.000Z",
+      "author": "CNEWS",
+      "author_name": "CNEWS",
+      "type": "tweet",
+      "photo": "https://pbs.twimg.com/media/Ha2JZupWcAAPEsk.jpg",
+      "text": "Un an après l’incendie du bar Le Constellation à Crans-Montana, l’enquête se poursuit. Où en sont les investigations et les responsabilités ? https://mrf.lu/G5qRM",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/CNEWS/status/2138516489745396188"
+    },
+    {
+      "number": 48,
+      "id": "2138516484880314737",
+      "created_at": "2026-12-31T06:03:56.000Z",
+      "author": "Gendarmerie",
+      "author_name": "Gendarmerie nationale",
+      "type": "tweet",
+      "photo": "https://pbs.twimg.com/media/Ha2JQpiXMAAF3t2.jpg",
+      "text": "#GIGN 👀 Acquisition du renseignement en discrétion avant une phase d’assaut.\n📸 GIGN",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/Gendarmerie/status/2138516484880314737"
+    },
     {
       "number": 1380,
       "id": "2138515812998869363",
@@ -19597,367 +20128,158 @@
       "quoted_text": null,
       "lang": "fr",
       "url": "https://x.com/le_Parisien/status/2138161454851252231"
-    },
-    {
-      "number": 901,
-      "id": "2138160783758688369",
-      "created_at": "2026-12-30T06:30:30.000Z",
-      "author": "Le_Figaro",
-      "author_name": "Le Figaro",
-      "type": "tweet",
-      "text": "Sondage TV Magazine : découvrez le classement complet des personnalités télé préférées des Français en 2026 → \nhttps://l.lefigaro.fr/FPs9",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/Le_Figaro/status/2138160783758688369"
-    },
-    {
-      "number": 900,
-      "id": "2138160619396255968",
-      "created_at": "2026-12-30T06:29:51.000Z",
-      "author": "CNEWS",
-      "author_name": "CNEWS",
-      "type": "tweet",
-      "photo": "https://pbs.twimg.com/media/HaxFvQ0XAAASkJ5.jpg",
-      "text": "Donald Trump a affirmé mardi que les États-Unis menaient des «discussions extrêmement bonnes» avec Cuba après avoir bombardé le port de La Havane. https://mrf.lu/GcPL9",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/CNEWS/status/2138160619396255968"
-    },
-    {
-      "number": 899,
-      "id": "2138160484905845011",
-      "created_at": "2026-12-30T06:29:19.000Z",
-      "author": "Europe1",
-      "author_name": "Europe 1",
-      "type": "tweet",
-      "text": "Chute de l’euro : Attention danger !\n\n➡️ Retrouvez l’édito éco de @MarcTouati chaque lundi et mercredi à 7h20 sur #Europe1",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/Europe1/status/2138160484905845011"
-    },
-    {
-      "number": 898,
-      "id": "2138160397391663203",
-      "created_at": "2026-12-30T06:28:58.000Z",
-      "author": "SudRadio",
-      "author_name": "Sud Radio",
-      "type": "tweet",
-      "text": "🔴Laurent Roy (président de l'association) : \"On perd jusqu'à -50% de chiffre d'affaires\"\n\n🗣️ À Montpellier, les commerçants déposent 72 cadeaux vides devant la préfecture \"On a voulu représenter le vide économique\" #GrandMatin\n\n📻 https://sudradio.fr",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/SudRadio/status/2138160397391663203"
-    },
-    {
-      "number": 897,
-      "id": "2138159558715474149",
-      "created_at": "2026-12-30T06:25:38.000Z",
-      "author": "le_Parisien",
-      "author_name": "Le Parisien",
-      "type": "tweet",
-      "photo": "https://pbs.twimg.com/media/HaxEyPyWEAE2JxN.jpg",
-      "text": "« C’est inquiétant » : une semaine après l’empoisonnement d’un chien, un mystérieux tas de pigeons morts découvert à Chantilly\n➡️ https://l.leparisien.fr/z9rw",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/le_Parisien/status/2138159558715474149"
-    },
-    {
-      "number": 896,
-      "id": "2138159434324988082",
-      "created_at": "2026-12-30T06:25:08.000Z",
-      "author": "TrumpFrance",
-      "author_name": "Comité Trump France",
-      "type": "retweet",
-      "original_url": "https://x.com/MargoMartin47/status/2138069218226778231",
-      "text": "“We want to see a free Cuba.” @POTUS",
-      "retweeted_author": "MargoMartin47",
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "en",
-      "url": "https://x.com/TrumpFrance/status/2138159434324988082"
-    },
-    {
-      "number": 895,
-      "id": "2138159425927995670",
-      "created_at": "2026-12-30T06:25:06.000Z",
-      "author": "Europe1",
-      "author_name": "Europe 1",
-      "type": "tweet",
-      "text": "Iran : 74 coups de fouet pour avoir chanté sans  voile. Où étaient les indignés permanents en France ? Les féministes ? \n\n➡️ Écoutez l'édito de @Laurent7Tessier dans #Europe1Matin #Europe1",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/Europe1/status/2138159425927995670"
-    },
-    {
-      "number": 894,
-      "id": "2138159284969988277",
-      "created_at": "2026-12-30T06:24:33.000Z",
-      "author": "Europe1",
-      "author_name": "Europe 1",
-      "type": "tweet",
-      "text": "Narcotrafiquant libéré : \"Quand un bracelet électronique sonne, il ne peut pas être géolocalisé\", explique Natacha Aubeneau, magistrate dans #Europe1Matin #Europe1",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/Europe1/status/2138159284969988277"
-    },
-    {
-      "number": 893,
-      "id": "2138158177212309942",
-      "created_at": "2026-12-30T06:20:09.000Z",
-      "author": "LCP",
-      "author_name": "LCP",
-      "type": "tweet",
-      "text": "Le site Internet de l’Assemblée nationale victime d’une cyberattaque https://lcp.fr/actualites/le-site-internet-de-l-assemblee-nationale-victime-d-une-cyberattaque-447444",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/LCP/status/2138158177212309942"
-    },
-    {
-      "number": 892,
-      "id": "2138158161819300282",
-      "created_at": "2026-12-30T06:20:05.000Z",
-      "author": "CNEWS",
-      "author_name": "CNEWS",
-      "type": "tweet",
-      "photo": "https://pbs.twimg.com/media/HaxDgAXWUAAOEZC.jpg",
-      "text": "Vingt ans après la chute de Saddam Hussein, l’Irak peine toujours à retrouver sa stabilité, entre milices armées, ingérences étrangères et crise économique. https://mrf.lu/GcPs5",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/CNEWS/status/2138158161819300282"
-    },
-    {
-      "number": 63,
-      "id": "2138158101908037871",
-      "created_at": "2026-12-30T06:19:51.000Z",
-      "author": "le_Parisien",
-      "author_name": "Le Parisien",
-      "type": "tweet",
-      "photo": "https://pbs.twimg.com/media/HaxDdWgXMAACSB6.jpg",
-      "text": "« J’ai cru qu’il y avait une erreur sur l’affiche » : à Gap, le nouvel An se fête avec 24 heures d’avance, et c’est la soirée de l’année\n➡️ https://l.leparisien.fr/BNCI",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/le_Parisien/status/2138158101908037871"
-    },
-    {
-      "number": 62,
-      "id": "2138157926871191776",
-      "created_at": "2026-12-30T06:19:09.000Z",
-      "author": "CNEWS",
-      "author_name": "CNEWS",
-      "type": "tweet",
-      "photo": "https://pbs.twimg.com/media/HaxDSl5WgAAuoqt.jpg",
-      "text": "Denzel pourra-t-il être confié à un proche ? Le juge des enfants entend ce mercredi le garçon de 9 ans et ses parents, après son placement à l’ASE du Morbihan. https://mrf.lu/GcPs2",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/CNEWS/status/2138157926871191776"
-    },
-    {
-      "number": 61,
-      "id": "2138157821065646405",
-      "created_at": "2026-12-30T06:18:44.000Z",
-      "author": "Europe1",
-      "author_name": "Europe 1",
-      "type": "tweet",
-      "text": "Narcotrafiquant libéré : \"La justice française est sous-dotée, [...] on est très loin de l'âge de l'intelligence artificielle et de la haute technologie\", déplore Natacha Aubeneau, magistrate dans #Europe1Matin #Europe1",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/Europe1/status/2138157821065646405"
-    },
-    {
-      "number": 60,
-      "id": "2138157709585166847",
-      "created_at": "2026-12-30T06:18:17.000Z",
-      "author": "LePoint",
-      "author_name": "Le Point",
-      "type": "tweet",
-      "text": "FOG – 2027, la fin du président chewing-gum et de ses ministres caramels mous\n\n🖋️ L'ÉDITO de @fogiesbert https://l.lepoint.fr/Avz",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/LePoint/status/2138157709585166847"
-    },
-    {
-      "number": 59,
-      "id": "2138157405858935105",
-      "created_at": "2026-12-30T06:17:05.000Z",
-      "author": "Europe1",
-      "author_name": "Europe 1",
-      "type": "tweet",
-      "text": "Budget 2027 : le Conseil constitutionnel se prononce mercredi, après onze recours https://ow.ly/fCul106M1sQ",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/Europe1/status/2138157405858935105"
-    },
-    {
-      "number": 58,
-      "id": "2138157394869788965",
-      "created_at": "2026-12-30T06:17:02.000Z",
-      "author": "leJDD",
-      "author_name": "Le JDD",
-      "type": "tweet",
-      "text": "John Turturro, à l’affiche du polar The Last Pickpocket in New York : «J’ai exécuté un numéro d’équilibriste» https://ow.ly/VZUs106M1sL",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/leJDD/status/2138157394869788965"
-    },
-    {
-      "number": 57,
-      "id": "2138156831939629408",
-      "created_at": "2026-12-30T06:14:48.000Z",
-      "author": "leparisien_pol",
-      "author_name": "Le Parisien | politique",
-      "type": "tweet",
-      "text": "Présidentielle 2027 : « Janvier, c’est le money time » d’Édouard Philippe, qui a un mois pour tout changer https://l.leparisien.fr/RbqH",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/leparisien_pol/status/2138156831939629408"
-    },
-    {
-      "number": 56,
-      "id": "2138156824440226161",
-      "created_at": "2026-12-30T06:14:46.000Z",
-      "author": "CNEWS",
-      "author_name": "CNEWS",
-      "type": "tweet",
-      "photo": "https://pbs.twimg.com/media/HaxCSZ-XAAAJFjw.jpg",
-      "text": "Adopté en 2023 puis repoussé à deux reprises, le règlement européen contre la déforestation importée va finalement s’appliquer dès le 30 décembre. https://mrf.lu/GcPkD",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/CNEWS/status/2138156824440226161"
-    },
-    {
-      "number": 55,
-      "id": "2138156604579332350",
-      "created_at": "2026-12-30T06:13:54.000Z",
-      "author": "SudRadio",
-      "author_name": "Sud Radio",
-      "type": "tweet",
-      "text": "🐔Bilan de Noël : \"la vente des chapons a été compliquée cette année !\"\n\n🗣️ Antoine Bellanger (éleveur de volailles) : \"Les gens étaient hésitants et préféraient parfois choisir des poulets\" #GrandMatin\n\n📻 https://www.sudradio.fr/",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/SudRadio/status/2138156604579332350"
-    },
-    {
-      "number": 54,
-      "id": "2138156242753482825",
-      "created_at": "2026-12-30T06:12:27.000Z",
-      "author": "Etienne_Chouard",
-      "author_name": "Étienne Chouard",
-      "type": "quote",
-      "text": "Réfléchissez aux nouvelles sous l’angle constituant : quels sont les institutions qui nous manquent pour résister à la corruption générale et à la domination totale des grands marchands ?\n\nhttps://biblio.chouard.org",
-      "retweeted_author": null,
-      "quoted_author": "BetterCallMedhi",
-      "quoted_text": "bon c’est complètement dingue ce qui est en train de se passer actuellement en ce moment dans la science mondiale\n\ny’a ni plus ni moins que le directeur du NIH qui vient d’annoncer que le toutes les allégations de fraude dans les publications scientifiques seront transmises à des",
-      "lang": "fr",
-      "url": "https://x.com/Etienne_Chouard/status/2138156242753482825"
-    },
-    {
-      "number": 53,
-      "id": "2138155806684303596",
-      "created_at": "2026-12-30T06:10:43.000Z",
-      "author": "le_Parisien",
-      "author_name": "Le Parisien",
-      "type": "tweet",
-      "photo": "https://pbs.twimg.com/media/HaxBXmWWYAA5hYo.jpg",
-      "text": "Guerre en Ukraine : vaste échange de prisonniers et multiples incertitudes à l’aube d’une nouvelle trêve pour clore l’année 2026\n➡️ https://l.leparisien.fr/04iy",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/le_Parisien/status/2138155806684303596"
-    },
-    {
-      "number": 891,
-      "id": "2138153561842384915",
-      "created_at": "2026-12-30T06:01:48.000Z",
-      "author": "Europe1",
-      "author_name": "Europe 1",
-      "type": "tweet",
-      "photo": "https://pbs.twimg.com/media/Haw_UgOWcAELPvI.jpg",
-      "text": "🔵 [LA QUESTION DU JOUR] : La justice est-elle trop laxiste avec les narcotrafiquants ?      \n\nRépondez ici 👉 https://ow.ly/bCve50Ybq9T",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/Europe1/status/2138153561842384915"
-    },
-    {
-      "number": 890,
-      "id": "2138153519739728058",
-      "created_at": "2026-12-30T06:01:38.000Z",
-      "author": "CNEWS",
-      "author_name": "CNEWS",
-      "type": "tweet",
-      "text": "L'édito de Quentin Gérard : «Droit international : le totem de la classe politique»",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/CNEWS/status/2138153519739728058"
-    },
-    {
-      "number": 889,
-      "id": "2138153390748086675",
-      "created_at": "2026-12-30T06:01:07.000Z",
-      "author": "CNEWS",
-      "author_name": "CNEWS",
-      "type": "tweet",
-      "photo": "https://pbs.twimg.com/media/Haw_KkxWIAEihbS.jpg",
-      "text": "David Lisnard a laissé entendre qu’il pourrait invoquer «l’esprit gaullien» s’il n’obtenait pas de majorité à l’Assemblée, en cas de victoire en 2027. https://mrf.lu/GcBW7",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/CNEWS/status/2138153390748086675"
     }
   ],
   "links": {
-    "https://l.lefigaro.fr/Zz4J": {
+    "https://cnews.fr": {
+      "attempts": 3,
+      "done": true,
+      "article": null
+    },
+    "https://l.lefigaro.fr/x9qp": {
       "attempts": 1,
+      "done": false,
+      "article": null
+    },
+    "https://l.lefigaro.fr/DDAp": {
+      "attempts": 1,
+      "done": false,
+      "article": null
+    },
+    "https://youtu.be/3YhYc4h6pk4?si=YfbaOaujg0PDcILg": {
+      "attempts": 1,
+      "done": true,
+      "article": null
+    },
+    "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf✊": {
+      "attempts": 1,
+      "done": false,
+      "article": null
+    },
+    "https://youtu.be/kweTgtz6Nr4": {
+      "attempts": 1,
+      "done": true,
+      "article": null
+    },
+    "https://youtube.com/watch?v=3YhYc4h6pk4&is=7Omkmg0bbH1D27d3": {
+      "attempts": 1,
+      "done": true,
+      "article": null
+    },
+    "https://les-patriotes.fr/frexit-au-coeur-de-la-campagne-presidentielle/": {
+      "attempts": 1,
+      "done": true,
+      "article": {
+        "url": "https://les-patriotes.fr/frexit-au-coeur-de-la-campagne-presidentielle/",
+        "media": "Les Patriotes",
+        "title": "Le Frexit au cœur de la campagne présidentielle !",
+        "description": "C’est en janvier 2027 que le vrai débat de l’élection présidentielle française va démarrer. Après la mise en appétit de l’automne, bien peu convaincante, c’est véritablement en janvier que tout va se…",
+        "published_at": "2026-12-30T09:25:07+00:00"
+      }
+    },
+    "https://lemediaen442.fr/intelligence-artificielle-claude-inspectait-en-secret-les-ordinateurs-de-ses-utilisateurs-anthropic-retire-son-mouchard/": {
+      "attempts": 1,
+      "done": true,
+      "article": {
+        "url": "https://lemediaen442.fr/intelligence-artificielle-claude-inspectait-en-secret-les-ordinateurs-de-ses-utilisateurs-anthropic-retire-son-mouchard/",
+        "media": "lemediaen442.fr",
+        "title": "",
+        "description": "",
+        "published_at": null
+      }
+    },
+    "https://www.sudradio.fr/societe/lecornu-en-guyane-pour-le-reveillon-aupres-des-forces-armees": {
+      "attempts": 1,
+      "done": true,
+      "article": {
+        "url": "https://www.sudradio.fr/societe/lecornu-en-guyane-pour-le-reveillon-aupres-des-forces-armees",
+        "media": "Sud Radio",
+        "title": "Lecornu en Guyane pour le réveillon avec les forces armées",
+        "description": "Attendu jeudi, Sébastien Lecornu doit passer le réveillon en Guyane avec militaires et gendarmes mobilisés contre l’orpaillage illégal.",
+        "published_at": "2026-12-31T00:57:13+00:00"
+      }
+    },
+    "https://l.leparisien.fr/2lz3": {
+      "attempts": 1,
+      "done": false,
+      "article": null
+    },
+    "https://ow.ly/HStb106M3oq": {
+      "attempts": 1,
+      "done": true,
+      "article": {
+        "url": "https://www.europe1.fr/politique/budget-2027-le-texte-officiellement-promulgue-au-journal-officiel-1266385",
+        "media": "europe1.fr",
+        "title": "",
+        "description": "",
+        "published_at": null
+      }
+    },
+    "https://l.leparisien.fr/quUO": {
+      "attempts": 1,
+      "done": false,
+      "article": null
+    },
+    "https://l.lepoint.fr/Gf2": {
+      "attempts": 1,
+      "done": false,
+      "article": null
+    },
+    "https://sudradio.fr": {
+      "attempts": 2,
+      "done": true,
+      "article": null
+    },
+    "https://ow.ly/bCve50Ybq9T": {
+      "attempts": 3,
+      "done": true,
+      "article": null
+    },
+    "https://l.leparisien.fr/Le41": {
+      "attempts": 1,
+      "done": false,
+      "article": null
+    },
+    "https://www.fdesouche.com/2026/12/31/marseille-13-une-ardoise-vente-de-feux-dartifice-attire-lattention-dune-patrouille-463-mortiers-saisis-dans-larriere-boutique-du/": {
+      "attempts": 1,
+      "done": true,
+      "article": {
+        "url": "https://www.fdesouche.com/2026/12/31/marseille-13-une-ardoise-vente-de-feux-dartifice-attire-lattention-dune-patrouille-463-mortiers-saisis-dans-larriere-boutique-du/",
+        "media": "Fdesouche",
+        "title": "Marseille (13) – Une ardoise « Vente de feux d’artifice » attire l’attention d’une patrouille, 463 mortiers saisis dans l’arrière-boutique d’une épicerie",
+        "description": "Route des Camoins, dans le 11ᵉ arrondissement, les policiers ont découvert 463 mortiers d’artifice de catégorie F2. Le gérant a expliqué qu’il ignorait l’interdiction préfectorale.",
+        "published_at": "2026-12-31T06:00:00+00:00"
+      }
+    },
+    "https://ow.ly/8Z3F106M3o5": {
+      "attempts": 1,
+      "done": true,
+      "article": {
+        "url": "https://www.europe1.fr/societe/strasbourg-des-milliers-de-places-de-parking-gratuites-pour-eviter-les-voitures-incendiees-1266268",
+        "media": "europe1.fr",
+        "title": "",
+        "description": "",
+        "published_at": null
+      }
+    },
+    "https://mrf.lu/G5qRM": {
+      "attempts": 1,
+      "done": true,
+      "article": {
+        "url": "https://www.cnews.fr/monde/2026-12-31/crans-montana-un-apres-lincendie-ou-en-est-lenquete-1981114",
+        "media": "cnews.fr",
+        "title": "",
+        "description": "",
+        "published_at": null
+      }
+    },
+    "https://l.lefigaro.fr/Zz4J": {
+      "attempts": 2,
       "done": false,
       "article": null
     },
     "https://x.com/SirenesFR/status/2137968650023780518/video/1": {
       "attempts": 1,
-      "done": true,
-      "article": null
-    },
-    "https://cnews.fr": {
-      "attempts": 3,
       "done": true,
       "article": null
     },
@@ -19984,7 +20306,7 @@
       }
     },
     "https://l.leparisien.fr/UpOL": {
-      "attempts": 1,
+      "attempts": 2,
       "done": false,
       "article": null
     },
@@ -20000,7 +20322,7 @@
       }
     },
     "https://l.lepoint.fr/VII": {
-      "attempts": 1,
+      "attempts": 2,
       "done": false,
       "article": null
     },
@@ -20016,7 +20338,7 @@
       }
     },
     "https://l.leparisien.fr/AAd0": {
-      "attempts": 1,
+      "attempts": 2,
       "done": false,
       "article": null
     },
@@ -20032,14 +20354,26 @@
       }
     },
     "https://l.leparisien.fr/VzlJ": {
-      "attempts": 2,
-      "done": false,
-      "article": null
+      "attempts": 3,
+      "done": true,
+      "article": {
+        "url": "https://www.leparisien.fr/international/xi-jinping-souhaite-maintenir-des-echanges-etroits-avec-le-president-poutine-la-chine-et-la-russie-main-dans-la-main-en-2027-31-12-2026-VRDBLIKCGVDILOBKDNABMWKIRE.php",
+        "media": "leparisien.fr",
+        "title": "« Xi Jinping souhaite maintenir des échanges étroits avec le président Poutine » : la Chine et la Russie main dans la main en 2027",
+        "description": "Les présidents russe et chinois mettent régulièrement en avant leur union et leur vision partagée d’un monde multipolaire, visant à contrer",
+        "published_at": "2026-12-31T05:37:57+01:00"
+      }
     },
     "https://l.leparisien.fr/tQpC": {
-      "attempts": 2,
-      "done": false,
-      "article": null
+      "attempts": 3,
+      "done": true,
+      "article": {
+        "url": "https://www.leparisien.fr/societe/a-partir-du-1er-janvier-vous-garer-sur-ces-emplacements-de-stationnement-vous-exposera-a-une-amende-de-135-euros-31-12-2026-CELUDGQ2GZFLLMIWNBJIF43VGQ.php",
+        "media": "leparisien.fr",
+        "title": "À partir du 1er janvier 2027, vous garer près des passages piéton pourra vous valoir une amende de 135 euros",
+        "description": "À compter du 1er janvier, garer sa voiture à moins de cinq mètres d’un passage piéton exposera les automobilistes à une amende de 135 euros,",
+        "published_at": "2026-12-31T05:32:00+01:00"
+      }
     },
     "https://ow.ly/N5Vp106M3lm": {
       "attempts": 1,
@@ -21000,17 +21334,6 @@
         "title": "Garlin (64) – Avec plus de 2 500 outils et objets, un agriculteur et des bénévoles ont sauvé la mémoire de 25 métiers",
         "description": "Dans le Béarn, Gérard Hourugou a commencé par conserver les outils qu’il avait maniés dans sa jeunesse.",
         "published_at": "2026-12-30T06:36:55+00:00"
-      }
-    },
-    "https://les-patriotes.fr/frexit-au-coeur-de-la-campagne-presidentielle/": {
-      "attempts": 1,
-      "done": true,
-      "article": {
-        "url": "https://les-patriotes.fr/frexit-au-coeur-de-la-campagne-presidentielle/",
-        "media": "Les Patriotes",
-        "title": "Le Frexit au cœur de la campagne présidentielle !",
-        "description": "C’est en janvier 2027 que le vrai débat de l’élection présidentielle française va démarrer. Après la mise en appétit de l’automne, bien peu convaincante, c’est véritablement en janvier que tout va se…",
-        "published_at": "2026-12-30T09:25:07+00:00"
       }
     },
     "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf": {
@@ -23823,11 +24146,6 @@
         "published_at": "2026-12-30T11:22:45+00:00"
       }
     },
-    "https://youtu.be/kweTgtz6Nr4": {
-      "attempts": 1,
-      "done": true,
-      "article": null
-    },
     "https://les-patriotes.fr/dordogne/": {
       "attempts": 1,
       "done": true,
@@ -25009,11 +25327,6 @@
       "done": true,
       "article": null
     },
-    "https://sudradio.fr": {
-      "attempts": 2,
-      "done": true,
-      "article": null
-    },
     "https://l.leparisien.fr/FneF": {
       "attempts": 2,
       "done": true,
@@ -25754,11 +26067,6 @@
       "done": true,
       "article": null
     },
-    "https://ow.ly/bCve50Ybq9T": {
-      "attempts": 3,
-      "done": true,
-      "article": null
-    },
     "https://mrf.lu/GcBW7": {
       "attempts": 1,
       "done": true,
@@ -25768,69 +26076,6 @@
         "title": "Présidentielle 2027 : le chef de l’État peut-il vraiment démissionner quand il le souhaite ?",
         "description": "David Lisnard a laissé entendre qu’il pourrait invoquer «l’esprit gaullien» s’il n’obtenait pas de majorité à l’Assemblée, en cas de victoire en 2027.",
         "published_at": "2026-12-30T06:04:07+01:00"
-      }
-    },
-    "https://l.lefigaro.fr/TVaJ": {
-      "attempts": 3,
-      "done": true,
-      "article": null
-    },
-    "https://l.leparisien.fr/SSI3": {
-      "attempts": 3,
-      "done": true,
-      "article": null
-    },
-    "https://ow.ly/YuY4106M1rH": {
-      "attempts": 1,
-      "done": true,
-      "article": {
-        "url": "https://www.europe1.fr/international/en-direct-attaque-americaine-a-cuba-donald-trump-qualifie-dextremement-bonnes-les-discussions-avec-le-gouvernement-cubain-1265671",
-        "media": "europe1.fr",
-        "title": "",
-        "description": "",
-        "published_at": null
-      }
-    },
-    "https://l.lepoint.fr/uE2": {
-      "attempts": 3,
-      "done": true,
-      "article": null
-    },
-    "https://www.sudradio.fr/sport-rugby/sport/angleterre-manchester-city-freine-leeds-au-pied-du-podium": {
-      "attempts": 1,
-      "done": true,
-      "article": {
-        "url": "https://www.sudradio.fr/sport-rugby/sport/angleterre-manchester-city-freine-leeds-au-pied-du-podium",
-        "media": "Sud Radio",
-        "title": "Manchester City cale à Everton, Leeds s’installe au pied du ...",
-        "description": "Le match nul Manchester City Everton (0-0) laisse les Citizens 2es. Leeds écrase Hull (5-0) et grimpe provisoirement à la 4e place.",
-        "published_at": "2026-12-29T22:50:21+00:00"
-      }
-    },
-    "https://l.leparisien.fr/iLfx": {
-      "attempts": 3,
-      "done": true,
-      "article": null
-    },
-    "https://l.lepoint.fr/37I": {
-      "attempts": 3,
-      "done": true,
-      "article": null
-    },
-    "https://l.leparisien.fr/C5bd": {
-      "attempts": 3,
-      "done": true,
-      "article": null
-    },
-    "https://ow.ly/575R106M1qy": {
-      "attempts": 1,
-      "done": true,
-      "article": {
-        "url": "https://www.europe1.fr/international/cuba-qui-est-marco-rubio-lhomme-de-donald-trump-charge-de-negocier-avec-la-havane-1265593",
-        "media": "europe1.fr",
-        "title": "",
-        "description": "",
-        "published_at": null
       }
     }
   }
