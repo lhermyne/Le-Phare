@@ -3,9 +3,9 @@
   "edition": 20,
   "period_start": "2026-12-30T19:00:00.000Z",
   "period_end": "2026-12-31T19:00:00.000Z",
-  "generated_at": "2026-12-31T12:01:01.639Z",
-  "coverage": "Publications non couvertes du 31/12 de 13 h 01 à 20 h 00.",
-  "post_count": 855,
+  "generated_at": "2026-12-31T12:31:01.618Z",
+  "coverage": "Publications non couvertes du 31/12 de 13 h 31 à 20 h 00.",
+  "post_count": 900,
   "entries": [
     {
       "number": 1207,
@@ -87,9 +87,10 @@
       ]
     },
     {
-      "number": 811,
+      "number": 324,
       "aliases": [
-        811
+        811,
+        324
       ],
       "source_count": 7,
       "story": 1207,
@@ -98,6 +99,12 @@
           "account": "Le Point",
           "published_at": "2026-12-30 21:35",
           "url": "https://x.com/LePoint/status/2138373454428602526",
+          "role": "publication"
+        },
+        {
+          "account": "Le Point",
+          "published_at": "2026-12-31 13:11",
+          "url": "https://x.com/LePoint/status/2138608968994070631",
           "role": "publication"
         }
       ],
@@ -1838,6 +1845,42 @@
       "articles": []
     },
     {
+      "number": 65,
+      "aliases": [
+        65
+      ],
+      "source_count": 2,
+      "story": 65,
+      "posts": [
+        {
+          "account": "Police nationale",
+          "published_at": "2026-12-31 08:03",
+          "url": "https://x.com/PoliceNationale/status/2138531440631390238",
+          "photo": "https://pbs.twimg.com/media/Ha2WjAcWIAAn6f7.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 321,
+      "aliases": [
+        321
+      ],
+      "source_count": 2,
+      "story": 65,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-31 13:10",
+          "url": "https://x.com/le_Parisien/status/2138608671965979103",
+          "photo": "https://pbs.twimg.com/media/Ha3dP-HXcAAvF2h.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
       "number": 73,
       "aliases": [
         1200,
@@ -2488,6 +2531,63 @@
       "articles": []
     },
     {
+      "number": 849,
+      "aliases": [
+        848,
+        849,
+        203
+      ],
+      "source_count": 2,
+      "story": 849,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-30 23:14",
+          "url": "https://x.com/le_Parisien/status/2138398246188064804",
+          "photo": "https://pbs.twimg.com/media/Ha0d3ghWoAAd0K9.jpg",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2026-12-30 23:16",
+          "url": "https://x.com/leparisien_pol/status/2138398972477645197",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2026-12-31 10:48",
+          "url": "https://x.com/leparisien_pol/status/2138572922184675494",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/politique/on-a-retenu-trois-lignes-lex-ministre-de-leconomie-bruno-le-maire-revient-sur-le-passage-erotique-de-son-roman-et-le-petit-doute-de-son-editeur-30-12-2026-FRDQA7DPB5AOZD3WQOA44HTIKM.php",
+          "media": "leparisien.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 1044,
+      "aliases": [
+        1044
+      ],
+      "source_count": 2,
+      "story": 849,
+      "posts": [
+        {
+          "account": "Le Point",
+          "published_at": "2026-12-31 13:30",
+          "url": "https://x.com/LePoint/status/2138613780263075844",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
       "number": 207,
       "aliases": [
         207
@@ -2525,6 +2625,93 @@
           "published_at": "2026-12-31 12:00",
           "url": "https://x.com/Le_Figaro/status/2138591147035447548",
           "photo": "https://pbs.twimg.com/media/Ha3NTykWkAIsgEf.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 984,
+      "aliases": [
+        984
+      ],
+      "source_count": 2,
+      "story": 984,
+      "posts": [
+        {
+          "account": "Le JDD",
+          "published_at": "2026-12-31 11:55",
+          "url": "https://x.com/leJDD/status/2138589743524757857",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.lejdd.fr/Societe/il-a-voulu-me-violer-alors-que-javais-mon-bebe-dans-les-bras-une-parisienne-menacee-en-pleine-rue-par-un-demandeur-dasile-centrafricain-192567",
+          "media": "lejdd.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 1042,
+      "aliases": [
+        1042
+      ],
+      "source_count": 2,
+      "story": 984,
+      "posts": [
+        {
+          "account": "Valeurs actuelles",
+          "published_at": "2026-12-31 13:29",
+          "url": "https://x.com/Valeurs/status/2138613593268527515",
+          "photo": "https://pbs.twimg.com/media/Ha3huPMWMAACZgd.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1438,
+      "aliases": [
+        1438
+      ],
+      "source_count": 2,
+      "story": 1438,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-31 11:58",
+          "url": "https://x.com/CNEWS/status/2138590688040120515",
+          "photo": "https://pbs.twimg.com/media/Ha3M4q5WMAAFcpe.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.cnews.fr/france/2026-12-31/cyberattaques-le-site-des-impots-ferme-de-maniere-preventive-jusquau-4-janvier",
+          "media": "CNEWS",
+          "title": "Cyberattaques : le site des impôts fermé «de manière préventive» jusqu'au 4 janvier",
+          "description": "Le site impots.gouv.fr et les services en ligne de la DGFiP sont suspendus jusqu'à lundi après plusieurs cyberattaques visant l'État.",
+          "published_at": "2026-12-31T11:51:28+01:00"
+        }
+      ]
+    },
+    {
+      "number": 333,
+      "aliases": [
+        333
+      ],
+      "source_count": 2,
+      "story": 1438,
+      "posts": [
+        {
+          "account": "Le Figaro",
+          "published_at": "2026-12-31 13:15",
+          "url": "https://x.com/Le_Figaro/status/2138609960456265975",
+          "photo": "https://pbs.twimg.com/media/Ha3ea_BWQAAUByY.jpg",
           "role": "publication"
         }
       ],
@@ -2614,6 +2801,47 @@
         {
           "url": "https://www.europe1.fr/politique/le-samu-urgences-de-france-appelle-a-la-greve-a-partir-du-4-janvier-pour-obtenir-plus-de-moyens-1266520",
           "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 1454,
+      "aliases": [
+        1454,
+        1455,
+        341
+      ],
+      "source_count": 2,
+      "story": 1454,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-31 12:26",
+          "url": "https://x.com/le_Parisien/status/2138597594527912087",
+          "photo": "https://pbs.twimg.com/media/Ha3TLI7W8AAiFDi.jpg",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2026-12-31 12:28",
+          "url": "https://x.com/leparisien_pol/status/2138598039451541901",
+          "photo": "https://pbs.twimg.com/media/Ha3TlBNXwAEvjAW.jpg",
+          "role": "publication"
+        },
+        {
+          "account": "Le JDD",
+          "published_at": "2026-12-31 13:24",
+          "url": "https://x.com/leJDD/status/2138612251976212739",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.lejdd.fr/International/il-faut-reflechir-larmee-francaise-nexclut-pas-linterception-de-missiles-russes-dans-le-ciel-ukrainien-192579",
+          "media": "lejdd.fr",
           "title": "",
           "description": "",
           "published_at": null
@@ -8699,46 +8927,6 @@
       "articles": []
     },
     {
-      "number": 849,
-      "aliases": [
-        848,
-        849,
-        203
-      ],
-      "source_count": 1,
-      "story": 849,
-      "posts": [
-        {
-          "account": "Le Parisien",
-          "published_at": "2026-12-30 23:14",
-          "url": "https://x.com/le_Parisien/status/2138398246188064804",
-          "photo": "https://pbs.twimg.com/media/Ha0d3ghWoAAd0K9.jpg",
-          "role": "publication"
-        },
-        {
-          "account": "Le Parisien | politique",
-          "published_at": "2026-12-30 23:16",
-          "url": "https://x.com/leparisien_pol/status/2138398972477645197",
-          "role": "publication"
-        },
-        {
-          "account": "Le Parisien | politique",
-          "published_at": "2026-12-31 10:48",
-          "url": "https://x.com/leparisien_pol/status/2138572922184675494",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.leparisien.fr/politique/on-a-retenu-trois-lignes-lex-ministre-de-leconomie-bruno-le-maire-revient-sur-le-passage-erotique-de-son-roman-et-le-petit-doute-de-son-editeur-30-12-2026-FRDQA7DPB5AOZD3WQOA44HTIKM.php",
-          "media": "leparisien.fr",
-          "title": "",
-          "description": "",
-          "published_at": null
-        }
-      ]
-    },
-    {
       "number": 1275,
       "aliases": [
         1275,
@@ -9922,31 +10110,6 @@
       ]
     },
     {
-      "number": 984,
-      "aliases": [
-        984
-      ],
-      "source_count": 1,
-      "story": 984,
-      "posts": [
-        {
-          "account": "Le JDD",
-          "published_at": "2026-12-31 11:55",
-          "url": "https://x.com/leJDD/status/2138589743524757857",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.lejdd.fr/Societe/il-a-voulu-me-violer-alors-que-javais-mon-bebe-dans-les-bras-une-parisienne-menacee-en-pleine-rue-par-un-demandeur-dasile-centrafricain-192567",
-          "media": "lejdd.fr",
-          "title": "",
-          "description": "",
-          "published_at": null
-        }
-      ]
-    },
-    {
       "number": 985,
       "aliases": [
         985
@@ -10067,32 +10230,6 @@
         }
       ],
       "articles": []
-    },
-    {
-      "number": 1438,
-      "aliases": [
-        1438
-      ],
-      "source_count": 1,
-      "story": 1438,
-      "posts": [
-        {
-          "account": "CNEWS",
-          "published_at": "2026-12-31 11:58",
-          "url": "https://x.com/CNEWS/status/2138590688040120515",
-          "photo": "https://pbs.twimg.com/media/Ha3M4q5WMAAFcpe.jpg",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.cnews.fr/france/2026-12-31/cyberattaques-le-site-des-impots-ferme-de-maniere-preventive-jusquau-4-janvier",
-          "media": "CNEWS",
-          "title": "Cyberattaques : le site des impôts fermé «de manière préventive» jusqu'au 4 janvier",
-          "description": "Le site impots.gouv.fr et les services en ligne de la DGFiP sont suspendus jusqu'à lundi après plusieurs cyberattaques visant l'État.",
-          "published_at": "2026-12-31T11:51:28+01:00"
-        }
-      ]
     },
     {
       "number": 1444,
@@ -10802,32 +10939,6 @@
       ]
     },
     {
-      "number": 1454,
-      "aliases": [
-        1454,
-        1455
-      ],
-      "source_count": 1,
-      "story": 1454,
-      "posts": [
-        {
-          "account": "Le Parisien",
-          "published_at": "2026-12-31 12:26",
-          "url": "https://x.com/le_Parisien/status/2138597594527912087",
-          "photo": "https://pbs.twimg.com/media/Ha3TLI7W8AAiFDi.jpg",
-          "role": "publication"
-        },
-        {
-          "account": "Le Parisien | politique",
-          "published_at": "2026-12-31 12:28",
-          "url": "https://x.com/leparisien_pol/status/2138598039451541901",
-          "photo": "https://pbs.twimg.com/media/Ha3TlBNXwAEvjAW.jpg",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
       "number": 1456,
       "aliases": [
         1456
@@ -11466,6 +11577,359 @@
           "published_at": "2026-12-31T12:00:00+00:00"
         }
       ]
+    },
+    {
+      "number": 311,
+      "aliases": [
+        311
+      ],
+      "source_count": 1,
+      "story": 311,
+      "posts": [
+        {
+          "account": "ThinkerView",
+          "published_at": "2026-12-31 13:05",
+          "url": "https://x.com/Thinker_View/status/2138607553059893664",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 312,
+      "aliases": [
+        312
+      ],
+      "source_count": 1,
+      "story": 312,
+      "posts": [
+        {
+          "account": "TVL",
+          "published_at": "2026-12-31 13:05",
+          "url": "https://x.com/tvlofficiel/status/2138607569669099534",
+          "photo": "https://pbs.twimg.com/media/Ha3cQDkXoAANEYE.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 313,
+      "aliases": [
+        313
+      ],
+      "source_count": 1,
+      "story": 313,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-31 13:05",
+          "url": "https://x.com/CNEWS/status/2138607573389480230",
+          "photo": "https://pbs.twimg.com/media/Ha3cPgpWMAEJ5qj.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.cnews.fr/france/2026-12-31/tabac-les-prix-de-nombreux-paquets-de-cigarettes-vont-augmenter-des-le-1er",
+          "media": "CNEWS",
+          "title": "Tabac : les prix de nombreux paquets de cigarettes vont augmenter dès le 1er janvier",
+          "description": "Les prix de nombreux paquets de cigarettes vont augmenter en France à compter du 1er janvier 2027. Si les hausses ne seront que de quelques centimes pour certaines",
+          "published_at": "2026-12-31T12:31:54+01:00"
+        }
+      ]
+    },
+    {
+      "number": 314,
+      "aliases": [
+        314
+      ],
+      "source_count": 1,
+      "story": 314,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-31 13:06",
+          "url": "https://x.com/CNEWS/status/2138607690553123323",
+          "photo": "https://pbs.twimg.com/media/Ha3cWWCXoAAa2p6.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.cnews.fr/people/2026-12-31/cest-absurde-woody-allen-nie-avoir-epouse-sa-propre-fille-1981465",
+          "media": "cnews.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 316,
+      "aliases": [
+        316
+      ],
+      "source_count": 1,
+      "story": 316,
+      "posts": [
+        {
+          "account": "ThinkerView",
+          "published_at": "2026-12-31 13:06",
+          "url": "https://x.com/Thinker_View/status/2138607797658898894",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 317,
+      "aliases": [
+        317
+      ],
+      "source_count": 1,
+      "story": 317,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-31 13:07",
+          "url": "https://x.com/Europe1/status/2138607900230619339",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/societe/cyberattaques-comment-les-donnees-personnelles-volees-peuvent-servir-aux-escrocs-1266646",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 319,
+      "aliases": [
+        319
+      ],
+      "source_count": 1,
+      "story": 319,
+      "posts": [
+        {
+          "account": "Sud Radio",
+          "published_at": "2026-12-31 13:09",
+          "url": "https://x.com/SudRadio/status/2138608396211282237",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.sudradio.fr/sud-radio/impots-retraites-epargne-enfin-des-bonnes-nouvelles-pour-2027",
+          "media": "Sud Radio",
+          "title": "Impôts, retraites, épargne : enfin des bonnes nouvelles pour ...",
+          "description": "Retraites +1,8%, impôt sur le revenu, dons familiaux à 70 000 €, PEL à 2,5%, chèque énergie : les bonnes nouvelles du 1er janvier 2027.",
+          "published_at": "2026-12-31T12:08:05+00:00"
+        }
+      ]
+    },
+    {
+      "number": 320,
+      "aliases": [
+        320
+      ],
+      "source_count": 1,
+      "story": 320,
+      "posts": [
+        {
+          "account": "ThinkerView",
+          "published_at": "2026-12-31 13:09",
+          "url": "https://x.com/Thinker_View/status/2138608461940212158",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 323,
+      "aliases": [
+        323
+      ],
+      "source_count": 1,
+      "story": 323,
+      "posts": [
+        {
+          "account": "ThinkerView",
+          "published_at": "2026-12-31 13:10",
+          "url": "https://x.com/Thinker_View/status/2138608846130340007",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 327,
+      "aliases": [
+        327
+      ],
+      "source_count": 1,
+      "story": 327,
+      "posts": [
+        {
+          "account": "Tribune Populaire🌐",
+          "published_at": "2026-12-31 13:12",
+          "url": "https://x.com/TribunePop23/status/2138609148459733089",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 328,
+      "aliases": [
+        328
+      ],
+      "source_count": 1,
+      "story": 328,
+      "posts": [
+        {
+          "account": "ThinkerView",
+          "published_at": "2026-12-31 13:13",
+          "url": "https://x.com/Thinker_View/status/2138609547124076696",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 329,
+      "aliases": [
+        329
+      ],
+      "source_count": 1,
+      "story": 329,
+      "posts": [
+        {
+          "account": "Fdesouche.com",
+          "published_at": "2026-12-31 13:13",
+          "url": "https://x.com/F_Desouche/status/2138609587250934255",
+          "photo": "https://pbs.twimg.com/media/Ha3eFjQWoAE77pc.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.fdesouche.com/2026/12/31/paris-xe-un-adolescent-de-16-ans-entre-la-vie-et-la-mort-apres-une-agression-a-larme-blanche-les-suspects-maitrises-par-les-riverains/",
+          "media": "Fdesouche",
+          "title": "Paris Xe : un adolescent de 16 ans entre la vie et la mort après une agression à l'arme blanche, les suspects maîtrisés par les riverains",
+          "description": "Sans les riverains, les agresseurs présumés auraient sans doute pris la fuite. La nuit tombe sur la rue du Faubourg-Saint-Denis, dans le Xe arrondissement de Paris, ce lundi 28 décembre,…",
+          "published_at": "2026-12-31T12:13:51+00:00"
+        }
+      ]
+    },
+    {
+      "number": 334,
+      "aliases": [
+        334
+      ],
+      "source_count": 1,
+      "story": 334,
+      "posts": [
+        {
+          "account": "ThinkerView",
+          "published_at": "2026-12-31 13:15",
+          "url": "https://x.com/Thinker_View/status/2138610046757941751",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 336,
+      "aliases": [
+        336
+      ],
+      "source_count": 1,
+      "story": 336,
+      "posts": [
+        {
+          "account": "Le Point",
+          "published_at": "2026-12-31 13:17",
+          "url": "https://x.com/LePoint/status/2138610498199224685",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 338,
+      "aliases": [
+        338
+      ],
+      "source_count": 1,
+      "story": 338,
+      "posts": [
+        {
+          "account": "Le Point",
+          "published_at": "2026-12-31 13:19",
+          "url": "https://x.com/LePoint/status/2138611056721486233",
+          "photo": "https://pbs.twimg.com/media/Ha3fagXXcAE0pcD.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 339,
+      "aliases": [
+        339
+      ],
+      "source_count": 1,
+      "story": 339,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-31 13:23",
+          "url": "https://x.com/CNEWS/status/2138612000871641125",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 342,
+      "aliases": [
+        342
+      ],
+      "source_count": 1,
+      "story": 342,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-31 13:25",
+          "url": "https://x.com/le_Parisien/status/2138612457165738363",
+          "photo": "https://pbs.twimg.com/media/Ha3gsTKWYAA3Hal.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1043,
+      "aliases": [
+        1043
+      ],
+      "source_count": 1,
+      "story": 1043,
+      "posts": [
+        {
+          "account": "Le Figaro",
+          "published_at": "2026-12-31 13:30",
+          "url": "https://x.com/Le_Figaro/status/2138613749217202630",
+          "photo": "https://pbs.twimg.com/media/Ha3h3ZXW0AAztm3.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
     },
     {
       "number": 1184,
@@ -13052,24 +13516,6 @@
       ]
     },
     {
-      "number": 65,
-      "aliases": [
-        65
-      ],
-      "source_count": 1,
-      "story": 65,
-      "posts": [
-        {
-          "account": "Police nationale",
-          "published_at": "2026-12-31 08:03",
-          "url": "https://x.com/PoliceNationale/status/2138531440631390238",
-          "photo": "https://pbs.twimg.com/media/Ha2WjAcWIAAn6f7.jpg",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
       "number": 78,
       "aliases": [
         78
@@ -13935,23 +14381,6 @@
           "published_at": "2026-12-31 10:08",
           "url": "https://x.com/_LesPatriotes/status/2138562991444643934",
           "photo": "https://pbs.twimg.com/media/HaylvKKWsAEEwUR.jpg",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
-      "number": 160,
-      "aliases": [
-        160
-      ],
-      "source_count": 1,
-      "story": 160,
-      "posts": [
-        {
-          "account": "Les Patriotes",
-          "published_at": "2026-12-31 10:08",
-          "url": "https://x.com/_LesPatriotes/status/2138563000076492945",
           "role": "publication"
         }
       ],
@@ -15255,6 +15684,375 @@
           "published_at": "2026-12-31 13:00",
           "url": "https://x.com/LEXPRESS/status/2138606121031970934",
           "photo": "https://pbs.twimg.com/media/Ha3a7bNXUAES24Q.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 315,
+      "aliases": [
+        315
+      ],
+      "source_count": 1,
+      "story": 315,
+      "posts": [
+        {
+          "account": "Gouvernement",
+          "published_at": "2026-12-31 13:06",
+          "url": "https://x.com/gouvernementFR/status/2138607716994326640",
+          "photo": "https://pbs.twimg.com/media/Ha3VWhaX0AAt2iA.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 318,
+      "aliases": [
+        318
+      ],
+      "source_count": 1,
+      "story": 318,
+      "posts": [
+        {
+          "account": "Gouvernement",
+          "published_at": "2026-12-31 13:07",
+          "url": "https://x.com/gouvernementFR/status/2138607903703777464",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 322,
+      "aliases": [
+        322
+      ],
+      "source_count": 1,
+      "story": 322,
+      "posts": [
+        {
+          "account": "Psyhodelik",
+          "published_at": "2026-12-31 13:10",
+          "url": "https://x.com/Psyhodelikus/status/2138608803503382653",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 326,
+      "aliases": [
+        326
+      ],
+      "source_count": 1,
+      "story": 326,
+      "posts": [
+        {
+          "account": "Burdigala Presse",
+          "published_at": "2026-12-31 13:11",
+          "url": "https://x.com/BurdigalaPresse/status/2138609057594515740",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 330,
+      "aliases": [
+        330
+      ],
+      "source_count": 1,
+      "story": 330,
+      "posts": [
+        {
+          "account": "Burdigala Presse",
+          "published_at": "2026-12-31 13:14",
+          "url": "https://x.com/BurdigalaPresse/status/2138609860539203805",
+          "photo": "https://pbs.twimg.com/media/HazJcKdWYAAXtCM.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 332,
+      "aliases": [
+        332
+      ],
+      "source_count": 1,
+      "story": 332,
+      "posts": [
+        {
+          "account": "Médias-Presse-Info",
+          "published_at": "2026-12-31 13:15",
+          "url": "https://x.com/InfoMdia/status/2138609892730560758",
+          "photo": "https://pbs.twimg.com/media/Ha3eXT5WgAAHVHU.png",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.medias-presse.info/telephone-portable-messe-le-bon-exemple-des-eveques-du/256011/",
+          "media": "medias-presse.info",
+          "title": "Le bon exemple des évêques du Bénin qui interdisent toute utilisation du téléphone portable pendant la Messe",
+          "description": "Les évêques du Bénin interdisent l'usage du téléphone portable pendant la messe pour restaurer le recueillement et une participation active. Lisez…",
+          "published_at": "2026-12-31T12:12:14+00:00"
+        }
+      ]
+    },
+    {
+      "number": 335,
+      "aliases": [
+        335
+      ],
+      "source_count": 1,
+      "story": 335,
+      "posts": [
+        {
+          "account": "Bruno Attal",
+          "published_at": "2026-12-31 13:16",
+          "url": "https://x.com/Bruno_Attal_/status/2138610237343170718",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 337,
+      "aliases": [
+        337
+      ],
+      "source_count": 1,
+      "story": 337,
+      "posts": [
+        {
+          "account": "Florian Philippot",
+          "published_at": "2026-12-31 13:18",
+          "url": "https://x.com/f_philippot/status/2138610860784263394",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 340,
+      "aliases": [
+        340
+      ],
+      "source_count": 1,
+      "story": 340,
+      "posts": [
+        {
+          "account": "Nicolas Dupont-Aignan",
+          "published_at": "2026-12-31 13:23",
+          "url": "https://x.com/dupontaignan/status/2138612011412193493",
+          "photo": "https://pbs.twimg.com/media/Ha3gSUjWQAAy4v_.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.dupontaignan.fr/don/",
+          "media": "DUPONT-AIGNAN 2027",
+          "title": "Faire un don - DUPONT-AIGNAN 2027",
+          "description": "Nos comptes sont certifiés, validés par le Bureau Politique et contrôlés par la Commission Nationale des Comptes de Campagne et des Financements Politiques (CNCCFP). Vous êtes sur une plateforme de…",
+          "published_at": "2026-05-29T07:39:26+00:00"
+        }
+      ]
+    },
+    {
+      "number": 343,
+      "aliases": [
+        343
+      ],
+      "source_count": 1,
+      "story": 343,
+      "posts": [
+        {
+          "account": "Les Patriotes",
+          "published_at": "2026-12-31 13:27",
+          "url": "https://x.com/_LesPatriotes/status/2138613109367652720",
+          "photo": "https://pbs.twimg.com/media/Ha3NCXIXQAAt9ba.png",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://soutien.les-patriotes.fr/soutien-2027",
+          "media": "soutien.les-patriotes.fr",
+          "title": "Élections 2027 : soutenez Les Patriotes - Les Patriotes",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 160,
+      "aliases": [
+        160,
+        344
+      ],
+      "source_count": 1,
+      "story": 160,
+      "posts": [
+        {
+          "account": "Les Patriotes",
+          "published_at": "2026-12-31 10:08",
+          "url": "https://x.com/_LesPatriotes/status/2138563000076492945",
+          "role": "publication"
+        },
+        {
+          "account": "Les Patriotes",
+          "published_at": "2026-12-31 13:27",
+          "url": "https://x.com/_LesPatriotes/status/2138613118972424694",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 345,
+      "aliases": [
+        345
+      ],
+      "source_count": 1,
+      "story": 345,
+      "posts": [
+        {
+          "account": "Les Patriotes",
+          "published_at": "2026-12-31 13:27",
+          "url": "https://x.com/_LesPatriotes/status/2138613126606057722",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://les-patriotes.fr/frexit-au-coeur-de-la-campagne-presidentielle/",
+          "media": "Les Patriotes",
+          "title": "Le Frexit au cœur de la campagne présidentielle !",
+          "description": "C’est en janvier 2027 que le vrai débat de l’élection présidentielle française va démarrer. Après la mise en appétit de l’automne, bien peu convaincante, c’est véritablement en janvier que tout va se…",
+          "published_at": "2026-12-30T09:25:07+00:00"
+        }
+      ]
+    },
+    {
+      "number": 1035,
+      "aliases": [
+        1035
+      ],
+      "source_count": 1,
+      "story": 1035,
+      "posts": [
+        {
+          "account": "Les Patriotes",
+          "published_at": "2026-12-31 13:28",
+          "url": "https://x.com/_LesPatriotes/status/2138613146336006451",
+          "photo": "https://pbs.twimg.com/media/Ha3REjrX0AA-4gF.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1037,
+      "aliases": [
+        1037
+      ],
+      "source_count": 1,
+      "story": 1037,
+      "posts": [
+        {
+          "account": "Les Patriotes",
+          "published_at": "2026-12-31 13:28",
+          "url": "https://x.com/_LesPatriotes/status/2138613164032057602",
+          "photo": "https://pbs.twimg.com/media/Ha3KXLAWsAAguCT.png",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://soutien.les-patriotes.fr/soutien-2027",
+          "media": "soutien.les-patriotes.fr",
+          "title": "Élections 2027 : soutenez Les Patriotes - Les Patriotes",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 1038,
+      "aliases": [
+        1038
+      ],
+      "source_count": 1,
+      "story": 1038,
+      "posts": [
+        {
+          "account": "Les Patriotes",
+          "published_at": "2026-12-31 13:28",
+          "url": "https://x.com/_LesPatriotes/status/2138613175259963654",
+          "photo": "https://pbs.twimg.com/media/Ha2uU5AWEAA2C4H.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1039,
+      "aliases": [
+        1039
+      ],
+      "source_count": 1,
+      "story": 1039,
+      "posts": [
+        {
+          "account": "Les Patriotes",
+          "published_at": "2026-12-31 13:28",
+          "url": "https://x.com/_LesPatriotes/status/2138613184185708871",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://les-patriotes.fr/dordogne/",
+          "media": "Les Patriotes",
+          "title": "Inscription à la réunion publique du mercredi 13 janvier à Hautefort (24)",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 1040,
+      "aliases": [
+        1040
+      ],
+      "source_count": 1,
+      "story": 1040,
+      "posts": [
+        {
+          "account": "Les Patriotes",
+          "published_at": "2026-12-31 13:28",
+          "url": "https://x.com/_LesPatriotes/status/2138613212786331816",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1041,
+      "aliases": [
+        1041
+      ],
+      "source_count": 1,
+      "story": 1041,
+      "posts": [
+        {
+          "account": "Les Patriotes",
+          "published_at": "2026-12-31 13:28",
+          "url": "https://x.com/_LesPatriotes/status/2138613222492217712",
           "role": "publication"
         }
       ],
