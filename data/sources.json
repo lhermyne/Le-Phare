@@ -3,9 +3,9 @@
   "edition": 8,
   "period_start": "2026-12-31T19:00:00.000Z",
   "period_end": "2027-01-01T07:00:00.000Z",
-  "generated_at": "2026-12-31T22:01:01.647Z",
-  "coverage": "Publications non couvertes du 31/12 de 23 h 01 à 01/01 à 08 h 00.",
-  "post_count": 118,
+  "generated_at": "2026-12-31T22:31:01.652Z",
+  "coverage": "Publications non couvertes du 31/12 de 23 h 31 à 01/01 à 08 h 00.",
+  "post_count": 127,
   "entries": [
     {
       "number": 1137,
@@ -1398,6 +1398,50 @@
       "articles": []
     },
     {
+      "number": 822,
+      "aliases": [
+        822,
+        823
+      ],
+      "source_count": 1,
+      "story": 822,
+      "posts": [
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2026-12-31 23:25",
+          "url": "https://x.com/leparisien_pol/status/2138763392299213079",
+          "photo": "https://pbs.twimg.com/media/Ha5p94CWUAAPbvE.jpg",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-31 23:25",
+          "url": "https://x.com/le_Parisien/status/2138763585052385624",
+          "photo": "https://pbs.twimg.com/media/Ha5qJFFXwAA3F1o.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 828,
+      "aliases": [
+        828
+      ],
+      "source_count": 1,
+      "story": 828,
+      "posts": [
+        {
+          "account": "Le Figaro",
+          "published_at": "2026-12-31 23:30",
+          "url": "https://x.com/Le_Figaro/status/2138764717120245805",
+          "photo": "https://pbs.twimg.com/media/Ha5rLAUWMAA8b_A.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
       "number": 710,
       "aliases": [
         710
@@ -2052,6 +2096,74 @@
           "published_at": "2026-12-31 22:57",
           "url": "https://x.com/AldoSterone111/status/2138756343460708811",
           "photo": "https://pbs.twimg.com/media/Ha5jeAOW8AAzQjY.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 820,
+      "aliases": [
+        820
+      ],
+      "source_count": 1,
+      "story": 820,
+      "posts": [
+        {
+          "account": "French Report",
+          "published_at": "2026-12-31 23:01",
+          "url": "https://x.com/french_report78/status/2138757472408191197",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 821,
+      "aliases": [
+        821
+      ],
+      "source_count": 1,
+      "story": 821,
+      "posts": [
+        {
+          "account": "Jean MESSIHA",
+          "published_at": "2026-12-31 23:05",
+          "url": "https://x.com/JeanMessiha/status/2138758435042992417",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 824,
+      "aliases": [
+        824
+      ],
+      "source_count": 1,
+      "story": 824,
+      "posts": [
+        {
+          "account": "Gouvernement",
+          "published_at": "2026-12-31 23:27",
+          "url": "https://x.com/gouvernementFR/status/2138763925432971480",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 827,
+      "aliases": [
+        827
+      ],
+      "source_count": 1,
+      "story": 827,
+      "posts": [
+        {
+          "account": "Gouvernement",
+          "published_at": "2026-12-31 23:27",
+          "url": "https://x.com/gouvernementFR/status/2138763986300788738",
           "role": "publication"
         }
       ],
