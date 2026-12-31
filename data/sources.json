@@ -3,9 +3,9 @@
   "edition": 20,
   "period_start": "2026-12-30T19:00:00.000Z",
   "period_end": "2026-12-31T19:00:00.000Z",
-  "generated_at": "2026-12-31T10:31:01.655Z",
-  "coverage": "Publications non couvertes du 31/12 de 11 h 31 à 20 h 00.",
-  "post_count": 674,
+  "generated_at": "2026-12-31T10:38:23.485Z",
+  "coverage": "Publications non couvertes du 31/12 de 11 h 38 à 20 h 00.",
+  "post_count": 685,
   "entries": [
     {
       "number": 1207,
@@ -333,7 +333,15 @@
           "role": "publication"
         }
       ],
-      "articles": []
+      "articles": [
+        {
+          "url": "https://www.lepoint.fr/societe/93-000-policiers-et-gendarmes-controles-de-flux-laurent-nunez-annonce-un-dispositif-tres-renforce-AAQT76UXBVAYBDAQUNB36YCEDE/",
+          "media": "lepoint.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
     },
     {
       "number": 901,
@@ -478,6 +486,12 @@
           "published_at": "2026-12-31 10:29",
           "url": "https://x.com/french_report78/status/2138568335583580434",
           "role": "relais"
+        },
+        {
+          "account": "Jon De Lorraine",
+          "published_at": "2026-12-31 11:31",
+          "url": "https://x.com/jon_delorraine/status/2138583814708355076",
+          "role": "relais"
         }
       ],
       "articles": []
@@ -530,6 +544,13 @@
           "title": "",
           "description": "",
           "published_at": null
+        },
+        {
+          "url": "https://www.lefigaro.fr/meteo/tempete-eric-une-grande-partie-du-pays-en-vigilance-orange-vendredi-toute-l-ile-de-france-concernee-20261231",
+          "media": "Le Figaro",
+          "title": "Tempête Éric : une grande partie du pays en vigilance orange vendredi, toute l’Île-de-France concernée",
+          "description": "Le pays entre dans une séquence de fortes intempéries avec le passage de la tempête Éric vendredi 1er janvier, de 06 h du matin au Nord-Ouest à la mi-journée en Île-de-France et en cours d’après-midi dans l’Est.",
+          "published_at": "2026-12-31T10:24:17+01:00"
         }
       ]
     },
@@ -1463,57 +1484,6 @@
       ]
     },
     {
-      "number": 1371,
-      "aliases": [
-        1371,
-        32
-      ],
-      "source_count": 2,
-      "story": 1371,
-      "posts": [
-        {
-          "account": "Le Parisien",
-          "published_at": "2026-12-31 05:23",
-          "url": "https://x.com/le_Parisien/status/2138491183508619664",
-          "photo": "https://pbs.twimg.com/media/Ha1yZXEX0AAccl7.jpg",
-          "role": "publication"
-        },
-        {
-          "account": "Le Parisien | politique",
-          "published_at": "2026-12-31 05:32",
-          "url": "https://x.com/leparisien_pol/status/2138493523846660312",
-          "photo": "https://pbs.twimg.com/media/Ha10hRgXMAAUxEE.jpg",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
-      "number": 1271,
-      "aliases": [
-        1271
-      ],
-      "source_count": 2,
-      "story": 1371,
-      "posts": [
-        {
-          "account": "Europe 1",
-          "published_at": "2026-12-31 10:26",
-          "url": "https://x.com/Europe1/status/2138567345647898868",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.europe1.fr/international/trois-jours-avant-larrivee-des-democrates-au-congres-donald-trump-va-t-il-encore-frapper-cuba-1266466",
-          "media": "europe1.fr",
-          "title": "",
-          "description": "",
-          "published_at": null
-        }
-      ]
-    },
-    {
       "number": 40,
       "aliases": [
         40
@@ -2014,7 +1984,15 @@
           "role": "publication"
         }
       ],
-      "articles": []
+      "articles": [
+        {
+          "url": "https://www.lepoint.fr/politique/emmanuel-macron-a-choisi-le-chasseur-de-michel-delpech-pour-son-bilan-de-2026-et-cela-en-dit-long-TS7XRWU6JJCI7JAJRF7LWWPFUU/",
+          "media": "lepoint.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
     },
     {
       "number": 960,
@@ -2104,23 +2082,6 @@
           "account": "CNEWS",
           "published_at": "2026-12-31 11:25",
           "url": "https://x.com/CNEWS/status/2138582429996646850",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
-      "number": 1426,
-      "aliases": [
-        1426
-      ],
-      "source_count": 2,
-      "story": 191,
-      "posts": [
-        {
-          "account": "CNEWS",
-          "published_at": "2026-12-31 11:26",
-          "url": "https://x.com/CNEWS/status/2138582487676686428",
           "role": "publication"
         }
       ],
@@ -4948,6 +4909,32 @@
           "published_at": "2026-12-31 05:04",
           "url": "https://x.com/leparisien_pol/status/2138486459451523459",
           "photo": "https://pbs.twimg.com/media/Ha1uGFyWkAA1Kld.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1371,
+      "aliases": [
+        1371,
+        32
+      ],
+      "source_count": 1,
+      "story": 1371,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-31 05:23",
+          "url": "https://x.com/le_Parisien/status/2138491183508619664",
+          "photo": "https://pbs.twimg.com/media/Ha1yZXEX0AAccl7.jpg",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2026-12-31 05:32",
+          "url": "https://x.com/leparisien_pol/status/2138493523846660312",
+          "photo": "https://pbs.twimg.com/media/Ha10hRgXMAAUxEE.jpg",
           "role": "publication"
         }
       ],
@@ -7942,6 +7929,31 @@
       "articles": []
     },
     {
+      "number": 1271,
+      "aliases": [
+        1271
+      ],
+      "source_count": 1,
+      "story": 1271,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2026-12-31 10:26",
+          "url": "https://x.com/Europe1/status/2138567345647898868",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/international/trois-jours-avant-larrivee-des-democrates-au-congres-donald-trump-va-t-il-encore-frapper-cuba-1266466",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
       "number": 1272,
       "aliases": [
         1272
@@ -8112,7 +8124,15 @@
           "role": "publication"
         }
       ],
-      "articles": []
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/environnement/quatre-mille-captages-deau-fermes-depuis-1980-a-cause-des-pesticides-pourquoi-letat-met-la-pression-sur-les-agriculteurs-31-12-2026-BASC3BGIABELXBFOKNEB3W7K2Y.php",
+          "media": "leparisien.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
     },
     {
       "number": 188,
@@ -8258,7 +8278,15 @@
           "role": "publication"
         }
       ],
-      "articles": []
+      "articles": [
+        {
+          "url": "https://www.lepoint.fr/automobile/dacia-striker-le-break-familial-fute-qui-veut-faire-de-lombre-aux-suv-NWQFK5JXWJC5LMLOK74PFJCAZ4/",
+          "media": "Le Point.fr",
+          "title": "Dacia Striker : le break familial futé qui veut faire de l’ombre aux SUV",
+          "description": "La marque roumaine parie sur une silhouette de break surélevé et des mécaniques économiques pour son nouveau vaisseau amiral baptisé Striker.",
+          "published_at": "2026-12-31T09:30:00+00:00"
+        }
+      ]
     },
     {
       "number": 201,
@@ -8333,7 +8361,15 @@
           "role": "publication"
         }
       ],
-      "articles": []
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/politique/on-a-retenu-trois-lignes-lex-ministre-de-leconomie-bruno-le-maire-revient-sur-le-passage-erotique-de-son-roman-et-le-petit-doute-de-son-editeur-30-12-2026-FRDQA7DPB5AOZD3WQOA44HTIKM.php",
+          "media": "leparisien.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
     },
     {
       "number": 1275,
@@ -8357,7 +8393,15 @@
           "role": "publication"
         }
       ],
-      "articles": []
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-cest-une-folie-un-maire-de-dordogne-harcele-par-les-candidats-ne-donnera-son-parrainage-a-personne-31-12-2026-VU64KY47SFG47PACZUMJBXLES4.php",
+          "media": "leparisien.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
     },
     {
       "number": 208,
@@ -8410,7 +8454,15 @@
           "role": "publication"
         }
       ],
-      "articles": []
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/societe/famille/pas-toujours-facile-a-digerer-une-journee-avec-les-enfants-places-par-la-justice-pendant-les-delicates-vacances-de-noel-31-12-2026-XHVPOGV3BVBRJJMP3G6OP3B5N4.php",
+          "media": "leparisien.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
     },
     {
       "number": 1277,
@@ -8445,7 +8497,41 @@
           "role": "publication"
         }
       ],
-      "articles": []
+      "articles": [
+        {
+          "url": "https://www.lepoint.fr/politique/presidentielle-de-2027-david-lisnard-plus-dur-que-marine-le-pen-sur-limmigration-IQU5EORQGFGWZFVNVV5I3CWJFE/",
+          "media": "lepoint.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 1280,
+      "aliases": [
+        1280
+      ],
+      "source_count": 1,
+      "story": 1280,
+      "posts": [
+        {
+          "account": "Le Figaro",
+          "published_at": "2026-12-31 11:00",
+          "url": "https://x.com/Le_Figaro/status/2138576074321567762",
+          "photo": "https://pbs.twimg.com/media/Ha2_mcmXgAAmFvg.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.lefigaro.fr/flash-eco/projet-de-loi-americain-interdisant-la-vente-de-voitures-chinoises-pekin-exprime-son-vif-mecontentement-20261231",
+          "media": "Le Figaro",
+          "title": "Washington interdit la vente de voitures chinoises jusqu’en 2042, Pékin exprime son «vif mécontentement»",
+          "description": "Le projet de loi a été adopté le 17 décembre par le Congrès, avec un soutien bipartite écrasant. Il a été signé par Donald Trump cette semaine, selon des législateurs.",
+          "published_at": "2026-12-31T08:57:09+01:00"
+        }
+      ]
     },
     {
       "number": 210,
@@ -8565,7 +8651,15 @@
           "role": "publication"
         }
       ],
-      "articles": []
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-sebastien-lecornu-veut-mettre-le-logement-au-coeur-de-la-campagne-31-12-2026-SYHRESFOKFGP5ONBYFXYGVCINA.php",
+          "media": "leparisien.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
     },
     {
       "number": 958,
@@ -8583,7 +8677,15 @@
           "role": "publication"
         }
       ],
-      "articles": []
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/charente-maritime-17/decouvert-dans-la-seugne-ce-poisson-au-look-de-pokemon-affole-la-federation-de-peche-de-charente-maritime-31-12-2026-QB6R5HWJHJDGTAT7KZUPX3V4CE.php",
+          "media": "leparisien.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
     },
     {
       "number": 959,
@@ -8600,7 +8702,41 @@
           "role": "publication"
         }
       ],
-      "articles": []
+      "articles": [
+        {
+          "url": "https://www.lepoint.fr/monde/le-pen-meloni-weidel-les-trois-soeurs-ennemies-de-lextreme-droite-europeenne-GXNIWNKSRFDZ3JDRP4EPCJ664U/",
+          "media": "lepoint.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 962,
+      "aliases": [
+        962
+      ],
+      "source_count": 1,
+      "story": 962,
+      "posts": [
+        {
+          "account": "Bouli ☃️",
+          "published_at": "2026-12-31 11:10",
+          "url": "https://x.com/bouliboulibouli/status/2138578638123696426",
+          "photo": "https://pbs.twimg.com/media/Ha3B7zkXkAAeehu.png",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/seine-saint-denis-93/saint-denis-une-locataire-de-57-ans-handicapee-expulsee-de-son-hlm-pour-le-trafic-de-drogue-de-son-fils-30-12-2026-MTYRNUBCWBHWRHSIUIBHCOQKJE.php",
+          "media": "leparisien.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
     },
     {
       "number": 963,
@@ -8631,6 +8767,23 @@
           "account": "CNEWS",
           "published_at": "2026-12-31 11:11",
           "url": "https://x.com/CNEWS/status/2138578739071951297",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 235,
+      "aliases": [
+        235
+      ],
+      "source_count": 1,
+      "story": 964,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-31 11:36",
+          "url": "https://x.com/CNEWS/status/2138585164871532944",
           "role": "publication"
         }
       ],
@@ -8690,23 +8843,6 @@
           "account": "ThinkerView",
           "published_at": "2026-12-31 11:15",
           "url": "https://x.com/Thinker_View/status/2138579910419734623",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
-      "number": 972,
-      "aliases": [
-        972
-      ],
-      "source_count": 1,
-      "story": 972,
-      "posts": [
-        {
-          "account": "Le Parisien",
-          "published_at": "2026-12-31 11:17",
-          "url": "https://x.com/le_Parisien/status/2138580276464763008",
           "role": "publication"
         }
       ],
@@ -8798,6 +8934,23 @@
       ]
     },
     {
+      "number": 1426,
+      "aliases": [
+        1426
+      ],
+      "source_count": 1,
+      "story": 1426,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-31 11:26",
+          "url": "https://x.com/CNEWS/status/2138582487676686428",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
       "number": 1429,
       "aliases": [
         1429
@@ -8813,7 +8966,15 @@
           "role": "publication"
         }
       ],
-      "articles": []
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/high-tech/le-site-des-impots-en-maintenance-ce-jeudi-lacces-a-lespace-personnel-suspendu-31-12-2026-24EUXC6GQVFGFJMUSN5G37SR3U.php",
+          "media": "leparisien.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
     },
     {
       "number": 1430,
@@ -8925,6 +9086,150 @@
           "published_at": "2026-12-31T10:30:00+00:00"
         }
       ]
+    },
+    {
+      "number": 227,
+      "aliases": [
+        227
+      ],
+      "source_count": 1,
+      "story": 227,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-31 11:31",
+          "url": "https://x.com/le_Parisien/status/2138583839547228340",
+          "photo": "https://pbs.twimg.com/media/Ha3Gql6XAAAQ1Eb.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/val-d-oise-95/il-a-voulu-nous-pieger-eloigne-de-son-fils-le-pere-violent-dargenteuil-harcele-sa-famille-a-noel-31-12-2026-A3PFQXO4URCVFGJKG2TBRDHXCQ.php",
+          "media": "leparisien.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 972,
+      "aliases": [
+        972,
+        229
+      ],
+      "source_count": 1,
+      "story": 972,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-31 11:17",
+          "url": "https://x.com/le_Parisien/status/2138580276464763008",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2026-12-31 11:32",
+          "url": "https://x.com/leparisien_pol/status/2138584145911828989",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/politique/mes-chers-compatriotes-les-voeux-de-depart-un-exercice-rare-pour-les-presidents-31-12-2026-RQAYP7DVFBC4XD44SVYPVU4S2Y.php",
+          "media": "leparisien.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 230,
+      "aliases": [
+        230
+      ],
+      "source_count": 1,
+      "story": 230,
+      "posts": [
+        {
+          "account": "Fdesouche.com",
+          "published_at": "2026-12-31 11:33",
+          "url": "https://x.com/F_Desouche/status/2138584255491985433",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.fdesouche.com/2026/12/31/allemagne-brandebourg-zossen-centre-expulsions-rene-wilke/",
+          "media": "Fdesouche",
+          "title": "Allemagne – « Le système était trop laxiste » : le Brandebourg veut regrouper les étrangers tenus de partir pour faciliter les expulsions",
+          "description": "À Zossen, les résidents pourront sortir, mais devront signaler leurs allées et venues. Le Land prévoit d’ouvrir le centre au premier trimestre 2027.",
+          "published_at": "2026-12-31T06:03:00+00:00"
+        }
+      ]
+    },
+    {
+      "number": 232,
+      "aliases": [
+        232
+      ],
+      "source_count": 1,
+      "story": 232,
+      "posts": [
+        {
+          "account": "Fdesouche.com",
+          "published_at": "2026-12-31 11:33",
+          "url": "https://x.com/F_Desouche/status/2138584376275320844",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.fdesouche.com/2026/12/31/niger-arabes-mahamid-ultimatum-nigeria-tchad/",
+          "media": "Fdesouche",
+          "title": "Niger – Sommés de partir avant le 31 décembre, des dizaines de milliers d’Arabes mahamid ont fui vers le Nigeria et le Tchad",
+          "description": "Des familles installées au Niger depuis les années 1970 ont dû partir. Des témoins rapportent la confiscation de cartes d’identité nigériennes.",
+          "published_at": "2026-12-31T06:08:00+00:00"
+        }
+      ]
+    },
+    {
+      "number": 233,
+      "aliases": [
+        233
+      ],
+      "source_count": 1,
+      "story": 233,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-31 11:34",
+          "url": "https://x.com/le_Parisien/status/2138584644065067289",
+          "photo": "https://pbs.twimg.com/media/Ha3HZREXoAE8wcI.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 236,
+      "aliases": [
+        236
+      ],
+      "source_count": 1,
+      "story": 236,
+      "posts": [
+        {
+          "account": "Le Point",
+          "published_at": "2026-12-31 11:36",
+          "url": "https://x.com/LePoint/status/2138585179572552166",
+          "photo": "https://pbs.twimg.com/media/Ha3H4WKXUAAX8_y.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
     },
     {
       "number": 1184,
@@ -11807,24 +12112,6 @@
       "articles": []
     },
     {
-      "number": 962,
-      "aliases": [
-        962
-      ],
-      "source_count": 1,
-      "story": 962,
-      "posts": [
-        {
-          "account": "Bouli ☃️",
-          "published_at": "2026-12-31 11:10",
-          "url": "https://x.com/bouliboulibouli/status/2138578638123696426",
-          "photo": "https://pbs.twimg.com/media/Ha3B7zkXkAAeehu.png",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
       "number": 966,
       "aliases": [
         966
@@ -11941,6 +12228,23 @@
           "account": "Ni Oubli Ni Pardon",
           "published_at": "2026-12-31 11:30",
           "url": "https://x.com/NiONiPardon/status/2138583448172257717",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 234,
+      "aliases": [
+        234
+      ],
+      "source_count": 1,
+      "story": 234,
+      "posts": [
+        {
+          "account": "Florian Philippot",
+          "published_at": "2026-12-31 11:36",
+          "url": "https://x.com/f_philippot/status/2138585055677362462",
           "role": "publication"
         }
       ],
