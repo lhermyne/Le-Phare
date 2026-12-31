@@ -3,9 +3,9 @@
   "edition": 8,
   "period_start": "2026-12-30T19:00:00.000Z",
   "period_end": "2026-12-31T07:00:00.000Z",
-  "generated_at": "2026-12-31T00:31:01.644Z",
-  "coverage": "Publications non couvertes du 31/12 de 01 h 31 à 08 h 00.",
-  "post_count": 227,
+  "generated_at": "2026-12-31T01:01:01.695Z",
+  "coverage": "Publications non couvertes du 31/12 de 02 h 01 à 08 h 00.",
+  "post_count": 230,
   "entries": [
     {
       "number": 1207,
@@ -3062,7 +3062,15 @@
           "role": "publication"
         }
       ],
-      "articles": []
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/environnement/climat/tempete-eric-la-liste-des-ter-supprimes-par-la-sncf-dans-certaines-regions-le-1er-janvier-30-12-2026-4JVUQHRZBZDARC74PENAUSCXVE.php",
+          "media": "leparisien.fr",
+          "title": "Tempête Éric : la liste des TER supprimés par la SNCF dans certaines régions le 1er janvier",
+          "description": "Le SNCF annonce ce mercredi que le réseau ferroviaire dans plusieurs régions sera perturbé en fin de semaine et ce, en raison de rafales pou",
+          "published_at": "2026-12-30T17:19:51+01:00"
+        }
+      ]
     },
     {
       "number": 875,
@@ -3191,6 +3199,41 @@
           "published_at": "2026-12-31 01:25",
           "url": "https://x.com/leparisien_pol/status/2138431243574227344",
           "photo": "https://pbs.twimg.com/media/Ha074PvX0AAziDc.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 9,
+      "aliases": [
+        9
+      ],
+      "source_count": 1,
+      "story": 9,
+      "posts": [
+        {
+          "account": "Pierre Sautarel",
+          "published_at": "2026-12-31 01:33",
+          "url": "https://x.com/FrDesouche/status/2138433402856423594",
+          "photo": "https://pbs.twimg.com/media/Ha09UfNWAAAMlAy.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 11,
+      "aliases": [
+        11
+      ],
+      "source_count": 1,
+      "story": 11,
+      "posts": [
+        {
+          "account": "Pierre Sautarel",
+          "published_at": "2026-12-31 01:48",
+          "url": "https://x.com/FrDesouche/status/2138437077641380320",
           "role": "publication"
         }
       ],
@@ -4274,6 +4317,32 @@
         }
       ],
       "articles": []
+    },
+    {
+      "number": 10,
+      "aliases": [
+        10
+      ],
+      "source_count": 1,
+      "story": 10,
+      "posts": [
+        {
+          "account": "Médias-Presse-Info",
+          "published_at": "2026-12-31 01:35",
+          "url": "https://x.com/InfoMdia/status/2138433721250320422",
+          "photo": "https://pbs.twimg.com/media/Ha0-IyuXYAA7Kbp.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.medias-presse.info/jeudi-31-decembre-jeudi-dans-loctave-de-noel-saint-sylvestre-pape-et-confesseur-saint-gaspard-del-bufalo-pretre-predicateur-fondateur-des-missionnaires-du-precieux-sang/254838/",
+          "media": "medias-presse.info",
+          "title": "Jeudi 31 décembre – Jeudi dans l’Octave de Noël - Saint Sylvestre, Pape et Confesseur - Saint Gaspard del Bufalo, Prêtre, Prédicateur, Fondateur des Missionnaires du Précieux-Sang",
+          "description": "Découvrez le sanctoral du jeudi 31 décembre : Saint Sylvestre, Pape et Confesseur, et Saint Gaspard del Bufalo dans l'Octave de Noël sur MPI.",
+          "published_at": "2026-12-31T00:30:38+00:00"
+        }
+      ]
     }
   ]
 }
