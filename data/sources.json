@@ -3,9 +3,9 @@
   "edition": 8,
   "period_start": "2026-12-30T19:00:00.000Z",
   "period_end": "2026-12-31T07:00:00.000Z",
-  "generated_at": "2026-12-31T04:31:01.657Z",
-  "coverage": "Publications non couvertes du 31/12 de 05 h 31 à 08 h 00.",
-  "post_count": 253,
+  "generated_at": "2026-12-31T05:01:01.691Z",
+  "coverage": "Publications non couvertes du 31/12 de 06 h 01 à 08 h 00.",
+  "post_count": 261,
   "entries": [
     {
       "number": 1207,
@@ -895,24 +895,6 @@
           "published_at": "2026-12-30T17:00:00+00:00"
         }
       ]
-    },
-    {
-      "number": 772,
-      "aliases": [
-        772
-      ],
-      "source_count": 1,
-      "story": 772,
-      "posts": [
-        {
-          "account": "Le Parisien",
-          "published_at": "2026-12-30 20:32",
-          "url": "https://x.com/le_Parisien/status/2138357610986484039",
-          "photo": "https://pbs.twimg.com/media/Haz46YvXUAADAa8.jpg",
-          "role": "publication"
-        }
-      ],
-      "articles": []
     },
     {
       "number": 773,
@@ -3509,7 +3491,8 @@
     {
       "number": 1371,
       "aliases": [
-        1371
+        1371,
+        32
       ],
       "source_count": 1,
       "story": 1371,
@@ -3520,9 +3503,137 @@
           "url": "https://x.com/le_Parisien/status/2138491183508619664",
           "photo": "https://pbs.twimg.com/media/Ha1yZXEX0AAccl7.jpg",
           "role": "publication"
+        },
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2026-12-31 05:32",
+          "url": "https://x.com/leparisien_pol/status/2138493523846660312",
+          "photo": "https://pbs.twimg.com/media/Ha10hRgXMAAUxEE.jpg",
+          "role": "publication"
         }
       ],
       "articles": []
+    },
+    {
+      "number": 772,
+      "aliases": [
+        772,
+        33
+      ],
+      "source_count": 1,
+      "story": 772,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-30 20:32",
+          "url": "https://x.com/le_Parisien/status/2138357610986484039",
+          "photo": "https://pbs.twimg.com/media/Haz46YvXUAADAa8.jpg",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-31 05:38",
+          "url": "https://x.com/le_Parisien/status/2138494951386128674",
+          "photo": "https://pbs.twimg.com/media/Ha110ijXIAAweYj.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/bas-rhin-67/il-setouffe-en-plein-repas-de-noel-avec-sa-famille-un-homme-de-78-ans-perd-la-vie-dans-un-restaurant-pres-de-strasbourg-30-12-2026-R7OHEBBXT5BT3PBQYIB7UOL4V4.php",
+          "media": "leparisien.fr",
+          "title": "Il s’étouffe en plein repas de Noël avec sa famille : un homme de 78 ans perd la vie dans un restaurant près de Strasbourg",
+          "description": "Un homme de 78 ans est mort étouffé le jour de Noël dans un restaurant de La Wantzenau, près de Strasbourg, en plein repas avec sa famille.",
+          "published_at": "2026-12-30T19:54:08+01:00"
+        }
+      ]
+    },
+    {
+      "number": 1372,
+      "aliases": [
+        1372
+      ],
+      "source_count": 1,
+      "story": 1372,
+      "posts": [
+        {
+          "account": "Le Point",
+          "published_at": "2026-12-31 06:00",
+          "url": "https://x.com/LePoint/status/2138500526467928083",
+          "photo": "https://pbs.twimg.com/media/Ha1648wXAAAdflq.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 35,
+      "aliases": [
+        35,
+        1373
+      ],
+      "source_count": 1,
+      "story": 35,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-31 05:58",
+          "url": "https://x.com/le_Parisien/status/2138499992004559126",
+          "photo": "https://pbs.twimg.com/media/Ha16Z4mXoAAIiV4.jpg",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2026-12-31 06:00",
+          "url": "https://x.com/leparisien_pol/status/2138500580612128922",
+          "photo": "https://pbs.twimg.com/media/Ha168K-WQAANCgz.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1374,
+      "aliases": [
+        1374
+      ],
+      "source_count": 1,
+      "story": 1374,
+      "posts": [
+        {
+          "account": "Causeur.fr",
+          "published_at": "2026-12-31 06:00",
+          "url": "https://x.com/Causeur/status/2138500624891228520",
+          "photo": "https://pbs.twimg.com/media/Ha16_HdWoAAE_6p.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1375,
+      "aliases": [
+        1375
+      ],
+      "source_count": 1,
+      "story": 1375,
+      "posts": [
+        {
+          "account": "L'Incorrect",
+          "published_at": "2026-12-31 06:01",
+          "url": "https://x.com/MagLincorrect/status/2138500681279615305",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://lincorrect.org/you-can-see-everything-nathan-fielder-lance-oppenheim-critique/",
+          "media": "L'Incorrect",
+          "title": "« You Can See Everything » de Nathan Fielder et Lance Oppenheim : le docu choc de la rentrée tient-il ses promesses ? - L'Incorrect",
+          "description": "You can see everything est un monstre venu de nulle part, filmé en grand secret pendant trois ans et qui, à peine sorti, a littéralement captivé",
+          "published_at": "2026-12-30T10:00:00+00:00"
+        }
+      ]
     },
     {
       "number": 1184,
@@ -4663,6 +4774,24 @@
           "account": "Ni Oubli Ni Pardon",
           "published_at": "2026-12-31 05:16",
           "url": "https://x.com/NiONiPardon/status/2138489417643794609",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 34,
+      "aliases": [
+        34
+      ],
+      "source_count": 1,
+      "story": 34,
+      "posts": [
+        {
+          "account": "Ni Oubli Ni Pardon",
+          "published_at": "2026-12-31 05:50",
+          "url": "https://x.com/NiONiPardon/status/2138497954423976022",
+          "photo": "https://pbs.twimg.com/media/Ha14jjAWcAAYKRz.jpg",
           "role": "publication"
         }
       ],
