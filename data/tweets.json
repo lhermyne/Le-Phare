@@ -1,14 +1,43 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2027-01-01T02:31:01.682Z",
+  "updated_at": "2027-01-01T03:01:01.674Z",
   "window_hours": 24,
-  "window_start": "2026-12-31T02:31:01.682Z",
+  "window_start": "2026-12-31T03:01:01.674Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": true,
   "possible_gaps": [],
   "count": 1361,
   "tweets": [
+    {
+      "number": 1154,
+      "id": "2138827076077842577",
+      "created_at": "2027-01-01T02:38:07.000Z",
+      "author": "le_Parisien",
+      "author_name": "Le Parisien",
+      "type": "tweet",
+      "photo": "https://pbs.twimg.com/media/Ha6j4yEXQAAJLC5.jpg",
+      "text": "« Il avait mon numéro de compte, mon nom, tout » : face aux cyberattaques et fuites de données, le désarroi des victimes\n\n➡️ https://l.leparisien.fr/1RPm",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/le_Parisien/status/2138827076077842577"
+    },
+    {
+      "number": 18,
+      "id": "2138825384376635704",
+      "created_at": "2027-01-01T02:31:23.000Z",
+      "author": "f_philippot",
+      "author_name": "Florian Philippot",
+      "type": "tweet",
+      "text": "BONNE ANNÉE 2027 !\n\nSoyez heureux !\n\nVive la France ! 🇫🇷",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/f_philippot/status/2138825384376635704"
+    },
     {
       "number": 1153,
       "id": "2138820271691768242",
@@ -19870,41 +19899,16 @@
       "quoted_text": null,
       "lang": "fr",
       "url": "https://x.com/leparisien_pol/status/2138473448137723969"
-    },
-    {
-      "number": 20,
-      "id": "2138467789010571686",
-      "created_at": "2026-12-31T02:50:26.000Z",
-      "author": "le_Parisien",
-      "author_name": "Le Parisien",
-      "type": "tweet",
-      "photo": "https://pbs.twimg.com/media/Ha1dHc_WMAAqBTm.jpg",
-      "text": "Donald Trump envisagerait une nouvelle salve de frappes… en Iran, alors que les négociations sont au point mort\n➡️ https://l.leparisien.fr/pMys",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/le_Parisien/status/2138467789010571686"
-    },
-    {
-      "number": 19,
-      "id": "2138467593321345246",
-      "created_at": "2026-12-31T02:49:39.000Z",
-      "author": "leparisien_pol",
-      "author_name": "Le Parisien | politique",
-      "type": "tweet",
-      "photo": "https://pbs.twimg.com/media/Ha1c8CdXIAAerZv.jpg",
-      "text": "Lando Norris, le créateur de Wallace et Gromit… La très riche cuvée des Britanniques décorés par le roi Charles III pour le Nouvel An\n➡️ https://l.leparisien.fr/gyZ4",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/leparisien_pol/status/2138467593321345246"
     }
   ],
   "links": {
-    "https://l.leparisien.fr/PcDF": {
+    "https://l.leparisien.fr/1RPm": {
       "attempts": 1,
+      "done": false,
+      "article": null
+    },
+    "https://l.leparisien.fr/PcDF": {
+      "attempts": 2,
       "done": false,
       "article": null
     },
@@ -19947,8 +19951,8 @@
       }
     },
     "https://l.leparisien.fr/XoaG": {
-      "attempts": 2,
-      "done": false,
+      "attempts": 3,
+      "done": true,
       "article": null
     },
     "https://x.com/i/broadcasts/2MEZkanbPEOQeg": {

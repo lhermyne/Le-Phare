@@ -3,9 +3,9 @@
   "edition": 8,
   "period_start": "2026-12-31T19:00:00.000Z",
   "period_end": "2027-01-01T07:00:00.000Z",
-  "generated_at": "2027-01-01T02:31:01.682Z",
-  "coverage": "Publications non couvertes du 01/01 de 03 h 31 à 08 h 00.",
-  "post_count": 210,
+  "generated_at": "2027-01-01T03:01:01.674Z",
+  "coverage": "Publications non couvertes du 01/01 de 04 h 01 à 08 h 00.",
+  "post_count": 212,
   "entries": [
     {
       "number": 1137,
@@ -2306,6 +2306,24 @@
       "articles": []
     },
     {
+      "number": 1154,
+      "aliases": [
+        1154
+      ],
+      "source_count": 1,
+      "story": 1154,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2027-01-01 03:38",
+          "url": "https://x.com/le_Parisien/status/2138827076077842577",
+          "photo": "https://pbs.twimg.com/media/Ha6j4yEXQAAJLC5.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
       "number": 710,
       "aliases": [
         710
@@ -3487,6 +3505,23 @@
           "account": "Gabrielle Cluzel",
           "published_at": "2027-01-01 03:04",
           "url": "https://x.com/gabriellecluzel/status/2138818577444786469",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 18,
+      "aliases": [
+        18
+      ],
+      "source_count": 1,
+      "story": 18,
+      "posts": [
+        {
+          "account": "Florian Philippot",
+          "published_at": "2027-01-01 03:31",
+          "url": "https://x.com/f_philippot/status/2138825384376635704",
           "role": "publication"
         }
       ],
