@@ -3,9 +3,9 @@
   "edition": 8,
   "period_start": "2026-12-31T19:00:00.000Z",
   "period_end": "2027-01-01T07:00:00.000Z",
-  "generated_at": "2027-01-01T06:31:01.677Z",
-  "coverage": "Publications non couvertes du 01/01 de 07 h 31 à 08 h 00.",
-  "post_count": 261,
+  "generated_at": "2027-01-01T07:01:01.645Z",
+  "coverage": "",
+  "post_count": 276,
   "entries": [
     {
       "number": 836,
@@ -216,107 +216,6 @@
       "articles": []
     },
     {
-      "number": 742,
-      "aliases": [
-        742
-      ],
-      "source_count": 3,
-      "story": 742,
-      "posts": [
-        {
-          "account": "Le JDD",
-          "published_at": "2026-12-31 20:35",
-          "url": "https://x.com/leJDD/status/2138720773510676555",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.lejdd.fr/politique/nouvel-an-2027-emmanuel-macron-adresse-ses-derniers-voeux-a-la-nation-192561",
-          "media": "lejdd.fr",
-          "title": "",
-          "description": "",
-          "published_at": null
-        }
-      ]
-    },
-    {
-      "number": 743,
-      "aliases": [
-        743,
-        774
-      ],
-      "source_count": 3,
-      "story": 742,
-      "posts": [
-        {
-          "account": "Le Point",
-          "published_at": "2026-12-31 20:36",
-          "url": "https://x.com/LePoint/status/2138721057553162585",
-          "role": "publication"
-        },
-        {
-          "account": "Le Point",
-          "published_at": "2026-12-31 21:17",
-          "url": "https://x.com/LePoint/status/2138731339239375278",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
-      "number": 745,
-      "aliases": [
-        745,
-        750
-      ],
-      "source_count": 3,
-      "story": 742,
-      "posts": [
-        {
-          "account": "Le Parisien | politique",
-          "published_at": "2026-12-31 20:37",
-          "url": "https://x.com/leparisien_pol/status/2138721193590984991",
-          "photo": "https://pbs.twimg.com/media/Ha5DliJWUAAQbOr.jpg",
-          "role": "publication"
-        },
-        {
-          "account": "Le Parisien",
-          "published_at": "2026-12-31 20:41",
-          "url": "https://x.com/le_Parisien/status/2138722159136788645",
-          "photo": "https://pbs.twimg.com/media/Ha5EdviXwAEC4bs.jpg",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.leparisien.fr/politique/bilan-perspectives-presidentielle-2027-ce-quil-faut-retenir-des-derniers-voeux-demmanuel-macron-a-lelysee-31-12-2026-4NOVXSY7QBAUPCCRU7RPE6OYM4.php",
-          "media": "leparisien.fr",
-          "title": "Bilan, perspectives, présidentielle 2027… Ce qu’il faut retenir des derniers vœux d’Emmanuel Macron à l’Élysée",
-          "description": "Le chef de l’État quittera, au mois de mai, ses fonctions de président de la République.",
-          "published_at": "2026-12-31T20:33:29+01:00"
-        }
-      ]
-    },
-    {
-      "number": 791,
-      "aliases": [
-        791
-      ],
-      "source_count": 3,
-      "story": 742,
-      "posts": [
-        {
-          "account": "Le Point",
-          "published_at": "2026-12-31 21:44",
-          "url": "https://x.com/LePoint/status/2138738120040280550",
-          "photo": "https://pbs.twimg.com/media/Ha5S-x5WcAAGFq5.jpg",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
       "number": 717,
       "aliases": [
         717,
@@ -375,6 +274,151 @@
           "account": "Le Figaro",
           "published_at": "2026-12-31 22:00",
           "url": "https://x.com/Le_Figaro/status/2138742136270889224",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 742,
+      "aliases": [
+        742
+      ],
+      "source_count": 2,
+      "story": 742,
+      "posts": [
+        {
+          "account": "Le JDD",
+          "published_at": "2026-12-31 20:35",
+          "url": "https://x.com/leJDD/status/2138720773510676555",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.lejdd.fr/politique/nouvel-an-2027-emmanuel-macron-adresse-ses-derniers-voeux-a-la-nation-192561",
+          "media": "lejdd.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 743,
+      "aliases": [
+        743,
+        774
+      ],
+      "source_count": 2,
+      "story": 742,
+      "posts": [
+        {
+          "account": "Le Point",
+          "published_at": "2026-12-31 20:36",
+          "url": "https://x.com/LePoint/status/2138721057553162585",
+          "role": "publication"
+        },
+        {
+          "account": "Le Point",
+          "published_at": "2026-12-31 21:17",
+          "url": "https://x.com/LePoint/status/2138731339239375278",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 791,
+      "aliases": [
+        791
+      ],
+      "source_count": 2,
+      "story": 742,
+      "posts": [
+        {
+          "account": "Le Point",
+          "published_at": "2026-12-31 21:44",
+          "url": "https://x.com/LePoint/status/2138738120040280550",
+          "photo": "https://pbs.twimg.com/media/Ha5S-x5WcAAGFq5.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 745,
+      "aliases": [
+        745,
+        750
+      ],
+      "source_count": 2,
+      "story": 745,
+      "posts": [
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2026-12-31 20:37",
+          "url": "https://x.com/leparisien_pol/status/2138721193590984991",
+          "photo": "https://pbs.twimg.com/media/Ha5DliJWUAAQbOr.jpg",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-31 20:41",
+          "url": "https://x.com/le_Parisien/status/2138722159136788645",
+          "photo": "https://pbs.twimg.com/media/Ha5EdviXwAEC4bs.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/politique/bilan-perspectives-presidentielle-2027-ce-quil-faut-retenir-des-derniers-voeux-demmanuel-macron-a-lelysee-31-12-2026-4NOVXSY7QBAUPCCRU7RPE6OYM4.php",
+          "media": "leparisien.fr",
+          "title": "Bilan, perspectives, présidentielle 2027… Ce qu’il faut retenir des derniers vœux d’Emmanuel Macron à l’Élysée",
+          "description": "Le chef de l’État quittera, au mois de mai, ses fonctions de président de la République.",
+          "published_at": "2026-12-31T20:33:29+01:00"
+        }
+      ]
+    },
+    {
+      "number": 749,
+      "aliases": [
+        749
+      ],
+      "source_count": 2,
+      "story": 745,
+      "posts": [
+        {
+          "account": "LCP",
+          "published_at": "2026-12-31 20:40",
+          "url": "https://x.com/LCP/status/2138722089595236732",
+          "photo": "https://pbs.twimg.com/media/Ha5EZ6GXAAE6oeu.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://lcp.fr/actualites/le-vote-est-un-acte-de-resistance-pour-ses-derniers-voeux-emmanuel-macron-defend-son",
+          "media": "LCP - Assemblée Nationale",
+          "title": "\"Le vote est un acte de résistance\": pour ses derniers vœux, Emmanuel Macron défend son bilan et appelle à l'unité face à 2027 | LCP - Assemblée nationale",
+          "description": "Emmanuel Macron a adressé ce jeudi ses derniers vœux aux Français après deux mandats comme président de la République. Après avoir dressé le bilan de ses dix années à l'Elysée, reconnaissant certains échecs, le chef de l'État a formulé des voeux pour 2027, dont un appel à l'unité, notamment face…",
+          "published_at": "2026-12-31T20:34:53+01:00"
+        }
+      ]
+    },
+    {
+      "number": 28,
+      "aliases": [
+        28
+      ],
+      "source_count": 2,
+      "story": 745,
+      "posts": [
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2027-01-01 06:10",
+          "url": "https://x.com/leparisien_pol/status/2138865334941778101",
+          "photo": "https://pbs.twimg.com/media/Ha7GruuXsAA9jOG.jpg",
           "role": "publication"
         }
       ],
@@ -505,6 +549,48 @@
           "account": "CNEWS",
           "published_at": "2027-01-01 00:50",
           "url": "https://x.com/CNEWS/status/2138784813410582851",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1162,
+      "aliases": [
+        1162
+      ],
+      "source_count": 2,
+      "story": 1162,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2027-01-01 06:52",
+          "url": "https://x.com/Europe1/status/2138875879098929426",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/societe/en-direct-tempete-eric-appel-a-la-vigilance-pour-le-jour-de-lan-1266976",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 884,
+      "aliases": [
+        884
+      ],
+      "source_count": 2,
+      "story": 1162,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2027-01-01 07:55",
+          "url": "https://x.com/le_Parisien/status/2138891785757770045",
           "role": "publication"
         }
       ],
@@ -1334,32 +1420,6 @@
           "published_at": null
         }
       ]
-    },
-    {
-      "number": 794,
-      "aliases": [
-        794,
-        795
-      ],
-      "source_count": 1,
-      "story": 794,
-      "posts": [
-        {
-          "account": "Le Parisien | politique",
-          "published_at": "2026-12-31 21:52",
-          "url": "https://x.com/leparisien_pol/status/2138740208430612840",
-          "photo": "https://pbs.twimg.com/media/Ha5U4fwWYAA-AvE.jpg",
-          "role": "publication"
-        },
-        {
-          "account": "Le Parisien",
-          "published_at": "2026-12-31 21:55",
-          "url": "https://x.com/le_Parisien/status/2138740747465572656",
-          "photo": "https://pbs.twimg.com/media/Ha5VXxJWQAAjN6c.jpg",
-          "role": "publication"
-        }
-      ],
-      "articles": []
     },
     {
       "number": 798,
@@ -2502,24 +2562,6 @@
       "articles": []
     },
     {
-      "number": 28,
-      "aliases": [
-        28
-      ],
-      "source_count": 1,
-      "story": 28,
-      "posts": [
-        {
-          "account": "Le Parisien | politique",
-          "published_at": "2027-01-01 06:10",
-          "url": "https://x.com/leparisien_pol/status/2138865334941778101",
-          "photo": "https://pbs.twimg.com/media/Ha7GruuXsAA9jOG.jpg",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
       "number": 29,
       "aliases": [
         29
@@ -2697,31 +2739,6 @@
         }
       ],
       "articles": []
-    },
-    {
-      "number": 1162,
-      "aliases": [
-        1162
-      ],
-      "source_count": 1,
-      "story": 1162,
-      "posts": [
-        {
-          "account": "Europe 1",
-          "published_at": "2027-01-01 06:52",
-          "url": "https://x.com/Europe1/status/2138875879098929426",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.europe1.fr/societe/en-direct-tempete-eric-appel-a-la-vigilance-pour-le-jour-de-lan-1266976",
-          "media": "europe1.fr",
-          "title": "",
-          "description": "",
-          "published_at": null
-        }
-      ]
     },
     {
       "number": 1163,
@@ -3120,6 +3137,254 @@
       "articles": []
     },
     {
+      "number": 48,
+      "aliases": [
+        48
+      ],
+      "source_count": 1,
+      "story": 48,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2027-01-01 07:31",
+          "url": "https://x.com/CNEWS/status/2138885724141166887",
+          "photo": "https://pbs.twimg.com/media/Ha7ZN_pW4AAEMZb.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.cnews.fr/france/2026-01-06/jai-vu-des-scenes-quaucun-etre-humain-ne-devrait-jamais-voir-le-temoignage",
+          "media": "CNEWS",
+          "title": "Crans-Montana, un an après : «J’ai vu des scènes qu’aucun être humain ne devrait jamais voir», confiait Gianni, 19 ans, intervenu lors de l’incendie",
+          "description": "Il y a un an jour pour jour le monde était horrifié par le terrible incendie de Crans-Montana, où 41 personnes ont perdu la vie.",
+          "published_at": "2027-01-01T06:16:26+01:00"
+        }
+      ]
+    },
+    {
+      "number": 50,
+      "aliases": [
+        50
+      ],
+      "source_count": 1,
+      "story": 50,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2027-01-01 07:36",
+          "url": "https://x.com/CNEWS/status/2138886982293958863",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 51,
+      "aliases": [
+        51
+      ],
+      "source_count": 1,
+      "story": 51,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2027-01-01 07:41",
+          "url": "https://x.com/CNEWS/status/2138888220217589828",
+          "photo": "https://pbs.twimg.com/media/Ha7bfTGWgAA4DPJ.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.cnews.fr/sport/2027-01-01/tokyo-punch-decouvert-la-nouvelle-salle-du-champion-du-monde-de-kickboxing-cyril",
+          "media": "cnews.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 52,
+      "aliases": [
+        52
+      ],
+      "source_count": 1,
+      "story": 52,
+      "posts": [
+        {
+          "account": "Sud Radio",
+          "published_at": "2027-01-01 07:41",
+          "url": "https://x.com/SudRadio/status/2138888324022718872",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 84,
+      "aliases": [
+        84
+      ],
+      "source_count": 1,
+      "story": 84,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2027-01-01 07:43",
+          "url": "https://x.com/CNEWS/status/2138888757478654389",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 879,
+      "aliases": [
+        879
+      ],
+      "source_count": 1,
+      "story": 879,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2027-01-01 07:46",
+          "url": "https://x.com/le_Parisien/status/2138889497773318523",
+          "photo": "https://pbs.twimg.com/media/Ha7cqTKWkAAnaHG.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 880,
+      "aliases": [
+        880
+      ],
+      "source_count": 1,
+      "story": 880,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2027-01-01 07:48",
+          "url": "https://x.com/Europe1/status/2138889973793263809",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/societe/il-faut-rever-sur-les-champs-elysees-les-francais-se-souhaitent-la-bonne-annee-1267015",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 881,
+      "aliases": [
+        881
+      ],
+      "source_count": 1,
+      "story": 881,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2027-01-01 07:50",
+          "url": "https://x.com/CNEWS/status/2138890547079020655",
+          "photo": "https://pbs.twimg.com/media/Ha7dmpfWcAE92uW.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.cnews.fr/videos/france/2027-01-01/crans-montana-un-apres-comment-les-grands-brules-ont-ils-ete-pris-en",
+          "media": "cnews.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 794,
+      "aliases": [
+        794,
+        795,
+        882
+      ],
+      "source_count": 1,
+      "story": 794,
+      "posts": [
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2026-12-31 21:52",
+          "url": "https://x.com/leparisien_pol/status/2138740208430612840",
+          "photo": "https://pbs.twimg.com/media/Ha5U4fwWYAA-AvE.jpg",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-31 21:55",
+          "url": "https://x.com/le_Parisien/status/2138740747465572656",
+          "photo": "https://pbs.twimg.com/media/Ha5VXxJWQAAjN6c.jpg",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2027-01-01 07:51",
+          "url": "https://x.com/leparisien_pol/status/2138890783289991381",
+          "photo": "https://pbs.twimg.com/media/Ha7d1AhXEAA8mNr.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 886,
+      "aliases": [
+        886
+      ],
+      "source_count": 1,
+      "story": 886,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2027-01-01 07:57",
+          "url": "https://x.com/CNEWS/status/2138892466249953291",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 887,
+      "aliases": [
+        887
+      ],
+      "source_count": 1,
+      "story": 887,
+      "posts": [
+        {
+          "account": "Sud Radio",
+          "published_at": "2027-01-01 07:58",
+          "url": "https://x.com/SudRadio/status/2138892519257829789",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.sudradio.fr/societe/sites-suspendus-donnees-volees-les-services-publics-sous-une-vague-de-cyberattaques",
+          "media": "Sud Radio",
+          "title": "Cyberattaques : le gouvernement suspend impots.gouv",
+          "description": "Après une vague de cyberattaques contre les services publics, l’État suspend impots.gouv et des sites du ministère de l’Intérieur.",
+          "published_at": "2026-12-31T22:10:09+00:00"
+        }
+      ]
+    },
+    {
       "number": 710,
       "aliases": [
         710
@@ -3423,32 +3688,6 @@
         }
       ],
       "articles": []
-    },
-    {
-      "number": 749,
-      "aliases": [
-        749
-      ],
-      "source_count": 1,
-      "story": 749,
-      "posts": [
-        {
-          "account": "LCP",
-          "published_at": "2026-12-31 20:40",
-          "url": "https://x.com/LCP/status/2138722089595236732",
-          "photo": "https://pbs.twimg.com/media/Ha5EZ6GXAAE6oeu.jpg",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://lcp.fr/actualites/le-vote-est-un-acte-de-resistance-pour-ses-derniers-voeux-emmanuel-macron-defend-son",
-          "media": "LCP - Assemblée Nationale",
-          "title": "\"Le vote est un acte de résistance\": pour ses derniers vœux, Emmanuel Macron défend son bilan et appelle à l'unité face à 2027 | LCP - Assemblée nationale",
-          "description": "Emmanuel Macron a adressé ce jeudi ses derniers vœux aux Français après deux mandats comme président de la République. Après avoir dressé le bilan de ses dix années à l'Elysée, reconnaissant certains échecs, le chef de l'État a formulé des voeux pour 2027, dont un appel à l'unité, notamment face…",
-          "published_at": "2026-12-31T20:34:53+01:00"
-        }
-      ]
     },
     {
       "number": 751,
@@ -4466,6 +4705,83 @@
         }
       ],
       "articles": []
+    },
+    {
+      "number": 49,
+      "aliases": [
+        49
+      ],
+      "source_count": 1,
+      "story": 49,
+      "posts": [
+        {
+          "account": "Ministère de l'Intérieur",
+          "published_at": "2027-01-01 07:35",
+          "url": "https://x.com/Interieur_Gouv/status/2138886741763207484",
+          "photo": "https://pbs.twimg.com/media/Ha7E_sUWMAAxvIS.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://vigilance.meteofrance.fr/fr",
+          "media": "vigilance.meteofrance.fr",
+          "title": "VIGILANCE METEO FRANCE | Carte de vigilance météorologique sur la France",
+          "description": "Consultez la carte de Vigilance de Météo-France : Information sur les risques météorologiques de la journée en cours.",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 883,
+      "aliases": [
+        883
+      ],
+      "source_count": 1,
+      "story": 883,
+      "posts": [
+        {
+          "account": "Médias-Presse-Info",
+          "published_at": "2027-01-01 07:55",
+          "url": "https://x.com/InfoMdia/status/2138891744917737530",
+          "photo": "https://pbs.twimg.com/media/Ha7etRLWEAEx8L3.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.medias-presse.info/refutation-de-certaines-propositions-de-mgr-athanasius-schneider-concernant-le-nouveau-rite-de-lordination-episcopale-et-les-doutes-sur-la-validite-que-celui-ci-souleve/256035/",
+          "media": "medias-presse.info",
+          "title": "Réfutation de certaines propositions de Mgr Athanasius Schneider concernant le nouveau rite de l’Ordination épiscopale et les doutes sur la validité que celui-ci soulève, par Mgr Carlo Maria Viganò, archevêque.",
+          "description": "Réfutation des propositions de Mgr Athanasius Schneider concernant la validité du nouveau rite de l'Ordination épiscopale de Paul VI de 1968.",
+          "published_at": "2027-01-01T06:49:26+00:00"
+        }
+      ]
+    },
+    {
+      "number": 885,
+      "aliases": [
+        885
+      ],
+      "source_count": 1,
+      "story": 885,
+      "posts": [
+        {
+          "account": "Étienne Chouard",
+          "published_at": "2027-01-01 07:56",
+          "url": "https://x.com/Etienne_Chouard/status/2138892016377356411",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://biblio.chouard.org/t/plan/institutions/comprendre-la-constitution/qu-est-ce-que-la-constitution/bonne-constitution/processus-constituant-necessairement-populaire-et-permanent",
+          "media": "biblio.chouard.org",
+          "title": "Processus constituant",
+          "description": "",
+          "published_at": null
+        }
+      ]
     }
   ]
 }
