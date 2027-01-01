@@ -3,9 +3,9 @@
   "edition": 8,
   "period_start": "2026-12-31T19:00:00.000Z",
   "period_end": "2027-01-01T07:00:00.000Z",
-  "generated_at": "2027-01-01T00:31:01.724Z",
-  "coverage": "Publications non couvertes du 01/01 de 01 h 31 à 08 h 00.",
-  "post_count": 184,
+  "generated_at": "2027-01-01T01:01:01.686Z",
+  "coverage": "Publications non couvertes du 01/01 de 02 h 01 à 08 h 00.",
+  "post_count": 192,
   "entries": [
     {
       "number": 1137,
@@ -1932,6 +1932,116 @@
       "articles": []
     },
     {
+      "number": 5,
+      "aliases": [
+        5
+      ],
+      "source_count": 1,
+      "story": 5,
+      "posts": [
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2027-01-01 01:35",
+          "url": "https://x.com/leparisien_pol/status/2138796338640760860",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 7,
+      "aliases": [
+        7
+      ],
+      "source_count": 1,
+      "story": 7,
+      "posts": [
+        {
+          "account": "Marc Vanguard",
+          "published_at": "2027-01-01 01:42",
+          "url": "https://x.com/marc_vanguard/status/2138797979301495026",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 8,
+      "aliases": [
+        8
+      ],
+      "source_count": 1,
+      "story": 8,
+      "posts": [
+        {
+          "account": "Frontières",
+          "published_at": "2027-01-01 01:43",
+          "url": "https://x.com/Frontieresmedia/status/2138798167537721825",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1141,
+      "aliases": [
+        1141
+      ],
+      "source_count": 1,
+      "story": 1141,
+      "posts": [
+        {
+          "account": "Fdesouche.com",
+          "published_at": "2027-01-01 01:51",
+          "url": "https://x.com/F_Desouche/status/2138800212420305390",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1142,
+      "aliases": [
+        1142
+      ],
+      "source_count": 1,
+      "story": 1142,
+      "posts": [
+        {
+          "account": "Fdesouche.com",
+          "published_at": "2027-01-01 01:58",
+          "url": "https://x.com/F_Desouche/status/2138801934345588941",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.fdesouche.com/2027/01/01/berlin-allemagne-reveillon-environ-200-interpellations-avant-minuit-tirs-artifice-neukolln/",
+          "media": "Fdesouche",
+          "title": "Berlin (Allemagne) – Réveillon : environ 200 interpellations avant minuit selon la police. À Neukölln, huit hommes interpellés après des tirs d’artifice visant des fêtards et des policiers",
+          "description": "La police berlinoise avait procédé à environ 200 interpellations dans l’ensemble de la capitale allemande avant minuit, selon un bilan provisoire communiqué par un porte-parole et rapporté à 23 h…",
+          "published_at": "2026-12-31T23:23:25+00:00"
+        }
+      ]
+    },
+    {
+      "number": 1143,
+      "aliases": [
+        1143
+      ],
+      "source_count": 1,
+      "story": 1143,
+      "posts": [
+        {
+          "account": "Tribune Populaire🌐",
+          "published_at": "2027-01-01 01:59",
+          "url": "https://x.com/TribunePop23/status/2138802288361947267",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
       "number": 710,
       "aliases": [
         710
@@ -3001,6 +3111,49 @@
           "account": "French Report",
           "published_at": "2027-01-01 01:19",
           "url": "https://x.com/french_report78/status/2138792297399832833",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 4,
+      "aliases": [
+        4
+      ],
+      "source_count": 1,
+      "story": 4,
+      "posts": [
+        {
+          "account": "Médias-Presse-Info",
+          "published_at": "2027-01-01 01:35",
+          "url": "https://x.com/InfoMdia/status/2138796108373532969",
+          "photo": "https://pbs.twimg.com/media/Ha6HuhPXkAAePzJ.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.medias-presse.info/vendredi-1er-janvier-octave-de-la-nativite-et-fete-de-la-circoncision-de-notre-seigneur-jesus-christ/254841/",
+          "media": "medias-presse.info",
+          "title": "Vendredi 1er janvier - Octave de la Nativité et fête de la Circoncision de Notre Seigneur Jésus-Christ.",
+          "description": "Découvrez le sens de la fête de la Circoncision et de l'Octave de la Nativité célébrées le 1er janvier. Liturgie, traditions et indulgences.",
+          "published_at": "2027-01-01T00:30:21+00:00"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "aliases": [
+        6
+      ],
+      "source_count": 1,
+      "story": 6,
+      "posts": [
+        {
+          "account": "French Report",
+          "published_at": "2027-01-01 01:42",
+          "url": "https://x.com/french_report78/status/2138797944279335252",
           "role": "publication"
         }
       ],
