@@ -1,14 +1,88 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2027-01-01T02:01:01.719Z",
+  "updated_at": "2027-01-01T02:31:01.682Z",
   "window_hours": 24,
-  "window_start": "2026-12-31T02:01:01.719Z",
+  "window_start": "2026-12-31T02:31:01.682Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": true,
   "possible_gaps": [],
-  "count": 1357,
+  "count": 1361,
   "tweets": [
+    {
+      "number": 1153,
+      "id": "2138820271691768242",
+      "created_at": "2027-01-01T02:11:04.000Z",
+      "author": "TribunePop23",
+      "author_name": "Tribune Populaire🌐",
+      "type": "retweet",
+      "photo": "https://pbs.twimg.com/media/Ha5LB_VWwAADGMn.jpg",
+      "original_url": "https://x.com/Poulin2012/status/2138729393224810827",
+      "text": "En conclusion de ses vœux, le présidinde explique que ce n’est qu’un au revoir et que ces 10 ans sont passés aussi vite que les 5 ans en taule de nicolas sarkozy.",
+      "retweeted_author": "Poulin2012",
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/TribunePop23/status/2138820271691768242"
+    },
+    {
+      "number": 1152,
+      "id": "2138820072990818553",
+      "created_at": "2027-01-01T02:10:17.000Z",
+      "author": "f_asselineau",
+      "author_name": "François Asselineau 🇫🇷",
+      "type": "tweet",
+      "photo": "https://pbs.twimg.com/media/Ha6dgzuXAAAMFy1.jpg",
+      "text": "",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "zxx",
+      "url": "https://x.com/f_asselineau/status/2138820072990818553"
+    },
+    {
+      "number": 16,
+      "id": "2138819221760970851",
+      "created_at": "2027-01-01T02:06:54.000Z",
+      "author": "TribunePop23",
+      "author_name": "Tribune Populaire🌐",
+      "type": "retweet",
+      "original_url": "https://x.com/Kamel75/status/2138799131548438548",
+      "text": "Chers Amis, \nEn 2026, nous étions au bord du gouffre ! \nEn 2027, nous ferons un grand pas en avant ! \nBonne année 😏🥳🤗",
+      "retweeted_author": "Kamel75",
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/TribunePop23/status/2138819221760970851"
+    },
+    {
+      "number": 15,
+      "id": "2138819115028783538",
+      "created_at": "2027-01-01T02:06:29.000Z",
+      "author": "leparisien_pol",
+      "author_name": "Le Parisien | politique",
+      "type": "tweet",
+      "text": "Présidentielle 2027 : « Plus déterminé que jamais », Teddy Riner au défi de (re)trouver une dynamique après son déplacement outre-mer https://l.leparisien.fr/PcDF",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/leparisien_pol/status/2138819115028783538"
+    },
+    {
+      "number": 14,
+      "id": "2138818577444786469",
+      "created_at": "2027-01-01T02:04:20.000Z",
+      "author": "gabriellecluzel",
+      "author_name": "Gabrielle Cluzel",
+      "type": "tweet",
+      "text": "Bonne année, les amis, et que Dieu vous garde !",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/gabriellecluzel/status/2138818577444786469"
+    },
     {
       "number": 1151,
       "id": "2138817074411765936",
@@ -19826,24 +19900,14 @@
       "quoted_text": null,
       "lang": "fr",
       "url": "https://x.com/leparisien_pol/status/2138467593321345246"
-    },
-    {
-      "number": 18,
-      "id": "2138460598677680354",
-      "created_at": "2026-12-31T02:21:52.000Z",
-      "author": "alainpaulweber",
-      "author_name": "Alain Weber",
-      "type": "retweet",
-      "original_url": "https://x.com/GWGoldnadel/status/2138409576995467649",
-      "text": "Les médias publics @franceinfo et @franceinter cachent systématiquement ce genre d’information, préférant reprendre la propagande du Hamas.Tout comme ils cachent la mort des chrétiens assassinés en Afrique. Je décris en détail ce biais idéologique dans \nVérités sur le Mensonge",
-      "retweeted_author": "GWGoldnadel",
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/alainpaulweber/status/2138460598677680354"
     }
   ],
   "links": {
+    "https://l.leparisien.fr/PcDF": {
+      "attempts": 1,
+      "done": false,
+      "article": null
+    },
     "https://reprenonslecontrole.fr": {
       "attempts": 1,
       "done": true,
@@ -19883,7 +19947,7 @@
       }
     },
     "https://l.leparisien.fr/XoaG": {
-      "attempts": 1,
+      "attempts": 2,
       "done": false,
       "article": null
     },
@@ -25051,11 +25115,6 @@
       }
     },
     "https://l.leparisien.fr/gyZ4": {
-      "attempts": 3,
-      "done": true,
-      "article": null
-    },
-    "https://l.leparisien.fr/Ggmw": {
       "attempts": 3,
       "done": true,
       "article": null
