@@ -3,9 +3,9 @@
   "edition": 20,
   "period_start": "2026-12-31T19:00:00.000Z",
   "period_end": "2027-01-01T19:00:00.000Z",
-  "generated_at": "2027-01-01T14:01:01.711Z",
-  "coverage": "Publications non couvertes du 01/01 de 15 h 01 à 20 h 00.",
-  "post_count": 752,
+  "generated_at": "2027-01-01T14:31:01.715Z",
+  "coverage": "Publications non couvertes du 01/01 de 15 h 31 à 20 h 00.",
+  "post_count": 772,
   "entries": [
     {
       "number": 8,
@@ -1877,6 +1877,48 @@
       "articles": []
     },
     {
+      "number": 146,
+      "aliases": [
+        146
+      ],
+      "source_count": 2,
+      "story": 146,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2027-01-01 10:28",
+          "url": "https://x.com/Europe1/status/2138930237874360751",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/economie/les-ventes-de-voitures-neuves-ont-rebondi-de-655-en-2026-selon-les-professionnels-1267087",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 404,
+      "aliases": [
+        404
+      ],
+      "source_count": 2,
+      "story": 146,
+      "posts": [
+        {
+          "account": "Le Point",
+          "published_at": "2027-01-01 15:25",
+          "url": "https://x.com/LePoint/status/2139005144696320206",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
       "number": 172,
       "aliases": [
         172
@@ -2235,6 +2277,30 @@
           "published_at": "2027-01-01 13:37",
           "url": "https://x.com/_LesPatriotes/status/2138977842109071705",
           "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 403,
+      "aliases": [
+        403
+      ],
+      "source_count": 2,
+      "story": 403,
+      "posts": [
+        {
+          "account": "French Report",
+          "published_at": "2027-01-01 15:23",
+          "url": "https://x.com/french_report78/status/2139004559506931905",
+          "photo": "https://pbs.twimg.com/media/Ha9EXmzXUAAf1GO.jpg",
+          "role": "publication"
+        },
+        {
+          "account": "Jon De Lorraine",
+          "published_at": "2027-01-01 15:29",
+          "url": "https://x.com/jon_delorraine/status/2139006096920518826",
+          "role": "relais"
         }
       ],
       "articles": []
@@ -6221,31 +6287,6 @@
       "articles": []
     },
     {
-      "number": 146,
-      "aliases": [
-        146
-      ],
-      "source_count": 1,
-      "story": 146,
-      "posts": [
-        {
-          "account": "Europe 1",
-          "published_at": "2027-01-01 10:28",
-          "url": "https://x.com/Europe1/status/2138930237874360751",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.europe1.fr/economie/les-ventes-de-voitures-neuves-ont-rebondi-de-655-en-2026-selon-les-professionnels-1267087",
-          "media": "europe1.fr",
-          "title": "",
-          "description": "",
-          "published_at": null
-        }
-      ]
-    },
-    {
       "number": 147,
       "aliases": [
         147
@@ -8661,6 +8702,31 @@
       "articles": []
     },
     {
+      "number": 402,
+      "aliases": [
+        402
+      ],
+      "source_count": 1,
+      "story": 984,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2027-01-01 15:21",
+          "url": "https://x.com/Europe1/status/2139003973281398961",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/societe/cyberattaques-des-cibles-vitales-risquent-detre-touchees-a-lavenir-selon-laurent-marechal-expert-en-cybersecurite-1267237",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
       "number": 986,
       "aliases": [
         986
@@ -9850,31 +9916,6 @@
       "articles": []
     },
     {
-      "number": 381,
-      "aliases": [
-        381
-      ],
-      "source_count": 1,
-      "story": 381,
-      "posts": [
-        {
-          "account": "Le Figaro Culture",
-          "published_at": "2027-01-01 14:51",
-          "url": "https://x.com/Figaro_Culture/status/2138996417439949111",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.lefigaro.fr/livres/de-montesquieu-a-houellebecq-les-22-romans-qu-il-faut-imperativement-avoir-lus-avant-d-aller-voter-en-2027-20270101",
-          "media": "Le Figaro",
-          "title": "De Montesquieu à Houellebecq, les 22 romans qu’il faut impérativement avoir lus avant d’aller voter en 2027",
-          "description": "Et si les écrivains sondaient mieux l’âme des Français que les hommes politiques ? C’est la thèse convaincante des Romans nationaux : une vingtaine de plumes y relisent les classiques politiques de notre littérature.",
-          "published_at": "2027-01-01T12:00:00+01:00"
-        }
-      ]
-    },
-    {
       "number": 382,
       "aliases": [
         382
@@ -9956,6 +9997,281 @@
           "published_at": "2027-01-01 15:00",
           "url": "https://x.com/Tocsin_Media/status/2138998693445710254",
           "photo": "https://pbs.twimg.com/media/HaKEx0hWwAAJfRm.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 391,
+      "aliases": [
+        391
+      ],
+      "source_count": 1,
+      "story": 391,
+      "posts": [
+        {
+          "account": "Le Point",
+          "published_at": "2027-01-01 15:04",
+          "url": "https://x.com/LePoint/status/2138999788548784541",
+          "photo": "https://pbs.twimg.com/media/Ha9A9sWXgAAKY0s.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 393,
+      "aliases": [
+        393
+      ],
+      "source_count": 1,
+      "story": 393,
+      "posts": [
+        {
+          "account": "Le Média en 4⃣-4⃣-2⃣",
+          "published_at": "2027-01-01 15:07",
+          "url": "https://x.com/LeMediaEn442/status/2139000498011119820",
+          "photo": "https://pbs.twimg.com/media/Ha9Bm32XwAAQtrf.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://lemediaen442.fr/reveillon-2027-france-violences-voitures-brulees/",
+          "media": "lemediaen442.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 394,
+      "aliases": [
+        394
+      ],
+      "source_count": 1,
+      "story": 394,
+      "posts": [
+        {
+          "account": "Le Point",
+          "published_at": "2027-01-01 15:09",
+          "url": "https://x.com/LePoint/status/2139001100711739449",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 396,
+      "aliases": [
+        396
+      ],
+      "source_count": 1,
+      "story": 396,
+      "posts": [
+        {
+          "account": "Boulevard Voltaire",
+          "published_at": "2027-01-01 15:11",
+          "url": "https://x.com/BVoltaire/status/2139001457407938787",
+          "photo": "https://pbs.twimg.com/media/Ha9CfQYWgAAFXBC.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.bvoltaire.fr/autant-en-emporte-la-france-mais-ou-est-donc-passe-gaspard-proust/",
+          "media": "Boulevard Voltaire",
+          "title": "[AUTANT EN EMPORTE LA FRANCE] Mais où est donc passé Gaspard Proust ? - Boulevard Voltaire",
+          "description": "Il semble que Dieu recrute de nouveau, y compris dans des milieux où il avait plutôt coutume d’être brocardé.",
+          "published_at": "2027-01-01T13:53:59+00:00"
+        }
+      ]
+    },
+    {
+      "number": 397,
+      "aliases": [
+        397
+      ],
+      "source_count": 1,
+      "story": 397,
+      "posts": [
+        {
+          "account": "Valeurs actuelles",
+          "published_at": "2027-01-01 15:12",
+          "url": "https://x.com/Valeurs/status/2139001870610034983",
+          "photo": "https://pbs.twimg.com/media/Ha9C287W0AEdORw.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 398,
+      "aliases": [
+        381,
+        398
+      ],
+      "source_count": 1,
+      "story": 398,
+      "posts": [
+        {
+          "account": "Le Figaro Culture",
+          "published_at": "2027-01-01 14:51",
+          "url": "https://x.com/Figaro_Culture/status/2138996417439949111",
+          "role": "publication"
+        },
+        {
+          "account": "Le Figaro",
+          "published_at": "2027-01-01 15:15",
+          "url": "https://x.com/Le_Figaro/status/2139002454138356020",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.lefigaro.fr/livres/de-montesquieu-a-houellebecq-les-22-romans-qu-il-faut-imperativement-avoir-lus-avant-d-aller-voter-en-2027-20270101",
+          "media": "Le Figaro",
+          "title": "De Montesquieu à Houellebecq, les 22 romans qu’il faut impérativement avoir lus avant d’aller voter en 2027",
+          "description": "Et si les écrivains sondaient mieux l’âme des Français que les hommes politiques ? C’est la thèse convaincante des Romans nationaux : une vingtaine de plumes y relisent les classiques politiques de notre littérature.",
+          "published_at": "2027-01-01T12:00:00+01:00"
+        }
+      ]
+    },
+    {
+      "number": 399,
+      "aliases": [
+        399
+      ],
+      "source_count": 1,
+      "story": 399,
+      "posts": [
+        {
+          "account": "Pierre Sautarel",
+          "published_at": "2027-01-01 15:17",
+          "url": "https://x.com/FrDesouche/status/2139003001868288165",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 400,
+      "aliases": [
+        400
+      ],
+      "source_count": 1,
+      "story": 400,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2027-01-01 15:18",
+          "url": "https://x.com/CNEWS/status/2139003360825000306",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 401,
+      "aliases": [
+        401
+      ],
+      "source_count": 1,
+      "story": 401,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2027-01-01 15:19",
+          "url": "https://x.com/CNEWS/status/2139003671119569022",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 405,
+      "aliases": [
+        405
+      ],
+      "source_count": 1,
+      "story": 405,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2027-01-01 15:26",
+          "url": "https://x.com/Europe1/status/2139005234517012903",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/police-justice/info-europe-1-yvelines-une-maison-louee-pour-le-nouvel-an-saccagee-par-une-centaine-de-personnes-1267258",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 406,
+      "aliases": [
+        406
+      ],
+      "source_count": 1,
+      "story": 406,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2027-01-01 15:27",
+          "url": "https://x.com/CNEWS/status/2139005613870870724",
+          "photo": "https://pbs.twimg.com/media/Ha9GQg7XQAAclAY.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.cnews.fr/france/2027-01-01/ces-six-communes-changent-de-nom-des-ce-1er-janvier-et-il-ne-faudra-pas-se",
+          "media": "CNEWS",
+          "title": "Ces six communes changent de nom dès ce 1er janvier et il ne faudra pas se tromper dans vos adresses",
+          "description": "A compter de ce vendredi 1er janvier, six communes changent officiellement de nom, et ce à la suite d’un décret publié au Journal officiel ce jeudi 10 décembre. Ce",
+          "published_at": "2027-01-01T15:11:01+01:00"
+        }
+      ]
+    },
+    {
+      "number": 407,
+      "aliases": [
+        407
+      ],
+      "source_count": 1,
+      "story": 407,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2027-01-01 15:28",
+          "url": "https://x.com/le_Parisien/status/2139005915495825815",
+          "photo": "https://pbs.twimg.com/media/Ha9GijlW0AAWpl2.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 409,
+      "aliases": [
+        409
+      ],
+      "source_count": 1,
+      "story": 409,
+      "posts": [
+        {
+          "account": "Le Figaro",
+          "published_at": "2027-01-01 15:30",
+          "url": "https://x.com/Le_Figaro/status/2139006366027260206",
+          "photo": "https://pbs.twimg.com/media/Ha9G8wJWsAApu30.jpg",
           "role": "publication"
         }
       ],
@@ -13137,6 +13453,58 @@
           "published_at": "2027-01-01 15:00",
           "url": "https://x.com/afpfr/status/2138998716589650085",
           "photo": "https://pbs.twimg.com/media/Ha8__24W8AAMtQA.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 390,
+      "aliases": [
+        390
+      ],
+      "source_count": 1,
+      "story": 390,
+      "posts": [
+        {
+          "account": "François Asselineau 🇫🇷",
+          "published_at": "2027-01-01 15:01",
+          "url": "https://x.com/f_asselineau/status/2138999135835509153",
+          "photo": "https://pbs.twimg.com/media/Ha9AYDvXcAAnNwe.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 395,
+      "aliases": [
+        395
+      ],
+      "source_count": 1,
+      "story": 395,
+      "posts": [
+        {
+          "account": "Ni Oubli Ni Pardon",
+          "published_at": "2027-01-01 15:10",
+          "url": "https://x.com/NiONiPardon/status/2139001319226528223",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 408,
+      "aliases": [
+        408
+      ],
+      "source_count": 1,
+      "story": 408,
+      "posts": [
+        {
+          "account": "Jon De Lorraine",
+          "published_at": "2027-01-01 15:29",
+          "url": "https://x.com/jon_delorraine/status/2139006096920518826",
           "role": "publication"
         }
       ],
