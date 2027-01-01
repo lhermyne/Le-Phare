@@ -3,9 +3,9 @@
   "edition": 8,
   "period_start": "2027-01-01T19:00:00.000Z",
   "period_end": "2027-01-02T07:00:00.000Z",
-  "generated_at": "2027-01-01T22:01:01.667Z",
-  "coverage": "Publications non couvertes du 01/01 de 23 h 01 à 02/01 à 08 h 00.",
-  "post_count": 74,
+  "generated_at": "2027-01-01T22:12:15.821Z",
+  "coverage": "Publications non couvertes du 01/01 de 23 h 12 à 02/01 à 08 h 00.",
+  "post_count": 80,
   "entries": [
     {
       "number": 674,
@@ -1007,7 +1007,15 @@
           "role": "publication"
         }
       ],
-      "articles": []
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/faits-divers/on-ne-le-voit-plus-a-crans-montana-linsaisissable-monsieur-feraud-a-la-fois-maire-de-la-ville-et-prevenu-01-01-2027-NOOCUBQHQBFZJFVN4SR3I5XRIY.php",
+          "media": "leparisien.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
     },
     {
       "number": 739,
@@ -1022,6 +1030,12 @@
           "published_at": "2027-01-01 22:37",
           "url": "https://x.com/TribunePop23/status/2139113736052810097",
           "role": "publication"
+        },
+        {
+          "account": "Tribune Populaire🌐",
+          "published_at": "2027-01-01 23:08",
+          "url": "https://x.com/TribunePop23/status/2139121592156450928",
+          "role": "relais"
         }
       ],
       "articles": []
@@ -1059,7 +1073,15 @@
           "role": "publication"
         }
       ],
-      "articles": []
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/politique/lhistoire-jugera-severement-des-critiques-et-peu-de-soutien-les-reactions-apres-les-voeux-demmanuel-macron-31-12-2026-XAU3AXK2IVC3LL7NVVLFMJDG54.php",
+          "media": "leparisien.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
     },
     {
       "number": 744,
@@ -1095,6 +1117,92 @@
         }
       ],
       "articles": []
+    },
+    {
+      "number": 747,
+      "aliases": [
+        747
+      ],
+      "source_count": 1,
+      "story": 747,
+      "posts": [
+        {
+          "account": "Alain Weber",
+          "published_at": "2027-01-01 23:05",
+          "url": "https://x.com/alainpaulweber/status/2139120766251610428",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 749,
+      "aliases": [
+        749
+      ],
+      "source_count": 1,
+      "story": 749,
+      "posts": [
+        {
+          "account": "Tribune Populaire🌐",
+          "published_at": "2027-01-01 23:08",
+          "url": "https://x.com/TribunePop23/status/2139121592156450928",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 746,
+      "aliases": [
+        746,
+        750
+      ],
+      "source_count": 1,
+      "story": 746,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2027-01-01 23:04",
+          "url": "https://x.com/le_Parisien/status/2139120505794023811",
+          "photo": "https://pbs.twimg.com/media/Ha-uwnxWcAA-jp7.jpg",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2027-01-01 23:09",
+          "url": "https://x.com/leparisien_pol/status/2139121821182050351",
+          "photo": "https://pbs.twimg.com/media/Ha-v9CmXkAAo6Sn.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 751,
+      "aliases": [
+        751
+      ],
+      "source_count": 1,
+      "story": 751,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2027-01-01 23:11",
+          "url": "https://x.com/CNEWS/status/2139122410322342152",
+          "photo": "https://pbs.twimg.com/media/Ha-we8aWUAAnrmh.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.cnews.fr/france/2027-01-01/cris-allah-akbar-dans-des-eglises-strasbourg-ou-en-sont-les-enquetes-1982308",
+          "media": "CNEWS",
+          "title": "Cris «Allah akbar» dans des églises à Strasbourg : où en sont les enquêtes ?",
+          "description": "Les gardes à vue des deux hommes suspectés d'avoir crié jeudi «Allah akbar» dans des églises de Strasbourg, dont la célèbre cathédrale, ont été levées, a annoncé le",
+          "published_at": "2027-01-01T22:43:00+01:00"
+        }
+      ]
     },
     {
       "number": 675,
@@ -1367,6 +1475,24 @@
           "account": "Jon De Lorraine",
           "published_at": "2027-01-01 22:37",
           "url": "https://x.com/jon_delorraine/status/2139113882828652842",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 748,
+      "aliases": [
+        748
+      ],
+      "source_count": 1,
+      "story": 748,
+      "posts": [
+        {
+          "account": "Jean-Yves Le Gallou",
+          "published_at": "2027-01-01 23:06",
+          "url": "https://x.com/jylgallou/status/2139121110969094232",
+          "photo": "https://pbs.twimg.com/media/Ha8q-q9XMAAQnHA.jpg",
           "role": "publication"
         }
       ],
