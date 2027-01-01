@@ -3,16 +3,16 @@
   "edition": 20,
   "period_start": "2026-12-31T19:00:00.000Z",
   "period_end": "2027-01-01T19:00:00.000Z",
-  "generated_at": "2027-01-01T18:31:01.688Z",
-  "coverage": "Publications non couvertes du 01/01 de 19 h 31 à 20 h 00.",
-  "post_count": 1010,
+  "generated_at": "2027-01-01T19:01:01.674Z",
+  "coverage": "",
+  "post_count": 1034,
   "entries": [
     {
       "number": 8,
       "aliases": [
         8
       ],
-      "source_count": 6,
+      "source_count": 7,
       "story": 8,
       "posts": [
         {
@@ -29,7 +29,7 @@
       "aliases": [
         11
       ],
-      "source_count": 6,
+      "source_count": 7,
       "story": 8,
       "posts": [
         {
@@ -46,7 +46,7 @@
       "aliases": [
         31
       ],
-      "source_count": 6,
+      "source_count": 7,
       "story": 8,
       "posts": [
         {
@@ -72,7 +72,7 @@
         1161,
         987
       ],
-      "source_count": 6,
+      "source_count": 7,
       "story": 8,
       "posts": [
         {
@@ -106,13 +106,57 @@
       ]
     },
     {
+      "number": 78,
+      "aliases": [
+        78
+      ],
+      "source_count": 7,
+      "story": 8,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2027-01-01 08:51",
+          "url": "https://x.com/le_Parisien/status/2138905844591022178",
+          "photo": "https://pbs.twimg.com/media/Ha7rhwYXQAABMM4.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 924,
+      "aliases": [
+        924
+      ],
+      "source_count": 7,
+      "story": 8,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2027-01-01 09:22",
+          "url": "https://x.com/CNEWS/status/2138913662144336056",
+          "photo": "https://pbs.twimg.com/media/Ha7yoNmWkAALlaV.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.cnews.fr/france/2027-01-01/nouvel-2027-une-explosion-lors-dun-feu-de-joie-dans-loise-fait-une-vingtaine-de",
+          "media": "CNEWS",
+          "title": "Nouvel An 2027 : une explosion lors d'un feu de joie dans l'Oise fait une vingtaine de blessés",
+          "description": "À Montataire, dans l’Oise, le réveillon du Nouvel An a été marqué par une violente explosion lors de l’allumage d’un feu de joie. Le bilan provisoire fait état d’une",
+          "published_at": "2027-01-01T07:31:51+01:00"
+        }
+      ]
+    },
+    {
       "number": 200,
       "aliases": [
         144,
         200,
         325
       ],
-      "source_count": 6,
+      "source_count": 7,
       "story": 8,
       "posts": [
         {
@@ -133,6 +177,24 @@
           "account": "CNEWS",
           "published_at": "2027-01-01 13:40",
           "url": "https://x.com/CNEWS/status/2138978719490294071",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 386,
+      "aliases": [
+        386
+      ],
+      "source_count": 7,
+      "story": 8,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2027-01-01 14:58",
+          "url": "https://x.com/le_Parisien/status/2138998319322210566",
+          "photo": "https://pbs.twimg.com/media/Ha8_oYYXEAA1bTo.jpg",
           "role": "publication"
         }
       ],
@@ -672,6 +734,93 @@
           "published_at": "2027-01-01 00:05",
           "url": "https://x.com/Europe1/status/2138773493550350771",
           "photo": "https://pbs.twimg.com/media/Ha5zKD2WUAIDJ7q.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 28,
+      "aliases": [
+        28
+      ],
+      "source_count": 3,
+      "story": 28,
+      "posts": [
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2027-01-01 06:10",
+          "url": "https://x.com/leparisien_pol/status/2138865334941778101",
+          "photo": "https://pbs.twimg.com/media/Ha7GruuXsAA9jOG.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 40,
+      "aliases": [
+        40
+      ],
+      "source_count": 3,
+      "story": 28,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2027-01-01 07:06",
+          "url": "https://x.com/Europe1/status/2138879560355914102",
+          "photo": "https://pbs.twimg.com/media/Ha7TgbRWEAAjHSe.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 127,
+      "aliases": [
+        127
+      ],
+      "source_count": 3,
+      "story": 28,
+      "posts": [
+        {
+          "account": "Sud Radio",
+          "published_at": "2027-01-01 10:13",
+          "url": "https://x.com/SudRadio/status/2138926495884104127",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 138,
+      "aliases": [
+        138
+      ],
+      "source_count": 3,
+      "story": 28,
+      "posts": [
+        {
+          "account": "Sud Radio",
+          "published_at": "2027-01-01 10:18",
+          "url": "https://x.com/SudRadio/status/2138927777122300093",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 148,
+      "aliases": [
+        148
+      ],
+      "source_count": 3,
+      "story": 28,
+      "posts": [
+        {
+          "account": "Sud Radio",
+          "published_at": "2027-01-01 10:31",
+          "url": "https://x.com/SudRadio/status/2138931195136082129",
           "role": "publication"
         }
       ],
@@ -1227,75 +1376,6 @@
       ]
     },
     {
-      "number": 28,
-      "aliases": [
-        28
-      ],
-      "source_count": 2,
-      "story": 28,
-      "posts": [
-        {
-          "account": "Le Parisien | politique",
-          "published_at": "2027-01-01 06:10",
-          "url": "https://x.com/leparisien_pol/status/2138865334941778101",
-          "photo": "https://pbs.twimg.com/media/Ha7GruuXsAA9jOG.jpg",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
-      "number": 127,
-      "aliases": [
-        127
-      ],
-      "source_count": 2,
-      "story": 28,
-      "posts": [
-        {
-          "account": "Sud Radio",
-          "published_at": "2027-01-01 10:13",
-          "url": "https://x.com/SudRadio/status/2138926495884104127",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
-      "number": 138,
-      "aliases": [
-        138
-      ],
-      "source_count": 2,
-      "story": 28,
-      "posts": [
-        {
-          "account": "Sud Radio",
-          "published_at": "2027-01-01 10:18",
-          "url": "https://x.com/SudRadio/status/2138927777122300093",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
-      "number": 148,
-      "aliases": [
-        148
-      ],
-      "source_count": 2,
-      "story": 28,
-      "posts": [
-        {
-          "account": "Sud Radio",
-          "published_at": "2027-01-01 10:31",
-          "url": "https://x.com/SudRadio/status/2138931195136082129",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
       "number": 37,
       "aliases": [
         37
@@ -1493,24 +1573,6 @@
           "account": "Fdesouche.com",
           "published_at": "2027-01-01 08:15",
           "url": "https://x.com/F_Desouche/status/2138896923322876120",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
-      "number": 78,
-      "aliases": [
-        78
-      ],
-      "source_count": 2,
-      "story": 59,
-      "posts": [
-        {
-          "account": "Le Parisien",
-          "published_at": "2027-01-01 08:51",
-          "url": "https://x.com/le_Parisien/status/2138905844591022178",
-          "photo": "https://pbs.twimg.com/media/Ha7rhwYXQAABMM4.jpg",
           "role": "publication"
         }
       ],
@@ -1887,50 +1949,6 @@
           "account": "CNEWS",
           "published_at": "2027-01-01 13:24",
           "url": "https://x.com/CNEWS/status/2138974539417567645",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
-      "number": 924,
-      "aliases": [
-        924
-      ],
-      "source_count": 2,
-      "story": 924,
-      "posts": [
-        {
-          "account": "CNEWS",
-          "published_at": "2027-01-01 09:22",
-          "url": "https://x.com/CNEWS/status/2138913662144336056",
-          "photo": "https://pbs.twimg.com/media/Ha7yoNmWkAALlaV.jpg",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.cnews.fr/france/2027-01-01/nouvel-2027-une-explosion-lors-dun-feu-de-joie-dans-loise-fait-une-vingtaine-de",
-          "media": "CNEWS",
-          "title": "Nouvel An 2027 : une explosion lors d'un feu de joie dans l'Oise fait une vingtaine de blessés",
-          "description": "À Montataire, dans l’Oise, le réveillon du Nouvel An a été marqué par une violente explosion lors de l’allumage d’un feu de joie. Le bilan provisoire fait état d’une",
-          "published_at": "2027-01-01T07:31:51+01:00"
-        }
-      ]
-    },
-    {
-      "number": 386,
-      "aliases": [
-        386
-      ],
-      "source_count": 2,
-      "story": 924,
-      "posts": [
-        {
-          "account": "Le Parisien",
-          "published_at": "2027-01-01 14:58",
-          "url": "https://x.com/le_Parisien/status/2138998319322210566",
-          "photo": "https://pbs.twimg.com/media/Ha8_oYYXEAA1bTo.jpg",
           "role": "publication"
         }
       ],
@@ -2656,6 +2674,42 @@
       "articles": []
     },
     {
+      "number": 660,
+      "aliases": [
+        660
+      ],
+      "source_count": 2,
+      "story": 622,
+      "posts": [
+        {
+          "account": "Occidentis",
+          "published_at": "2027-01-01 19:43",
+          "url": "https://x.com/OccidentisMedia/status/2139070120215597172",
+          "photo": "https://pbs.twimg.com/media/Ha-A76aXIAA8-CB.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 666,
+      "aliases": [
+        666
+      ],
+      "source_count": 2,
+      "story": 622,
+      "posts": [
+        {
+          "account": "Frontières",
+          "published_at": "2027-01-01 19:52",
+          "url": "https://x.com/Frontieresmedia/status/2139072376478613902",
+          "photo": "https://pbs.twimg.com/media/Ha-C_RlXkAADOuH.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
       "number": 609,
       "aliases": [
         609,
@@ -2674,6 +2728,30 @@
           "account": "Boulevard Voltaire",
           "published_at": "2027-01-01 19:07",
           "url": "https://x.com/BVoltaire/status/2139061015740322120",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 238,
+      "aliases": [
+        238,
+        663
+      ],
+      "source_count": 2,
+      "story": 238,
+      "posts": [
+        {
+          "account": "ThinkerView",
+          "published_at": "2027-01-01 12:09",
+          "url": "https://x.com/Thinker_View/status/2138955704698352095",
+          "role": "publication"
+        },
+        {
+          "account": "Tribune Populaire🌐",
+          "published_at": "2027-01-01 19:48",
+          "url": "https://x.com/TribunePop23/status/2139071213028966714",
           "role": "publication"
         }
       ],
@@ -2856,6 +2934,37 @@
           "published_at": "2022-12-07T08:12:09+00:00"
         }
       ]
+    },
+    {
+      "number": 454,
+      "aliases": [
+        454,
+        522,
+        647
+      ],
+      "source_count": 2,
+      "story": 454,
+      "posts": [
+        {
+          "account": "Damien Rieu",
+          "published_at": "2027-01-01 16:25",
+          "url": "https://x.com/DamienRieu/status/2139020262485975444",
+          "role": "publication"
+        },
+        {
+          "account": "Damien Rieu",
+          "published_at": "2027-01-01 17:33",
+          "url": "https://x.com/DamienRieu/status/2139037241234055208",
+          "role": "publication"
+        },
+        {
+          "account": "Thaïs d’Escufon",
+          "published_at": "2027-01-01 19:19",
+          "url": "https://x.com/ThaisEscufon/status/2139064068119953850",
+          "role": "publication"
+        }
+      ],
+      "articles": []
     },
     {
       "number": 711,
@@ -4804,24 +4913,6 @@
           "published_at": null
         }
       ]
-    },
-    {
-      "number": 40,
-      "aliases": [
-        40
-      ],
-      "source_count": 1,
-      "story": 40,
-      "posts": [
-        {
-          "account": "Europe 1",
-          "published_at": "2027-01-01 07:06",
-          "url": "https://x.com/Europe1/status/2138879560355914102",
-          "photo": "https://pbs.twimg.com/media/Ha7TgbRWEAAjHSe.jpg",
-          "role": "publication"
-        }
-      ],
-      "articles": []
     },
     {
       "number": 1166,
@@ -7308,6 +7399,31 @@
       "articles": []
     },
     {
+      "number": 665,
+      "aliases": [
+        665
+      ],
+      "source_count": 1,
+      "story": 179,
+      "posts": [
+        {
+          "account": "Causeur.fr",
+          "published_at": "2027-01-01 19:52",
+          "url": "https://x.com/Causeur/status/2139072168218566998",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.causeur.fr/do-you-speak-free-speech-340126",
+          "media": "Causeur",
+          "title": "Do you speak free speech?",
+          "description": "Il n’y a jamais eu autant de canaux d’expression. Mais celle-ci a rarement été aussi contrôlée. Ses gardiens sont les foules numériques vengeresses, les algorithmes et la police européenne des réseaux. Cette tyrannie 2.0 rend plus pressante la leçon de John Stuart Mill : la liberté d’expression…",
+          "published_at": "2027-01-01T09:58:00+00:00"
+        }
+      ]
+    },
+    {
       "number": 183,
       "aliases": [
         183
@@ -8334,23 +8450,6 @@
           "published_at": "2027-01-01 12:08",
           "url": "https://x.com/LePoint/status/2138955429283565598",
           "photo": "https://pbs.twimg.com/media/Ha8YnzbXwAA5yqn.jpg",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
-      "number": 238,
-      "aliases": [
-        238
-      ],
-      "source_count": 1,
-      "story": 238,
-      "posts": [
-        {
-          "account": "ThinkerView",
-          "published_at": "2027-01-01 12:09",
-          "url": "https://x.com/Thinker_View/status/2138955704698352095",
           "role": "publication"
         }
       ],
@@ -11196,6 +11295,32 @@
       ]
     },
     {
+      "number": 653,
+      "aliases": [
+        653
+      ],
+      "source_count": 1,
+      "story": 449,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2027-01-01 19:38",
+          "url": "https://x.com/CNEWS/status/2139068665781690579",
+          "photo": "https://pbs.twimg.com/media/Ha9_morWMAEFPKj.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.cnews.fr/france/2027-01-01/tempete-eric-trois-blesses-dont-un-grave-dans-la-manche-et-en-gironde-550000",
+          "media": "CNEWS",
+          "title": "🔴 En direct - Tempête Éric : trois blessés, dont un grave, dans la Manche et en Gironde, 550.000 foyers privés d'électricité",
+          "description": "La tempête Éric, avec ses vents violents et ses averses de pluie et de neige abondantes, a commencé à traverser la France ce vendredi, premier jour de l'année 2027",
+          "published_at": "2027-01-01T07:51:54+01:00"
+        }
+      ]
+    },
+    {
       "number": 450,
       "aliases": [
         450
@@ -12835,7 +12960,15 @@
           "role": "publication"
         }
       ],
-      "articles": []
+      "articles": [
+        {
+          "url": "https://www.lepoint.fr/politique/salut-laurent-nunez-le-hacker-0xruby-frappe-dans-le-fief-natal-du-ministre-5K5FDFJPZVCIFDWYQ6BLZNZ4AI/",
+          "media": "lepoint.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
     },
     {
       "number": 602,
@@ -13180,54 +13313,6 @@
       ]
     },
     {
-      "number": 546,
-      "aliases": [
-        546,
-        606,
-        633
-      ],
-      "source_count": 1,
-      "story": 546,
-      "posts": [
-        {
-          "account": "Le Figaro",
-          "published_at": "2027-01-01 18:01",
-          "url": "https://x.com/Le_Figaro/status/2139044238029701532",
-          "photo": "https://pbs.twimg.com/media/Ha9o9cuWMAAsj9d.jpg",
-          "role": "publication"
-        },
-        {
-          "account": "Le Figaro",
-          "published_at": "2027-01-01 18:45",
-          "url": "https://x.com/Le_Figaro/status/2139055301668356125",
-          "photo": "https://pbs.twimg.com/media/Ha9rFuaWAAA-evH.jpg",
-          "role": "publication"
-        },
-        {
-          "account": "Le Figaro",
-          "published_at": "2027-01-01 19:15",
-          "url": "https://x.com/Le_Figaro/status/2139062852162084890",
-          "photo": "https://pbs.twimg.com/media/Ha9sD-lXAAA0ZN6.jpg",
-          "role": "publication"
-        },
-        {
-          "account": "Le Figaro",
-          "published_at": "2027-01-01 18:11",
-          "url": "https://x.com/Le_Figaro/status/2139046993133548000",
-          "role": "relais"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.lefigaro.fr/vox/politique/les-voeux-du-figaro-par-alexis-brezet-apres-le-naufrage-le-sursaut-en-2027-20270101",
-          "media": "Le Figaro",
-          "title": "Les vœux du Figaro, par Alexis Brézet : «Après le naufrage, le sursaut en 2027 ?»",
-          "description": "Pour le directeur des rédactions du Figaro, ce qui se joue lors de l’élection présidentielle, c’est la continuation de notre pays en tant que nation indépendante et souveraine, l’avenir de notre peuple et la sauvegarde de son unité au sein d’une communauté de destin.",
-          "published_at": "2027-01-01T18:00:00+01:00"
-        }
-      ]
-    },
-    {
       "number": 636,
       "aliases": [
         636
@@ -13276,6 +13361,12 @@
           "url": "https://x.com/TribunePop23/status/2139065100551995845",
           "photo": "https://pbs.twimg.com/media/Ha98XouXMAAgZbO.jpg",
           "role": "publication"
+        },
+        {
+          "account": "Tribune Populaire🌐",
+          "published_at": "2027-01-01 19:32",
+          "url": "https://x.com/TribunePop23/status/2139067210932818065",
+          "role": "relais"
         }
       ],
       "articles": []
@@ -13331,6 +13422,242 @@
         }
       ],
       "articles": []
+    },
+    {
+      "number": 648,
+      "aliases": [
+        648
+      ],
+      "source_count": 1,
+      "story": 648,
+      "posts": [
+        {
+          "account": "Tribune Populaire🌐",
+          "published_at": "2027-01-01 19:32",
+          "url": "https://x.com/TribunePop23/status/2139067210932818065",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 649,
+      "aliases": [
+        649
+      ],
+      "source_count": 1,
+      "story": 649,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2027-01-01 19:35",
+          "url": "https://x.com/le_Parisien/status/2139067969497858532",
+          "photo": "https://pbs.twimg.com/media/Ha9--raWcAAEFx8.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 650,
+      "aliases": [
+        650
+      ],
+      "source_count": 1,
+      "story": 650,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2027-01-01 19:37",
+          "url": "https://x.com/Europe1/status/2139068398159925387",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/societe/rer-b-reprise-du-trafic-au-sud-de-paris-a-partir-de-samedi-1267351",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 654,
+      "aliases": [
+        654
+      ],
+      "source_count": 1,
+      "story": 654,
+      "posts": [
+        {
+          "account": "Le Figaro",
+          "published_at": "2027-01-01 19:39",
+          "url": "https://x.com/Le_Figaro/status/2139068891158462962",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 656,
+      "aliases": [
+        656,
+        659
+      ],
+      "source_count": 1,
+      "story": 656,
+      "posts": [
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2027-01-01 19:41",
+          "url": "https://x.com/leparisien_pol/status/2139069473739149560",
+          "photo": "https://pbs.twimg.com/media/Ha-AWDpWYAA_i-g.jpg",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien",
+          "published_at": "2027-01-01 19:43",
+          "url": "https://x.com/le_Parisien/status/2139070025000743407",
+          "photo": "https://pbs.twimg.com/media/Ha-A2JOXcAAvEQ8.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 546,
+      "aliases": [
+        546,
+        606,
+        633,
+        662
+      ],
+      "source_count": 1,
+      "story": 546,
+      "posts": [
+        {
+          "account": "Le Figaro",
+          "published_at": "2027-01-01 18:01",
+          "url": "https://x.com/Le_Figaro/status/2139044238029701532",
+          "photo": "https://pbs.twimg.com/media/Ha9o9cuWMAAsj9d.jpg",
+          "role": "publication"
+        },
+        {
+          "account": "Le Figaro",
+          "published_at": "2027-01-01 18:45",
+          "url": "https://x.com/Le_Figaro/status/2139055301668356125",
+          "photo": "https://pbs.twimg.com/media/Ha9rFuaWAAA-evH.jpg",
+          "role": "publication"
+        },
+        {
+          "account": "Le Figaro",
+          "published_at": "2027-01-01 19:15",
+          "url": "https://x.com/Le_Figaro/status/2139062852162084890",
+          "photo": "https://pbs.twimg.com/media/Ha9sD-lXAAA0ZN6.jpg",
+          "role": "publication"
+        },
+        {
+          "account": "Le Figaro",
+          "published_at": "2027-01-01 19:45",
+          "url": "https://x.com/Le_Figaro/status/2139070401548558846",
+          "photo": "https://pbs.twimg.com/media/Ha9tYu8XsAAVOkD.jpg",
+          "role": "publication"
+        },
+        {
+          "account": "Le Figaro",
+          "published_at": "2027-01-01 18:11",
+          "url": "https://x.com/Le_Figaro/status/2139046993133548000",
+          "role": "relais"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.lefigaro.fr/vox/politique/les-voeux-du-figaro-par-alexis-brezet-apres-le-naufrage-le-sursaut-en-2027-20270101",
+          "media": "Le Figaro",
+          "title": "Les vœux du Figaro, par Alexis Brézet : «Après le naufrage, le sursaut en 2027 ?»",
+          "description": "Pour le directeur des rédactions du Figaro, ce qui se joue lors de l’élection présidentielle, c’est la continuation de notre pays en tant que nation indépendante et souveraine, l’avenir de notre peuple et la sauvegarde de son unité au sein d’une communauté de destin.",
+          "published_at": "2027-01-01T18:00:00+01:00"
+        }
+      ]
+    },
+    {
+      "number": 664,
+      "aliases": [
+        664
+      ],
+      "source_count": 1,
+      "story": 664,
+      "posts": [
+        {
+          "account": "Alain Weber",
+          "published_at": "2027-01-01 19:48",
+          "url": "https://x.com/alainpaulweber/status/2139071386970919369",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 667,
+      "aliases": [
+        667
+      ],
+      "source_count": 1,
+      "story": 667,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2027-01-01 19:53",
+          "url": "https://x.com/CNEWS/status/2139072615327080848",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 669,
+      "aliases": [
+        669
+      ],
+      "source_count": 1,
+      "story": 669,
+      "posts": [
+        {
+          "account": "Valeurs actuelles",
+          "published_at": "2027-01-01 19:55",
+          "url": "https://x.com/Valeurs/status/2139072934643638388",
+          "photo": "https://pbs.twimg.com/media/Ha-DfdaWIAA4xwO.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 671,
+      "aliases": [
+        671
+      ],
+      "source_count": 1,
+      "story": 671,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2027-01-01 19:58",
+          "url": "https://x.com/Europe1/status/2139073687861047669",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/societe/tempete-eric-deux-blesses-dont-un-grave-dans-la-manche-et-un-en-gironde-1267357",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
     },
     {
       "number": 710,
@@ -17067,30 +17394,6 @@
       "articles": []
     },
     {
-      "number": 454,
-      "aliases": [
-        454,
-        522
-      ],
-      "source_count": 1,
-      "story": 454,
-      "posts": [
-        {
-          "account": "Damien Rieu",
-          "published_at": "2027-01-01 16:25",
-          "url": "https://x.com/DamienRieu/status/2139020262485975444",
-          "role": "publication"
-        },
-        {
-          "account": "Damien Rieu",
-          "published_at": "2027-01-01 17:33",
-          "url": "https://x.com/DamienRieu/status/2139037241234055208",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
       "number": 524,
       "aliases": [
         524
@@ -17676,6 +17979,138 @@
           "published_at": "2027-01-01 19:30",
           "url": "https://x.com/Interieur_Gouv/status/2139066832174870769",
           "photo": "https://pbs.twimg.com/media/Ha99Yb6W8AAf7iM.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 651,
+      "aliases": [
+        651
+      ],
+      "source_count": 1,
+      "story": 651,
+      "posts": [
+        {
+          "account": "Le Rempart",
+          "published_at": "2027-01-01 19:37",
+          "url": "https://x.com/rempart_media/status/2139068415784431627",
+          "photo": "https://pbs.twimg.com/media/Ha9_Y4oWMAADBes.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 655,
+      "aliases": [
+        655
+      ],
+      "source_count": 1,
+      "story": 655,
+      "posts": [
+        {
+          "account": "French Report",
+          "published_at": "2027-01-01 19:40",
+          "url": "https://x.com/french_report78/status/2139069161527771352",
+          "photo": "https://pbs.twimg.com/media/Ha9_1HjWkAA8S1H.png",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 657,
+      "aliases": [
+        657
+      ],
+      "source_count": 1,
+      "story": 657,
+      "posts": [
+        {
+          "account": "French Report",
+          "published_at": "2027-01-01 19:42",
+          "url": "https://x.com/french_report78/status/2139069779768152132",
+          "photo": "https://pbs.twimg.com/media/Ha-ATlIWgAASR2M.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 658,
+      "aliases": [
+        658
+      ],
+      "source_count": 1,
+      "story": 658,
+      "posts": [
+        {
+          "account": "Bouli ☃️",
+          "published_at": "2027-01-01 19:42",
+          "url": "https://x.com/bouliboulibouli/status/2139069862349848823",
+          "photo": "https://pbs.twimg.com/media/Ha-Ak9aWcAAjYa_.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 661,
+      "aliases": [
+        661
+      ],
+      "source_count": 1,
+      "story": 661,
+      "posts": [
+        {
+          "account": "Jean-Yves Le Gallou",
+          "published_at": "2027-01-01 19:44",
+          "url": "https://x.com/jylgallou/status/2139070163941228917",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.nature.com/articles/s41467-026-79616-0",
+          "media": "Nature",
+          "title": "Evolution of the Antarctic climate-atmospheric CO2 phasing over the past five glacial terminations - Nature Communications",
+          "description": "Using Antarctic ice core records, this study finds that atmospheric carbon dioxide consistently peaks about 500 years after Antarctic warming at the end of major past climate transitions, known as glacial terminations.",
+          "published_at": "2026-12-21T00:00:00Z"
+        }
+      ]
+    },
+    {
+      "number": 668,
+      "aliases": [
+        668
+      ],
+      "source_count": 1,
+      "story": 668,
+      "posts": [
+        {
+          "account": "French Report",
+          "published_at": "2027-01-01 19:53",
+          "url": "https://x.com/french_report78/status/2139072636403556415",
+          "photo": "https://pbs.twimg.com/media/Ha-DNmvWsAAeeyI.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 670,
+      "aliases": [
+        670
+      ],
+      "source_count": 1,
+      "story": 670,
+      "posts": [
+        {
+          "account": "Ni Oubli Ni Pardon",
+          "published_at": "2027-01-01 19:56",
+          "url": "https://x.com/NiONiPardon/status/2139073283643359317",
           "role": "publication"
         }
       ],
