@@ -3,9 +3,9 @@
   "edition": 8,
   "period_start": "2026-12-31T19:00:00.000Z",
   "period_end": "2027-01-01T07:00:00.000Z",
-  "generated_at": "2027-01-01T04:01:01.654Z",
-  "coverage": "Publications non couvertes du 01/01 de 05 h 01 à 08 h 00.",
-  "post_count": 220,
+  "generated_at": "2027-01-01T04:31:01.613Z",
+  "coverage": "Publications non couvertes du 01/01 de 05 h 31 à 08 h 00.",
+  "post_count": 221,
   "entries": [
     {
       "number": 1137,
@@ -2412,6 +2412,23 @@
           "published_at": "2027-01-01 05:00",
           "url": "https://x.com/SudRadio/status/2138847695238578375",
           "photo": "https://pbs.twimg.com/media/Ha5EtbrW0AAzqy0.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 24,
+      "aliases": [
+        24
+      ],
+      "source_count": 1,
+      "story": 24,
+      "posts": [
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2027-01-01 05:12",
+          "url": "https://x.com/leparisien_pol/status/2138850758330061305",
           "role": "publication"
         }
       ],

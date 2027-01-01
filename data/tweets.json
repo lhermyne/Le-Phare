@@ -1,14 +1,28 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2027-01-01T04:01:01.654Z",
+  "updated_at": "2027-01-01T04:31:01.613Z",
   "window_hours": 24,
-  "window_start": "2026-12-31T04:01:01.654Z",
+  "window_start": "2026-12-31T04:31:01.613Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": true,
   "possible_gaps": [],
-  "count": 1358,
+  "count": 1356,
   "tweets": [
+    {
+      "number": 24,
+      "id": "2138850758330061305",
+      "created_at": "2027-01-01T04:12:13.000Z",
+      "author": "leparisien_pol",
+      "author_name": "Le Parisien | politique",
+      "type": "tweet",
+      "text": "Quiz : avez-vous (vraiment, vraiment) bien suivi l’actualité politique en 2026 ? https://l.leparisien.fr/EJ8p",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/leparisien_pol/status/2138850758330061305"
+    },
     {
       "number": 23,
       "id": "2138847695238578375",
@@ -19805,56 +19819,17 @@
       "quoted_text": null,
       "lang": "fr",
       "url": "https://x.com/leparisien_pol/status/2138493523846660312"
-    },
-    {
-      "number": 1371,
-      "id": "2138491183508619664",
-      "created_at": "2026-12-31T04:23:24.000Z",
-      "author": "le_Parisien",
-      "author_name": "Le Parisien",
-      "type": "tweet",
-      "photo": "https://pbs.twimg.com/media/Ha1yZXEX0AAccl7.jpg",
-      "text": "Avant même le nouveau Congrès, Donald Trump use déjà de son veto, et ce sont les sites sacrés amérindiens qui en font les frais\n➡️ https://l.leparisien.fr/Ggm2",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/le_Parisien/status/2138491183508619664"
-    },
-    {
-      "number": 1370,
-      "id": "2138489417643794609",
-      "created_at": "2026-12-31T04:16:23.000Z",
-      "author": "NiONiPardon",
-      "author_name": "Ni Oubli Ni Pardon",
-      "type": "tweet",
-      "text": "12/2021 Les obligations de vacciner sont des mesures de dernier recours absolu, a souligné Hans Henri P. Kluge, directeur de l’OMS Europe. « Elles ne sont applicables que lorsque toutes les options possibles pour augmenter le taux de vaccination ont été épuisées. Il faut tenir",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/NiONiPardon/status/2138489417643794609"
-    },
-    {
-      "number": 31,
-      "id": "2138486459451523459",
-      "created_at": "2026-12-31T04:04:37.000Z",
-      "author": "leparisien_pol",
-      "author_name": "Le Parisien | politique",
-      "type": "tweet",
-      "photo": "https://pbs.twimg.com/media/Ha1uGFyWkAA1Kld.jpg",
-      "text": "Vers une invasion de Taïwan en 2027 ? Pour le Pentagone, la Chine se prépare militairement à une agression\n➡️ https://l.leparisien.fr/AAd7",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/leparisien_pol/status/2138486459451523459"
     }
   ],
   "links": {
-    "https://l.leparisien.fr/9FwD": {
-      "attempts": 2,
+    "https://l.leparisien.fr/EJ8p": {
+      "attempts": 1,
       "done": false,
+      "article": null
+    },
+    "https://l.leparisien.fr/9FwD": {
+      "attempts": 3,
+      "done": true,
       "article": null
     },
     "https://github.com/anton-shuravin/anticancer-molecules-72": {
@@ -25035,27 +25010,6 @@
       "attempts": 3,
       "done": true,
       "article": null
-    },
-    "https://l.leparisien.fr/h1W3": {
-      "attempts": 3,
-      "done": true,
-      "article": null
-    },
-    "https://l.leparisien.fr/UpOE": {
-      "attempts": 3,
-      "done": true,
-      "article": null
-    },
-    "https://l.leparisien.fr/YiSO": {
-      "attempts": 2,
-      "done": true,
-      "article": {
-        "url": "https://www.leparisien.fr/international/au-soudan-un-cameraman-dal-jazeera-tue-dans-une-attaque-de-drones-la-region-face-au-risque-de-destabilisation-31-12-2026-HIUUQFFKLFAYVHZJAKG2ZNDXUE.php",
-        "media": "leparisien.fr",
-        "title": "Au Soudan, un caméraman d’Al Jazeera tué dans une attaque de drones, la région face au risque de déstabilisation",
-        "description": "Les Forces de soutien rapide (FSR) et l’armée soudanaise sont en guerre depuis avril 2023. Ces derniers jours, des affrontements ont éclaté",
-        "published_at": "2026-12-31T03:30:13+01:00"
-      }
     }
   }
 }
