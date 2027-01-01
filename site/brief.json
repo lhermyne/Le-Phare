@@ -39,6 +39,10 @@
     {
       "ref": "gnl-russe",
       "text": "L’UE interdit les importations de GNL russe sous contrats longs."
+    },
+    {
+      "ref": "presidentielle-cent-jours",
+      "text": "À cent jours du premier tour, les électeurs ont jusqu’au 5 mars pour s’inscrire en mairie."
     }
   ],
   "sections": [
@@ -371,12 +375,56 @@
             {
               "kind": "article",
               "label": "Le JDD",
-              "url": "https://www.lejdd.fr/politique/presidentielle-2027-marine-le-pen-toujours-sans-banque-pour-financer-sa-campagne-192612"
+              "url": "https://www.lejdd.fr/politique/presidentielle-2027-marine-le-pen-toujours-sans-banque-pour-financer-sa-campagne-192612",
+              "photo": "https://static.lejdd.fr/lmnr/f/webp/rcrop/850,566,FFFFFF,forcey,center-middle/img/var/jdd/public/styles/paysage/public/media/image/2027/01/01/11/sipa_01330848_000058.jpg?VersionId=pfxwgoXTAXCINSrPWUhdiGjbhUDuatSJ"
             },
             {
               "kind": "post",
               "label": "Le JDD · 12:41",
               "url": "https://x.com/leJDD/status/2138963706398552427"
+            }
+          ]
+        },
+        {
+          "id": "promotion-legion-honneur",
+          "title": "La promotion du Nouvel An de la Légion d’honneur se fait attendre",
+          "summary": "Le Journal officiel du 1er janvier est paru sans la traditionnelle liste des personnes distinguées à titre civil pour le Nouvel An. La grande chancellerie de la Légion d’honneur annonce un décalage dans la publication de cette promotion. Selon Ouest-France, le gouvernement n’a pas pu soumettre à temps les dossiers des grades les plus élevés au Conseil des ministres de décembre.",
+          "detail": [
+            "Pour les commandeurs, les grands officiers et les grand-croix, cet examen précède la signature du décret par le président de la République, grand maître de l’ordre. La grande chancellerie précise que des décalages se sont déjà produits par le passé. Pour les familles qui attendaient la liste du Nouvel An, aucune nouvelle date précise ne figurait dans l’annonce de ce vendredi."
+          ],
+          "sourceCount": 2,
+          "sources": [
+            {
+              "kind": "article",
+              "label": "europe1.fr",
+              "url": "https://www.europe1.fr/societe/legion-dhonneur-pourquoi-les-recipiendaires-de-la-promotion-du-1er-janvier-devront-patienter-cette-annee-1267282"
+            },
+            {
+              "kind": "article",
+              "label": "Ouest-France",
+              "url": "https://www.ouest-france.fr/politique/institutions/legion-dhonneur/info-ouest-france-legion-dhonneur-pourquoi-cette-annee-la-traditionnelle-promotion-du-1er-janvier-ne-sera-pas-publiee-le-1er-janvier-bcb17b20-0516-11f2-9efb-48a3d252f214"
+            },
+            {
+              "kind": "article",
+              "label": "Grande chancellerie de la Légion d’honneur",
+              "url": "https://www.legiondhonneur.fr/fr/les-decorations/les-dernieres-promotions"
+            },
+            {
+              "kind": "post",
+              "label": "Le Parisien · 11:16",
+              "url": "https://x.com/le_Parisien/status/2138942423032279044",
+              "photo": "https://pbs.twimg.com/media/Ha8MywoXMAAP1o-.jpg"
+            },
+            {
+              "kind": "post",
+              "label": "Le Parisien · 16:50",
+              "url": "https://x.com/le_Parisien/status/2139026554751451575",
+              "photo": "https://pbs.twimg.com/media/Ha9ZT4aXIAAWBks.jpg"
+            },
+            {
+              "kind": "post",
+              "label": "Europe 1 · 17:02",
+              "url": "https://x.com/Europe1/status/2139029391212499434"
             }
           ]
         }
@@ -935,12 +983,114 @@
               "url": "https://x.com/Europe1/status/2139036938996732128"
             }
           ]
+        },
+        {
+          "id": "communes-nom-janvier",
+          "title": "Six communes changent de nom, dont Audierne et Ouistreham",
+          "summary": "Depuis ce vendredi, Audierne s’appelle officiellement Audierne-Esquibien. Dans le Finistère, ce nouveau nom remet sur la carte une commune qui avait rejoint Audierne en 2016. Cinq autres communes françaises changent également de nom en vertu du décret du 8 décembre. Dans le Loiret, Cerdon devient Cerdon-du-Loiret, ce qui permet de la distinguer de la commune de l’Ain qui porte le même nom.",
+          "detail": [
+            "Dans le Calvados, Ouistreham ajoute à son nom celui de sa station balnéaire et devient Ouistreham-Riva-Bella. Fillé devient Fillé-sur-Sarthe. Deux changements plus discrets complètent la liste du Journal officiel : Lamagistère s’écrit désormais La Magistère, en deux mots, et Prémierfait, dans l’Aube, perd son accent pour devenir Premierfait."
+          ],
+          "sourceCount": 1,
+          "sources": [
+            {
+              "kind": "article",
+              "label": "CNEWS",
+              "url": "https://www.cnews.fr/france/2027-01-01/ces-six-communes-changent-de-nom-des-ce-1er-janvier-et-il-ne-faudra-pas-se"
+            },
+            {
+              "kind": "article",
+              "label": "Légifrance",
+              "url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000055227036"
+            },
+            {
+              "kind": "post",
+              "label": "CNEWS · 15:27",
+              "url": "https://x.com/CNEWS/status/2139005613870870724",
+              "photo": "https://pbs.twimg.com/media/Ha9GQg7XQAAclAY.jpg"
+            }
+          ]
+        },
+        {
+          "id": "saclay-ligne-18",
+          "title": "Ligne 18 : les premiers trains attendus entre Massy et le plateau de Saclay",
+          "summary": "Les voyageurs qui rejoignent le plateau de Saclay depuis la gare de Massy-Palaiseau devraient pouvoir emprunter la ligne 18 du Grand Paris Express en début d’année. La Société des grands projets prévoit d’abord une desserte jusqu’à la station Christ de Saclay. Pour les étudiants et les salariés qui arrivent par le RER, cette première liaison offrirait une alternative au bus pour monter sur le plateau.",
+          "detail": [
+            "La liaison entre Massy et l’aéroport d’Orly est annoncée pour la fin de 2027. Il faudra attendre 2030, selon les prévisions du maître d’ouvrage, pour poursuivre depuis le Christ de Saclay jusqu’à Versailles-Chantiers. À terme, le trajet entre les deux extrémités de la ligne doit prendre une demi-heure."
+          ],
+          "sourceCount": 1,
+          "sources": [
+            {
+              "kind": "article",
+              "label": "europe1.fr",
+              "url": "https://www.europe1.fr/societe/grand-paris-express-paiement-par-carte-bancaire-nouvelles-rames-quelles-sont-les-nouveautes-dans-les-transports-franciliens-en-2027-1267090"
+            },
+            {
+              "kind": "article",
+              "label": "Société des grands projets",
+              "url": "https://www.grandparisexpress.fr/ligne-18"
+            },
+            {
+              "kind": "post",
+              "label": "Europe 1 · 15:50",
+              "url": "https://x.com/Europe1/status/2139011296657842546"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "elections",
+      "title": "Élections",
+      "topics": [
+        {
+          "id": "presidentielle-cent-jours",
+          "title": "Présidentielle : cent jours avant le premier tour",
+          "summary": "Ce 1er janvier, il reste exactement cent jours avant le premier tour de l’élection présidentielle, fixé au dimanche 11 avril. Le second tour aura lieu le 25 avril. Le ministère de l’Intérieur fixe au vendredi 5 mars la date limite de droit commun pour s’inscrire sur les listes électorales en mairie. En ligne, le délai se termine deux jours plus tôt, le mercredi 3 mars. Même un déménagement à l’intérieur de la commune peut entraîner un changement de bureau de vote. Les électeurs absents le jour du scrutin peuvent aussi préparer une procuration sur le site MaProcuration.",
+          "detail": [
+            "Pour les candidats, la première sélection se joue auprès des élus. Le Conseil constitutionnel exige au moins 500 présentations réparties entre trente départements ou collectivités d’outre-mer au minimum. Il ne retient pas plus de cinquante signatures d’un même territoire dans ce décompte. Une personnalité très implantée dans son département doit donc aussi convaincre des élus ailleurs en France."
+          ],
+          "sourceCount": 1,
+          "sources": [
+            {
+              "kind": "article",
+              "label": "CNEWS",
+              "url": "https://www.cnews.fr/france/2027-01-01/100-jours-de-la-presidentielle-2027-qui-sont-les-candidats-en-lice-1621746"
+            },
+            {
+              "kind": "article",
+              "label": "Ministère de l’Intérieur",
+              "url": "https://www.elections.interieur.gouv.fr/scrutins/lelection-presidentielle/election-presidentielle-je-suis-electeur"
+            },
+            {
+              "kind": "article",
+              "label": "Conseil constitutionnel",
+              "url": "https://presidentielle2022.conseil-constitutionnel.fr/les-candidats/etre-candidat/etre-candidat-e-a-lelection-presidentielle.html"
+            },
+            {
+              "kind": "post",
+              "label": "CNEWS · 06:59",
+              "url": "https://x.com/CNEWS/status/2138877719911731657",
+              "photo": "https://pbs.twimg.com/media/Ha7R8FXWMAAJFQ2.jpg"
+            },
+            {
+              "kind": "post",
+              "label": "CNEWS · 07:10",
+              "url": "https://x.com/CNEWS/status/2138880560944554086",
+              "photo": "https://pbs.twimg.com/media/Ha7UhcKXUAAa3XY.jpg"
+            }
+          ]
         }
       ]
     }
   ],
   "updates": [],
-  "brief": [],
+  "brief": [
+    {
+      "ref": "communes-nom-janvier",
+      "text": "Dans le Finistère, le nom d’Esquibien rejoint celui d’Audierne dix ans après leur réunion."
+    }
+  ],
   "changed": [],
   "watch": [],
   "sourcesArticles": [
@@ -1058,6 +1208,21 @@
       "media": "Le JDD",
       "title": "Présidentielle 2027 : Marine Le Pen toujours sans banque pour financer sa campagne",
       "url": "https://www.lejdd.fr/politique/presidentielle-2027-marine-le-pen-toujours-sans-banque-pour-financer-sa-campagne-192612"
+    },
+    {
+      "media": "europe1.fr",
+      "title": "La promotion du Nouvel An de la Légion d’honneur se fait attendre",
+      "url": "https://www.europe1.fr/societe/legion-dhonneur-pourquoi-les-recipiendaires-de-la-promotion-du-1er-janvier-devront-patienter-cette-annee-1267282"
+    },
+    {
+      "media": "Ouest-France",
+      "title": "Pourquoi la promotion du 1er janvier est décalée",
+      "url": "https://www.ouest-france.fr/politique/institutions/legion-dhonneur/info-ouest-france-legion-dhonneur-pourquoi-cette-annee-la-traditionnelle-promotion-du-1er-janvier-ne-sera-pas-publiee-le-1er-janvier-bcb17b20-0516-11f2-9efb-48a3d252f214"
+    },
+    {
+      "media": "Grande chancellerie de la Légion d’honneur",
+      "title": "Calendrier et historique des promotions",
+      "url": "https://www.legiondhonneur.fr/fr/les-decorations/les-dernieres-promotions"
     },
     {
       "media": "europe1.fr",
@@ -1243,6 +1408,41 @@
       "media": "Le Figaro",
       "title": "Paris : la préfecture de police annonce l’interdiction des rassemblements près de lycées et sites universitaires",
       "url": "https://www.lefigaro.fr/actualite-france/paris-la-prefecture-de-police-annonce-l-interdiction-des-rassemblements-pres-de-lycees-et-sites-universitaires-des-lundi-20261231"
+    },
+    {
+      "media": "CNEWS",
+      "title": "Ces six communes changent de nom dès ce 1er janvier et il ne faudra pas se tromper dans vos adresses",
+      "url": "https://www.cnews.fr/france/2027-01-01/ces-six-communes-changent-de-nom-des-ce-1er-janvier-et-il-ne-faudra-pas-se"
+    },
+    {
+      "media": "Légifrance",
+      "title": "Décret du 8 décembre 2026 portant changement de nom de communes",
+      "url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000055227036"
+    },
+    {
+      "media": "europe1.fr",
+      "title": "Ligne 18 : les premiers trains attendus entre Massy et le plateau de Saclay",
+      "url": "https://www.europe1.fr/societe/grand-paris-express-paiement-par-carte-bancaire-nouvelles-rames-quelles-sont-les-nouveautes-dans-les-transports-franciliens-en-2027-1267090"
+    },
+    {
+      "media": "Société des grands projets",
+      "title": "Ligne 18 : les étapes de mise en service du Grand Paris Express",
+      "url": "https://www.grandparisexpress.fr/ligne-18"
+    },
+    {
+      "media": "CNEWS",
+      "title": "A 100 jours de la Présidentielle 2027, qui sont les candidats en lice ?",
+      "url": "https://www.cnews.fr/france/2027-01-01/100-jours-de-la-presidentielle-2027-qui-sont-les-candidats-en-lice-1621746"
+    },
+    {
+      "media": "Ministère de l’Intérieur",
+      "title": "Élection présidentielle : les démarches des électeurs",
+      "url": "https://www.elections.interieur.gouv.fr/scrutins/lelection-presidentielle/election-presidentielle-je-suis-electeur"
+    },
+    {
+      "media": "Conseil constitutionnel",
+      "title": "Qui peut être candidat à la présidentielle ?",
+      "url": "https://presidentielle2022.conseil-constitutionnel.fr/les-candidats/etre-candidat/etre-candidat-e-a-lelection-presidentielle.html"
     }
   ],
   "sourcesAccounts": [

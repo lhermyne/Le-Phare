@@ -792,7 +792,15 @@ body .tools-share:focus-visible{outline:2px solid var(--red)}
   object-position:50% 38%;
   padding:3px;
 }
-#rub-politique .opening img {object-fit:contain;background:#211e1a}
+/* Les portraits de la rubrique gardent le cadre choisi par le photographe. */
+#rub-politique .opening img {
+  width:auto;
+  max-width:100%;
+  height:auto;
+  max-height:clamp(250px,70vw,360px);
+  margin-inline:auto;
+  object-fit:contain;
+}
 .columns .opening figcaption {font-size:10px;padding-top:4px}
 @media(min-width:741px){
   .columns .opening img {height:clamp(136px,17vw,204px)}

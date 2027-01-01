@@ -135,6 +135,11 @@ test('Les seuils de lecture préviennent sans bloquer, avant arrondi', t => {
   topic.summary += 'mot';
   assert.match(measure(), /WARNING/);
   assert.equal(messages.length, 2);
+  topic.summary = 'mot '.repeat(1759);
+  assert.doesNotMatch(measure(), /WARNING/);
+  topic.summary = 'mot '.repeat(1758);
+  assert.match(measure(), /avant arrondi : 1\./);
+  assert.equal(messages.length, 3);
 });
 
 test('Relance manuelle sans lecture de sources.json ni réécriture du site', () => {

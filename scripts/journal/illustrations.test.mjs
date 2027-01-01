@@ -215,3 +215,20 @@ test('Après expiration, une photo directe du post cité remplace le tirage avec
   assert.equal(await directLead(lead, record, async () => ({direct:false})), null);
   assert.equal(await directLead({...lead, topic:{id:'autre',sources:[]}}, record, load), null);
 });
+
+test('Une URL fournie pour un article passe par le tirage, sans exiger la page du média', async () => {
+  const item = topic('presse', article);
+  const src = host + '/visuel.webp';
+  item.sources[0].photo = src;
+  const published = [];
+  const {missing} = await searchEdition([item], searchOptions({
+    page: async () => { throw Error('403'); },
+    prepare: async photo => ({bytes:Buffer.from('photo'),photo}),
+    save: async result => ({...result, name:'tirage.webp'}),
+    publish: (_, result) => published.push(result)
+  }));
+  assert.equal(missing.length, 0);
+  assert.equal(published[0].source.url, article);
+  assert.equal(published[0].photo.src, src);
+  assert.equal(published[0].name, 'tirage.webp');
+});

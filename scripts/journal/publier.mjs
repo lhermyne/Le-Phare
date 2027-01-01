@@ -23,6 +23,13 @@ export function report(reading) {
     '- Avec détails : ' + reading.full + ' min (' + reading.totalWords + ' mots)'
   ];
 
+  if (reading.visibleWords < WORDS_PER_MINUTE * 8) {
+    const missing = WORDS_PER_MINUTE * 8 - reading.visibleWords;
+    const message = 'Lecture sous 8 minutes. Déficit en mots visibles avant arrondi : ' + missing + '.';
+    console.warn('::warning::' + message);
+    lines.push('', '> [!WARNING]', '> ' + message);
+  }
+
   if (reading.visibleWords > WORDS_PER_MINUTE * 16 || reading.totalWords > WORDS_PER_MINUTE * 32) {
     const message = 'Durée de lecture dépassée : ' + reading.visibleWords + ' mots visibles sur 3 520, '
       + reading.totalWords + ' avec détails sur 7 040.';

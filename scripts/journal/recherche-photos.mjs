@@ -155,6 +155,13 @@ export async function searchEdition(topics, {prepare, save, recover, publish, de
     await pass('Posts déjà illustrés', null, true, posts);
     await pass('Photo retrouvée', (url, source) => [{src:source.photo, alt:''}], false, additions);
   }
+  // Un média peut publier la photo sur son CDN tout en refusant la lecture de l’article.
+  if (topics.some(topic => articles.get(topic).some(source => source.photo))) {
+    await pass('Photo indiquée par la rédaction', (url, source) => {
+      const src = articleImageUrl(source.photo);
+      return src ? [{src, alt:''}] : [];
+    });
+  }
   await pass('Article', async url => {
     const photos = await attempt(url);
     choices.set(url, photos.slice(1));
