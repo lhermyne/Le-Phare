@@ -3,9 +3,9 @@
   "edition": 8,
   "period_start": "2027-01-01T19:00:00.000Z",
   "period_end": "2027-01-02T07:00:00.000Z",
-  "generated_at": "2027-01-01T21:01:01.745Z",
-  "coverage": "Publications non couvertes du 01/01 de 22 h 01 à 02/01 à 08 h 00.",
-  "post_count": 52,
+  "generated_at": "2027-01-01T21:31:01.766Z",
+  "coverage": "Publications non couvertes du 01/01 de 22 h 31 à 02/01 à 08 h 00.",
+  "post_count": 66,
   "entries": [
     {
       "number": 674,
@@ -112,6 +112,57 @@
       "articles": [
         {
           "url": "https://www.europe1.fr/societe/tempete-eric-fortes-pluies-neige-gelees-ce-qui-nous-attend-pour-les-prochains-jours-1267360",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 701,
+      "aliases": [
+        701
+      ],
+      "source_count": 2,
+      "story": 701,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2027-01-01 20:51",
+          "url": "https://x.com/le_Parisien/status/2139087043590291581",
+          "photo": "https://pbs.twimg.com/media/Ha-QU4tXYAAXi6l.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/culture-loisirs/musique/louie-perez-cofondateur-du-groupe-los-lobos-et-celebre-pour-le-tube-la-bamba-sest-eteint-a-lage-de-73-ans-01-01-2027-4GRBWQOOHJBRXP4NAS7WX2TW7Y.php",
+          "media": "leparisien.fr",
+          "title": "Louie Pérez, cofondateur du groupe Los Lobos et célèbre pour le tube « La Bamba » s’est éteint à l’âge de 73 ans",
+          "description": "Le chanteur et guitariste est mort d’un AVC à 73 ans, a annoncé le groupe mercredi.",
+          "published_at": "2027-01-01T19:37:54+01:00"
+        }
+      ]
+    },
+    {
+      "number": 732,
+      "aliases": [
+        732
+      ],
+      "source_count": 2,
+      "story": 701,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2027-01-01 22:18",
+          "url": "https://x.com/Europe1/status/2139108915832897566",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/culture/louie-perez-co-fondateur-du-groupe-los-lobos-auteur-du-tube-la-bamba-est-mort-1267408",
           "media": "europe1.fr",
           "title": "",
           "description": "",
@@ -367,32 +418,6 @@
           "title": "",
           "description": "",
           "published_at": null
-        }
-      ]
-    },
-    {
-      "number": 701,
-      "aliases": [
-        701
-      ],
-      "source_count": 1,
-      "story": 701,
-      "posts": [
-        {
-          "account": "Le Parisien",
-          "published_at": "2027-01-01 20:51",
-          "url": "https://x.com/le_Parisien/status/2139087043590291581",
-          "photo": "https://pbs.twimg.com/media/Ha-QU4tXYAAXi6l.jpg",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.leparisien.fr/culture-loisirs/musique/louie-perez-cofondateur-du-groupe-los-lobos-et-celebre-pour-le-tube-la-bamba-sest-eteint-a-lage-de-73-ans-01-01-2027-4GRBWQOOHJBRXP4NAS7WX2TW7Y.php",
-          "media": "leparisien.fr",
-          "title": "Louie Pérez, cofondateur du groupe Los Lobos et célèbre pour le tube « La Bamba » s’est éteint à l’âge de 73 ans",
-          "description": "Le chanteur et guitariste est mort d’un AVC à 73 ans, a annoncé le groupe mercredi.",
-          "published_at": "2027-01-01T19:37:54+01:00"
         }
       ]
     },
@@ -688,6 +713,236 @@
       "articles": []
     },
     {
+      "number": 724,
+      "aliases": [
+        724
+      ],
+      "source_count": 1,
+      "story": 724,
+      "posts": [
+        {
+          "account": "Causeur.fr",
+          "published_at": "2027-01-01 22:01",
+          "url": "https://x.com/Causeur/status/2139104746623394023",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.causeur.fr/j-k-rowling-cessons-de-separer-loeuvre-de-son-auteur-340005",
+          "media": "Causeur",
+          "title": "J.K. Rowling : cessons de séparer l’oeuvre de son auteur",
+          "description": "Mise au ban par les wokistes pour des propos jugés transphobes, J.K. Rowling reste la mère de Harry Potter. Alors que HBO adapte sa saga, pourquoi vouloir séparer l’œuvre de son auteur ? Effacer les créateurs ne rendra pas l’humanité meilleure. La sortie en grande pompe de la série Harry Potter…",
+          "published_at": "2026-12-29T15:58:00+00:00"
+        }
+      ]
+    },
+    {
+      "number": 725,
+      "aliases": [
+        725
+      ],
+      "source_count": 1,
+      "story": 725,
+      "posts": [
+        {
+          "account": "Tribune Populaire🌐",
+          "published_at": "2027-01-01 22:04",
+          "url": "https://x.com/TribunePop23/status/2139105508766495046",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 726,
+      "aliases": [
+        726
+      ],
+      "source_count": 1,
+      "story": 726,
+      "posts": [
+        {
+          "account": "Alain Weber",
+          "published_at": "2027-01-01 22:06",
+          "url": "https://x.com/alainpaulweber/status/2139106109327659214",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.fdesouche.com/2027/01/01/reveillon-2027-france-incidents-nuit-saint-sylvestre/",
+          "media": "Fdesouche",
+          "title": "Réveillon en France – « Ce soir, on tue tous les condés », entend-on sur une vidéo située à Strasbourg (67) par French Report. À Bordeaux (33), des flammes en travers de la chaussée (MàJ)",
+          "description": "« Ce soir, on tue tous les condés », entend-on près d’un feu de rue. French Report situe les images à Strasbourg. Une autre vidéo montre la chaussée en feu…",
+          "published_at": "2027-01-01T08:55:02+00:00"
+        }
+      ]
+    },
+    {
+      "number": 727,
+      "aliases": [
+        727
+      ],
+      "source_count": 1,
+      "story": 727,
+      "posts": [
+        {
+          "account": "ThinkerView",
+          "published_at": "2027-01-01 22:10",
+          "url": "https://x.com/Thinker_View/status/2139107119458664777",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 728,
+      "aliases": [
+        728
+      ],
+      "source_count": 1,
+      "story": 728,
+      "posts": [
+        {
+          "account": "ThinkerView",
+          "published_at": "2027-01-01 22:12",
+          "url": "https://x.com/Thinker_View/status/2139107514532651019",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes",
+          "media": "Al Jazeera",
+          "title": "Tehran to host six-nation talks on Sunday; UK withdraws Iran embassy staff",
+          "description": "Tehran set to host six-nation regional talks, as UK cites 'security reasons' for embassy withdrawal",
+          "published_at": "2027-01-01T00:00:00Z"
+        }
+      ]
+    },
+    {
+      "number": 729,
+      "aliases": [
+        729
+      ],
+      "source_count": 1,
+      "story": 729,
+      "posts": [
+        {
+          "account": "ThinkerView",
+          "published_at": "2027-01-01 22:13",
+          "url": "https://x.com/Thinker_View/status/2139107706447303073",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 730,
+      "aliases": [
+        730
+      ],
+      "source_count": 1,
+      "story": 730,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2027-01-01 22:13",
+          "url": "https://x.com/le_Parisien/status/2139107742224953565",
+          "photo": "https://pbs.twimg.com/media/Ha-jJx-XgAEIIF2.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 731,
+      "aliases": [
+        731
+      ],
+      "source_count": 1,
+      "story": 731,
+      "posts": [
+        {
+          "account": "Le Figaro",
+          "published_at": "2027-01-01 22:15",
+          "url": "https://x.com/Le_Figaro/status/2139108149562921073",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.lefigaro.fr/conjoncture/apres-la-flambee-du-petrole-en-2026-une-annee-2027-de-surabondance-20270101",
+          "media": "Le Figaro",
+          "title": "Après la flambée du pétrole en 2026, une année 2027 de surabondance ?",
+          "description": "DÉCRYPTAGE - La production d’or noir sera excédentaire dans les prochains mois. Toutefois, des incidents majeurs, au Moyen-Orient ou en Russie, pourraient faire remonter le prix du baril jusqu’à 120 dollars.",
+          "published_at": "2027-01-01T18:30:00+01:00"
+        }
+      ]
+    },
+    {
+      "number": 733,
+      "aliases": [
+        733
+      ],
+      "source_count": 1,
+      "story": 733,
+      "posts": [
+        {
+          "account": "Cercle Aristote",
+          "published_at": "2027-01-01 22:20",
+          "url": "https://x.com/Cercle_Aristote/status/2139109545259487626",
+          "photo": "https://pbs.twimg.com/media/Ha8VEPRW0AAw8Be.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 734,
+      "aliases": [
+        734
+      ],
+      "source_count": 1,
+      "story": 734,
+      "posts": [
+        {
+          "account": "Cercle Aristote",
+          "published_at": "2027-01-01 22:20",
+          "url": "https://x.com/Cercle_Aristote/status/2139109555921650133",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 735,
+      "aliases": [
+        735
+      ],
+      "source_count": 1,
+      "story": 735,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2027-01-01 22:20",
+          "url": "https://x.com/CNEWS/status/2139109623957168290",
+          "photo": "https://pbs.twimg.com/media/Ha-k2sHWAAAPCjn.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.cnews.fr/monde/2027-01-01/colombie-29-morts-dans-un-bombardement-de-larmee-contre-des-narcotrafiquants",
+          "media": "cnews.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
       "number": 675,
       "aliases": [
         675
@@ -937,6 +1192,32 @@
         }
       ],
       "articles": []
+    },
+    {
+      "number": 736,
+      "aliases": [
+        736
+      ],
+      "source_count": 1,
+      "story": 736,
+      "posts": [
+        {
+          "account": "Nice Provence Info",
+          "published_at": "2027-01-01 22:20",
+          "url": "https://x.com/NiceProvenceInf/status/2139109642105970770",
+          "photo": "https://pbs.twimg.com/media/Ha-k32XXIAArkfe.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://nice-provence.info/2027/01/01/ukraine-pas-le-choix/",
+          "media": "Nice Provence Info",
+          "title": "Ukraine : vous n'avez pas le choix ! - Nice Provence Info",
+          "description": "Par quel tour de passe-passe les Français ont-ils le choix entre la guerre et… la guerre ?",
+          "published_at": "2027-01-01T22:12:51+01:00"
+        }
+      ]
     }
   ]
 }
