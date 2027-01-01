@@ -1,14 +1,72 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2027-01-01T01:01:01.686Z",
+  "updated_at": "2027-01-01T01:31:01.670Z",
   "window_hours": 24,
-  "window_start": "2026-12-31T01:01:01.686Z",
+  "window_start": "2026-12-31T01:31:01.670Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": true,
   "possible_gaps": [],
-  "count": 1349,
+  "count": 1351,
   "tweets": [
+    {
+      "number": 1144,
+      "id": "2138809698912514066",
+      "created_at": "2027-01-01T01:29:04.000Z",
+      "author": "alainpaulweber",
+      "author_name": "Alain Weber",
+      "type": "tweet",
+      "text": "Montataire : le feu de joie du Nouvel An vire au drame !\n\nCinq minutes avant minuit, ce 31 décembre, la fête a basculé à Montataire, près de Creil. \n\nUne vingtaine de personnes ont été blessées par une explosion à l'allumage d'un feu de joie, selon un premier bilan donné par le",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/alainpaulweber/status/2138809698912514066"
+    },
+    {
+      "number": 11,
+      "id": "2138805547042324890",
+      "created_at": "2027-01-01T01:12:34.000Z",
+      "author": "F_Desouche",
+      "author_name": "Fdesouche.com",
+      "type": "tweet",
+      "text": "Montataire (60) – À 23 h 55, une explosion fait une vingtaine de blessés à l’allumage d’un feu de joie du Nouvel An, selon le préfet de l’Oise (images sensibles)",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/F_Desouche/status/2138805547042324890"
+    },
+    {
+      "number": 10,
+      "id": "2138804619950047254",
+      "created_at": "2027-01-01T01:08:53.000Z",
+      "author": "marc_vanguard",
+      "author_name": "Marc Vanguard",
+      "type": "retweet",
+      "photo": "https://pbs.twimg.com/media/Ha2-1wCXUAA5Uc7.jpg",
+      "original_url": "https://x.com/bouliboulibouli/status/2138576382771012005",
+      "text": "Un père de famille parti chercher son pain tué dans un attentat à Valence vaut 10 lignes dans la presse régionale.",
+      "retweeted_author": "bouliboulibouli",
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/marc_vanguard/status/2138804619950047254"
+    },
+    {
+      "number": 9,
+      "id": "2138804528044556601",
+      "created_at": "2027-01-01T01:08:31.000Z",
+      "author": "jon_delorraine",
+      "author_name": "Jon De Lorraine",
+      "type": "tweet",
+      "text": "🔴🇫🇷 ALERTE INFO — Une explosion aurait fait une vingtaine de blessés à Montataire (Oise), ce 31 décembre à 23h55, lors de l'allumage d'un feu de joie.\n\nSelon les premières informations :\n\n▪️ 100 policiers mobilisés ▪️ 80 pompiers ▪️ 5 équipages du SAMU ▪️ Un hélicoptère\n\nUne",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/jon_delorraine/status/2138804528044556601"
+    },
     {
       "number": 1143,
       "id": "2138802288361947267",
@@ -19699,36 +19757,6 @@
       "quoted_text": null,
       "lang": "fr",
       "url": "https://x.com/le_Parisien/status/2138450487422943313"
-    },
-    {
-      "number": 13,
-      "id": "2138446839708012647",
-      "created_at": "2026-12-31T01:27:11.000Z",
-      "author": "FrDesouche",
-      "author_name": "Pierre Sautarel",
-      "type": "retweet",
-      "photo": "https://pbs.twimg.com/media/HayzZQ5WUAIYcPf.jpg",
-      "original_url": "https://x.com/ODJ_France/status/2138281173088424253",
-      "text": "🗝️ Retour sur un squat réglé en quelques jours : la maison appartenait à un magistrat !\n\nEn août 2025, à Saint-André-de-Sangonis (34), Marion, 39 ans, force un volet et s'installe dans la résidence secondaire d'un magistrat nîmois. En une dizaine de jours, elle est expulsée, puis",
-      "retweeted_author": "ODJ_France",
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/FrDesouche/status/2138446839708012647"
-    },
-    {
-      "number": 12,
-      "id": "2138442469666935237",
-      "created_at": "2026-12-31T01:09:49.000Z",
-      "author": "leparisien_pol",
-      "author_name": "Le Parisien | politique",
-      "type": "tweet",
-      "text": "Le Conseil constitutionnel valide l’essentiel du budget de l’Etat pour 2027 https://l.leparisien.fr/UpO4",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/leparisien_pol/status/2138442469666935237"
     }
   ],
   "links": {
@@ -19744,7 +19772,7 @@
       }
     },
     "https://l.leparisien.fr/sVsI": {
-      "attempts": 1,
+      "attempts": 2,
       "done": false,
       "article": null
     },
@@ -24904,17 +24932,6 @@
       "attempts": 3,
       "done": true,
       "article": null
-    },
-    "https://www.medias-presse.info/jeudi-31-decembre-jeudi-dans-loctave-de-noel-saint-sylvestre-pape-et-confesseur-saint-gaspard-del-bufalo-pretre-predicateur-fondateur-des-missionnaires-du-precieux-sang/254838/": {
-      "attempts": 1,
-      "done": true,
-      "article": {
-        "url": "https://www.medias-presse.info/jeudi-31-decembre-jeudi-dans-loctave-de-noel-saint-sylvestre-pape-et-confesseur-saint-gaspard-del-bufalo-pretre-predicateur-fondateur-des-missionnaires-du-precieux-sang/254838/",
-        "media": "medias-presse.info",
-        "title": "Jeudi 31 décembre – Jeudi dans l’Octave de Noël - Saint Sylvestre, Pape et Confesseur - Saint Gaspard del Bufalo, Prêtre, Prédicateur, Fondateur des Missionnaires du Précieux-Sang",
-        "description": "Découvrez le sanctoral du jeudi 31 décembre : Saint Sylvestre, Pape et Confesseur, et Saint Gaspard del Bufalo dans l'Octave de Noël sur MPI.",
-        "published_at": "2026-12-31T00:30:38+00:00"
-      }
     }
   }
 }

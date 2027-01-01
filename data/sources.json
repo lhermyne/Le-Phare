@@ -3,9 +3,9 @@
   "edition": 8,
   "period_start": "2026-12-31T19:00:00.000Z",
   "period_end": "2027-01-01T07:00:00.000Z",
-  "generated_at": "2027-01-01T01:01:01.686Z",
-  "coverage": "Publications non couvertes du 01/01 de 02 h 01 à 08 h 00.",
-  "post_count": 192,
+  "generated_at": "2027-01-01T01:31:01.670Z",
+  "coverage": "Publications non couvertes du 01/01 de 02 h 31 à 08 h 00.",
+  "post_count": 196,
   "entries": [
     {
       "number": 1137,
@@ -396,6 +396,40 @@
           "account": "CNEWS",
           "published_at": "2027-01-01 00:50",
           "url": "https://x.com/CNEWS/status/2138784813410582851",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 8,
+      "aliases": [
+        8
+      ],
+      "source_count": 2,
+      "story": 8,
+      "posts": [
+        {
+          "account": "Frontières",
+          "published_at": "2027-01-01 01:43",
+          "url": "https://x.com/Frontieresmedia/status/2138798167537721825",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 11,
+      "aliases": [
+        11
+      ],
+      "source_count": 2,
+      "story": 8,
+      "posts": [
+        {
+          "account": "Fdesouche.com",
+          "published_at": "2027-01-01 02:12",
+          "url": "https://x.com/F_Desouche/status/2138805547042324890",
           "role": "publication"
         }
       ],
@@ -1966,23 +2000,6 @@
       "articles": []
     },
     {
-      "number": 8,
-      "aliases": [
-        8
-      ],
-      "source_count": 1,
-      "story": 8,
-      "posts": [
-        {
-          "account": "Frontières",
-          "published_at": "2027-01-01 01:43",
-          "url": "https://x.com/Frontieresmedia/status/2138798167537721825",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
       "number": 1141,
       "aliases": [
         1141
@@ -2036,6 +2053,41 @@
           "account": "Tribune Populaire🌐",
           "published_at": "2027-01-01 01:59",
           "url": "https://x.com/TribunePop23/status/2138802288361947267",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 10,
+      "aliases": [
+        10
+      ],
+      "source_count": 1,
+      "story": 10,
+      "posts": [
+        {
+          "account": "Marc Vanguard",
+          "published_at": "2027-01-01 02:08",
+          "url": "https://x.com/marc_vanguard/status/2138804619950047254",
+          "photo": "https://pbs.twimg.com/media/Ha2-1wCXUAA5Uc7.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1144,
+      "aliases": [
+        1144
+      ],
+      "source_count": 1,
+      "story": 1144,
+      "posts": [
+        {
+          "account": "Alain Weber",
+          "published_at": "2027-01-01 02:29",
+          "url": "https://x.com/alainpaulweber/status/2138809698912514066",
           "role": "publication"
         }
       ],
@@ -3154,6 +3206,23 @@
           "account": "French Report",
           "published_at": "2027-01-01 01:42",
           "url": "https://x.com/french_report78/status/2138797944279335252",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 9,
+      "aliases": [
+        9
+      ],
+      "source_count": 1,
+      "story": 9,
+      "posts": [
+        {
+          "account": "Jon De Lorraine",
+          "published_at": "2027-01-01 02:08",
+          "url": "https://x.com/jon_delorraine/status/2138804528044556601",
           "role": "publication"
         }
       ],
