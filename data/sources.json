@@ -3,9 +3,9 @@
   "edition": 20,
   "period_start": "2026-12-31T19:00:00.000Z",
   "period_end": "2027-01-01T19:00:00.000Z",
-  "generated_at": "2027-01-01T17:01:01.774Z",
-  "coverage": "Publications non couvertes du 01/01 de 18 h 01 à 20 h 00.",
-  "post_count": 912,
+  "generated_at": "2027-01-01T17:31:01.699Z",
+  "coverage": "Publications non couvertes du 01/01 de 18 h 31 à 20 h 00.",
+  "post_count": 946,
   "entries": [
     {
       "number": 8,
@@ -2382,49 +2382,6 @@
       ]
     },
     {
-      "number": 431,
-      "aliases": [
-        431
-      ],
-      "source_count": 2,
-      "story": 431,
-      "posts": [
-        {
-          "account": "Le JDD",
-          "published_at": "2027-01-01 15:55",
-          "url": "https://x.com/leJDD/status/2139012531565846531",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.lejdd.fr/Societe/jaurais-dit-non-la-veuve-de-michel-delpech-fustige-lutilisation-dun-titre-de-son-mari-par-emmanuel-macron-192621",
-          "media": "lejdd.fr",
-          "title": "",
-          "description": "",
-          "published_at": null
-        }
-      ]
-    },
-    {
-      "number": 457,
-      "aliases": [
-        457
-      ],
-      "source_count": 2,
-      "story": 431,
-      "posts": [
-        {
-          "account": "Le Figaro",
-          "published_at": "2027-01-01 16:30",
-          "url": "https://x.com/Le_Figaro/status/2139021446064029772",
-          "photo": "https://pbs.twimg.com/media/Ha9Uql1XoAE3lQa.jpg",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
       "number": 451,
       "aliases": [
         334,
@@ -2492,6 +2449,75 @@
         {
           "url": "https://www.europe1.fr/societe/legion-dhonneur-pourquoi-les-recipiendaires-de-la-promotion-du-1er-janvier-devront-patienter-cette-annee-1267282",
           "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 528,
+      "aliases": [
+        528
+      ],
+      "source_count": 2,
+      "story": 528,
+      "posts": [
+        {
+          "account": "Le Figaro",
+          "published_at": "2027-01-01 17:44",
+          "url": "https://x.com/Le_Figaro/status/2139040155050950966",
+          "photo": "https://pbs.twimg.com/media/Ha9lrjUXUAABzl0.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 582,
+      "aliases": [
+        582
+      ],
+      "source_count": 2,
+      "story": 528,
+      "posts": [
+        {
+          "account": "Agence France-Presse",
+          "published_at": "2027-01-01 18:27",
+          "url": "https://x.com/afpfr/status/2139050943681323086",
+          "photo": "https://pbs.twimg.com/media/Ha9vf4OXgAAKMGx.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 580,
+      "aliases": [
+        431,
+        580
+      ],
+      "source_count": 2,
+      "story": 580,
+      "posts": [
+        {
+          "account": "Le JDD",
+          "published_at": "2027-01-01 15:55",
+          "url": "https://x.com/leJDD/status/2139012531565846531",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien",
+          "published_at": "2027-01-01 18:26",
+          "url": "https://x.com/le_Parisien/status/2139050588167868428",
+          "photo": "https://pbs.twimg.com/media/Ha9vK-_XAAAuip7.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.lejdd.fr/Societe/jaurais-dit-non-la-veuve-de-michel-delpech-fustige-lutilisation-dun-titre-de-son-mari-par-emmanuel-macron-192621",
+          "media": "lejdd.fr",
           "title": "",
           "description": "",
           "published_at": null
@@ -11058,6 +11084,24 @@
       "articles": []
     },
     {
+      "number": 457,
+      "aliases": [
+        457
+      ],
+      "source_count": 1,
+      "story": 457,
+      "posts": [
+        {
+          "account": "Le Figaro",
+          "published_at": "2027-01-01 16:30",
+          "url": "https://x.com/Le_Figaro/status/2139021446064029772",
+          "photo": "https://pbs.twimg.com/media/Ha9Uql1XoAE3lQa.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
       "number": 459,
       "aliases": [
         459
@@ -11180,6 +11224,23 @@
           "account": "CNEWS",
           "published_at": "2027-01-01 16:38",
           "url": "https://x.com/CNEWS/status/2139023370330976272",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 559,
+      "aliases": [
+        559
+      ],
+      "source_count": 1,
+      "story": 473,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2027-01-01 18:10",
+          "url": "https://x.com/CNEWS/status/2139046519072337967",
           "role": "publication"
         }
       ],
@@ -11436,6 +11497,31 @@
           "title": "Baillargues (34) – « Évitons le régime ». Le maire joint des pastilles Vichy à ses vœux pour mettre en garde contre une victoire du RN",
           "description": "Jean-Luc Meissonnier, maire divers droite de Baillargues et soutien de David Lisnard, a fait imprimer 400 exemplaires de cette carte. Il dit aussi redouter une victoire de Jean-Luc Mélenchon.",
           "published_at": "2027-01-01T13:47:07+00:00"
+        }
+      ]
+    },
+    {
+      "number": 499,
+      "aliases": [
+        499
+      ],
+      "source_count": 1,
+      "story": 499,
+      "posts": [
+        {
+          "account": "Le Figaro Culture",
+          "published_at": "2027-01-01 17:14",
+          "url": "https://x.com/Figaro_Culture/status/2139032646382727198",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.lefigaro.fr/arts-expositions/au-louvre-lens-quand-le-trop-mignon-cache-une-part-beaucoup-plus-sombre-20270101",
+          "media": "Le Figaro",
+          "title": "Au Louvre-Lens, quand le « trop mignon » cache une part beaucoup plus sombre",
+          "description": "CRITIQUE - Des angelots de la peinture classique aux chatons sur internet, le musée invite à s’interroger sur l’art lorsqu’il veut voir la vie en rose.",
+          "published_at": "2027-01-01T11:30:00+01:00"
         }
       ]
     },
@@ -11898,24 +11984,6 @@
       "articles": []
     },
     {
-      "number": 528,
-      "aliases": [
-        528
-      ],
-      "source_count": 1,
-      "story": 528,
-      "posts": [
-        {
-          "account": "Le Figaro",
-          "published_at": "2027-01-01 17:44",
-          "url": "https://x.com/Le_Figaro/status/2139040155050950966",
-          "photo": "https://pbs.twimg.com/media/Ha9lrjUXUAABzl0.jpg",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
       "number": 531,
       "aliases": [
         531
@@ -12059,6 +12127,12 @@
           "url": "https://x.com/Le_Figaro/status/2139044238029701532",
           "photo": "https://pbs.twimg.com/media/Ha9o9cuWMAAsj9d.jpg",
           "role": "publication"
+        },
+        {
+          "account": "Le Figaro",
+          "published_at": "2027-01-01 18:11",
+          "url": "https://x.com/Le_Figaro/status/2139046993133548000",
+          "role": "relais"
         }
       ],
       "articles": [
@@ -12070,24 +12144,6 @@
           "published_at": "2027-01-01T18:00:00+01:00"
         }
       ]
-    },
-    {
-      "number": 547,
-      "aliases": [
-        547
-      ],
-      "source_count": 1,
-      "story": 547,
-      "posts": [
-        {
-          "account": "Le Parisien | politique",
-          "published_at": "2027-01-01 18:02",
-          "url": "https://x.com/leparisien_pol/status/2139044551503335776",
-          "photo": "https://pbs.twimg.com/media/Ha9prZDWMAAD254.jpg",
-          "role": "publication"
-        }
-      ],
-      "articles": []
     },
     {
       "number": 548,
@@ -12114,6 +12170,400 @@
           "published_at": null
         }
       ]
+    },
+    {
+      "number": 550,
+      "aliases": [
+        550
+      ],
+      "source_count": 1,
+      "story": 550,
+      "posts": [
+        {
+          "account": "Sud Radio",
+          "published_at": "2027-01-01 18:04",
+          "url": "https://x.com/SudRadio/status/2139045003972182131",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 547,
+      "aliases": [
+        547,
+        551
+      ],
+      "source_count": 1,
+      "story": 547,
+      "posts": [
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2027-01-01 18:02",
+          "url": "https://x.com/leparisien_pol/status/2139044551503335776",
+          "photo": "https://pbs.twimg.com/media/Ha9prZDWMAAD254.jpg",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien",
+          "published_at": "2027-01-01 18:04",
+          "url": "https://x.com/le_Parisien/status/2139045052563206636",
+          "photo": "https://pbs.twimg.com/media/Ha9qIwdWUAAtiRo.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 552,
+      "aliases": [
+        552
+      ],
+      "source_count": 1,
+      "story": 552,
+      "posts": [
+        {
+          "account": "ThinkerView",
+          "published_at": "2027-01-01 18:04",
+          "url": "https://x.com/Thinker_View/status/2139045071232065627",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 553,
+      "aliases": [
+        553
+      ],
+      "source_count": 1,
+      "story": 553,
+      "posts": [
+        {
+          "account": "ThinkerView",
+          "published_at": "2027-01-01 18:07",
+          "url": "https://x.com/Thinker_View/status/2139045856892551351",
+          "photo": "https://pbs.twimg.com/media/Ha4L3tyW4AAB_HR.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 555,
+      "aliases": [
+        555
+      ],
+      "source_count": 1,
+      "story": 555,
+      "posts": [
+        {
+          "account": "ThinkerView",
+          "published_at": "2027-01-01 18:07",
+          "url": "https://x.com/Thinker_View/status/2139045970277249452",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 557,
+      "aliases": [
+        557
+      ],
+      "source_count": 1,
+      "story": 557,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2027-01-01 18:09",
+          "url": "https://x.com/CNEWS/status/2139046324242645192",
+          "photo": "https://pbs.twimg.com/media/Ha9rSJLXEAA-J9M.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.cnews.fr/science/2027-01-01/mesure-du-temps-pourquoi-les-secondes-telles-quon-les-connait-pourraient-changer",
+          "media": "cnews.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 558,
+      "aliases": [
+        558
+      ],
+      "source_count": 1,
+      "story": 558,
+      "posts": [
+        {
+          "account": "Cercle Aristote",
+          "published_at": "2027-01-01 18:09",
+          "url": "https://x.com/Cercle_Aristote/status/2139046407034053117",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 563,
+      "aliases": [
+        563
+      ],
+      "source_count": 1,
+      "story": 563,
+      "posts": [
+        {
+          "account": "Le Figaro",
+          "published_at": "2027-01-01 18:11",
+          "url": "https://x.com/Le_Figaro/status/2139046993133548000",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.lefigaro.fr/vox/politique/les-voeux-du-figaro-par-alexis-brezet-apres-le-naufrage-le-sursaut-en-2027-20270101",
+          "media": "Le Figaro",
+          "title": "Les vœux du Figaro, par Alexis Brézet : «Après le naufrage, le sursaut en 2027 ?»",
+          "description": "Pour le directeur des rédactions du Figaro, ce qui se joue lors de l’élection présidentielle, c’est la continuation de notre pays en tant que nation indépendante et souveraine, l’avenir de notre peuple et la sauvegarde de son unité au sein d’une communauté de destin.",
+          "published_at": "2027-01-01T18:00:00+01:00"
+        }
+      ]
+    },
+    {
+      "number": 564,
+      "aliases": [
+        564
+      ],
+      "source_count": 1,
+      "story": 564,
+      "posts": [
+        {
+          "account": "ThinkerView",
+          "published_at": "2027-01-01 18:12",
+          "url": "https://x.com/Thinker_View/status/2139047000830083292",
+          "photo": "https://pbs.twimg.com/media/Ha4JeafXYAAQyMs.png",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 565,
+      "aliases": [
+        565
+      ],
+      "source_count": 1,
+      "story": 565,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2027-01-01 18:12",
+          "url": "https://x.com/Europe1/status/2139047038750761072",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/sante/tabac-pourquoi-les-britanniques-nes-a-partir-de-2009-ne-pourront-jamais-acheter-de-cigarettes-1267297",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 566,
+      "aliases": [
+        566
+      ],
+      "source_count": 1,
+      "story": 566,
+      "posts": [
+        {
+          "account": "Le Point",
+          "published_at": "2027-01-01 18:13",
+          "url": "https://x.com/LePoint/status/2139047405786214668",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 567,
+      "aliases": [
+        567
+      ],
+      "source_count": 1,
+      "story": 567,
+      "posts": [
+        {
+          "account": "Valeurs actuelles",
+          "published_at": "2027-01-01 18:15",
+          "url": "https://x.com/Valeurs/status/2139047851795874172",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 568,
+      "aliases": [
+        568
+      ],
+      "source_count": 1,
+      "story": 568,
+      "posts": [
+        {
+          "account": "OMERTA",
+          "published_at": "2027-01-01 18:16",
+          "url": "https://x.com/Omerta_officiel/status/2139048042447716557",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 569,
+      "aliases": [
+        569
+      ],
+      "source_count": 1,
+      "story": 569,
+      "posts": [
+        {
+          "account": "ThinkerView",
+          "published_at": "2027-01-01 18:18",
+          "url": "https://x.com/Thinker_View/status/2139048692686455250",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 575,
+      "aliases": [
+        575
+      ],
+      "source_count": 1,
+      "story": 575,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2027-01-01 18:21",
+          "url": "https://x.com/le_Parisien/status/2139049384201384129",
+          "photo": "https://pbs.twimg.com/media/Ha9uEz5W4AErBZS.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 576,
+      "aliases": [
+        576
+      ],
+      "source_count": 1,
+      "story": 576,
+      "posts": [
+        {
+          "account": "ThinkerView",
+          "published_at": "2027-01-01 18:21",
+          "url": "https://x.com/Thinker_View/status/2139049500517773537",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 578,
+      "aliases": [
+        578
+      ],
+      "source_count": 1,
+      "story": 578,
+      "posts": [
+        {
+          "account": "Sud Radio",
+          "published_at": "2027-01-01 18:25",
+          "url": "https://x.com/SudRadio/status/2139050414288830571",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 562,
+      "aliases": [
+        562,
+        579
+      ],
+      "source_count": 1,
+      "story": 562,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2027-01-01 18:11",
+          "url": "https://x.com/le_Parisien/status/2139046928939933945",
+          "photo": "https://pbs.twimg.com/media/Ha9r13VWcAAAEXv.jpg",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2027-01-01 18:25",
+          "url": "https://x.com/leparisien_pol/status/2139050485696868554",
+          "photo": "https://pbs.twimg.com/media/Ha9vE_WXAAAjc3G.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 581,
+      "aliases": [
+        581
+      ],
+      "source_count": 1,
+      "story": 581,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2027-01-01 18:27",
+          "url": "https://x.com/Europe1/status/2139050782703919527",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/sport/rugby-basket-handball-voici-les-evenements-sportifs-a-ne-pas-manquer-en-2027-1267303",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 583,
+      "aliases": [
+        583
+      ],
+      "source_count": 1,
+      "story": 583,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2027-01-01 18:27",
+          "url": "https://x.com/CNEWS/status/2139050983036522548",
+          "role": "publication"
+        }
+      ],
+      "articles": []
     },
     {
       "number": 710,
@@ -15782,23 +16232,6 @@
       "articles": []
     },
     {
-      "number": 499,
-      "aliases": [
-        499
-      ],
-      "source_count": 1,
-      "story": 499,
-      "posts": [
-        {
-          "account": "Le Figaro Culture",
-          "published_at": "2027-01-01 17:14",
-          "url": "https://x.com/Figaro_Culture/status/2139032646382727198",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
       "number": 503,
       "aliases": [
         503
@@ -16019,6 +16452,142 @@
           "account": "Jon De Lorraine",
           "published_at": "2027-01-01 18:02",
           "url": "https://x.com/jon_delorraine/status/2139044718394962322",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 554,
+      "aliases": [
+        554
+      ],
+      "source_count": 1,
+      "story": 554,
+      "posts": [
+        {
+          "account": "French Report",
+          "published_at": "2027-01-01 18:07",
+          "url": "https://x.com/french_report78/status/2139045863314116653",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 556,
+      "aliases": [
+        556
+      ],
+      "source_count": 1,
+      "story": 556,
+      "posts": [
+        {
+          "account": "Police nationale",
+          "published_at": "2027-01-01 18:09",
+          "url": "https://x.com/PoliceNationale/status/2139046315585679512",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 560,
+      "aliases": [
+        560
+      ],
+      "source_count": 1,
+      "story": 560,
+      "posts": [
+        {
+          "account": "Bruno Attal",
+          "published_at": "2027-01-01 18:10",
+          "url": "https://x.com/Bruno_Attal_/status/2139046530308886602",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 570,
+      "aliases": [
+        570
+      ],
+      "source_count": 1,
+      "story": 570,
+      "posts": [
+        {
+          "account": "Les Patriotes",
+          "published_at": "2027-01-01 18:19",
+          "url": "https://x.com/_LesPatriotes/status/2139049008714617335",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 571,
+      "aliases": [
+        571
+      ],
+      "source_count": 1,
+      "story": 571,
+      "posts": [
+        {
+          "account": "Les Patriotes",
+          "published_at": "2027-01-01 18:20",
+          "url": "https://x.com/_LesPatriotes/status/2139049039278530654",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 573,
+      "aliases": [
+        573
+      ],
+      "source_count": 1,
+      "story": 573,
+      "posts": [
+        {
+          "account": "Les Patriotes",
+          "published_at": "2027-01-01 18:20",
+          "url": "https://x.com/_LesPatriotes/status/2139049082265981403",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 574,
+      "aliases": [
+        574
+      ],
+      "source_count": 1,
+      "story": 574,
+      "posts": [
+        {
+          "account": "Les Patriotes",
+          "published_at": "2027-01-01 18:20",
+          "url": "https://x.com/_LesPatriotes/status/2139049091921261037",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 577,
+      "aliases": [
+        577
+      ],
+      "source_count": 1,
+      "story": 577,
+      "posts": [
+        {
+          "account": "Kroc Blanc",
+          "published_at": "2027-01-01 18:25",
+          "url": "https://x.com/KbgStream/status/2139050281400680530",
           "role": "publication"
         }
       ],
