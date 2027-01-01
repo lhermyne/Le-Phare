@@ -3,96 +3,10 @@
   "edition": 8,
   "period_start": "2026-12-31T19:00:00.000Z",
   "period_end": "2027-01-01T07:00:00.000Z",
-  "generated_at": "2027-01-01T05:31:01.672Z",
-  "coverage": "Publications non couvertes du 01/01 de 06 h 31 à 08 h 00.",
-  "post_count": 231,
+  "generated_at": "2027-01-01T06:01:01.648Z",
+  "coverage": "Publications non couvertes du 01/01 de 07 h 01 à 08 h 00.",
+  "post_count": 244,
   "entries": [
-    {
-      "number": 1137,
-      "aliases": [
-        1137
-      ],
-      "source_count": 4,
-      "story": 1137,
-      "posts": [
-        {
-          "account": "CNEWS",
-          "published_at": "2026-12-31 20:30",
-          "url": "https://x.com/CNEWS/status/2138719438291579252",
-          "photo": "https://pbs.twimg.com/media/Ha5B-5HWMAADAgu.jpg",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.cnews.fr/france/2026-12-31/voeux-presidentiels-nous-navons-pas-tout-reussi-et-jen-prends-ma-part-admet",
-          "media": "CNEWS",
-          "title": "Vœux présidentiels : «Nous n'avons pas tout réussi et j'en prends ma part», admet Emmanuel Macron",
-          "description": "«Nous n'avons pas tout réussi et j'en prends ma part», a reconnu Emmanuel Macron, lors de ses derniers vœux aux Français. «Le temps passera, l'histoire jugera»",
-          "published_at": "2026-12-31T20:27:00+01:00"
-        }
-      ]
-    },
-    {
-      "number": 743,
-      "aliases": [
-        743,
-        774
-      ],
-      "source_count": 4,
-      "story": 1137,
-      "posts": [
-        {
-          "account": "Le Point",
-          "published_at": "2026-12-31 20:36",
-          "url": "https://x.com/LePoint/status/2138721057553162585",
-          "role": "publication"
-        },
-        {
-          "account": "Le Point",
-          "published_at": "2026-12-31 21:17",
-          "url": "https://x.com/LePoint/status/2138731339239375278",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
-      "number": 763,
-      "aliases": [
-        763
-      ],
-      "source_count": 4,
-      "story": 1137,
-      "posts": [
-        {
-          "account": "Le Figaro",
-          "published_at": "2026-12-31 21:00",
-          "url": "https://x.com/Le_Figaro/status/2138727023174422662",
-          "photo": "https://pbs.twimg.com/media/Ha5I46SX0AENksB.jpg",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
-      "number": 790,
-      "aliases": [
-        790
-      ],
-      "source_count": 4,
-      "story": 1137,
-      "posts": [
-        {
-          "account": "Agence France-Presse",
-          "published_at": "2026-12-31 21:44",
-          "url": "https://x.com/afpfr/status/2138738065942188381",
-          "photo": "https://pbs.twimg.com/media/Ha5S8BFWUAAQ_9o.jpg",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
     {
       "number": 836,
       "aliases": [
@@ -150,6 +64,152 @@
           "published_at": "2027-01-01 00:10",
           "url": "https://x.com/LCP/status/2138774702705230134",
           "photo": "https://pbs.twimg.com/media/Ha3z-gFWwAEhHYi.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 8,
+      "aliases": [
+        8
+      ],
+      "source_count": 4,
+      "story": 8,
+      "posts": [
+        {
+          "account": "Frontières",
+          "published_at": "2027-01-01 01:43",
+          "url": "https://x.com/Frontieresmedia/status/2138798167537721825",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 11,
+      "aliases": [
+        11
+      ],
+      "source_count": 4,
+      "story": 8,
+      "posts": [
+        {
+          "account": "Fdesouche.com",
+          "published_at": "2027-01-01 02:12",
+          "url": "https://x.com/F_Desouche/status/2138805547042324890",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 31,
+      "aliases": [
+        31
+      ],
+      "source_count": 4,
+      "story": 8,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2027-01-01 06:22",
+          "url": "https://x.com/Europe1/status/2138868331406872796",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/police-justice/reveillon-du-nouvel-an-plus-de-20-blesses-dont-6-graves-a-montataire-apres-une-explosion-lors-de-lallumage-dun-feu-de-joie-1266958",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 1161,
+      "aliases": [
+        1161
+      ],
+      "source_count": 4,
+      "story": 8,
+      "posts": [
+        {
+          "account": "Sud Radio",
+          "published_at": "2027-01-01 06:50",
+          "url": "https://x.com/SudRadio/status/2138875515754709148",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.sudradio.fr/sud-radio/explosion-dans-loise-un-feu-de-nouvel-an-explose-six-blesses-graves",
+          "media": "Sud Radio",
+          "title": "Oise : un feu de Nouvel An explose, six blessés graves",
+          "description": "Une explosion lors d'un feu de joie du Nouvel An à Montataire, dans l'Oise, a fait plus de 20 blessés, dont six en urgence absolue.",
+          "published_at": "2027-01-01T05:49:28+00:00"
+        }
+      ]
+    },
+    {
+      "number": 1137,
+      "aliases": [
+        1137
+      ],
+      "source_count": 3,
+      "story": 1137,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2026-12-31 20:30",
+          "url": "https://x.com/CNEWS/status/2138719438291579252",
+          "photo": "https://pbs.twimg.com/media/Ha5B-5HWMAADAgu.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.cnews.fr/france/2026-12-31/voeux-presidentiels-nous-navons-pas-tout-reussi-et-jen-prends-ma-part-admet",
+          "media": "CNEWS",
+          "title": "Vœux présidentiels : «Nous n'avons pas tout réussi et j'en prends ma part», admet Emmanuel Macron",
+          "description": "«Nous n'avons pas tout réussi et j'en prends ma part», a reconnu Emmanuel Macron, lors de ses derniers vœux aux Français. «Le temps passera, l'histoire jugera»",
+          "published_at": "2026-12-31T20:27:00+01:00"
+        }
+      ]
+    },
+    {
+      "number": 763,
+      "aliases": [
+        763
+      ],
+      "source_count": 3,
+      "story": 1137,
+      "posts": [
+        {
+          "account": "Le Figaro",
+          "published_at": "2026-12-31 21:00",
+          "url": "https://x.com/Le_Figaro/status/2138727023174422662",
+          "photo": "https://pbs.twimg.com/media/Ha5I46SX0AENksB.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 790,
+      "aliases": [
+        790
+      ],
+      "source_count": 3,
+      "story": 1137,
+      "posts": [
+        {
+          "account": "Agence France-Presse",
+          "published_at": "2026-12-31 21:44",
+          "url": "https://x.com/afpfr/status/2138738065942188381",
+          "photo": "https://pbs.twimg.com/media/Ha5S8BFWUAAQ_9o.jpg",
           "role": "publication"
         }
       ],
@@ -220,65 +280,6 @@
       "articles": []
     },
     {
-      "number": 8,
-      "aliases": [
-        8
-      ],
-      "source_count": 3,
-      "story": 8,
-      "posts": [
-        {
-          "account": "Frontières",
-          "published_at": "2027-01-01 01:43",
-          "url": "https://x.com/Frontieresmedia/status/2138798167537721825",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
-      "number": 11,
-      "aliases": [
-        11
-      ],
-      "source_count": 3,
-      "story": 8,
-      "posts": [
-        {
-          "account": "Fdesouche.com",
-          "published_at": "2027-01-01 02:12",
-          "url": "https://x.com/F_Desouche/status/2138805547042324890",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
-      "number": 31,
-      "aliases": [
-        31
-      ],
-      "source_count": 3,
-      "story": 8,
-      "posts": [
-        {
-          "account": "Europe 1",
-          "published_at": "2027-01-01 06:22",
-          "url": "https://x.com/Europe1/status/2138868331406872796",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.europe1.fr/police-justice/reveillon-du-nouvel-an-plus-de-20-blesses-dont-6-graves-a-montataire-apres-une-explosion-lors-de-lallumage-dun-feu-de-joie-1266958",
-          "media": "europe1.fr",
-          "title": "",
-          "description": "",
-          "published_at": null
-        }
-      ]
-    },
-    {
       "number": 742,
       "aliases": [
         742
@@ -302,6 +303,30 @@
           "published_at": null
         }
       ]
+    },
+    {
+      "number": 743,
+      "aliases": [
+        743,
+        774
+      ],
+      "source_count": 2,
+      "story": 742,
+      "posts": [
+        {
+          "account": "Le Point",
+          "published_at": "2026-12-31 20:36",
+          "url": "https://x.com/LePoint/status/2138721057553162585",
+          "role": "publication"
+        },
+        {
+          "account": "Le Point",
+          "published_at": "2026-12-31 21:17",
+          "url": "https://x.com/LePoint/status/2138731339239375278",
+          "role": "publication"
+        }
+      ],
+      "articles": []
     },
     {
       "number": 791,
@@ -380,6 +405,24 @@
           "published_at": "2026-12-31T20:34:53+01:00"
         }
       ]
+    },
+    {
+      "number": 28,
+      "aliases": [
+        28
+      ],
+      "source_count": 2,
+      "story": 745,
+      "posts": [
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2027-01-01 06:10",
+          "url": "https://x.com/leparisien_pol/status/2138865334941778101",
+          "photo": "https://pbs.twimg.com/media/Ha7GruuXsAA9jOG.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
     },
     {
       "number": 813,
@@ -2486,24 +2529,6 @@
       "articles": []
     },
     {
-      "number": 28,
-      "aliases": [
-        28
-      ],
-      "source_count": 1,
-      "story": 28,
-      "posts": [
-        {
-          "account": "Le Parisien | politique",
-          "published_at": "2027-01-01 06:10",
-          "url": "https://x.com/leparisien_pol/status/2138865334941778101",
-          "photo": "https://pbs.twimg.com/media/Ha7GruuXsAA9jOG.jpg",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
       "number": 29,
       "aliases": [
         29
@@ -2601,6 +2626,228 @@
           "published_at": "2027-01-01 06:30",
           "url": "https://x.com/Le_Figaro/status/2138870434183643359",
           "photo": "https://pbs.twimg.com/media/Ha7LUa3XYAAyK7M.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 37,
+      "aliases": [
+        37
+      ],
+      "source_count": 1,
+      "story": 37,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2027-01-01 06:34",
+          "url": "https://x.com/CNEWS/status/2138871477520781795",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1158,
+      "aliases": [
+        1158
+      ],
+      "source_count": 1,
+      "story": 1158,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2027-01-01 06:37",
+          "url": "https://x.com/Europe1/status/2138872104137187423",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/societe/ils-cassent-vous-payez-la-taxe-emeutes-entre-en-vigueur-ce-1er-janvier-1266847",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 1159,
+      "aliases": [
+        1159
+      ],
+      "source_count": 1,
+      "story": 1159,
+      "posts": [
+        {
+          "account": "ThinkerView",
+          "published_at": "2027-01-01 06:44",
+          "url": "https://x.com/Thinker_View/status/2138873864377741396",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1160,
+      "aliases": [
+        1160
+      ],
+      "source_count": 1,
+      "story": 1160,
+      "posts": [
+        {
+          "account": "TVL",
+          "published_at": "2027-01-01 06:47",
+          "url": "https://x.com/tvlofficiel/status/2138874833500782773",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1162,
+      "aliases": [
+        1162
+      ],
+      "source_count": 1,
+      "story": 1162,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2027-01-01 06:52",
+          "url": "https://x.com/Europe1/status/2138875879098929426",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/societe/en-direct-tempete-eric-appel-a-la-vigilance-pour-le-jour-de-lan-1266976",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 1163,
+      "aliases": [
+        1163
+      ],
+      "source_count": 1,
+      "story": 1163,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2027-01-01 06:52",
+          "url": "https://x.com/Europe1/status/2138875881753833759",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/societe/sophie-adenot-une-francaise-dans-lespace-et-trois-sorties-historiques-qui-ont-marque-2026-1266856",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 1164,
+      "aliases": [
+        1164
+      ],
+      "source_count": 1,
+      "story": 1164,
+      "posts": [
+        {
+          "account": "ThinkerView",
+          "published_at": "2027-01-01 06:54",
+          "url": "https://x.com/Thinker_View/status/2138876444486828053",
+          "photo": "https://pbs.twimg.com/media/Ha4hIN0XoAE7rS-.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1165,
+      "aliases": [
+        1165
+      ],
+      "source_count": 1,
+      "story": 1165,
+      "posts": [
+        {
+          "account": "ThinkerView",
+          "published_at": "2027-01-01 06:56",
+          "url": "https://x.com/Thinker_View/status/2138877075981472185",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1166,
+      "aliases": [
+        1166
+      ],
+      "source_count": 1,
+      "story": 1166,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2027-01-01 06:59",
+          "url": "https://x.com/CNEWS/status/2138877719911731657",
+          "photo": "https://pbs.twimg.com/media/Ha7R8FXWMAAJFQ2.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.cnews.fr/france/2027-01-01/100-jours-de-la-presidentielle-2027-qui-sont-les-candidats-en-lice-1621746",
+          "media": "CNEWS",
+          "title": "A 100 jours de la Présidentielle 2027, qui sont les candidats en lice ?",
+          "description": "Ce vendredi 1er janvier marque les 100 jours qui nous séparent de l'élection présidentielle. Voici les candidats toujours engagés dans la course à l'Elysée, sous",
+          "published_at": "2027-01-01T06:00:02+01:00"
+        }
+      ]
+    },
+    {
+      "number": 1167,
+      "aliases": [
+        1167
+      ],
+      "source_count": 1,
+      "story": 1167,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2027-01-01 07:00",
+          "url": "https://x.com/CNEWS/status/2138877894776463360",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1168,
+      "aliases": [
+        1168
+      ],
+      "source_count": 1,
+      "story": 1168,
+      "posts": [
+        {
+          "account": "Le Figaro",
+          "published_at": "2027-01-01 07:00",
+          "url": "https://x.com/Le_Figaro/status/2138878025102131433",
+          "photo": "https://pbs.twimg.com/media/Ha7SOQ5XUAA-qup.jpg",
           "role": "publication"
         }
       ],
