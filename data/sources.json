@@ -3,9 +3,9 @@
   "edition": 8,
   "period_start": "2027-01-01T19:00:00.000Z",
   "period_end": "2027-01-02T07:00:00.000Z",
-  "generated_at": "2027-01-01T21:31:01.766Z",
-  "coverage": "Publications non couvertes du 01/01 de 22 h 31 à 02/01 à 08 h 00.",
-  "post_count": 66,
+  "generated_at": "2027-01-01T22:01:01.667Z",
+  "coverage": "Publications non couvertes du 01/01 de 23 h 01 à 02/01 à 08 h 00.",
+  "post_count": 74,
   "entries": [
     {
       "number": 674,
@@ -163,6 +163,39 @@
       "articles": [
         {
           "url": "https://www.europe1.fr/culture/louie-perez-co-fondateur-du-groupe-los-lobos-auteur-du-tube-la-bamba-est-mort-1267408",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 681,
+      "aliases": [
+        681,
+        741
+      ],
+      "source_count": 2,
+      "story": 681,
+      "posts": [
+        {
+          "account": "Agence France-Presse",
+          "published_at": "2027-01-01 20:15",
+          "url": "https://x.com/afpfr/status/2139078044098658353",
+          "photo": "https://pbs.twimg.com/media/Ha-IJUlXkAEFxOt.jpg",
+          "role": "publication"
+        },
+        {
+          "account": "Europe 1",
+          "published_at": "2027-01-01 22:38",
+          "url": "https://x.com/Europe1/status/2139113950008537186",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/international/avalanches-dans-le-cachemire-indien-au-moins-72-morts-et-10-disparus-1267414",
           "media": "europe1.fr",
           "title": "",
           "description": "",
@@ -667,7 +700,15 @@
           "role": "publication"
         }
       ],
-      "articles": []
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/faits-divers/disparition-de-maelle-18-ans-dans-le-bas-rhin-la-jeune-femme-retrouvee-morte-a-duntzenheim-01-01-2027-CUZCWQJDOFCWVAGT6G5QCFEXNY.php",
+          "media": "leparisien.fr",
+          "title": "Disparition de Maëlle, 18 ans dans le Bas-Rhin : la jeune femme retrouvée morte à Duntzenheim",
+          "description": "Sans nouvelles depuis jeudi 31 décembre à 9 heures, ses proches avaient diffusé un appel à témoins sur les réseaux sociaux.",
+          "published_at": "2027-01-01T21:33:01+01:00"
+        }
+      ]
     },
     {
       "number": 721,
@@ -854,7 +895,15 @@
           "role": "publication"
         }
       ],
-      "articles": []
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/sports/natation/personne-na-nage-aussi-vite-a-son-age-sauveur-cristofini-le-futur-requin-des-bassins-pret-a-croquer-les-jo-en-2028-01-01-2027-HAJP2U27RRD43KFB2GLACTIHYM.php",
+          "media": "leparisien.fr",
+          "title": "« Personne n’a nagé aussi vite à son âge » : Sauveur Cristofini, le futur requin des bassins prêt à croquer les JO en 2028",
+          "description": "L’adolescent marseillais n’aura que 18 ans au moment des Jeux olympiques de 2028. Mais il a appris depuis longtemps à affoler les chronos…",
+          "published_at": "2027-01-01T11:15:00+01:00"
+        }
+      ]
     },
     {
       "number": 731,
@@ -943,6 +992,111 @@
       ]
     },
     {
+      "number": 738,
+      "aliases": [
+        738
+      ],
+      "source_count": 1,
+      "story": 738,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2027-01-01 22:31",
+          "url": "https://x.com/le_Parisien/status/2139112375156355342",
+          "photo": "https://pbs.twimg.com/media/Ha-nXaTX0AEviVu.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 739,
+      "aliases": [
+        739
+      ],
+      "source_count": 1,
+      "story": 739,
+      "posts": [
+        {
+          "account": "Tribune Populaire🌐",
+          "published_at": "2027-01-01 22:37",
+          "url": "https://x.com/TribunePop23/status/2139113736052810097",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 742,
+      "aliases": [
+        742
+      ],
+      "source_count": 1,
+      "story": 742,
+      "posts": [
+        {
+          "account": "Alain Weber",
+          "published_at": "2027-01-01 22:38",
+          "url": "https://x.com/alainpaulweber/status/2139114125057732749",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 743,
+      "aliases": [
+        743
+      ],
+      "source_count": 1,
+      "story": 743,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2027-01-01 22:42",
+          "url": "https://x.com/le_Parisien/status/2139115091626713344",
+          "photo": "https://pbs.twimg.com/media/Ha-p1jKWcAAKMes.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 744,
+      "aliases": [
+        744
+      ],
+      "source_count": 1,
+      "story": 744,
+      "posts": [
+        {
+          "account": "Le Point",
+          "published_at": "2027-01-01 22:50",
+          "url": "https://x.com/LePoint/status/2139117111092166796",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 745,
+      "aliases": [
+        745
+      ],
+      "source_count": 1,
+      "story": 745,
+      "posts": [
+        {
+          "account": "Le Point",
+          "published_at": "2027-01-01 23:00",
+          "url": "https://x.com/LePoint/status/2139119562868060187",
+          "photo": "https://pbs.twimg.com/media/Ha-t5p4XYAA5cEM.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
       "number": 675,
       "aliases": [
         675
@@ -955,24 +1109,6 @@
           "published_at": "2027-01-01 20:03",
           "url": "https://x.com/jon_delorraine/status/2139075166441177164",
           "photo": "https://pbs.twimg.com/media/Ha-FhrQXsAEyqqD.jpg",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
-      "number": 681,
-      "aliases": [
-        681
-      ],
-      "source_count": 1,
-      "story": 681,
-      "posts": [
-        {
-          "account": "Agence France-Presse",
-          "published_at": "2027-01-01 20:15",
-          "url": "https://x.com/afpfr/status/2139078044098658353",
-          "photo": "https://pbs.twimg.com/media/Ha-IJUlXkAEFxOt.jpg",
           "role": "publication"
         }
       ],
@@ -1218,6 +1354,23 @@
           "published_at": "2027-01-01T22:12:51+01:00"
         }
       ]
+    },
+    {
+      "number": 740,
+      "aliases": [
+        740
+      ],
+      "source_count": 1,
+      "story": 740,
+      "posts": [
+        {
+          "account": "Jon De Lorraine",
+          "published_at": "2027-01-01 22:37",
+          "url": "https://x.com/jon_delorraine/status/2139113882828652842",
+          "role": "publication"
+        }
+      ],
+      "articles": []
     }
   ]
 }
