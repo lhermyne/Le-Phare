@@ -3,9 +3,9 @@
   "edition": 20,
   "period_start": "2026-12-31T19:00:00.000Z",
   "period_end": "2027-01-01T19:00:00.000Z",
-  "generated_at": "2027-01-01T18:01:01.710Z",
-  "coverage": "Publications non couvertes du 01/01 de 19 h 01 à 20 h 00.",
-  "post_count": 986,
+  "generated_at": "2027-01-01T18:31:01.688Z",
+  "coverage": "Publications non couvertes du 01/01 de 19 h 31 à 20 h 00.",
+  "post_count": 1010,
   "entries": [
     {
       "number": 8,
@@ -2183,29 +2183,22 @@
       "articles": []
     },
     {
-      "number": 257,
+      "number": 643,
       "aliases": [
-        257
+        643
       ],
       "source_count": 2,
       "story": 219,
       "posts": [
         {
-          "account": "Le JDD",
-          "published_at": "2027-01-01 12:19",
-          "url": "https://x.com/leJDD/status/2138958168847749151",
+          "account": "Le Figaro",
+          "published_at": "2027-01-01 19:27",
+          "url": "https://x.com/Le_Figaro/status/2139065940243591537",
+          "photo": "https://pbs.twimg.com/media/Ha99Ic1XoAAJQ6f.jpg",
           "role": "publication"
         }
       ],
-      "articles": [
-        {
-          "url": "https://www.lejdd.fr/International/donald-trump-envisagerait-de-nouvelles-frappes-denvergure-contre-liran-192609",
-          "media": "lejdd.fr",
-          "title": "",
-          "description": "",
-          "published_at": null
-        }
-      ]
+      "articles": []
     },
     {
       "number": 221,
@@ -2287,6 +2280,49 @@
         }
       ],
       "articles": []
+    },
+    {
+      "number": 988,
+      "aliases": [
+        988
+      ],
+      "source_count": 2,
+      "story": 988,
+      "posts": [
+        {
+          "account": "Le Figaro",
+          "published_at": "2027-01-01 13:00",
+          "url": "https://x.com/Le_Figaro/status/2138968657258811625",
+          "photo": "https://pbs.twimg.com/media/Ha8kox0XgAAv7pc.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 641,
+      "aliases": [
+        641
+      ],
+      "source_count": 2,
+      "story": 988,
+      "posts": [
+        {
+          "account": "Le JDD",
+          "published_at": "2027-01-01 19:25",
+          "url": "https://x.com/leJDD/status/2139065382686110056",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.lejdd.fr/economie/vers-une-superintelligence-artificielle-en-2027-les-inquietantes-predictions-du-patron-de-lia-chez-microsoft-192630",
+          "media": "lejdd.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
     },
     {
       "number": 166,
@@ -2582,6 +2618,66 @@
           "published_at": null
         }
       ]
+    },
+    {
+      "number": 622,
+      "aliases": [
+        622
+      ],
+      "source_count": 2,
+      "story": 622,
+      "posts": [
+        {
+          "account": "Occidentis",
+          "published_at": "2027-01-01 19:00",
+          "url": "https://x.com/OccidentisMedia/status/2139059088260497831",
+          "photo": "https://pbs.twimg.com/media/Ha925utXYAA_u6a.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 629,
+      "aliases": [
+        629
+      ],
+      "source_count": 2,
+      "story": 622,
+      "posts": [
+        {
+          "account": "Frontières",
+          "published_at": "2027-01-01 19:09",
+          "url": "https://x.com/Frontieresmedia/status/2139061553924387303",
+          "photo": "https://pbs.twimg.com/media/Ha95JSoXIAApqYi.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 609,
+      "aliases": [
+        609,
+        626
+      ],
+      "source_count": 2,
+      "story": 609,
+      "posts": [
+        {
+          "account": "Gabrielle Cluzel",
+          "published_at": "2027-01-01 18:46",
+          "url": "https://x.com/gabriellecluzel/status/2139055699204469215",
+          "role": "publication"
+        },
+        {
+          "account": "Boulevard Voltaire",
+          "published_at": "2027-01-01 19:07",
+          "url": "https://x.com/BVoltaire/status/2139061015740322120",
+          "role": "publication"
+        }
+      ],
+      "articles": []
     },
     {
       "number": 722,
@@ -2974,6 +3070,24 @@
           "published_at": "2026-12-31 20:23",
           "url": "https://x.com/SudRadio/status/2138717575898861625",
           "photo": "https://pbs.twimg.com/media/Ha4sVnGXUAAgtnh.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 640,
+      "aliases": [
+        640
+      ],
+      "source_count": 1,
+      "story": 1132,
+      "posts": [
+        {
+          "account": "Sud Radio",
+          "published_at": "2027-01-01 19:25",
+          "url": "https://x.com/SudRadio/status/2139065367721025549",
+          "photo": "https://pbs.twimg.com/media/Ha94PszWsAAtwZ9.jpg",
           "role": "publication"
         }
       ],
@@ -8493,6 +8607,31 @@
       ]
     },
     {
+      "number": 257,
+      "aliases": [
+        257
+      ],
+      "source_count": 1,
+      "story": 257,
+      "posts": [
+        {
+          "account": "Le JDD",
+          "published_at": "2027-01-01 12:19",
+          "url": "https://x.com/leJDD/status/2138958168847749151",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.lejdd.fr/International/donald-trump-envisagerait-de-nouvelles-frappes-denvergure-contre-liran-192609",
+          "media": "lejdd.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
       "number": 258,
       "aliases": [
         258
@@ -8890,6 +9029,24 @@
       "articles": []
     },
     {
+      "number": 623,
+      "aliases": [
+        623
+      ],
+      "source_count": 1,
+      "story": 281,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2027-01-01 19:03",
+          "url": "https://x.com/le_Parisien/status/2139060025033457790",
+          "photo": "https://pbs.twimg.com/media/Ha93wI9WgAASSkC.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
       "number": 282,
       "aliases": [
         282
@@ -9125,24 +9282,6 @@
           "published_at": null
         }
       ]
-    },
-    {
-      "number": 988,
-      "aliases": [
-        988
-      ],
-      "source_count": 1,
-      "story": 988,
-      "posts": [
-        {
-          "account": "Le Figaro",
-          "published_at": "2027-01-01 13:00",
-          "url": "https://x.com/Le_Figaro/status/2138968657258811625",
-          "photo": "https://pbs.twimg.com/media/Ha8kox0XgAAv7pc.jpg",
-          "role": "publication"
-        }
-      ],
-      "articles": []
     },
     {
       "number": 291,
@@ -12724,46 +12863,6 @@
       ]
     },
     {
-      "number": 546,
-      "aliases": [
-        546,
-        606
-      ],
-      "source_count": 1,
-      "story": 546,
-      "posts": [
-        {
-          "account": "Le Figaro",
-          "published_at": "2027-01-01 18:01",
-          "url": "https://x.com/Le_Figaro/status/2139044238029701532",
-          "photo": "https://pbs.twimg.com/media/Ha9o9cuWMAAsj9d.jpg",
-          "role": "publication"
-        },
-        {
-          "account": "Le Figaro",
-          "published_at": "2027-01-01 18:45",
-          "url": "https://x.com/Le_Figaro/status/2139055301668356125",
-          "photo": "https://pbs.twimg.com/media/Ha9rFuaWAAA-evH.jpg",
-          "role": "publication"
-        },
-        {
-          "account": "Le Figaro",
-          "published_at": "2027-01-01 18:11",
-          "url": "https://x.com/Le_Figaro/status/2139046993133548000",
-          "role": "relais"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.lefigaro.fr/vox/politique/les-voeux-du-figaro-par-alexis-brezet-apres-le-naufrage-le-sursaut-en-2027-20270101",
-          "media": "Le Figaro",
-          "title": "Les vœux du Figaro, par Alexis Brézet : «Après le naufrage, le sursaut en 2027 ?»",
-          "description": "Pour le directeur des rédactions du Figaro, ce qui se joue lors de l’élection présidentielle, c’est la continuation de notre pays en tant que nation indépendante et souveraine, l’avenir de notre peuple et la sauvegarde de son unité au sein d’une communauté de destin.",
-          "published_at": "2027-01-01T18:00:00+01:00"
-        }
-      ]
-    },
-    {
       "number": 607,
       "aliases": [
         607
@@ -12927,24 +13026,6 @@
       "articles": []
     },
     {
-      "number": 622,
-      "aliases": [
-        622
-      ],
-      "source_count": 1,
-      "story": 622,
-      "posts": [
-        {
-          "account": "Occidentis",
-          "published_at": "2027-01-01 19:00",
-          "url": "https://x.com/OccidentisMedia/status/2139059088260497831",
-          "photo": "https://pbs.twimg.com/media/Ha925utXYAA_u6a.jpg",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
       "number": 652,
       "aliases": [
         652
@@ -12957,6 +13038,295 @@
           "published_at": "2027-01-01 19:00",
           "url": "https://x.com/LePoint/status/2139059232208982254",
           "photo": "https://pbs.twimg.com/media/Ha93B0kXoAARDLP.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 625,
+      "aliases": [
+        625
+      ],
+      "source_count": 1,
+      "story": 625,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2027-01-01 19:07",
+          "url": "https://x.com/Europe1/status/2139060876351062386",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/international/cuba-reconnait-la-fabrication-de-drones-defensifs-sur-les-installations-bombardees-par-les-etats-unis-1267336",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 627,
+      "aliases": [
+        627
+      ],
+      "source_count": 1,
+      "story": 627,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2027-01-01 19:08",
+          "url": "https://x.com/CNEWS/status/2139061264890425812",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 628,
+      "aliases": [
+        628
+      ],
+      "source_count": 1,
+      "story": 628,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2027-01-01 19:09",
+          "url": "https://x.com/CNEWS/status/2139061427943960801",
+          "photo": "https://pbs.twimg.com/media/Ha95BTtXoAAgh1a.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.cnews.fr/monde/2027-01-01/la-coree-du-nord-compte-developper-ses-missiles-moyenne-portee-pour-cibler-le",
+          "media": "cnews.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 630,
+      "aliases": [
+        630
+      ],
+      "source_count": 1,
+      "story": 630,
+      "posts": [
+        {
+          "account": "Fdesouche.com",
+          "published_at": "2027-01-01 19:10",
+          "url": "https://x.com/F_Desouche/status/2139061644357451995",
+          "photo": "https://pbs.twimg.com/media/Ha95OvaXQAAYnfi.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.fdesouche.com/2027/01/01/dialogue-interreligieux-a-marseille-condamne-pour-apologie-du-terrorisme-limam-ismail-de-la-mosquee-radicale-des-bleuets-chaleureusement-recu-par-le-cardinal-progressiste-jean-marc-aveline/",
+          "media": "Fdesouche",
+          "title": "Dialogue interreligieux à Marseille : condamné pour apologie du terrorisme, l'imam Ismaïl de la mosquée radicale des Bleuets chaleureusement reçu par le cardinal progressiste Jean-Marc Aveline",
+          "description": "Jean-Marc Aveline, né en 1958 en Algérie, est archevêque de Marseille depuis 2019, cardinal depuis 2022 et président de la Conférence des évêques de France depuis 2025. Il défend la…",
+          "published_at": "2027-01-01T18:10:09+00:00"
+        }
+      ]
+    },
+    {
+      "number": 631,
+      "aliases": [
+        631
+      ],
+      "source_count": 1,
+      "story": 631,
+      "posts": [
+        {
+          "account": "Le Point",
+          "published_at": "2027-01-01 19:13",
+          "url": "https://x.com/LePoint/status/2139062432320643265",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 632,
+      "aliases": [
+        632
+      ],
+      "source_count": 1,
+      "story": 632,
+      "posts": [
+        {
+          "account": "Revue éléments",
+          "published_at": "2027-01-01 19:14",
+          "url": "https://x.com/Revue_elements/status/2139062686272876774",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.revue-elements.com/l-humanite-ne-sera-jamais-une-patrie-contre-lequivoque-des-droits-de-lhomme/",
+          "media": "Revue Éléments",
+          "title": "Revue Éléments - L’« humanité » ne sera jamais une patrie : contre l’équivoque des droits de l’homme",
+          "description": "Le 10 décembre 1948, la Déclaration universelle des droits de l’homme consacrait l’idée d’un individu porteur de droits antérieurs à toute appartenance politique ou culturelle. Derrière cette ambition universaliste se cache pourtant une profonde tension entre la prétention à l’universel et la…",
+          "published_at": "2026-12-31T10:03:29+00:00"
+        }
+      ]
+    },
+    {
+      "number": 546,
+      "aliases": [
+        546,
+        606,
+        633
+      ],
+      "source_count": 1,
+      "story": 546,
+      "posts": [
+        {
+          "account": "Le Figaro",
+          "published_at": "2027-01-01 18:01",
+          "url": "https://x.com/Le_Figaro/status/2139044238029701532",
+          "photo": "https://pbs.twimg.com/media/Ha9o9cuWMAAsj9d.jpg",
+          "role": "publication"
+        },
+        {
+          "account": "Le Figaro",
+          "published_at": "2027-01-01 18:45",
+          "url": "https://x.com/Le_Figaro/status/2139055301668356125",
+          "photo": "https://pbs.twimg.com/media/Ha9rFuaWAAA-evH.jpg",
+          "role": "publication"
+        },
+        {
+          "account": "Le Figaro",
+          "published_at": "2027-01-01 19:15",
+          "url": "https://x.com/Le_Figaro/status/2139062852162084890",
+          "photo": "https://pbs.twimg.com/media/Ha9sD-lXAAA0ZN6.jpg",
+          "role": "publication"
+        },
+        {
+          "account": "Le Figaro",
+          "published_at": "2027-01-01 18:11",
+          "url": "https://x.com/Le_Figaro/status/2139046993133548000",
+          "role": "relais"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.lefigaro.fr/vox/politique/les-voeux-du-figaro-par-alexis-brezet-apres-le-naufrage-le-sursaut-en-2027-20270101",
+          "media": "Le Figaro",
+          "title": "Les vœux du Figaro, par Alexis Brézet : «Après le naufrage, le sursaut en 2027 ?»",
+          "description": "Pour le directeur des rédactions du Figaro, ce qui se joue lors de l’élection présidentielle, c’est la continuation de notre pays en tant que nation indépendante et souveraine, l’avenir de notre peuple et la sauvegarde de son unité au sein d’une communauté de destin.",
+          "published_at": "2027-01-01T18:00:00+01:00"
+        }
+      ]
+    },
+    {
+      "number": 636,
+      "aliases": [
+        636
+      ],
+      "source_count": 1,
+      "story": 636,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2027-01-01 19:17",
+          "url": "https://x.com/le_Parisien/status/2139063446423707928",
+          "photo": "https://pbs.twimg.com/media/Ha963RfWAAEC617.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 638,
+      "aliases": [
+        638
+      ],
+      "source_count": 1,
+      "story": 638,
+      "posts": [
+        {
+          "account": "Une Bonne Droite 🥊",
+          "published_at": "2027-01-01 19:23",
+          "url": "https://x.com/BonneDroite/status/2139065015323803840",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 639,
+      "aliases": [
+        639
+      ],
+      "source_count": 1,
+      "story": 639,
+      "posts": [
+        {
+          "account": "Tribune Populaire🌐",
+          "published_at": "2027-01-01 19:23",
+          "url": "https://x.com/TribunePop23/status/2139065100551995845",
+          "photo": "https://pbs.twimg.com/media/Ha98XouXMAAgZbO.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 642,
+      "aliases": [
+        642
+      ],
+      "source_count": 1,
+      "story": 642,
+      "posts": [
+        {
+          "account": "Alain Weber",
+          "published_at": "2027-01-01 19:26",
+          "url": "https://x.com/alainpaulweber/status/2139065787339903369",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 644,
+      "aliases": [
+        644
+      ],
+      "source_count": 1,
+      "story": 644,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2027-01-01 19:30",
+          "url": "https://x.com/CNEWS/status/2139066737895120976",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 645,
+      "aliases": [
+        645
+      ],
+      "source_count": 1,
+      "story": 645,
+      "posts": [
+        {
+          "account": "Le Figaro",
+          "published_at": "2027-01-01 19:30",
+          "url": "https://x.com/Le_Figaro/status/2139066803397484582",
+          "photo": "https://pbs.twimg.com/media/Ha996utWsAA7G3U.jpg",
           "role": "publication"
         }
       ],
@@ -17191,23 +17561,6 @@
       "articles": []
     },
     {
-      "number": 609,
-      "aliases": [
-        609
-      ],
-      "source_count": 1,
-      "story": 609,
-      "posts": [
-        {
-          "account": "Gabrielle Cluzel",
-          "published_at": "2027-01-01 18:46",
-          "url": "https://x.com/gabriellecluzel/status/2139055699204469215",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
       "number": 610,
       "aliases": [
         610
@@ -17271,6 +17624,58 @@
           "account": "Damien Rieu",
           "published_at": "2027-01-01 18:53",
           "url": "https://x.com/DamienRieu/status/2139057345430761601",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 634,
+      "aliases": [
+        634
+      ],
+      "source_count": 1,
+      "story": 634,
+      "posts": [
+        {
+          "account": "Agence France-Presse",
+          "published_at": "2027-01-01 19:15",
+          "url": "https://x.com/afpfr/status/2139063016557588787",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 635,
+      "aliases": [
+        635
+      ],
+      "source_count": 1,
+      "story": 635,
+      "posts": [
+        {
+          "account": "Ni Oubli Ni Pardon",
+          "published_at": "2027-01-01 19:16",
+          "url": "https://x.com/NiONiPardon/status/2139063269214052424",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 646,
+      "aliases": [
+        646
+      ],
+      "source_count": 1,
+      "story": 646,
+      "posts": [
+        {
+          "account": "Ministère de l'Intérieur",
+          "published_at": "2027-01-01 19:30",
+          "url": "https://x.com/Interieur_Gouv/status/2139066832174870769",
+          "photo": "https://pbs.twimg.com/media/Ha99Yb6W8AAf7iM.jpg",
           "role": "publication"
         }
       ],
