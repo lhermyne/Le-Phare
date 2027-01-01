@@ -1,14 +1,28 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2027-01-01T00:21:06.187Z",
+  "updated_at": "2027-01-01T00:31:01.724Z",
   "window_hours": 24,
-  "window_start": "2026-12-31T00:21:06.187Z",
+  "window_start": "2026-12-31T00:31:01.724Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": true,
   "possible_gaps": [],
-  "count": 1347,
+  "count": 1344,
   "tweets": [
+    {
+      "number": 3,
+      "id": "2138793884729872622",
+      "created_at": "2027-01-01T00:26:13.000Z",
+      "author": "Frontieresmedia",
+      "author_name": "Frontières",
+      "type": "tweet",
+      "text": "🚨 À Bordeaux, une barricade de feu est dressée sur une route et des individus projettent du verre sur le sol.",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/Frontieresmedia/status/2138793884729872622"
+    },
     {
       "number": 1140,
       "id": "2138792297399832833",
@@ -19646,72 +19660,11 @@
       "quoted_text": null,
       "lang": "fr",
       "url": "https://x.com/FrDesouche/status/2138433402856423594"
-    },
-    {
-      "number": 8,
-      "id": "2138431779123994735",
-      "created_at": "2026-12-31T00:27:20.000Z",
-      "author": "Kontre_Kulture",
-      "author_name": "Kontre Kulture",
-      "type": "retweet",
-      "original_url": "https://x.com/faitsetdocs/status/2138424715479781692",
-      "text": "📂 En septembre 2013, Olivier Colom, ancien conseiller de @NicolasSarkozy, propose à Jeffrey Epstein de rencontrer @BrunoLeMaire et évoque l’idée de l’aider à lever des fonds. Cinq ans plus tard, dans un courriel de 2018, Epstein affirme avoir reçu l’ancien ministre à son",
-      "retweeted_author": "faitsetdocs",
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/Kontre_Kulture/status/2138431779123994735"
-    },
-    {
-      "number": 7,
-      "id": "2138431367335518645",
-      "created_at": "2026-12-31T00:25:42.000Z",
-      "author": "french_report78",
-      "author_name": "French Report",
-      "type": "tweet",
-      "photo": "https://pbs.twimg.com/media/Ha07_gqX0AALOzh.jpg",
-      "text": "À La Réunion, le maire divers droite de L’Étang-Salé, Mathieu Hoarau, a fait passer dans ses frais de représentation un lot de trois boxers XXL à 22,99 € acheté chez Jules.\n\nEntre 2022 et 2023, ses frais d’habillement atteignent 4 191,67 €, dont 1 750 € de « vêtements",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/french_report78/status/2138431367335518645"
-    },
-    {
-      "number": 6,
-      "id": "2138431243574227344",
-      "created_at": "2026-12-31T00:25:13.000Z",
-      "author": "leparisien_pol",
-      "author_name": "Le Parisien | politique",
-      "type": "tweet",
-      "photo": "https://pbs.twimg.com/media/Ha074PvX0AAziDc.jpg",
-      "text": "Contredisant Trump, la CIA avait estimé avant les attaques que les drones de Cuba ne présentaient aucun danger pour les États-Unis\n➡️ https://l.leparisien.fr/kKok",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/leparisien_pol/status/2138431243574227344"
-    },
-    {
-      "number": 5,
-      "id": "2138430671416631768",
-      "created_at": "2026-12-31T00:22:56.000Z",
-      "author": "FrDesouche",
-      "author_name": "Pierre Sautarel",
-      "type": "retweet",
-      "photo": "https://pbs.twimg.com/media/HazJymXWsAAl9qO.jpg",
-      "original_url": "https://x.com/ojim_france/status/2138330526918590505",
-      "text": "🔴Menacé par l'IA, Wikipédia va-t-il survivre en 2027 ? En 2026, la fréquentation du site a chuté de plus d’un quart en France.",
-      "retweeted_author": "ojim_france",
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/FrDesouche/status/2138430671416631768"
     }
   ],
   "links": {
     "https://l.leparisien.fr/6a1x": {
-      "attempts": 1,
+      "attempts": 2,
       "done": false,
       "article": null
     },
@@ -19721,8 +19674,8 @@
       "article": null
     },
     "https://l.leparisien.fr/ZkcV": {
-      "attempts": 2,
-      "done": false,
+      "attempts": 3,
+      "done": true,
       "article": null
     },
     "https://l.lefigaro.fr/5OeC": {

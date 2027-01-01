@@ -3,9 +3,9 @@
   "edition": 8,
   "period_start": "2026-12-31T19:00:00.000Z",
   "period_end": "2027-01-01T07:00:00.000Z",
-  "generated_at": "2027-01-01T00:21:06.187Z",
-  "coverage": "Publications non couvertes du 01/01 de 01 h 21 à 08 h 00.",
-  "post_count": 183,
+  "generated_at": "2027-01-01T00:31:01.724Z",
+  "coverage": "Publications non couvertes du 01/01 de 01 h 31 à 08 h 00.",
+  "post_count": 184,
   "entries": [
     {
       "number": 1137,
@@ -1909,6 +1909,23 @@
           "account": "Frontières",
           "published_at": "2027-01-01 01:18",
           "url": "https://x.com/Frontieresmedia/status/2138792052326617287",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 3,
+      "aliases": [
+        3
+      ],
+      "source_count": 1,
+      "story": 3,
+      "posts": [
+        {
+          "account": "Frontières",
+          "published_at": "2027-01-01 01:26",
+          "url": "https://x.com/Frontieresmedia/status/2138793884729872622",
           "role": "publication"
         }
       ],
