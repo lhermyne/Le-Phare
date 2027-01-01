@@ -1,7 +1,7 @@
 import {searchEdition, frontImages} from './recherche-photos.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {choosePhoto, newsImages} from './illustrer.mjs';
+import {choosePhoto, directLead, newsImages} from './illustrer.mjs';
 import {imageCandidates, imageMetadata} from '../../site/photo-article.mjs';
 
 const host = 'https://media.example';
@@ -201,4 +201,17 @@ test('La photo X est réservée aux sujets encore manquants et son crédit conse
   assert.deepEqual(calls,[host+'/priorite.jpg',img]);
   assert.deepEqual(renders,[['illustre',article],['sans',empty.sources[0].url]]);
   assert.deepEqual(result.missing.map(s=>s.id),['rejet']);
+});
+
+test('Après expiration, une photo directe du post cité remplace le tirage avec son crédit', async () => {
+  const post = {kind:'post', label:'Média', url:'https://x.com/presse/status/123',
+    photo:'https://pbs.twimg.com/media/exemple.jpg'};
+  const lead = {date:'2026-12-30', edition:20, topic:{id:'budget', title:'Budget', sources:[post]}};
+  const record = {date:lead.date, edition:20, topicId:'budget',
+    image:{src:host+'/photo.jpg', sourceUrl:post.url, file:'ancien.webp'}};
+  const load = async src => ({direct:src === post.photo, bytes:Buffer.from('jpeg')});
+  const result = await directLead(lead, record, load);
+  assert.deepEqual(result.image, {src:post.photo, sourceUrl:post.url, source:post.label, alt:'Budget'});
+  assert.equal(await directLead(lead, record, async () => ({direct:false})), null);
+  assert.equal(await directLead({...lead, topic:{id:'autre',sources:[]}}, record, load), null);
 });

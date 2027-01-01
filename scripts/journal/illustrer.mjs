@@ -1,4 +1,4 @@
-import {httpsUrl, imageMetadata, imageCandidates, articleImageUrl} from '../../site/photo-article.mjs';
+import {postPhoto, httpsUrl, imageMetadata, imageCandidates, articleImageUrl} from '../../site/photo-article.mjs';
 export {imageMetadata};
 import {existsSync, readFileSync, writeFileSync} from 'node:fs';
 import {pathToFileURL} from 'node:url';
@@ -153,6 +153,38 @@ export async function choosePhoto(url, load) {
     return result;
   }
   throw failure || new Error('Aucune illustration déclarée pour cet article');
+}
+
+/** Après le nettoyage des tirages, conserver uniquement un lien exploitable par le navigateur. */
+export async function directLead(lead, record, load = downloadPhoto) {
+  const {topic, date, edition} = lead;
+  if (!topic) return null;
+  const candidates = new Map();
+  const image = record?.image;
+  if (record?.date === date && record.edition === edition && record.topicId === topic.id &&
+      httpsUrl(image?.src) && topic.sources.some(source => source.url === image.sourceUrl)) {
+    candidates.set(image.src, {sourceUrl:image.sourceUrl, source:image.source, alt:image.alt});
+  }
+  for (const source of topic.sources) {
+    if (source.kind !== 'post' || !/^https:\/\/x\.com\/\w{1,15}\/status\/\d+$/.test(source.url)) continue;
+    const src = postPhoto(source.photo);
+    if (src && !candidates.has(src)) {
+      candidates.set(src, {sourceUrl:source.url, source:source.label, alt:topic.title});
+    }
+  }
+  const signal = AbortSignal.timeout(18000);
+  for (const [src, credit] of candidates) {
+    if (signal.aborted) break;
+    try {
+      const {direct, bytes} = await load(src, signal);
+      if (direct && bytes.length) {
+        return {date, edition, topicId:topic.id, image:{src, ...credit}};
+      }
+    } catch {
+      // Passer au post cité suivant si le serveur ne répond plus.
+    }
+  }
+  return null;
 }
 
 export async function updateImage() {

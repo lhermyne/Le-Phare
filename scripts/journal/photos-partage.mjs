@@ -1,7 +1,7 @@
 import {searchEdition} from './recherche-photos.mjs';
 import {existsSync, appendFileSync, mkdirSync, readdirSync, unlinkSync, readFileSync, writeFileSync} from 'node:fs';
 import {createHash} from 'node:crypto';
-import {leadForEdition, downloadPhoto, origin} from './illustrer.mjs';
+import {leadForEdition, downloadPhoto, directLead, origin} from './illustrer.mjs';
 import {develop} from './similigravure.mjs';
 
 const folder = 'site/photos';
@@ -86,6 +86,15 @@ if (cleanup) {
   const hasFiles = Object.values(deployed || {}).some(name => /^[a-f0-9]{24}\.webp$/.test(name));
   appendFileSync(process.env.GITHUB_OUTPUT, 'publier=' + hasFiles + '\n');
   if (!hasFiles) process.exit(0);
+}
+
+// Les tirages locaux expirent après 24 h, les liens directs de la une restent utilisables.
+if (expired && Number.isFinite(published)) {
+  const remoteLead = await directLead(lead, existsSync('site/une.json') ? read('une') : null);
+  if (remoteLead) {
+    writeFileSync('site/une.json', JSON.stringify(remoteLead, null, 2) + '\n');
+    console.log('Une en lien direct :', remoteLead.image.source);
+  }
 }
 
 const total = queue.length;
