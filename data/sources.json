@@ -3,9 +3,9 @@
   "edition": 8,
   "period_start": "2026-12-31T19:00:00.000Z",
   "period_end": "2027-01-01T07:00:00.000Z",
-  "generated_at": "2027-01-01T05:01:01.658Z",
-  "coverage": "Publications non couvertes du 01/01 de 06 h 01 à 08 h 00.",
-  "post_count": 222,
+  "generated_at": "2027-01-01T05:31:01.672Z",
+  "coverage": "Publications non couvertes du 01/01 de 06 h 31 à 08 h 00.",
+  "post_count": 231,
   "entries": [
     {
       "number": 1137,
@@ -220,6 +220,65 @@
       "articles": []
     },
     {
+      "number": 8,
+      "aliases": [
+        8
+      ],
+      "source_count": 3,
+      "story": 8,
+      "posts": [
+        {
+          "account": "Frontières",
+          "published_at": "2027-01-01 01:43",
+          "url": "https://x.com/Frontieresmedia/status/2138798167537721825",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 11,
+      "aliases": [
+        11
+      ],
+      "source_count": 3,
+      "story": 8,
+      "posts": [
+        {
+          "account": "Fdesouche.com",
+          "published_at": "2027-01-01 02:12",
+          "url": "https://x.com/F_Desouche/status/2138805547042324890",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 31,
+      "aliases": [
+        31
+      ],
+      "source_count": 3,
+      "story": 8,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2027-01-01 06:22",
+          "url": "https://x.com/Europe1/status/2138868331406872796",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/police-justice/reveillon-du-nouvel-an-plus-de-20-blesses-dont-6-graves-a-montataire-apres-une-explosion-lors-de-lallumage-dun-feu-de-joie-1266958",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
       "number": 742,
       "aliases": [
         742
@@ -396,40 +455,6 @@
           "account": "CNEWS",
           "published_at": "2027-01-01 00:50",
           "url": "https://x.com/CNEWS/status/2138784813410582851",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
-      "number": 8,
-      "aliases": [
-        8
-      ],
-      "source_count": 2,
-      "story": 8,
-      "posts": [
-        {
-          "account": "Frontières",
-          "published_at": "2027-01-01 01:43",
-          "url": "https://x.com/Frontieresmedia/status/2138798167537721825",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
-      "number": 11,
-      "aliases": [
-        11
-      ],
-      "source_count": 2,
-      "story": 8,
-      "posts": [
-        {
-          "account": "Fdesouche.com",
-          "published_at": "2027-01-01 02:12",
-          "url": "https://x.com/F_Desouche/status/2138805547042324890",
           "role": "publication"
         }
       ],
@@ -2432,7 +2457,15 @@
           "role": "publication"
         }
       ],
-      "articles": []
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/politique/quiz-avez-vous-vraiment-vraiment-bien-suivi-lactualite-politique-en-2026-31-12-2026-EFNFO4NQ45HHVOSRASWJNAAA5E.php",
+          "media": "leparisien.fr",
+          "title": "Quiz : avez-vous (vraiment, vraiment) bien suivi l’actualité politique en 2026 ?",
+          "description": "Le Parisien vous propose de tester en vingt questions votre mémoire et vos connaissances sur l’actualité politique de l’année écoulée.",
+          "published_at": "2026-12-31T08:21:00+01:00"
+        }
+      ]
     },
     {
       "number": 25,
@@ -2447,6 +2480,127 @@
           "published_at": "2027-01-01 06:00",
           "url": "https://x.com/Causeur/status/2138862954531418366",
           "photo": "https://pbs.twimg.com/media/Ha7EhfGWwAA3pnL.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 28,
+      "aliases": [
+        28
+      ],
+      "source_count": 1,
+      "story": 28,
+      "posts": [
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2027-01-01 06:10",
+          "url": "https://x.com/leparisien_pol/status/2138865334941778101",
+          "photo": "https://pbs.twimg.com/media/Ha7GruuXsAA9jOG.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 29,
+      "aliases": [
+        29
+      ],
+      "source_count": 1,
+      "story": 29,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2027-01-01 06:11",
+          "url": "https://x.com/CNEWS/status/2138865587753189595",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 32,
+      "aliases": [
+        32
+      ],
+      "source_count": 1,
+      "story": 32,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2027-01-01 06:22",
+          "url": "https://x.com/CNEWS/status/2138868373517750744",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 33,
+      "aliases": [
+        33
+      ],
+      "source_count": 1,
+      "story": 33,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2027-01-01 06:29",
+          "url": "https://x.com/CNEWS/status/2138870142696071478",
+          "photo": "https://pbs.twimg.com/media/Ha7LDE0X0AALIkw.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.cnews.fr/questions-du-jour/2027-01-01/exactement-100-jours-de-lelection-presidentielle-savez-vous-deja-pour",
+          "media": "cnews.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 34,
+      "aliases": [
+        34
+      ],
+      "source_count": 1,
+      "story": 34,
+      "posts": [
+        {
+          "account": "Fdesouche.com",
+          "published_at": "2027-01-01 06:30",
+          "url": "https://x.com/F_Desouche/status/2138870375094141205",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.fdesouche.com/2027/01/01/wittenheim-haut-rhin-incendie-ecole-louis-pasteur-reveillon/",
+          "media": "Fdesouche",
+          "title": "Wittenheim (68) – Des individus s’introduisent dans une école primaire et y mettent le feu. Trois véhicules incendiés, les forces de l’ordre visées par des tirs de mortiers et des jets de pierres",
+          "description": "Une vingtaine de mètres carrés ont brûlé à l’école Louis-Pasteur. Dans le quartier du Markstein, un homme a été interpellé, soupçonné d’être venu fournir des mortiers d’artifice.",
+          "published_at": "2027-01-01T05:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "number": 35,
+      "aliases": [
+        35
+      ],
+      "source_count": 1,
+      "story": 35,
+      "posts": [
+        {
+          "account": "Le Figaro",
+          "published_at": "2027-01-01 06:30",
+          "url": "https://x.com/Le_Figaro/status/2138870434183643359",
+          "photo": "https://pbs.twimg.com/media/Ha7LUa3XYAAyK7M.jpg",
           "role": "publication"
         }
       ],
@@ -3718,6 +3872,23 @@
           "account": "Daniel Conversano ⏩ e/acc 🚀",
           "published_at": "2027-01-01 04:29",
           "url": "https://x.com/dannyconversano/status/2138840128340500923",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 30,
+      "aliases": [
+        30
+      ],
+      "source_count": 1,
+      "story": 30,
+      "posts": [
+        {
+          "account": "Ni Oubli Ni Pardon",
+          "published_at": "2027-01-01 06:20",
+          "url": "https://x.com/NiONiPardon/status/2138868034647326788",
           "role": "publication"
         }
       ],
