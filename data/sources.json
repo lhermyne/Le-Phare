@@ -3,9 +3,9 @@
   "edition": 8,
   "period_start": "2026-12-31T19:00:00.000Z",
   "period_end": "2027-01-01T07:00:00.000Z",
-  "generated_at": "2026-12-31T23:31:01.695Z",
-  "coverage": "Publications non couvertes du 01/01 de 00 h 31 à 08 h 00.",
-  "post_count": 164,
+  "generated_at": "2027-01-01T00:01:02.581Z",
+  "coverage": "Publications non couvertes du 01/01 de 01 h 01 à 08 h 00.",
+  "post_count": 175,
   "entries": [
     {
       "number": 1137,
@@ -347,6 +347,41 @@
           "published_at": "2026-12-31T22:46:32+01:00"
         }
       ]
+    },
+    {
+      "number": 862,
+      "aliases": [
+        862
+      ],
+      "source_count": 2,
+      "story": 862,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2027-01-01 00:20",
+          "url": "https://x.com/le_Parisien/status/2138777411445485712",
+          "photo": "https://pbs.twimg.com/media/Ha52t5oWoAA48gz.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 870,
+      "aliases": [
+        870
+      ],
+      "source_count": 2,
+      "story": 862,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2027-01-01 00:50",
+          "url": "https://x.com/CNEWS/status/2138784813410582851",
+          "role": "publication"
+        }
+      ],
+      "articles": []
     },
     {
       "number": 722,
@@ -1609,7 +1644,15 @@
           "role": "publication"
         }
       ],
-      "articles": []
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/politique/il-finira-par-nous-manquer-qui-sont-les-derniers-fans-demmanuel-macron-31-12-2026-W5B7AMNNFRH5NFD72JXVP2JYJY.php",
+          "media": "leparisien.fr",
+          "title": "« Il finira par nous manquer » : qui sont les derniers fans d’Emmanuel Macron ?",
+          "description": "Alors que le président bat des records d’impopularité, il conserve toutefois quelques poches de soutien. Nous sommes allés à la rencontre de",
+          "published_at": "2026-12-31T08:00:00+01:00"
+        }
+      ]
     },
     {
       "number": 839,
@@ -1716,24 +1759,6 @@
       "articles": []
     },
     {
-      "number": 862,
-      "aliases": [
-        862
-      ],
-      "source_count": 1,
-      "story": 862,
-      "posts": [
-        {
-          "account": "Le Parisien",
-          "published_at": "2027-01-01 00:20",
-          "url": "https://x.com/le_Parisien/status/2138777411445485712",
-          "photo": "https://pbs.twimg.com/media/Ha52t5oWoAA48gz.jpg",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
       "number": 863,
       "aliases": [
         863
@@ -1746,6 +1771,58 @@
           "published_at": "2027-01-01 00:30",
           "url": "https://x.com/Le_Figaro/status/2138779810499297424",
           "photo": "https://pbs.twimg.com/media/Ha545omWAAAvn0f.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 2,
+      "aliases": [
+        2
+      ],
+      "source_count": 1,
+      "story": 2,
+      "posts": [
+        {
+          "account": "Fdesouche.com",
+          "published_at": "2027-01-01 00:33",
+          "url": "https://x.com/F_Desouche/status/2138780547279102047",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 869,
+      "aliases": [
+        869
+      ],
+      "source_count": 1,
+      "story": 869,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2027-01-01 00:47",
+          "url": "https://x.com/le_Parisien/status/2138784177147265436",
+          "photo": "https://pbs.twimg.com/media/Ha583pBX0AAVQNT.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 872,
+      "aliases": [
+        872
+      ],
+      "source_count": 1,
+      "story": 872,
+      "posts": [
+        {
+          "account": "Frontières",
+          "published_at": "2027-01-01 00:54",
+          "url": "https://x.com/Frontieresmedia/status/2138786014512771194",
           "role": "publication"
         }
       ],
@@ -2683,6 +2760,93 @@
           "published_at": "2027-01-01 00:16",
           "url": "https://x.com/CocardeEtud/status/2138776286906757191",
           "photo": "https://pbs.twimg.com/media/Ha42YkiWMAAT4nv.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 865,
+      "aliases": [
+        865
+      ],
+      "source_count": 1,
+      "story": 865,
+      "posts": [
+        {
+          "account": "French Report",
+          "published_at": "2027-01-01 00:39",
+          "url": "https://x.com/french_report78/status/2138782091416674660",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 866,
+      "aliases": [
+        866
+      ],
+      "source_count": 1,
+      "story": 866,
+      "posts": [
+        {
+          "account": "Eric Ciotti",
+          "published_at": "2027-01-01 00:40",
+          "url": "https://x.com/eciotti/status/2138782373890416998",
+          "photo": "https://pbs.twimg.com/media/Ha57Ow2XUAEkqxw.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 868,
+      "aliases": [
+        868
+      ],
+      "source_count": 1,
+      "story": 868,
+      "posts": [
+        {
+          "account": "French Report",
+          "published_at": "2027-01-01 00:46",
+          "url": "https://x.com/french_report78/status/2138783972067102836",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 871,
+      "aliases": [
+        871
+      ],
+      "source_count": 1,
+      "story": 871,
+      "posts": [
+        {
+          "account": "Eric Ciotti",
+          "published_at": "2027-01-01 00:50",
+          "url": "https://x.com/eciotti/status/2138784881307955456",
+          "photo": "https://pbs.twimg.com/media/Ha59gs1WoAAy988.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1139,
+      "aliases": [
+        1139
+      ],
+      "source_count": 1,
+      "story": 1139,
+      "posts": [
+        {
+          "account": "French Report",
+          "published_at": "2027-01-01 00:56",
+          "url": "https://x.com/french_report78/status/2138786484404814336",
           "role": "publication"
         }
       ],
