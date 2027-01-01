@@ -3,9 +3,9 @@
   "edition": 8,
   "period_start": "2026-12-31T19:00:00.000Z",
   "period_end": "2027-01-01T07:00:00.000Z",
-  "generated_at": "2027-01-01T04:31:01.613Z",
-  "coverage": "Publications non couvertes du 01/01 de 05 h 31 à 08 h 00.",
-  "post_count": 221,
+  "generated_at": "2027-01-01T05:01:01.658Z",
+  "coverage": "Publications non couvertes du 01/01 de 06 h 01 à 08 h 00.",
+  "post_count": 222,
   "entries": [
     {
       "number": 1137,
@@ -2429,6 +2429,24 @@
           "account": "Le Parisien | politique",
           "published_at": "2027-01-01 05:12",
           "url": "https://x.com/leparisien_pol/status/2138850758330061305",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 25,
+      "aliases": [
+        25
+      ],
+      "source_count": 1,
+      "story": 25,
+      "posts": [
+        {
+          "account": "Causeur.fr",
+          "published_at": "2027-01-01 06:00",
+          "url": "https://x.com/Causeur/status/2138862954531418366",
+          "photo": "https://pbs.twimg.com/media/Ha7EhfGWwAA3pnL.jpg",
           "role": "publication"
         }
       ],
