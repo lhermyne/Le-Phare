@@ -3,9 +3,9 @@
   "edition": 8,
   "period_start": "2027-01-01T19:00:00.000Z",
   "period_end": "2027-01-02T07:00:00.000Z",
-  "generated_at": "2027-01-01T23:01:01.918Z",
-  "coverage": "Publications non couvertes du 02/01 de 00 h 01 à 08 h 00.",
-  "post_count": 97,
+  "generated_at": "2027-01-01T23:31:01.745Z",
+  "coverage": "Publications non couvertes du 02/01 de 00 h 31 à 08 h 00.",
+  "post_count": 123,
   "entries": [
     {
       "number": 674,
@@ -202,6 +202,30 @@
           "published_at": null
         }
       ]
+    },
+    {
+      "number": 761,
+      "aliases": [
+        761,
+        785
+      ],
+      "source_count": 2,
+      "story": 761,
+      "posts": [
+        {
+          "account": "Tanguy David",
+          "published_at": "2027-01-01 23:44",
+          "url": "https://x.com/tanguy_france/status/2139130553152790787",
+          "role": "publication"
+        },
+        {
+          "account": "ThinkerView",
+          "published_at": "2027-01-02 00:20",
+          "url": "https://x.com/Thinker_View/status/2139139623712633228",
+          "role": "publication"
+        }
+      ],
+      "articles": []
     },
     {
       "number": 672,
@@ -1337,6 +1361,199 @@
       "articles": []
     },
     {
+      "number": 27,
+      "aliases": [
+        27
+      ],
+      "source_count": 1,
+      "story": 27,
+      "posts": [
+        {
+          "account": "ThinkerView",
+          "published_at": "2027-01-02 00:04",
+          "url": "https://x.com/Thinker_View/status/2139135754018136379",
+          "photo": "https://pbs.twimg.com/media/Ha8a1fWWUAA0VDe.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 772,
+      "aliases": [
+        772
+      ],
+      "source_count": 1,
+      "story": 772,
+      "posts": [
+        {
+          "account": "Le Figaro",
+          "published_at": "2027-01-02 00:10",
+          "url": "https://x.com/Le_Figaro/status/2139137266190590420",
+          "photo": "https://pbs.twimg.com/media/Ha--AO7XkAA5NWA.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 775,
+      "aliases": [
+        775
+      ],
+      "source_count": 1,
+      "story": 775,
+      "posts": [
+        {
+          "account": "Tribune Populaire🌐",
+          "published_at": "2027-01-02 00:12",
+          "url": "https://x.com/TribunePop23/status/2139137680353231254",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 776,
+      "aliases": [
+        776
+      ],
+      "source_count": 1,
+      "story": 776,
+      "posts": [
+        {
+          "account": "ThinkerView",
+          "published_at": "2027-01-02 00:13",
+          "url": "https://x.com/Thinker_View/status/2139137873790054794",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 777,
+      "aliases": [
+        777
+      ],
+      "source_count": 1,
+      "story": 777,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2027-01-02 00:13",
+          "url": "https://x.com/le_Parisien/status/2139137943738691901",
+          "photo": "https://pbs.twimg.com/media/Ha--nkIWoAABU-4.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 779,
+      "aliases": [
+        779
+      ],
+      "source_count": 1,
+      "story": 779,
+      "posts": [
+        {
+          "account": "ThinkerView",
+          "published_at": "2027-01-02 00:13",
+          "url": "https://x.com/Thinker_View/status/2139137963036704932",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 782,
+      "aliases": [
+        782
+      ],
+      "source_count": 1,
+      "story": 782,
+      "posts": [
+        {
+          "account": "Tribune Populaire🌐",
+          "published_at": "2027-01-02 00:19",
+          "url": "https://x.com/TribunePop23/status/2139139459715412249",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 783,
+      "aliases": [
+        783
+      ],
+      "source_count": 1,
+      "story": 783,
+      "posts": [
+        {
+          "account": "ThinkerView",
+          "published_at": "2027-01-02 00:19",
+          "url": "https://x.com/Thinker_View/status/2139139569421344996",
+          "photo": "https://pbs.twimg.com/media/Ha_AFg0WoAAyVAq.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 788,
+      "aliases": [
+        788
+      ],
+      "source_count": 1,
+      "story": 788,
+      "posts": [
+        {
+          "account": "Le Figaro",
+          "published_at": "2027-01-02 00:22",
+          "url": "https://x.com/Le_Figaro/status/2139140241105498306",
+          "photo": "https://pbs.twimg.com/media/Ha_AtalXMAAl4Eb.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 791,
+      "aliases": [
+        791
+      ],
+      "source_count": 1,
+      "story": 791,
+      "posts": [
+        {
+          "account": "Tribune Populaire🌐",
+          "published_at": "2027-01-02 00:28",
+          "url": "https://x.com/TribunePop23/status/2139141830524727391",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 792,
+      "aliases": [
+        792
+      ],
+      "source_count": 1,
+      "story": 792,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2027-01-02 00:30",
+          "url": "https://x.com/le_Parisien/status/2139142135420993950",
+          "photo": "https://pbs.twimg.com/media/Ha_Cbt9XwAEDIpR.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
       "number": 675,
       "aliases": [
         675
@@ -1725,23 +1942,12 @@
           "url": "https://x.com/jon_delorraine/status/2139129462277144880",
           "photo": "https://pbs.twimg.com/media/Ha-26JNWMAAG77V.jpg",
           "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
-      "number": 761,
-      "aliases": [
-        761
-      ],
-      "source_count": 1,
-      "story": 761,
-      "posts": [
+        },
         {
-          "account": "Tanguy David",
-          "published_at": "2027-01-01 23:44",
-          "url": "https://x.com/tanguy_france/status/2139130553152790787",
-          "role": "publication"
+          "account": "Jon De Lorraine",
+          "published_at": "2027-01-02 00:10",
+          "url": "https://x.com/jon_delorraine/status/2139137184443605222",
+          "role": "relais"
         }
       ],
       "articles": []
@@ -1793,6 +1999,211 @@
           "account": "Bouli ☃️",
           "published_at": "2027-01-01 23:59",
           "url": "https://x.com/bouliboulibouli/status/2139134326390595631",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 770,
+      "aliases": [
+        770
+      ],
+      "source_count": 1,
+      "story": 770,
+      "posts": [
+        {
+          "account": "Jon De Lorraine",
+          "published_at": "2027-01-02 00:10",
+          "url": "https://x.com/jon_delorraine/status/2139137184443605222",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 771,
+      "aliases": [
+        771
+      ],
+      "source_count": 1,
+      "story": 771,
+      "posts": [
+        {
+          "account": "Bouli ☃️",
+          "published_at": "2027-01-02 00:10",
+          "url": "https://x.com/bouliboulibouli/status/2139137256002875873",
+          "photo": "https://pbs.twimg.com/media/Ha-9_ycWIAAm1gK.png",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 773,
+      "aliases": [
+        773
+      ],
+      "source_count": 1,
+      "story": 773,
+      "posts": [
+        {
+          "account": "Tanguy David",
+          "published_at": "2027-01-02 00:10",
+          "url": "https://x.com/tanguy_france/status/2139137338190028883",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 774,
+      "aliases": [
+        774
+      ],
+      "source_count": 1,
+      "story": 774,
+      "posts": [
+        {
+          "account": "Jon De Lorraine",
+          "published_at": "2027-01-02 00:11",
+          "url": "https://x.com/jon_delorraine/status/2139137464065290488",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 778,
+      "aliases": [
+        778
+      ],
+      "source_count": 1,
+      "story": 778,
+      "posts": [
+        {
+          "account": "Tanguy David",
+          "published_at": "2027-01-02 00:13",
+          "url": "https://x.com/tanguy_france/status/2139137964248535266",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 780,
+      "aliases": [
+        780
+      ],
+      "source_count": 1,
+      "story": 780,
+      "posts": [
+        {
+          "account": "Jon De Lorraine",
+          "published_at": "2027-01-02 00:16",
+          "url": "https://x.com/jon_delorraine/status/2139138680233341271",
+          "photo": "https://pbs.twimg.com/media/Ha-_ScvXIAAOdZW.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 781,
+      "aliases": [
+        781
+      ],
+      "source_count": 1,
+      "story": 781,
+      "posts": [
+        {
+          "account": "Actu & Politique",
+          "published_at": "2027-01-02 00:18",
+          "url": "https://x.com/actuetpolitique/status/2139139353897009164",
+          "photo": "https://pbs.twimg.com/media/Ha-_54OXUAA6C4r.jpg",
+          "role": "publication"
+        },
+        {
+          "account": "Actu & Politique",
+          "published_at": "2027-01-02 00:20",
+          "url": "https://x.com/actuetpolitique/status/2139139753740238852",
+          "role": "relais"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 784,
+      "aliases": [
+        784
+      ],
+      "source_count": 1,
+      "story": 784,
+      "posts": [
+        {
+          "account": "Médias-Presse-Info",
+          "published_at": "2027-01-02 00:20",
+          "url": "https://x.com/InfoMdia/status/2139139626396704797",
+          "photo": "https://pbs.twimg.com/media/Ha_AJ5mXwAAZYaf.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.medias-presse.info/ignace-rebus-pour-2027/256053/",
+          "media": "medias-presse.info",
+          "title": "Ignace - Rébus pour 2027",
+          "description": "",
+          "published_at": "2027-01-01T23:16:54+00:00"
+        }
+      ]
+    },
+    {
+      "number": 787,
+      "aliases": [
+        787
+      ],
+      "source_count": 1,
+      "story": 787,
+      "posts": [
+        {
+          "account": "Actu & Politique",
+          "published_at": "2027-01-02 00:20",
+          "url": "https://x.com/actuetpolitique/status/2139139753740238852",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 789,
+      "aliases": [
+        789
+      ],
+      "source_count": 1,
+      "story": 789,
+      "posts": [
+        {
+          "account": "Donald J. Trump",
+          "published_at": "2027-01-02 00:23",
+          "url": "https://x.com/realDonaldTrump/status/2139140581850783795",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 790,
+      "aliases": [
+        790
+      ],
+      "source_count": 1,
+      "story": 790,
+      "posts": [
+        {
+          "account": "Bouli ☃️",
+          "published_at": "2027-01-02 00:25",
+          "url": "https://x.com/bouliboulibouli/status/2139140998584275155",
           "role": "publication"
         }
       ],
