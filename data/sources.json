@@ -3,9 +3,9 @@
   "edition": 8,
   "period_start": "2027-01-01T19:00:00.000Z",
   "period_end": "2027-01-02T07:00:00.000Z",
-  "generated_at": "2027-01-01T22:12:15.821Z",
-  "coverage": "Publications non couvertes du 01/01 de 23 h 12 à 02/01 à 08 h 00.",
-  "post_count": 80,
+  "generated_at": "2027-01-01T22:31:02.619Z",
+  "coverage": "Publications non couvertes du 01/01 de 23 h 31 à 02/01 à 08 h 00.",
+  "post_count": 84,
   "entries": [
     {
       "number": 674,
@@ -1205,6 +1205,41 @@
       ]
     },
     {
+      "number": 754,
+      "aliases": [
+        754
+      ],
+      "source_count": 1,
+      "story": 754,
+      "posts": [
+        {
+          "account": "Alain Weber",
+          "published_at": "2027-01-01 23:21",
+          "url": "https://x.com/alainpaulweber/status/2139124850715169056",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 755,
+      "aliases": [
+        755
+      ],
+      "source_count": 1,
+      "story": 755,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2027-01-01 23:26",
+          "url": "https://x.com/le_Parisien/status/2139126161771053288",
+          "photo": "https://pbs.twimg.com/media/Ha-z53tXwAAlfNB.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
       "number": 675,
       "aliases": [
         675
@@ -1493,6 +1528,40 @@
           "published_at": "2027-01-01 23:06",
           "url": "https://x.com/jylgallou/status/2139121110969094232",
           "photo": "https://pbs.twimg.com/media/Ha8q-q9XMAAQnHA.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 752,
+      "aliases": [
+        752
+      ],
+      "source_count": 1,
+      "story": 752,
+      "posts": [
+        {
+          "account": "Jon De Lorraine",
+          "published_at": "2027-01-01 23:12",
+          "url": "https://x.com/jon_delorraine/status/2139122666015461583",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 753,
+      "aliases": [
+        753
+      ],
+      "source_count": 1,
+      "story": 753,
+      "posts": [
+        {
+          "account": "Daniel Conversano",
+          "published_at": "2027-01-01 23:16",
+          "url": "https://x.com/D_Conversano/status/2139123503169171575",
           "role": "publication"
         }
       ],
