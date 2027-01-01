@@ -1,13 +1,13 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2027-01-01T16:01:01.697Z",
+  "updated_at": "2027-01-01T16:03:18.078Z",
   "window_hours": 24,
-  "window_start": "2026-12-31T16:01:01.697Z",
+  "window_start": "2026-12-31T16:03:18.078Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": true,
   "possible_gaps": [],
-  "count": 1096,
+  "count": 1091,
   "tweets": [
     {
       "number": 491,
@@ -15932,80 +15932,6 @@
       "quoted_text": null,
       "lang": "fr",
       "url": "https://x.com/Valeurs/status/2138667505510219794"
-    },
-    {
-      "number": 544,
-      "id": "2138667268418457698",
-      "created_at": "2026-12-31T16:03:05.000Z",
-      "author": "Europe1",
-      "author_name": "Europe 1",
-      "type": "tweet",
-      "text": "Tempête Éric : trains à l'arrêt, routes sous surveillances... À quoi s'attendre dans les transports ce 1er janvier ? https://ow.ly/9Uog106M3Sr",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/Europe1/status/2138667268418457698"
-    },
-    {
-      "number": 543,
-      "id": "2138667158687318049",
-      "created_at": "2026-12-31T16:02:39.000Z",
-      "author": "BVoltaire",
-      "author_name": "Boulevard Voltaire",
-      "type": "retweet",
-      "photo": "https://pbs.twimg.com/media/HayYpnwWYAANq_S.jpg",
-      "original_url": "https://x.com/BVoltaire/status/2138251768681091454",
-      "text": "La campagne britannique raciste ? L’université de Leicester remet ça ! | Par  @samuel_pinxit\nLes universitaires menacent les ruraux de la police et d’« un déclin démographique et économique » s'ils ne s'amendent. \n \nhttps://www.bvoltaire.fr/la-campagne-britannique-raciste-luniversite-de-leicester-remet-ca/",
-      "retweeted_author": "BVoltaire",
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/BVoltaire/status/2138667158687318049"
-    },
-    {
-      "number": 542,
-      "id": "2138666834769703172",
-      "created_at": "2026-12-31T16:01:22.000Z",
-      "author": "FRElects",
-      "author_name": "France Elects 🇫🇷",
-      "type": "tweet",
-      "photo": "https://pbs.twimg.com/media/Ha4SJntXwAAnGXT.jpg",
-      "text": "Tonight, after nearly 10 years in power, Emmanuel Macron will deliver his final New Year's address as President of the Republic.",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "en",
-      "url": "https://x.com/FRElects/status/2138666834769703172"
-    },
-    {
-      "number": 541,
-      "id": "2138666809351872522",
-      "created_at": "2026-12-31T16:01:16.000Z",
-      "author": "Causeur",
-      "author_name": "Causeur.fr",
-      "type": "tweet",
-      "photo": "https://pbs.twimg.com/media/Ha4SIPeW0AA8zR7.jpg",
-      "text": "Lisztomanias de Châteauroux.\nEn 1844, Franz Liszt évoquait avec George Sand un projet de festival à Châteauroux. Jean-Yves Clément a relevé le gant : depuis 2002, les Lisztomanias y réunissent grands pianistes, jeunes talents et érudits. Cinq jours de musique, de rencontres et de",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/Causeur/status/2138666809351872522"
-    },
-    {
-      "number": 540,
-      "id": "2138666795296866358",
-      "created_at": "2026-12-31T16:01:13.000Z",
-      "author": "afpfr",
-      "author_name": "Agence France-Presse",
-      "type": "tweet",
-      "text": "🌏🐵 Alors que l’année 2026 touche à sa fin, voici trois animaux stars qui ont conquis les cœurs aux quatre coins du monde ⤵️",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/afpfr/status/2138666795296866358"
     }
   ],
   "links": {
@@ -16070,7 +15996,7 @@
       }
     },
     "https://l.leparisien.fr/v2Qn": {
-      "attempts": 1,
+      "attempts": 2,
       "done": false,
       "article": null
     },
@@ -16097,7 +16023,7 @@
       }
     },
     "https://l.leparisien.fr/N0T6": {
-      "attempts": 1,
+      "attempts": 2,
       "done": false,
       "article": null
     },
@@ -16172,7 +16098,7 @@
       "article": null
     },
     "https://les-patriotes.fr/frexit-au-coeur-de-la-campagne-presidentielle/🇫🇷✨": {
-      "attempts": 1,
+      "attempts": 2,
       "done": false,
       "article": null
     },
@@ -16199,8 +16125,8 @@
       }
     },
     "https://l.lefigaro.fr/oJkE": {
-      "attempts": 2,
-      "done": false,
+      "attempts": 3,
+      "done": true,
       "article": null
     },
     "https://www.fdesouche.com/2027/01/01/avignon-eglise-saint-ruf-deux-santons-enfant-jesus-voles-creche-noel/": {
@@ -16248,28 +16174,40 @@
       }
     },
     "https://l.lepoint.fr/iro": {
-      "attempts": 2,
-      "done": false,
+      "attempts": 3,
+      "done": true,
       "article": null
     },
     "https://l.leparisien.fr/Zkc7": {
-      "attempts": 2,
-      "done": false,
-      "article": null
+      "attempts": 3,
+      "done": true,
+      "article": {
+        "url": "https://www.leparisien.fr/high-tech/photo-de-manga-ton-moqueur-et-gout-pour-largent-qui-se-cache-derriere-0xruby-le-pirate-qui-attaque-des-services-de-letat-01-01-2027-7SMHVIDCSZFBTC5B67NX4EGVZU.php",
+        "media": "leparisien.fr",
+        "title": "",
+        "description": "",
+        "published_at": null
+      }
     },
     "https://l.lepoint.fr/VIb": {
-      "attempts": 2,
-      "done": false,
+      "attempts": 3,
+      "done": true,
       "article": null
     },
     "https://l.leparisien.fr/HfFm": {
-      "attempts": 2,
-      "done": false,
-      "article": null
+      "attempts": 3,
+      "done": true,
+      "article": {
+        "url": "https://www.leparisien.fr/nord-59/cetait-mort-de-chez-mort-depuis-quinze-ans-ce-maire-rachete-tous-les-batiments-a-labandon-de-son-village-pour-installer-services-et-commerces-01-01-2027-IE4U7UI3QFAYZLAXLB5SRV5IWM.php",
+        "media": "leparisien.fr",
+        "title": "",
+        "description": "",
+        "published_at": null
+      }
     },
     "https://l.valeursactuelles.com/Ofa": {
-      "attempts": 2,
-      "done": false,
+      "attempts": 3,
+      "done": true,
       "article": null
     },
     "https://l.leparisien.fr/TEXt": {
@@ -20318,128 +20256,6 @@
         "title": "La campagne britannique raciste ? L’université de Leicester remet ça ! - Boulevard Voltaire",
         "description": "Les universitaires menacent les ruraux de la police et d’« un déclin démographique et économique » s'ils ne s'amendent.",
         "published_at": "2026-12-30T12:15:41+00:00"
-      }
-    },
-    "https://l.lefigaro.fr/15g2": {
-      "attempts": 3,
-      "done": true,
-      "article": null
-    },
-    "https://l.leparisien.fr/aCht": {
-      "attempts": 3,
-      "done": true,
-      "article": null
-    },
-    "https://l.lepoint.fr/zU1": {
-      "attempts": 3,
-      "done": true,
-      "article": null
-    },
-    "https://mrf.lu/G50g9": {
-      "attempts": 1,
-      "done": true,
-      "article": {
-        "url": "https://www.cnews.fr/france/2026-12-31/loto-voici-les-regions-les-plus-chanceuses-de-france-en-2026-1981612",
-        "media": "CNEWS",
-        "title": "Loto : voici les régions les plus chanceuses de France en 2026",
-        "description": "Avec sept gains d’au moins un million d’euros enregistrés en point de vente en 2026, la Nouvelle-Aquitaine décroche la palme des régions les plus chanceuses de",
-        "published_at": "2026-12-31T16:20:24+01:00"
-      }
-    },
-    "https://dons.institut-iliade.com/": {
-      "attempts": 1,
-      "done": true,
-      "article": null
-    },
-    "https://ow.ly/z7Rh510kkaO": {
-      "attempts": 1,
-      "done": true,
-      "article": {
-        "url": "https://www.lejdd.fr/International/cuba-javier-milei-appelle-au-renversement-de-la-dictature-meurtriere-castriste-192582",
-        "media": "lejdd.fr",
-        "title": "",
-        "description": "",
-        "published_at": null
-      }
-    },
-    "https://l.lepoint.fr/yHa": {
-      "attempts": 3,
-      "done": true,
-      "article": null
-    },
-    "https://ow.ly/Y36Q106M3QN": {
-      "attempts": 1,
-      "done": true,
-      "article": {
-        "url": "https://www.europe1.fr/societe/loup-le-gouvernement-autorise-labattage-de-285-individus-en-france-en-2027-1266733",
-        "media": "europe1.fr",
-        "title": "",
-        "description": "",
-        "published_at": null
-      }
-    },
-    "https://l.leparisien.fr/C5b2": {
-      "attempts": 3,
-      "done": true,
-      "article": null
-    },
-    "https://l.leparisien.fr/J6ux": {
-      "attempts": 3,
-      "done": true,
-      "article": null
-    },
-    "https://ow.ly/emR6106M3Qv": {
-      "attempts": 1,
-      "done": true,
-      "article": {
-        "url": "https://www.europe1.fr/economie/soldes-dhiver-2027-le-2-ou-le-6-janvier-decouvrez-la-date-du-coup-denvoi-dans-votre-departement-1266751",
-        "media": "europe1.fr",
-        "title": "",
-        "description": "",
-        "published_at": null
-      }
-    },
-    "https://l.lepoint.fr/tLA": {
-      "attempts": 3,
-      "done": true,
-      "article": {
-        "url": "https://www.lepoint.fr/debats/honorer-ginette-kolinka-cest-enseigner-lhistoire-de-la-haine-antijuive-pour-en-reconnaitre-les-Q5MLNJ6O3JDSDNDFDL7WDTBOTM/",
-        "media": "lepoint.fr",
-        "title": "",
-        "description": "",
-        "published_at": null
-      }
-    },
-    "https://l.valeursactuelles.com/RUv": {
-      "attempts": 3,
-      "done": true,
-      "article": null
-    },
-    "https://l.leparisien.fr/quUI": {
-      "attempts": 3,
-      "done": true,
-      "article": null
-    },
-    "https://www.fdesouche.com/2026/12/31/notre-culture-en-chansons-mecano-un-ano-mas-espagne-douze-raisins/": {
-      "attempts": 1,
-      "done": true,
-      "article": {
-        "url": "https://www.fdesouche.com/2026/12/31/notre-culture-en-chansons-mecano-un-ano-mas-espagne-douze-raisins/",
-        "media": "Fdesouche",
-        "title": "Notre culture en chansons (8/8) – Douze coups de minuit, douze grains de raisin. Quand Mecano chante le réveillon des Espagnols",
-        "description": "Chaque 31 décembre, des millions d’Espagnols guettent l’horloge de la Puerta del Sol. Gare aux quatre premières doubles sonneries.",
-        "published_at": "2026-12-31T15:30:00+00:00"
-      }
-    },
-    "https://f.mtr.cool/zvyodscc7v": {
-      "attempts": 1,
-      "done": true,
-      "article": {
-        "url": "https://boutique.lincorrect.org/magazine-papier/numero-103",
-        "media": "boutique.lincorrect.org",
-        "title": "L'Incorrect - La boutique",
-        "description": "L'Incorrect - La boutique",
-        "published_at": null
       }
     }
   }
