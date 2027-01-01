@@ -3,9 +3,9 @@
   "edition": 8,
   "period_start": "2026-12-31T19:00:00.000Z",
   "period_end": "2027-01-01T07:00:00.000Z",
-  "generated_at": "2027-01-01T03:01:01.674Z",
-  "coverage": "Publications non couvertes du 01/01 de 04 h 01 à 08 h 00.",
-  "post_count": 212,
+  "generated_at": "2027-01-01T03:31:03.031Z",
+  "coverage": "Publications non couvertes du 01/01 de 04 h 31 à 08 h 00.",
+  "post_count": 217,
   "entries": [
     {
       "number": 1137,
@@ -2268,7 +2268,15 @@
           "role": "publication"
         }
       ],
-      "articles": []
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-plus-determine-que-jamais-teddy-riner-au-defi-de-retrouver-une-dynamique-apres-son-deplacement-outre-mer-31-12-2026-7XPDUWDNVJBQVCEFJODPRRPN7I.php",
+          "media": "leparisien.fr",
+          "title": "Présidentielle 2027 : « Plus déterminé que jamais », Teddy Riner au défi de (re)trouver une dynamique après son déplacement outre-mer",
+          "description": "Après une intense campagne menée en Guadeloupe, en Martinique puis en Guyane, le candidat à l’Élysée revient à Paris avec l’intention de rev",
+          "published_at": "2026-12-31T07:30:00+01:00"
+        }
+      ]
     },
     {
       "number": 16,
@@ -2318,6 +2326,40 @@
           "published_at": "2027-01-01 03:38",
           "url": "https://x.com/le_Parisien/status/2138827076077842577",
           "photo": "https://pbs.twimg.com/media/Ha6j4yEXQAAJLC5.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 19,
+      "aliases": [
+        19
+      ],
+      "source_count": 1,
+      "story": 19,
+      "posts": [
+        {
+          "account": "Fdesouche.com",
+          "published_at": "2027-01-01 04:08",
+          "url": "https://x.com/F_Desouche/status/2138834638034415763",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1156,
+      "aliases": [
+        1156
+      ],
+      "source_count": 1,
+      "story": 1156,
+      "posts": [
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2027-01-01 04:22",
+          "url": "https://x.com/leparisien_pol/status/2138838274798223370",
           "role": "publication"
         }
       ],
@@ -3522,6 +3564,73 @@
           "account": "Florian Philippot",
           "published_at": "2027-01-01 03:31",
           "url": "https://x.com/f_philippot/status/2138825384376635704",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 20,
+      "aliases": [
+        20
+      ],
+      "source_count": 1,
+      "story": 20,
+      "posts": [
+        {
+          "account": "Daniel Conversano ⏩ e/acc 🚀",
+          "published_at": "2027-01-01 04:13",
+          "url": "https://x.com/dannyconversano/status/2138835985060302984",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://github.com/anton-shuravin/anticancer-molecules-72",
+          "media": "GitHub",
+          "title": "GitHub - anton-shuravin/anticancer-molecules-72: 72 new computational anticancer small-molecule leads across 12 drug-resistant human cancer mutations (0/72 in PubChem 119M+ or patents): 372 explicit-H 0.001 A complexes, 444 explicit-water MD runs, 2-step synthesis routes, offline 3D viewer, OpenMM & preprint.",
+          "description": "72 new computational anticancer small-molecule leads across 12 drug-resistant human cancer mutations (0/72 in PubChem 119M+ or patents): 372 explicit-H 0.001 A complexes, 444 explicit-water MD runs...",
+          "published_at": null
+        },
+        {
+          "url": "https://zenodo.org/records/25833927",
+          "media": "Zenodo",
+          "title": "Low-Strain Mutant-Selective Small-Molecule Leads Across Twelve Human…",
+          "description": "Somatic resistance mutations in human cancers alter drug-binding pockets so clinical inhibitors lose affinity or cause toxicity via wild-type paralogs,…",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 1155,
+      "aliases": [
+        1155
+      ],
+      "source_count": 1,
+      "story": 1155,
+      "posts": [
+        {
+          "account": "Daniel Conversano ⏩ e/acc 🚀",
+          "published_at": "2027-01-01 04:17",
+          "url": "https://x.com/dannyconversano/status/2138837044222734668",
+          "photo": "https://pbs.twimg.com/media/Ha3reIAXsAAb-8T.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1157,
+      "aliases": [
+        1157
+      ],
+      "source_count": 1,
+      "story": 1157,
+      "posts": [
+        {
+          "account": "Daniel Conversano ⏩ e/acc 🚀",
+          "published_at": "2027-01-01 04:29",
+          "url": "https://x.com/dannyconversano/status/2138840128340500923",
           "role": "publication"
         }
       ],
