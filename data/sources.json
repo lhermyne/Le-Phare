@@ -3,9 +3,9 @@
   "edition": 20,
   "period_start": "2026-12-31T19:00:00.000Z",
   "period_end": "2027-01-01T19:00:00.000Z",
-  "generated_at": "2027-01-01T09:31:02.495Z",
-  "coverage": "Publications non couvertes du 01/01 de 10 h 31 à 20 h 00.",
-  "post_count": 447,
+  "generated_at": "2027-01-01T10:01:01.683Z",
+  "coverage": "Publications non couvertes du 01/01 de 11 h 01 à 20 h 00.",
+  "post_count": 483,
   "entries": [
     {
       "number": 8,
@@ -577,6 +577,58 @@
       ]
     },
     {
+      "number": 857,
+      "aliases": [
+        857
+      ],
+      "source_count": 2,
+      "story": 857,
+      "posts": [
+        {
+          "account": "Gouvernement",
+          "published_at": "2027-01-01 00:10",
+          "url": "https://x.com/gouvernementFR/status/2138774873958756490",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1146,
+      "aliases": [
+        1146
+      ],
+      "source_count": 2,
+      "story": 857,
+      "posts": [
+        {
+          "account": "Gouvernement",
+          "published_at": "2027-01-01 02:45",
+          "url": "https://x.com/gouvernementFR/status/2138813884647579887",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 175,
+      "aliases": [
+        175
+      ],
+      "source_count": 2,
+      "story": 857,
+      "posts": [
+        {
+          "account": "Le Figaro",
+          "published_at": "2027-01-01 10:54",
+          "url": "https://x.com/Le_Figaro/status/2138936978465042596",
+          "photo": "https://pbs.twimg.com/media/Ha8H17IW4AEtm8m.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
       "number": 862,
       "aliases": [
         862
@@ -701,6 +753,23 @@
           "account": "Sud Radio",
           "published_at": "2027-01-01 10:18",
           "url": "https://x.com/SudRadio/status/2138927777122300093",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 148,
+      "aliases": [
+        148
+      ],
+      "source_count": 2,
+      "story": 28,
+      "posts": [
+        {
+          "account": "Sud Radio",
+          "published_at": "2027-01-01 10:31",
+          "url": "https://x.com/SudRadio/status/2138931195136082129",
           "role": "publication"
         }
       ],
@@ -2342,32 +2411,6 @@
       "articles": []
     },
     {
-      "number": 822,
-      "aliases": [
-        822,
-        823
-      ],
-      "source_count": 1,
-      "story": 822,
-      "posts": [
-        {
-          "account": "Le Parisien | politique",
-          "published_at": "2026-12-31 23:25",
-          "url": "https://x.com/leparisien_pol/status/2138763392299213079",
-          "photo": "https://pbs.twimg.com/media/Ha5p94CWUAAPbvE.jpg",
-          "role": "publication"
-        },
-        {
-          "account": "Le Parisien",
-          "published_at": "2026-12-31 23:25",
-          "url": "https://x.com/le_Parisien/status/2138763585052385624",
-          "photo": "https://pbs.twimg.com/media/Ha5qJFFXwAA3F1o.jpg",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
       "number": 828,
       "aliases": [
         828
@@ -2532,23 +2575,6 @@
           "account": "Cercle Aristote",
           "published_at": "2027-01-01 00:03",
           "url": "https://x.com/Cercle_Aristote/status/2138772971112059165",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
-      "number": 854,
-      "aliases": [
-        854
-      ],
-      "source_count": 1,
-      "story": 854,
-      "posts": [
-        {
-          "account": "Cercle Aristote",
-          "published_at": "2027-01-01 00:09",
-          "url": "https://x.com/Cercle_Aristote/status/2138774507267711425",
           "role": "publication"
         }
       ],
@@ -5635,6 +5661,443 @@
       "articles": []
     },
     {
+      "number": 149,
+      "aliases": [
+        149
+      ],
+      "source_count": 1,
+      "story": 149,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2027-01-01 10:31",
+          "url": "https://x.com/le_Parisien/status/2138931211309322276",
+          "photo": "https://pbs.twimg.com/media/Ha8CmOEWoAArB1X.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 150,
+      "aliases": [
+        150
+      ],
+      "source_count": 1,
+      "story": 150,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2027-01-01 10:32",
+          "url": "https://x.com/Europe1/status/2138931450938339368",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 152,
+      "aliases": [
+        152
+      ],
+      "source_count": 1,
+      "story": 152,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2027-01-01 10:33",
+          "url": "https://x.com/Europe1/status/2138931539547242542",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/societe/presidentielle-2027-pourquoi-vote-t-on-toujours-un-dimanche-de-printemps-en-france-1260479",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 153,
+      "aliases": [
+        153
+      ],
+      "source_count": 1,
+      "story": 153,
+      "posts": [
+        {
+          "account": "Boulevard Voltaire",
+          "published_at": "2027-01-01 10:34",
+          "url": "https://x.com/BVoltaire/status/2138931751506399724",
+          "photo": "https://pbs.twimg.com/media/Ha8DF43XkAA-14k.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.bvoltaire.fr/personnalites-tele-preferees-le-triomphe-de-cnews/",
+          "media": "Boulevard Voltaire",
+          "title": "Personnalités télé préférées : le triomphe de CNews ! - Boulevard Voltaire",
+          "description": "Le classement de TV Magazine consacre Cyril Hanouna et CNews, infligeant un camouflet aux bien-pensants.",
+          "published_at": "2027-01-01T09:17:19+00:00"
+        }
+      ]
+    },
+    {
+      "number": 158,
+      "aliases": [
+        158
+      ],
+      "source_count": 1,
+      "story": 158,
+      "posts": [
+        {
+          "account": "Tocsin",
+          "published_at": "2027-01-01 10:45",
+          "url": "https://x.com/Tocsin_Media/status/2138934506874708150",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 159,
+      "aliases": [
+        159
+      ],
+      "source_count": 1,
+      "story": 159,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2027-01-01 10:45",
+          "url": "https://x.com/CNEWS/status/2138934617583366618",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 160,
+      "aliases": [
+        160
+      ],
+      "source_count": 1,
+      "story": 160,
+      "posts": [
+        {
+          "account": "Le Point",
+          "published_at": "2027-01-01 10:45",
+          "url": "https://x.com/LePoint/status/2138934692032266273",
+          "photo": "https://pbs.twimg.com/media/Ha8FwohWwAAmfgU.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 822,
+      "aliases": [
+        822,
+        823,
+        161
+      ],
+      "source_count": 1,
+      "story": 822,
+      "posts": [
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2026-12-31 23:25",
+          "url": "https://x.com/leparisien_pol/status/2138763392299213079",
+          "photo": "https://pbs.twimg.com/media/Ha5p94CWUAAPbvE.jpg",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien",
+          "published_at": "2026-12-31 23:25",
+          "url": "https://x.com/le_Parisien/status/2138763585052385624",
+          "photo": "https://pbs.twimg.com/media/Ha5qJFFXwAA3F1o.jpg",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien",
+          "published_at": "2027-01-01 10:46",
+          "url": "https://x.com/le_Parisien/status/2138934795615052004",
+          "photo": "https://pbs.twimg.com/media/Ha8F20vXcAA44dz.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 164,
+      "aliases": [
+        164
+      ],
+      "source_count": 1,
+      "story": 164,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2027-01-01 10:49",
+          "url": "https://x.com/le_Parisien/status/2138935761059614804",
+          "photo": "https://pbs.twimg.com/media/Ha8Gu--XIAAYRvM.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 165,
+      "aliases": [
+        165
+      ],
+      "source_count": 1,
+      "story": 165,
+      "posts": [
+        {
+          "account": "Le JDD",
+          "published_at": "2027-01-01 10:50",
+          "url": "https://x.com/leJDD/status/2138935782043730097",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.lejdd.fr/Societe/explosion-meurtriere-evitee-dans-loise-violences-a-nice-un-premier-bilan-de-la-nuit-du-nouvel-an-encore-incertain-192603",
+          "media": "lejdd.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 166,
+      "aliases": [
+        166
+      ],
+      "source_count": 1,
+      "story": 166,
+      "posts": [
+        {
+          "account": "Damien Rieu",
+          "published_at": "2027-01-01 10:50",
+          "url": "https://x.com/DamienRieu/status/2138935852013097197",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 167,
+      "aliases": [
+        167
+      ],
+      "source_count": 1,
+      "story": 167,
+      "posts": [
+        {
+          "account": "Alain Weber",
+          "published_at": "2027-01-01 10:50",
+          "url": "https://x.com/alainpaulweber/status/2138935959836123328",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 854,
+      "aliases": [
+        854,
+        170
+      ],
+      "source_count": 1,
+      "story": 854,
+      "posts": [
+        {
+          "account": "Cercle Aristote",
+          "published_at": "2027-01-01 00:09",
+          "url": "https://x.com/Cercle_Aristote/status/2138774507267711425",
+          "role": "publication"
+        },
+        {
+          "account": "Cercle Aristote",
+          "published_at": "2027-01-01 10:51",
+          "url": "https://x.com/Cercle_Aristote/status/2138936243475886109",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 171,
+      "aliases": [
+        171
+      ],
+      "source_count": 1,
+      "story": 171,
+      "posts": [
+        {
+          "account": "Cercle Aristote",
+          "published_at": "2027-01-01 10:52",
+          "url": "https://x.com/Cercle_Aristote/status/2138936288355213372",
+          "photo": "https://pbs.twimg.com/media/Ha2776MXAAAFJVL.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 172,
+      "aliases": [
+        172
+      ],
+      "source_count": 1,
+      "story": 172,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2027-01-01 10:52",
+          "url": "https://x.com/CNEWS/status/2138936291899093140",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 173,
+      "aliases": [
+        173
+      ],
+      "source_count": 1,
+      "story": 173,
+      "posts": [
+        {
+          "account": "Cercle Aristote",
+          "published_at": "2027-01-01 10:52",
+          "url": "https://x.com/Cercle_Aristote/status/2138936506651930697",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 176,
+      "aliases": [
+        176
+      ],
+      "source_count": 1,
+      "story": 176,
+      "posts": [
+        {
+          "account": "Cercle Aristote",
+          "published_at": "2027-01-01 10:56",
+          "url": "https://x.com/Cercle_Aristote/status/2138937318845161611",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 178,
+      "aliases": [
+        178
+      ],
+      "source_count": 1,
+      "story": 178,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2027-01-01 10:57",
+          "url": "https://x.com/le_Parisien/status/2138937632386170982",
+          "photo": "https://pbs.twimg.com/media/Ha8IbzhX0AAoJEm.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 948,
+      "aliases": [
+        948
+      ],
+      "source_count": 1,
+      "story": 948,
+      "posts": [
+        {
+          "account": "Sud Radio",
+          "published_at": "2027-01-01 10:59",
+          "url": "https://x.com/SudRadio/status/2138938132867285495",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 949,
+      "aliases": [
+        949
+      ],
+      "source_count": 1,
+      "story": 949,
+      "posts": [
+        {
+          "account": "AgoraVox",
+          "published_at": "2027-01-01 10:59",
+          "url": "https://x.com/agoravox/status/2138938240736301435",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.agoravox.fr/tribune-libre/article/a-noel-j-ai-parle-de-politique-car-274909",
+          "media": "AgoraVox",
+          "title": "À Noël, j'ai parlé de politique car la situation le demandait",
+          "description": "Pas de débat politique dans les familles à Noël. Motus et bouche cousue autour de la dinde aux marrons, nous a-t-on recommandé. Et haro sur les (...)",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 950,
+      "aliases": [
+        950
+      ],
+      "source_count": 1,
+      "story": 950,
+      "posts": [
+        {
+          "account": "Le Point",
+          "published_at": "2027-01-01 10:59",
+          "url": "https://x.com/LePoint/status/2138938260965765329",
+          "photo": "https://pbs.twimg.com/media/Ha8JAVSXYAAmVOb.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 952,
+      "aliases": [
+        952
+      ],
+      "source_count": 1,
+      "story": 952,
+      "posts": [
+        {
+          "account": "Stourm!",
+          "published_at": "2027-01-01 11:00",
+          "url": "https://x.com/Stourm39280/status/2138938389516665177",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
       "number": 710,
       "aliases": [
         710
@@ -6540,40 +7003,6 @@
           "published_at": "2027-01-01 00:10",
           "url": "https://x.com/ISSEP_France/status/2138774768354484461",
           "photo": "https://pbs.twimg.com/media/Ha50TBpXoAAKDL2.jpg",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
-      "number": 857,
-      "aliases": [
-        857
-      ],
-      "source_count": 1,
-      "story": 857,
-      "posts": [
-        {
-          "account": "Gouvernement",
-          "published_at": "2027-01-01 00:10",
-          "url": "https://x.com/gouvernementFR/status/2138774873958756490",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
-      "number": 1146,
-      "aliases": [
-        1146
-      ],
-      "source_count": 1,
-      "story": 857,
-      "posts": [
-        {
-          "account": "Gouvernement",
-          "published_at": "2027-01-01 02:45",
-          "url": "https://x.com/gouvernementFR/status/2138813884647579887",
           "role": "publication"
         }
       ],
@@ -7814,6 +8243,162 @@
           "account": "Jean-Yves Le Gallou",
           "published_at": "2027-01-01 10:30",
           "url": "https://x.com/jylgallou/status/2138930812552671652",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 151,
+      "aliases": [
+        151
+      ],
+      "source_count": 1,
+      "story": 151,
+      "posts": [
+        {
+          "account": "Gilbert Collard",
+          "published_at": "2027-01-01 10:33",
+          "url": "https://x.com/GilbertCollard/status/2138931525815091503",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 154,
+      "aliases": [
+        154
+      ],
+      "source_count": 1,
+      "story": 154,
+      "posts": [
+        {
+          "account": "Damien Rieu",
+          "published_at": "2027-01-01 10:40",
+          "url": "https://x.com/DamienRieu/status/2138933339889295725",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 155,
+      "aliases": [
+        155
+      ],
+      "source_count": 1,
+      "story": 155,
+      "posts": [
+        {
+          "account": "Jean-Yves Le Gallou",
+          "published_at": "2027-01-01 10:41",
+          "url": "https://x.com/jylgallou/status/2138933606794113338",
+          "photo": "https://pbs.twimg.com/media/Ha2trr2X0AAo_FV.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 156,
+      "aliases": [
+        156
+      ],
+      "source_count": 1,
+      "story": 156,
+      "posts": [
+        {
+          "account": "Thaïs d’Escufon",
+          "published_at": "2027-01-01 10:42",
+          "url": "https://x.com/ThaisEscufon/status/2138933880170455378",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 157,
+      "aliases": [
+        157
+      ],
+      "source_count": 1,
+      "story": 157,
+      "posts": [
+        {
+          "account": "Thaïs d’Escufon",
+          "published_at": "2027-01-01 10:44",
+          "url": "https://x.com/ThaisEscufon/status/2138934392974115067",
+          "photo": "https://pbs.twimg.com/media/Gl0sCrHWMAAQYaK.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 162,
+      "aliases": [
+        162
+      ],
+      "source_count": 1,
+      "story": 162,
+      "posts": [
+        {
+          "account": "Florian Philippot",
+          "published_at": "2027-01-01 10:47",
+          "url": "https://x.com/f_philippot/status/2138935170518630407",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 168,
+      "aliases": [
+        168
+      ],
+      "source_count": 1,
+      "story": 168,
+      "posts": [
+        {
+          "account": "Les Patriotes",
+          "published_at": "2027-01-01 10:51",
+          "url": "https://x.com/_LesPatriotes/status/2138936092212797510",
+          "photo": "https://pbs.twimg.com/media/Ha5BJ-jWYAAyoZv.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 174,
+      "aliases": [
+        174
+      ],
+      "source_count": 1,
+      "story": 174,
+      "posts": [
+        {
+          "account": "Damien Rieu",
+          "published_at": "2027-01-01 10:53",
+          "url": "https://x.com/DamienRieu/status/2138936669160214773",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 951,
+      "aliases": [
+        951
+      ],
+      "source_count": 1,
+      "story": 951,
+      "posts": [
+        {
+          "account": "Le Crayon",
+          "published_at": "2027-01-01 11:00",
+          "url": "https://x.com/lecrayonmedia/status/2138938301176291829",
           "role": "publication"
         }
       ],
