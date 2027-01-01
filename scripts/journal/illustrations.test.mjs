@@ -216,19 +216,27 @@ test('Après expiration, une photo directe du post cité remplace le tirage avec
   assert.equal(await directLead({...lead, topic:{id:'autre',sources:[]}}, record, load), null);
 });
 
-test('Une URL fournie pour un article passe par le tirage, sans exiger la page du média', async () => {
-  const item = topic('presse', article);
-  const src = host + '/visuel.webp';
-  item.sources[0].photo = src;
+test('Le flux du JDD associe la photo au lien précis même si la page refuse la lecture', async () => {
+  const origin = 'https://www.lejdd.fr';
+  const link = origin + '/politique/financement-123';
+  const src = 'https://resize-lejdd.lanmedia.fr/var/jdd/photo.jpg?v=1&test=2';
+  const rss = '<rss><channel><item><link>' + link + '-autre</link>' +
+    '<media:content url="https://static.lejdd.fr/voisin.jpg"/></item>' +
+    '<item><link>' + link + '</link><media:content url="https://exemple.fr/faux.jpg"/>' +
+    '<media:content url="' + src.replace('&', '&amp;') + '" type="image/jpeg"/></item></channel></rss>';
   const published = [];
-  const {missing} = await searchEdition([item], searchOptions({
-    page: async () => { throw Error('403'); },
-    prepare: async photo => ({bytes:Buffer.from('photo'),photo}),
-    save: async result => ({...result, name:'tirage.webp'}),
-    publish: (_, result) => published.push(result)
-  }));
-  assert.equal(missing.length, 0);
-  assert.equal(published[0].source.url, article);
-  assert.equal(published[0].photo.src, src);
-  assert.equal(published[0].name, 'tirage.webp');
+  let calls = 0;
+  const result = await searchEdition([topic('rn',link+'?utm_medium=x'),topic('autre',link+'-absent')],
+    searchOptions({
+      page:async url => {
+        if (url !== origin+'/rss.xml') throw Object.assign(Error('403'), {status:403});
+        calls++;
+        return {url,html:rss};
+      },
+      index:async () => null,
+      publish:(item, result) => published.push([item.id,result.name])
+    }));
+  assert.equal(calls,1);
+  assert.deepEqual(published,[['rn',src]]);
+  assert.deepEqual(result.missing.map(t=>t.id),['autre']);
 });
