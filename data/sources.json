@@ -3,9 +3,9 @@
   "edition": 8,
   "period_start": "2027-01-01T19:00:00.000Z",
   "period_end": "2027-01-02T07:00:00.000Z",
-  "generated_at": "2027-01-01T22:31:02.619Z",
-  "coverage": "Publications non couvertes du 01/01 de 23 h 31 à 02/01 à 08 h 00.",
-  "post_count": 84,
+  "generated_at": "2027-01-01T23:01:01.918Z",
+  "coverage": "Publications non couvertes du 02/01 de 00 h 01 à 08 h 00.",
+  "post_count": 97,
   "entries": [
     {
       "number": 674,
@@ -1176,7 +1176,15 @@
           "role": "publication"
         }
       ],
-      "articles": []
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/international/israel/gaza-au-moins-18-morts-dont-deux-enfants-dans-des-frappes-israeliennes-le-plus-lourd-bilan-depuis-larrivee-au-pouvoir-de-gadi-eisenkot-01-01-2027-WJUQJAEJ3ZCMDPHXQQCPWENNHI.php",
+          "media": "leparisien.fr",
+          "title": "Gaza : au moins 18 morts, dont deux enfants dans des frappes israéliennes, le plus lourd bilan depuis l’arrivée au pouvoir de Gadi Eisenkot",
+          "description": "L’armée israélienne indique avoir éliminé « cinq terroristes », dans de nouvelles frappes qui ont tué une vingtaine de personnes dans l’encl",
+          "published_at": "2027-01-01T22:22:04+01:00"
+        }
+      ]
     },
     {
       "number": 751,
@@ -1234,6 +1242,95 @@
           "published_at": "2027-01-01 23:26",
           "url": "https://x.com/le_Parisien/status/2139126161771053288",
           "photo": "https://pbs.twimg.com/media/Ha-z53tXwAAlfNB.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 757,
+      "aliases": [
+        757
+      ],
+      "source_count": 1,
+      "story": 757,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2027-01-01 23:38",
+          "url": "https://x.com/le_Parisien/status/2139129138439139586",
+          "photo": "https://pbs.twimg.com/media/Ha-2nF1WcAAgHqy.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 764,
+      "aliases": [
+        764
+      ],
+      "source_count": 1,
+      "story": 764,
+      "posts": [
+        {
+          "account": "Le Figaro",
+          "published_at": "2027-01-01 23:49",
+          "url": "https://x.com/Le_Figaro/status/2139131908470550984",
+          "photo": "https://pbs.twimg.com/media/Ha-5IYqXAAAOVNZ.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 765,
+      "aliases": [
+        765
+      ],
+      "source_count": 1,
+      "story": 765,
+      "posts": [
+        {
+          "account": "Alain Weber",
+          "published_at": "2027-01-01 23:53",
+          "url": "https://x.com/alainpaulweber/status/2139133005884981732",
+          "photo": "https://pbs.twimg.com/media/Ha-6IXrXsAAAj0k.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 766,
+      "aliases": [
+        766
+      ],
+      "source_count": 1,
+      "story": 766,
+      "posts": [
+        {
+          "account": "Alain Weber",
+          "published_at": "2027-01-01 23:56",
+          "url": "https://x.com/alainpaulweber/status/2139133707659174003",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 767,
+      "aliases": [
+        767
+      ],
+      "source_count": 1,
+      "story": 767,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2027-01-01 23:58",
+          "url": "https://x.com/le_Parisien/status/2139134071368515824",
+          "photo": "https://pbs.twimg.com/media/Ha-7GMkWUAAaW7-.jpg",
           "role": "publication"
         }
       ],
@@ -1511,6 +1608,18 @@
           "published_at": "2027-01-01 22:37",
           "url": "https://x.com/jon_delorraine/status/2139113882828652842",
           "role": "publication"
+        },
+        {
+          "account": "Jon De Lorraine",
+          "published_at": "2027-01-01 23:32",
+          "url": "https://x.com/jon_delorraine/status/2139127717538705494",
+          "role": "relais"
+        },
+        {
+          "account": "Jon De Lorraine",
+          "published_at": "2027-01-01 23:47",
+          "url": "https://x.com/jon_delorraine/status/2139131501061013579",
+          "role": "relais"
         }
       ],
       "articles": []
@@ -1562,6 +1671,128 @@
           "account": "Daniel Conversano",
           "published_at": "2027-01-01 23:16",
           "url": "https://x.com/D_Conversano/status/2139123503169171575",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 756,
+      "aliases": [
+        756
+      ],
+      "source_count": 1,
+      "story": 756,
+      "posts": [
+        {
+          "account": "Jon De Lorraine",
+          "published_at": "2027-01-01 23:32",
+          "url": "https://x.com/jon_delorraine/status/2139127717538705494",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 758,
+      "aliases": [
+        758
+      ],
+      "source_count": 1,
+      "story": 758,
+      "posts": [
+        {
+          "account": "Tanguy David",
+          "published_at": "2027-01-01 23:39",
+          "url": "https://x.com/tanguy_france/status/2139129317988892735",
+          "photo": "https://pbs.twimg.com/media/Ha-2IKUWsAAnpEs.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 759,
+      "aliases": [
+        759
+      ],
+      "source_count": 1,
+      "story": 759,
+      "posts": [
+        {
+          "account": "Jon De Lorraine",
+          "published_at": "2027-01-01 23:39",
+          "url": "https://x.com/jon_delorraine/status/2139129462277144880",
+          "photo": "https://pbs.twimg.com/media/Ha-26JNWMAAG77V.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 761,
+      "aliases": [
+        761
+      ],
+      "source_count": 1,
+      "story": 761,
+      "posts": [
+        {
+          "account": "Tanguy David",
+          "published_at": "2027-01-01 23:44",
+          "url": "https://x.com/tanguy_france/status/2139130553152790787",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 762,
+      "aliases": [
+        762
+      ],
+      "source_count": 1,
+      "story": 762,
+      "posts": [
+        {
+          "account": "Actu & Politique",
+          "published_at": "2027-01-01 23:44",
+          "url": "https://x.com/actuetpolitique/status/2139130635155566967",
+          "photo": "https://pbs.twimg.com/media/Ha-3-GwXAAA3bLJ.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 763,
+      "aliases": [
+        763
+      ],
+      "source_count": 1,
+      "story": 763,
+      "posts": [
+        {
+          "account": "Jon De Lorraine",
+          "published_at": "2027-01-01 23:47",
+          "url": "https://x.com/jon_delorraine/status/2139131501061013579",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 768,
+      "aliases": [
+        768
+      ],
+      "source_count": 1,
+      "story": 768,
+      "posts": [
+        {
+          "account": "Bouli ☃️",
+          "published_at": "2027-01-01 23:59",
+          "url": "https://x.com/bouliboulibouli/status/2139134326390595631",
           "role": "publication"
         }
       ],
