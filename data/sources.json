@@ -3,9 +3,9 @@
   "edition": 8,
   "period_start": "2026-12-31T19:00:00.000Z",
   "period_end": "2027-01-01T07:00:00.000Z",
-  "generated_at": "2027-01-01T03:31:03.031Z",
-  "coverage": "Publications non couvertes du 01/01 de 04 h 31 à 08 h 00.",
-  "post_count": 217,
+  "generated_at": "2027-01-01T04:01:01.654Z",
+  "coverage": "Publications non couvertes du 01/01 de 05 h 01 à 08 h 00.",
+  "post_count": 220,
   "entries": [
     {
       "number": 1137,
@@ -2360,6 +2360,58 @@
           "account": "Le Parisien | politique",
           "published_at": "2027-01-01 04:22",
           "url": "https://x.com/leparisien_pol/status/2138838274798223370",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 21,
+      "aliases": [
+        21
+      ],
+      "source_count": 1,
+      "story": 21,
+      "posts": [
+        {
+          "account": "Fdesouche.com",
+          "published_at": "2027-01-01 04:34",
+          "url": "https://x.com/F_Desouche/status/2138841308508635616",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 22,
+      "aliases": [
+        22
+      ],
+      "source_count": 1,
+      "story": 22,
+      "posts": [
+        {
+          "account": "Fdesouche.com",
+          "published_at": "2027-01-01 04:44",
+          "url": "https://x.com/F_Desouche/status/2138843841020973494",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 23,
+      "aliases": [
+        23
+      ],
+      "source_count": 1,
+      "story": 23,
+      "posts": [
+        {
+          "account": "Sud Radio",
+          "published_at": "2027-01-01 05:00",
+          "url": "https://x.com/SudRadio/status/2138847695238578375",
+          "photo": "https://pbs.twimg.com/media/Ha5EtbrW0AAzqy0.jpg",
           "role": "publication"
         }
       ],
