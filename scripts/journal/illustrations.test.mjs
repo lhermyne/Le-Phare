@@ -1,4 +1,4 @@
-import {searchEdition, frontImages} from './recherche-photos.mjs';
+import {searchEdition, frontImages, feedImages} from './recherche-photos.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {choosePhoto, directLead, newsImages} from './illustrer.mjs';
@@ -239,4 +239,71 @@ test('Le flux du JDD associe la photo au lien précis même si la page refuse la
   assert.equal(calls,1);
   assert.deepEqual(published,[['rn',src]]);
   assert.deepEqual(result.missing.map(t=>t.id),['autre']);
+});
+
+test('Europe 1 : les traceurs du flux ne modifient pas le numéro de l’article', () => {
+  const origin = 'https://www.europe1.fr';
+  const url = origin + '/politique/budget-99';
+  const src = 'https://static.europe1.fr/var/actualite.jpeg';
+  const xml = '<item><link>' + url + '?at_medium=RSS&amp;amp;at_campaign=Journal</link>' +
+    '<enclosure type="audio/mpeg" url="https://static.europe1.fr/radio.mp3"/>' +
+    '<enclosure type="image/jpeg" url="' + src + '"/></item>';
+  const photos = feedImages(xml, origin);
+  assert.equal(photos.get(url).src, src);
+  assert.equal(photos.has(url + '-autre'), false);
+});
+
+test('Sud Radio : garder la photo de une WordPress, ignorer les émoticônes et images du corps', () => {
+  const origin = 'https://www.sudradio.fr';
+  const url = origin + '/societe/reportage';
+  const src = origin + '/wp-content/uploads/visuel.jpg';
+  const xml = '<item><link><![CDATA[' + url + ']]></link><description><![CDATA[' +
+    '<img src="' + origin + '/wp-content/uploads/inscription.png"/>' +
+    '<img src="' + src + '" class="attachment-une wp-post-image"/>' +
+    ']]></description></item>';
+  assert.equal(feedImages(xml,origin).get(url).src,src);
+  assert.equal(feedImages(xml.replace('wp-post-image','wp-smiley'),origin).size,0);
+});
+
+test('CNEWS : une notice sans visuel reste vide, même si la suivante est illustrée', () => {
+  const origin = 'https://www.cnews.fr';
+  const url = origin + '/france/recit';
+  const xml = '<item><link>' + url + '</link></item><item><link>' + url + '?id=2</link>' +
+    '<media:thumbnail url="https://static.cnews.fr/second.jpg?a=2&amp;b=3"/></item>';
+  const images = feedImages(xml, origin);
+  assert.equal(images.has(url),false);
+  assert.equal(images.get(url + '?id=2').src,'https://static.cnews.fr/second.jpg?a=2&b=3');
+  assert.equal(feedImages(xml.replace('static.cnews.fr','static.cnews.fr.exemple.fr'), origin).size,0);
+});
+
+test('Un flux en panne ou redirigé laisse les autres méthodes travailler', async () => {
+  for (const redirect of [true, false]) {
+    const url = 'https://www.cnews.fr/monde/page';
+    const result = await searchEdition([topic('test',url)], searchOptions({
+      page:async address => {
+        if (redirect && address.endsWith('/rss.xml')) {
+          return {url:host,html:'<item><link>'+url+'</link><enclosure url="https://static.cnews.fr/a.jpg"/></item>'};
+        }
+        throw Object.assign(Error('403'),{status:403});
+      },
+      index:async () => ({src:host+'/officiel.jpg', alt:''}),
+      publish:(_, photo) => assert.equal(photo.name,host+'/officiel.jpg')
+    }));
+    assert.equal(result.missing.length,0);
+  }
+});
+
+test('Un article illustré se passe de flux et un domaine inconnu ne déclenche aucune découverte', async () => {
+  const pageUrl = 'https://www.cnews.fr/france/une';
+  const requests = [];
+  const illustration = 'https://static.cnews.fr/photo.jpg';
+  const result = await searchEdition([topic('une',pageUrl),topic('voisin',article)],searchOptions({
+    page:async url => {
+      requests.push(url);
+      return {url,html:'<meta property="og:image" content="' + illustration + '">'};
+    },
+    index:async () => null
+  }));
+  assert.deepEqual(requests.sort(), [article,pageUrl].sort());
+  assert.equal(result.missing.length,0);
 });

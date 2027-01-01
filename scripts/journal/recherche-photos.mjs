@@ -1,26 +1,63 @@
 import {articleHtml, articleKey, indexPhoto} from './illustrer.mjs';
 import {postPhoto, imageCandidates, articleImageUrl, httpsUrl} from '../../site/photo-article.mjs';
 
-const jdd = 'https://www.lejdd.fr';
-const jddImages = new Set(['https://resize-lejdd.lanmedia.fr', 'https://static.lejdd.fr']);
+/** Seuls les flux testés et les hébergeurs d’images correspondants sont autorisés. */
+const publishers = new Map([
+  ['www.lejdd.fr', {path:'/rss.xml', hosts:['resize-lejdd.lanmedia.fr', 'static.lejdd.fr']}],
+  ['www.europe1.fr', {path:'/rss.xml', hosts:['static.europe1.fr']}],
+  ['www.cnews.fr', {path:'/rss.xml', hosts:['www.cnews.fr', 'static.cnews.fr']}],
+  ['www.sudradio.fr', {path:'/feed', hosts:['www.sudradio.fr'], wordpress:true}],
+  ['www.lefigaro.fr', {path:'/rss/figaro_actualites.xml', hosts:['i.f1g.fr']}],
+  ['www.ouest-france.fr', {path:'/rss/une', hosts:['media.ouest-france.fr']}],
+  ['www.bvoltaire.fr', {path:'/feed/', hosts:['media.bvoltaire.fr']}],
+  ['www.breizh-info.com', {path:'/feed/', hosts:['www.breizh-info.com'], wordpress:true}],
+  ['www.franceinfo.fr', {path:'/titres.rss', hosts:['www.franceinfo.fr']}],
+  ['www.lemonde.fr', {path:'/rss/une.xml', hosts:['img.lemde.fr']}],
+  ['www.france24.com', {path:'/fr/rss', hosts:['s.france24.com']}]
+]);
 
-/** Ne jamais choisir la première photo du flux : le lien de la notice doit correspondre. */
-export function jddFeedImages(xml) {
+/** Europe 1 ajoute des paramètres de suivi au lien de l’article dans son flux. */
+function feedKey(address) {
+  const url = new URL(address);
+  if (url.hostname === 'www.europe1.fr') {
+    url.searchParams.delete('at_medium');
+    url.searchParams.delete('at_campaign');
+    // Le flux peut encoder deux fois le séparateur de la campagne (&amp;amp;).
+    url.searchParams.delete('amp;at_campaign');
+  }
+  return articleKey(url.href);
+}
+
+function pictureOf(entry, config) {
+  for (const [tag] of entry.matchAll(/<(?:media:content|media:thumbnail|enclosure|img)\s[^>]*>/gi)) {
+    const embedded = /^<img\s/i.test(tag);
+    if (embedded && !(config.wordpress && /\sclass=["'][^"']*\bwp-post-image\b[^"']*["']/i.test(tag))) continue;
+    const type = tag.match(/\stype\s*=\s*["']([^"']+)["']/i)?.[1];
+    if (type && !/^image\//i.test(type)) continue;
+    const address = embedded ? tag.match(/\ssrc\s*=\s*["']([^"']+)["']/i)?.[1]
+      : tag.match(/\surl\s*=\s*["']([^"']+)["']/i)?.[1];
+    const src = articleImageUrl(address?.replaceAll('&amp;', '&'));
+    if (!src) continue;
+    const image = new URL(src);
+    if (image.port || !config.hosts.includes(image.hostname)) continue;
+    if (embedded && !image.pathname.startsWith('/wp-content/uploads/')) continue;
+    return {src, alt:''};
+  }
+  return null;
+}
+
+/** Une image n’est éligible que si elle figure dans la notice de l’adresse exacte. */
+export function feedImages(xml, origin) {
   const result = new Map();
+  const config = publishers.get(new URL(origin).hostname);
+  if (!config) return result;
   for (const block of xml.matchAll(/<item(?:\s[^>]*)?>([\s\S]*?)<\/item\s*>/gi)) {
     const entry = block[1];
     const link = entry.match(/<link>\s*(?:<!\[CDATA\[)?([^<\]]+)/i)?.[1];
     const url = httpsUrl(link?.trim().replaceAll('&amp;', '&'));
-    if (!url || new URL(url).origin !== jdd) continue;
-    for (const [tag] of entry.matchAll(/<(?:media:content|enclosure)\s[^>]*>/gi)) {
-      const media = tag.match(/\stype\s*=\s*["']([^"']+)["']/i)?.[1];
-      if (media && !/^image\//i.test(media)) continue;
-      const address = tag.match(/\surl\s*=\s*["']([^"']+)["']/i)?.[1];
-      const src = articleImageUrl(address?.replaceAll('&amp;', '&'));
-      if (!src || !jddImages.has(new URL(src).origin)) continue;
-      result.set(articleKey(url), {src, alt:''});
-      break;
-    }
+    if (!url || new URL(url).origin !== origin) continue;
+    const photo = pictureOf(entry, config);
+    if (photo) result.set(feedKey(url), photo);
   }
   return result;
 }
@@ -185,18 +222,23 @@ export async function searchEdition(topics, {prepare, save, recover, publish, de
     return photos.slice(0, 1);
   });
   await pass('Autres visuels de la page', url => choices.get(url) || []);
-  if ([...missing].some(topic => articles.get(topic).some(source => new URL(source.url).origin === jdd))) {
-    const feed = memoize(async origin => {
-      const response = await page(origin + '/rss.xml', 'application/rss+xml,application/xml,text/xml', 2_000_000, signal);
+  const feed = memoize(async origin => {
+    const config = publishers.get(new URL(origin).hostname);
+    try {
+      const response = await page(origin + config.path, 'application/rss+xml,application/xml,text/xml', 2_000_000, signal);
       if (new URL(response.url).origin !== origin) return new Map();
-      return jddFeedImages(response.html);
-    });
-    await pass('Flux public du JDD', async url => {
-      if (new URL(url).origin !== jdd) return [];
-      const photos = await feed(jdd);
-      return [photos.get(articleKey(url))];
-    });
-  }
+      return feedImages(response.html, origin);
+    } catch (error) {
+      console.warn('Flux public', new URL(origin).hostname, error.message);
+      return new Map();
+    }
+  });
+  await pass('Flux publics des médias', async url => {
+    const article = new URL(url);
+    if (article.origin !== 'https://' + article.hostname || !publishers.has(article.hostname)) return [];
+    const photos = await feed(article.origin);
+    return [photos.get(feedKey(url))];
+  });
   await pass('Plan des actualités', async url => [await index(url, signal)]);
   await pass('Accueil du média', async url => {
     if (new URL(url).origin !== publisher) return [];

@@ -10,6 +10,10 @@ Seul un changement de `redaction/envoi.json` sur main déclenche une édition. L
 
 Tests hors ligne : `node --test scripts/journal/*.test.mjs`. Les données fictives restent dans un répertoire temporaire. Les vérifications de forme ne remplacent pas le recoupement des faits.
 
+### Photos des flux publics
+
+Quand la page ne fournit aucun visuel utilisable, `recherche-photos.mjs` consulte les flux RSS des médias reconnus, une fois par média et par exécution. La notice doit renvoyer au même article et le serveur de la photo doit figurer dans la liste du média. Si le lien a quitté le flux ou si la photo est illisible, la recherche continue avec les autres méthodes. Les flux sont lus en mémoire, sans ajout au dépôt.
+
 ### Durée de vie des illustrations
 
 Le catalogue publié associe chaque article à une URL HTTPS utilisable pour le site et le partage.
