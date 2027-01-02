@@ -1,14 +1,57 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2027-01-02T01:11:16.027Z",
+  "updated_at": "2027-01-02T01:31:01.687Z",
   "window_hours": 24,
-  "window_start": "2027-01-01T01:11:16.027Z",
+  "window_start": "2027-01-01T01:31:01.687Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": true,
   "possible_gaps": [],
-  "count": 1033,
+  "count": 1034,
   "tweets": [
+    {
+      "number": 6,
+      "id": "2139171715863421425",
+      "created_at": "2027-01-02T01:27:35.000Z",
+      "author": "alainpaulweber",
+      "author_name": "Alain Weber",
+      "type": "tweet",
+      "photo": "https://pbs.twimg.com/media/Ha_dVk-WUAAeqdk.jpg",
+      "text": "Tempête Éric : une petite pensée pour ceux qui sont coincés avec un véhicule électrique, à cause des abondantes chutes de neige, sans chauffage ni radio, avec des batteries dont la capacité se réduit à cause du froid…\nIls vont passer une nuit inconfortable 😁🥶🥶.",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/alainpaulweber/status/2139171715863421425"
+    },
+    {
+      "number": 5,
+      "id": "2139170448218665379",
+      "created_at": "2027-01-02T01:22:33.000Z",
+      "author": "jon_delorraine",
+      "author_name": "Jon De Lorraine",
+      "type": "quote",
+      "text": "Ca continue à Dubai",
+      "retweeted_author": null,
+      "quoted_author": "jon_delorraine",
+      "quoted_text": "Alertes et vue du ciel de Dubaï.\nExplosions entendues.",
+      "lang": "pt",
+      "url": "https://x.com/jon_delorraine/status/2139170448218665379"
+    },
+    {
+      "number": 4,
+      "id": "2139168305243959380",
+      "created_at": "2027-01-02T01:14:02.000Z",
+      "author": "jon_delorraine",
+      "author_name": "Jon De Lorraine",
+      "type": "tweet",
+      "text": "🔴🇺🇸🇮🇷 ALERTE INFO — Les États-Unis ont largué la MOAB, surnommée \"la mère de toutes les bombes\", sur l'Iran pour la première fois depuis le début du conflit, rapporte CNN, citant une source.\n\nLa MOAB (GBU-43/B) est l'une des plus puissantes bombes conventionnelles de l'arsenal",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/jon_delorraine/status/2139168305243959380"
+    },
     {
       "number": 859,
       "id": "2139166948529471598",
@@ -15064,34 +15107,6 @@
       "quoted_text": null,
       "lang": "fr",
       "url": "https://x.com/TribunePop23/status/2138810199016124550"
-    },
-    {
-      "number": 1144,
-      "id": "2138809698912514066",
-      "created_at": "2027-01-01T01:29:04.000Z",
-      "author": "alainpaulweber",
-      "author_name": "Alain Weber",
-      "type": "tweet",
-      "text": "Montataire : le feu de joie du Nouvel An vire au drame !\n\nCinq minutes avant minuit, ce 31 décembre, la fête a basculé à Montataire, près de Creil. \n\nUne vingtaine de personnes ont été blessées par une explosion à l'allumage d'un feu de joie, selon un premier bilan donné par le",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/alainpaulweber/status/2138809698912514066"
-    },
-    {
-      "number": 11,
-      "id": "2138805547042324890",
-      "created_at": "2027-01-01T01:12:34.000Z",
-      "author": "F_Desouche",
-      "author_name": "Fdesouche.com",
-      "type": "tweet",
-      "text": "Montataire (60) – À 23 h 55, une explosion fait une vingtaine de blessés à l’allumage d’un feu de joie du Nouvel An, selon le préfet de l’Oise (images sensibles)",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/F_Desouche/status/2138805547042324890"
     }
   ],
   "links": {
@@ -15112,17 +15127,17 @@
       }
     },
     "https://l.leparisien.fr/AAdY": {
-      "attempts": 1,
+      "attempts": 2,
       "done": false,
       "article": null
     },
     "https://l.leparisien.fr/Kx34": {
-      "attempts": 1,
+      "attempts": 2,
       "done": false,
       "article": null
     },
     "https://l.lefigaro.fr/aoCe": {
-      "attempts": 1,
+      "attempts": 2,
       "done": false,
       "article": null
     },
@@ -15149,8 +15164,8 @@
       }
     },
     "https://l.leparisien.fr/04iX": {
-      "attempts": 2,
-      "done": false,
+      "attempts": 3,
+      "done": true,
       "article": null
     },
     "https://fortune.com/2025/06/29/ai-lies-schemes-threats-stress-testing-claude-openai-chatgpt/": {
@@ -19017,22 +19032,6 @@
         "title": "El Hierro (Canaries) – Sur cette île de 12 190 habitants, les secours ont accueilli 25 107 migrants arrivés par mer en 2026",
         "description": "Au 24 décembre, les secours avaient recensé 242 embarcations. La plupart des arrivants passent entre 12 et 36 heures sur l’île avant leur transfert, selon son président.",
         "published_at": "2026-12-31T06:02:19+00:00"
-      }
-    },
-    "https://l.leparisien.fr/sVsI": {
-      "attempts": 3,
-      "done": true,
-      "article": null
-    },
-    "https://www.medias-presse.info/vendredi-1er-janvier-octave-de-la-nativite-et-fete-de-la-circoncision-de-notre-seigneur-jesus-christ/254841/": {
-      "attempts": 1,
-      "done": true,
-      "article": {
-        "url": "https://www.medias-presse.info/vendredi-1er-janvier-octave-de-la-nativite-et-fete-de-la-circoncision-de-notre-seigneur-jesus-christ/254841/",
-        "media": "medias-presse.info",
-        "title": "Vendredi 1er janvier - Octave de la Nativité et fête de la Circoncision de Notre Seigneur Jésus-Christ.",
-        "description": "Découvrez le sens de la fête de la Circoncision et de l'Octave de la Nativité célébrées le 1er janvier. Liturgie, traditions et indulgences.",
-        "published_at": "2027-01-01T00:30:21+00:00"
       }
     }
   }

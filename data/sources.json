@@ -3,9 +3,9 @@
   "edition": 8,
   "period_start": "2027-01-01T19:00:00.000Z",
   "period_end": "2027-01-02T07:00:00.000Z",
-  "generated_at": "2027-01-02T01:11:16.027Z",
-  "coverage": "Publications non couvertes du 02/01 de 02 h 11 à 08 h 00.",
-  "post_count": 194,
+  "generated_at": "2027-01-02T01:31:01.687Z",
+  "coverage": "Publications non couvertes du 02/01 de 02 h 31 à 08 h 00.",
+  "post_count": 197,
   "entries": [
     {
       "number": 674,
@@ -2418,6 +2418,24 @@
       "articles": []
     },
     {
+      "number": 6,
+      "aliases": [
+        6
+      ],
+      "source_count": 1,
+      "story": 6,
+      "posts": [
+        {
+          "account": "Alain Weber",
+          "published_at": "2027-01-02 02:27",
+          "url": "https://x.com/alainpaulweber/status/2139171715863421425",
+          "photo": "https://pbs.twimg.com/media/Ha_dVk-WUAAeqdk.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
       "number": 675,
       "aliases": [
         675
@@ -3325,6 +3343,12 @@
           "published_at": "2027-01-02 01:26",
           "url": "https://x.com/jon_delorraine/status/2139156349413888369",
           "role": "publication"
+        },
+        {
+          "account": "Jon De Lorraine",
+          "published_at": "2027-01-02 02:22",
+          "url": "https://x.com/jon_delorraine/status/2139170448218665379",
+          "role": "relais"
         }
       ],
       "articles": []
@@ -3444,6 +3468,23 @@
           "published_at": "2027-01-02 02:00",
           "url": "https://x.com/tanguy_france/status/2139164802370941134",
           "photo": "https://pbs.twimg.com/media/Ha_WyujWwAAZ4Y_.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 4,
+      "aliases": [
+        4
+      ],
+      "source_count": 1,
+      "story": 4,
+      "posts": [
+        {
+          "account": "Jon De Lorraine",
+          "published_at": "2027-01-02 02:14",
+          "url": "https://x.com/jon_delorraine/status/2139168305243959380",
           "role": "publication"
         }
       ],
