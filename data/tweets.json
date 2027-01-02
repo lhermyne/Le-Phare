@@ -1,13 +1,13 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2027-01-02T02:31:02.504Z",
+  "updated_at": "2027-01-02T02:53:57.210Z",
   "window_hours": 24,
-  "window_start": "2027-01-01T02:31:02.504Z",
+  "window_start": "2027-01-01T02:53:57.210Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": true,
   "possible_gaps": [],
-  "count": 1034,
+  "count": 1032,
   "tweets": [
     {
       "number": 866,
@@ -15092,46 +15092,17 @@
       "quoted_text": null,
       "lang": "fr",
       "url": "https://x.com/F_Desouche/status/2138834638034415763"
-    },
-    {
-      "number": 1154,
-      "id": "2138827076077842577",
-      "created_at": "2027-01-01T02:38:07.000Z",
-      "author": "le_Parisien",
-      "author_name": "Le Parisien",
-      "type": "tweet",
-      "photo": "https://pbs.twimg.com/media/Ha6j4yEXQAAJLC5.jpg",
-      "text": "« Il avait mon numéro de compte, mon nom, tout » : face aux cyberattaques et fuites de données, le désarroi des victimes\n\n➡️ https://l.leparisien.fr/1RPm",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/le_Parisien/status/2138827076077842577"
-    },
-    {
-      "number": 18,
-      "id": "2138825384376635704",
-      "created_at": "2027-01-01T02:31:23.000Z",
-      "author": "f_philippot",
-      "author_name": "Florian Philippot",
-      "type": "tweet",
-      "text": "BONNE ANNÉE 2027 !\n\nSoyez heureux !\n\nVive la France ! 🇫🇷",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/f_philippot/status/2138825384376635704"
     }
   ],
   "links": {
     "https://l.leparisien.fr/SSiX": {
-      "attempts": 2,
-      "done": false,
+      "attempts": 3,
+      "done": true,
       "article": null
     },
     "https://l.leparisien.fr/9FwN": {
-      "attempts": 2,
-      "done": false,
+      "attempts": 3,
+      "done": true,
       "article": null
     },
     "https://x.com/L_ThinkTank/status/2139152568819552288": {
@@ -18976,17 +18947,6 @@
       "attempts": 3,
       "done": true,
       "article": null
-    },
-    "https://l.leparisien.fr/PcDF": {
-      "attempts": 3,
-      "done": true,
-      "article": {
-        "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-plus-determine-que-jamais-teddy-riner-au-defi-de-retrouver-une-dynamique-apres-son-deplacement-outre-mer-31-12-2026-7XPDUWDNVJBQVCEFJODPRRPN7I.php",
-        "media": "leparisien.fr",
-        "title": "Présidentielle 2027 : « Plus déterminé que jamais », Teddy Riner au défi de (re)trouver une dynamique après son déplacement outre-mer",
-        "description": "Après une intense campagne menée en Guadeloupe, en Martinique puis en Guyane, le candidat à l’Élysée revient à Paris avec l’intention de rev",
-        "published_at": "2026-12-31T07:30:00+01:00"
-      }
     }
   }
 }
