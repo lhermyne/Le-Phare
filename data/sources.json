@@ -3,9 +3,9 @@
   "edition": 20,
   "period_start": "2027-01-01T19:00:00.000Z",
   "period_end": "2027-01-02T19:00:00.000Z",
-  "generated_at": "2027-01-02T09:01:01.632Z",
-  "coverage": "Publications non couvertes du 02/01 de 10 h 01 à 20 h 00.",
-  "post_count": 421,
+  "generated_at": "2027-01-02T09:31:01.677Z",
+  "coverage": "Publications non couvertes du 02/01 de 10 h 31 à 20 h 00.",
+  "post_count": 466,
   "entries": [
     {
       "number": 674,
@@ -103,9 +103,10 @@
       ]
     },
     {
-      "number": 1028,
+      "number": 100,
       "aliases": [
-        1028
+        1028,
+        100
       ],
       "source_count": 3,
       "story": 35,
@@ -114,6 +115,13 @@
           "account": "Europe 1",
           "published_at": "2027-01-02 07:15",
           "url": "https://x.com/Europe1/status/2139244056777478597",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien",
+          "published_at": "2027-01-02 10:01",
+          "url": "https://x.com/le_Parisien/status/2139285927482843623",
+          "photo": "https://pbs.twimg.com/media/HbBFNVZWUAAyRBx.jpg",
           "role": "publication"
         }
       ],
@@ -160,9 +168,10 @@
       ]
     },
     {
-      "number": 53,
+      "number": 1078,
       "aliases": [
-        53
+        53,
+        1078
       ],
       "source_count": 3,
       "story": 35,
@@ -171,6 +180,12 @@
           "account": "Europe 1",
           "published_at": "2027-01-02 08:31",
           "url": "https://x.com/Europe1/status/2139263221605310608",
+          "role": "publication"
+        },
+        {
+          "account": "Sud Radio",
+          "published_at": "2027-01-02 10:29",
+          "url": "https://x.com/SudRadio/status/2139293032193368357",
           "role": "publication"
         }
       ],
@@ -181,6 +196,13 @@
           "title": "",
           "description": "",
           "published_at": null
+        },
+        {
+          "url": "https://www.sudradio.fr/societe/tempete-eric-fin-de-vigilance-rouge-en-gironde-et-dans-les-landes-13-departements-en-orange-2",
+          "media": "Sud Radio",
+          "title": "Tempête Éric : 13 départements restent en vigilance orange",
+          "description": "La vigilance rouge pluie-inondation dans les Landes et en Gironde, liée au passage de la tempête Éric, a été levée ce samedi matin",
+          "published_at": "2027-01-02T09:05:41+00:00"
         }
       ]
     },
@@ -241,6 +263,67 @@
           "published_at": null
         }
       ]
+    },
+    {
+      "number": 934,
+      "aliases": [
+        934
+      ],
+      "source_count": 3,
+      "story": 934,
+      "posts": [
+        {
+          "account": "Le Figaro",
+          "published_at": "2027-01-02 10:00",
+          "url": "https://x.com/Le_Figaro/status/2139285681268769160",
+          "photo": "https://pbs.twimg.com/media/HbBE_HVXsAAvwGM.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 108,
+      "aliases": [
+        108
+      ],
+      "source_count": 3,
+      "story": 934,
+      "posts": [
+        {
+          "account": "Le JDD",
+          "published_at": "2027-01-02 10:03",
+          "url": "https://x.com/leJDD/status/2139286361202901229",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.lejdd.fr/International/etats-unis-les-democrates-veulent-mettre-fin-a-la-guerre-en-iran-et-destituer-donald-trump-192636",
+          "media": "lejdd.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 1067,
+      "aliases": [
+        1067
+      ],
+      "source_count": 3,
+      "story": 934,
+      "posts": [
+        {
+          "account": "Agence France-Presse",
+          "published_at": "2027-01-02 10:20",
+          "url": "https://x.com/afpfr/status/2139290828048609405",
+          "photo": "https://pbs.twimg.com/media/HbBJq8cXMAA-IVe.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
     },
     {
       "number": 701,
@@ -514,6 +597,30 @@
           "published_at": "2027-01-02 03:57",
           "url": "https://x.com/Thinker_View/status/2139194262659191128",
           "photo": "https://pbs.twimg.com/media/Ha_WyujWwAAZ4Y_.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 789,
+      "aliases": [
+        789,
+        938
+      ],
+      "source_count": 2,
+      "story": 789,
+      "posts": [
+        {
+          "account": "Donald J. Trump",
+          "published_at": "2027-01-02 00:23",
+          "url": "https://x.com/realDonaldTrump/status/2139140581850783795",
+          "role": "publication"
+        },
+        {
+          "account": "Comité Trump France",
+          "published_at": "2027-01-02 10:12",
+          "url": "https://x.com/TrumpFrance/status/2139288681731014700",
           "role": "publication"
         }
       ],
@@ -3629,6 +3736,23 @@
       "articles": []
     },
     {
+      "number": 106,
+      "aliases": [
+        106
+      ],
+      "source_count": 1,
+      "story": 1021,
+      "posts": [
+        {
+          "account": "Sud Radio",
+          "published_at": "2027-01-02 10:02",
+          "url": "https://x.com/SudRadio/status/2139286233733796336",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
       "number": 37,
       "aliases": [
         37,
@@ -4852,6 +4976,23 @@
       "articles": []
     },
     {
+      "number": 101,
+      "aliases": [
+        101
+      ],
+      "source_count": 1,
+      "story": 73,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2027-01-02 10:01",
+          "url": "https://x.com/CNEWS/status/2139285930280173895",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
       "number": 77,
       "aliases": [
         77
@@ -5191,23 +5332,6 @@
           "published_at": "2027-01-02 09:41",
           "url": "https://x.com/LePoint/status/2139280899183088047",
           "photo": "https://pbs.twimg.com/media/HbBAogQXUAA6VZT.jpg",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
-      "number": 93,
-      "aliases": [
-        93
-      ],
-      "source_count": 1,
-      "story": 93,
-      "posts": [
-        {
-          "account": "Le Figaro",
-          "published_at": "2027-01-02 09:42",
-          "url": "https://x.com/Le_Figaro/status/2139281244894466206",
           "role": "publication"
         }
       ],
@@ -5569,24 +5693,6 @@
       "articles": []
     },
     {
-      "number": 934,
-      "aliases": [
-        934
-      ],
-      "source_count": 1,
-      "story": 934,
-      "posts": [
-        {
-          "account": "Le Figaro",
-          "published_at": "2027-01-02 10:00",
-          "url": "https://x.com/Le_Figaro/status/2139285681268769160",
-          "photo": "https://pbs.twimg.com/media/HbBE_HVXsAAvwGM.jpg",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
       "number": 935,
       "aliases": [
         935
@@ -5610,6 +5716,476 @@
           "published_at": "2027-01-02T08:55:00+00:00"
         }
       ]
+    },
+    {
+      "number": 107,
+      "aliases": [
+        107
+      ],
+      "source_count": 1,
+      "story": 107,
+      "posts": [
+        {
+          "account": "Cercle Aristote",
+          "published_at": "2027-01-02 10:02",
+          "url": "https://x.com/Cercle_Aristote/status/2139286308073722000",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 109,
+      "aliases": [
+        109
+      ],
+      "source_count": 1,
+      "story": 109,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2027-01-02 10:06",
+          "url": "https://x.com/Europe1/status/2139287092446232938",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/international/les-etats-unis-et-israel-ont-massivement-frappe-liran-washington-a-notamment-largue-lune-de-ses-bombes-non-nucleaires-les-plus-puissantes-1267561",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 113,
+      "aliases": [
+        113
+      ],
+      "source_count": 1,
+      "story": 113,
+      "posts": [
+        {
+          "account": "ThinkerView",
+          "published_at": "2027-01-02 10:08",
+          "url": "https://x.com/Thinker_View/status/2139287760812876087",
+          "photo": "https://pbs.twimg.com/media/Ha_X1fdXQAAgtp2.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 114,
+      "aliases": [
+        114
+      ],
+      "source_count": 1,
+      "story": 114,
+      "posts": [
+        {
+          "account": "ThinkerView",
+          "published_at": "2027-01-02 10:09",
+          "url": "https://x.com/Thinker_View/status/2139287845063864677",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 115,
+      "aliases": [
+        115
+      ],
+      "source_count": 1,
+      "story": 115,
+      "posts": [
+        {
+          "account": "ThinkerView",
+          "published_at": "2027-01-02 10:10",
+          "url": "https://x.com/Thinker_View/status/2139288301831897560",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 116,
+      "aliases": [
+        116
+      ],
+      "source_count": 1,
+      "story": 116,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2027-01-02 10:11",
+          "url": "https://x.com/CNEWS/status/2139288399815049710",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 117,
+      "aliases": [
+        117
+      ],
+      "source_count": 1,
+      "story": 117,
+      "posts": [
+        {
+          "account": "ThinkerView",
+          "published_at": "2027-01-02 10:11",
+          "url": "https://x.com/Thinker_View/status/2139288467209363527",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 118,
+      "aliases": [
+        118
+      ],
+      "source_count": 1,
+      "story": 118,
+      "posts": [
+        {
+          "account": "Le Point",
+          "published_at": "2027-01-02 10:12",
+          "url": "https://x.com/LePoint/status/2139288606787178530",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 937,
+      "aliases": [
+        937
+      ],
+      "source_count": 1,
+      "story": 937,
+      "posts": [
+        {
+          "account": "Alain Weber",
+          "published_at": "2027-01-02 10:12",
+          "url": "https://x.com/alainpaulweber/status/2139288644800135536",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 939,
+      "aliases": [
+        939
+      ],
+      "source_count": 1,
+      "story": 939,
+      "posts": [
+        {
+          "account": "Revue éléments",
+          "published_at": "2027-01-02 10:13",
+          "url": "https://x.com/Revue_elements/status/2139288841290702892",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1063,
+      "aliases": [
+        1063
+      ],
+      "source_count": 1,
+      "story": 1063,
+      "posts": [
+        {
+          "account": "ThinkerView",
+          "published_at": "2027-01-02 10:16",
+          "url": "https://x.com/Thinker_View/status/2139289821130703076",
+          "photo": "https://pbs.twimg.com/media/G8oT9QXXkAA2QUt.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1064,
+      "aliases": [
+        1064
+      ],
+      "source_count": 1,
+      "story": 1064,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2027-01-02 10:18",
+          "url": "https://x.com/le_Parisien/status/2139290098541691332",
+          "photo": "https://pbs.twimg.com/media/HbBJAQKWAAA4_cj.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1065,
+      "aliases": [
+        1065
+      ],
+      "source_count": 1,
+      "story": 1065,
+      "posts": [
+        {
+          "account": "Boulevard Voltaire",
+          "published_at": "2027-01-02 10:18",
+          "url": "https://x.com/BVoltaire/status/2139290113955803202",
+          "photo": "https://pbs.twimg.com/media/HbBJBNIXUAAowHu.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.bvoltaire.fr/le-croc-dixene-washington-interdit-le-marche-americain-aux-voitures-chinoises/",
+          "media": "Boulevard Voltaire",
+          "title": "[LE CROC D’IXÈNE] Washington interdit le marché américain aux voitures chinoises - Boulevard Voltaire",
+          "description": "",
+          "published_at": "2027-01-02T09:00:58+00:00"
+        }
+      ]
+    },
+    {
+      "number": 1066,
+      "aliases": [
+        1066
+      ],
+      "source_count": 1,
+      "story": 1066,
+      "posts": [
+        {
+          "account": "Sud Radio",
+          "published_at": "2027-01-02 10:20",
+          "url": "https://x.com/SudRadio/status/2139290601917178100",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1068,
+      "aliases": [
+        1068
+      ],
+      "source_count": 1,
+      "story": 1068,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2027-01-02 10:20",
+          "url": "https://x.com/CNEWS/status/2139290843404005412",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1069,
+      "aliases": [
+        1069
+      ],
+      "source_count": 1,
+      "story": 1069,
+      "posts": [
+        {
+          "account": "ThinkerView",
+          "published_at": "2027-01-02 10:21",
+          "url": "https://x.com/Thinker_View/status/2139290984282206677",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1071,
+      "aliases": [
+        1071
+      ],
+      "source_count": 1,
+      "story": 1071,
+      "posts": [
+        {
+          "account": "ThinkerView",
+          "published_at": "2027-01-02 10:23",
+          "url": "https://x.com/Thinker_View/status/2139291372028842102",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://ebx.sh/SfoOc8",
+          "media": "ebx.sh",
+          "title": "Embargo à Cuba : « Des banques françaises suspendent ou ferment les comptes de ressortissants français résidant sur l'île »",
+          "description": "Restrictions des moyens de paiement, suspensions ou clôtures de comptes : deux sénatrices interpellent le gouvernement sur les difficultés bancaires de Français établis à Cuba. Une banque française aurait invoqué un risque de sanctions américaines...",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 1073,
+      "aliases": [
+        1073
+      ],
+      "source_count": 1,
+      "story": 1073,
+      "posts": [
+        {
+          "account": "Cercle Aristote",
+          "published_at": "2027-01-02 10:23",
+          "url": "https://x.com/Cercle_Aristote/status/2139291576069226571",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1074,
+      "aliases": [
+        1074
+      ],
+      "source_count": 1,
+      "story": 1074,
+      "posts": [
+        {
+          "account": "ThinkerView",
+          "published_at": "2027-01-02 10:24",
+          "url": "https://x.com/Thinker_View/status/2139291618788458729",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1075,
+      "aliases": [
+        1075
+      ],
+      "source_count": 1,
+      "story": 1075,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2027-01-02 10:25",
+          "url": "https://x.com/le_Parisien/status/2139291893859045470",
+          "photo": "https://pbs.twimg.com/media/HbBKougWMAEVdXK.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1076,
+      "aliases": [
+        1076
+      ],
+      "source_count": 1,
+      "story": 1076,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2027-01-02 10:26",
+          "url": "https://x.com/Europe1/status/2139292170012008750",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/societe/cyberattaques-il-est-prioritaire-que-nous-ayons-une-internalisation-sur-tous-les-secteurs-de-securite-estime-karl-olive-1267606",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 1077,
+      "aliases": [
+        1077
+      ],
+      "source_count": 1,
+      "story": 1077,
+      "posts": [
+        {
+          "account": "Le Point",
+          "published_at": "2027-01-02 10:29",
+          "url": "https://x.com/LePoint/status/2139292891269021702",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1079,
+      "aliases": [
+        1079
+      ],
+      "source_count": 1,
+      "story": 1079,
+      "posts": [
+        {
+          "account": "Stourm!",
+          "published_at": "2027-01-02 10:30",
+          "url": "https://x.com/Stourm39280/status/2139293138631995533",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1081,
+      "aliases": [
+        1081
+      ],
+      "source_count": 1,
+      "story": 1081,
+      "posts": [
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2027-01-02 10:30",
+          "url": "https://x.com/leparisien_pol/status/2139293252540912084",
+          "photo": "https://pbs.twimg.com/media/HbBL3yRXQAA-nqd.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 93,
+      "aliases": [
+        93,
+        1082
+      ],
+      "source_count": 1,
+      "story": 93,
+      "posts": [
+        {
+          "account": "Le Figaro",
+          "published_at": "2027-01-02 09:42",
+          "url": "https://x.com/Le_Figaro/status/2139281244894466206",
+          "role": "publication"
+        },
+        {
+          "account": "Le Figaro",
+          "published_at": "2027-01-02 10:30",
+          "url": "https://x.com/Le_Figaro/status/2139293344564170974",
+          "role": "publication"
+        }
+      ],
+      "articles": []
     },
     {
       "number": 675,
@@ -6240,23 +6816,6 @@
           "account": "Actu & Politique",
           "published_at": "2027-01-02 00:20",
           "url": "https://x.com/actuetpolitique/status/2139139753740238852",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
-      "number": 789,
-      "aliases": [
-        789
-      ],
-      "source_count": 1,
-      "story": 789,
-      "posts": [
-        {
-          "account": "Donald J. Trump",
-          "published_at": "2027-01-02 00:23",
-          "url": "https://x.com/realDonaldTrump/status/2139140581850783795",
           "role": "publication"
         }
       ],
@@ -7496,6 +8055,177 @@
           "published_at": null
         }
       ]
+    },
+    {
+      "number": 102,
+      "aliases": [
+        102
+      ],
+      "source_count": 1,
+      "story": 102,
+      "posts": [
+        {
+          "account": "Comité Trump France",
+          "published_at": "2027-01-02 10:01",
+          "url": "https://x.com/TrumpFrance/status/2139285971979907241",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 105,
+      "aliases": [
+        105
+      ],
+      "source_count": 1,
+      "story": 105,
+      "posts": [
+        {
+          "account": "Comité Trump France",
+          "published_at": "2027-01-02 10:02",
+          "url": "https://x.com/TrumpFrance/status/2139286229673725963",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 110,
+      "aliases": [
+        110
+      ],
+      "source_count": 1,
+      "story": 110,
+      "posts": [
+        {
+          "account": "Florian Philippot",
+          "published_at": "2027-01-02 10:06",
+          "url": "https://x.com/f_philippot/status/2139287298239856760",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 111,
+      "aliases": [
+        111
+      ],
+      "source_count": 1,
+      "story": 111,
+      "posts": [
+        {
+          "account": "Psyhodelik",
+          "published_at": "2027-01-02 10:07",
+          "url": "https://x.com/Psyhodelikus/status/2139287432042287422",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 940,
+      "aliases": [
+        940
+      ],
+      "source_count": 1,
+      "story": 940,
+      "posts": [
+        {
+          "account": "Comité Trump France",
+          "published_at": "2027-01-02 10:14",
+          "url": "https://x.com/TrumpFrance/status/2139289148666056754",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1061,
+      "aliases": [
+        1061
+      ],
+      "source_count": 1,
+      "story": 1061,
+      "posts": [
+        {
+          "account": "Comité Trump France",
+          "published_at": "2027-01-02 10:14",
+          "url": "https://x.com/TrumpFrance/status/2139289163044171909",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1062,
+      "aliases": [
+        1062
+      ],
+      "source_count": 1,
+      "story": 1062,
+      "posts": [
+        {
+          "account": "Ni Oubli Ni Pardon",
+          "published_at": "2027-01-02 10:15",
+          "url": "https://x.com/NiONiPardon/status/2139289549385703442",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1070,
+      "aliases": [
+        1070
+      ],
+      "source_count": 1,
+      "story": 1070,
+      "posts": [
+        {
+          "account": "Le Rempart",
+          "published_at": "2027-01-02 10:23",
+          "url": "https://x.com/rempart_media/status/2139291363069890849",
+          "photo": "https://pbs.twimg.com/media/HbBKKGsXAAAZUx9.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1072,
+      "aliases": [
+        1072
+      ],
+      "source_count": 1,
+      "story": 1072,
+      "posts": [
+        {
+          "account": "Psyhodelik",
+          "published_at": "2027-01-02 10:23",
+          "url": "https://x.com/Psyhodelikus/status/2139291543940858073",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1080,
+      "aliases": [
+        1080
+      ],
+      "source_count": 1,
+      "story": 1080,
+      "posts": [
+        {
+          "account": "Ni Oubli Ni Pardon",
+          "published_at": "2027-01-02 10:30",
+          "url": "https://x.com/NiONiPardon/status/2139293249579721167",
+          "role": "publication"
+        }
+      ],
+      "articles": []
     }
   ]
 }
