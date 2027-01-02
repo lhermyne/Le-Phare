@@ -3,9 +3,9 @@
   "edition": 8,
   "period_start": "2027-01-01T19:00:00.000Z",
   "period_end": "2027-01-02T07:00:00.000Z",
-  "generated_at": "2027-01-02T01:31:01.687Z",
-  "coverage": "Publications non couvertes du 02/01 de 02 h 31 à 08 h 00.",
-  "post_count": 197,
+  "generated_at": "2027-01-02T02:01:01.675Z",
+  "coverage": "Publications non couvertes du 02/01 de 03 h 01 à 08 h 00.",
+  "post_count": 208,
   "entries": [
     {
       "number": 674,
@@ -1933,6 +1933,32 @@
       ]
     },
     {
+      "number": 860,
+      "aliases": [
+        860,
+        861
+      ],
+      "source_count": 1,
+      "story": 816,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2027-01-02 02:39",
+          "url": "https://x.com/le_Parisien/status/2139174744490639781",
+          "photo": "https://pbs.twimg.com/media/Ha_gFtkWMAAlcut.jpg",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2027-01-02 02:39",
+          "url": "https://x.com/leparisien_pol/status/2139174764690247744",
+          "photo": "https://pbs.twimg.com/media/Ha_gGtQWwAAzCF_.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
       "number": 2,
       "aliases": [
         2
@@ -2430,6 +2456,93 @@
           "published_at": "2027-01-02 02:27",
           "url": "https://x.com/alainpaulweber/status/2139171715863421425",
           "photo": "https://pbs.twimg.com/media/Ha_dVk-WUAAeqdk.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 7,
+      "aliases": [
+        7
+      ],
+      "source_count": 1,
+      "story": 7,
+      "posts": [
+        {
+          "account": "ThinkerView",
+          "published_at": "2027-01-02 02:32",
+          "url": "https://x.com/Thinker_View/status/2139173047366230318",
+          "photo": "https://pbs.twimg.com/media/Ha_LUZQX0AAYC4r.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 11,
+      "aliases": [
+        11
+      ],
+      "source_count": 1,
+      "story": 11,
+      "posts": [
+        {
+          "account": "Alain Weber",
+          "published_at": "2027-01-02 02:36",
+          "url": "https://x.com/alainpaulweber/status/2139173936906576015",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 862,
+      "aliases": [
+        862
+      ],
+      "source_count": 1,
+      "story": 862,
+      "posts": [
+        {
+          "account": "ThinkerView",
+          "published_at": "2027-01-02 02:42",
+          "url": "https://x.com/Thinker_View/status/2139175412227784910",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 863,
+      "aliases": [
+        863
+      ],
+      "source_count": 1,
+      "story": 863,
+      "posts": [
+        {
+          "account": "ThinkerView",
+          "published_at": "2027-01-02 02:43",
+          "url": "https://x.com/Thinker_View/status/2139175816311513549",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 864,
+      "aliases": [
+        864
+      ],
+      "source_count": 1,
+      "story": 864,
+      "posts": [
+        {
+          "account": "ThinkerView",
+          "published_at": "2027-01-02 02:47",
+          "url": "https://x.com/Thinker_View/status/2139176620225339708",
+          "photo": "https://pbs.twimg.com/media/Ha_HdqCW8AALrRd.jpg",
           "role": "publication"
         }
       ],
@@ -3485,6 +3598,42 @@
           "account": "Jon De Lorraine",
           "published_at": "2027-01-02 02:14",
           "url": "https://x.com/jon_delorraine/status/2139168305243959380",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 9,
+      "aliases": [
+        9
+      ],
+      "source_count": 1,
+      "story": 9,
+      "posts": [
+        {
+          "account": "Bruno Attal",
+          "published_at": "2027-01-02 02:34",
+          "url": "https://x.com/Bruno_Attal_/status/2139173377369927700",
+          "photo": "https://pbs.twimg.com/media/Ha_e2URW8AA15lB.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 865,
+      "aliases": [
+        865
+      ],
+      "source_count": 1,
+      "story": 865,
+      "posts": [
+        {
+          "account": "Tanguy David",
+          "published_at": "2027-01-02 02:50",
+          "url": "https://x.com/tanguy_france/status/2139177363527311857",
+          "photo": "https://pbs.twimg.com/media/Ha_h4pKWIAA_L7S.png",
           "role": "publication"
         }
       ],
