@@ -1,1 +1,476 @@
-{}
+{
+  "date": "2027-01-02",
+  "edition": 8,
+  "generatedAt": "2027-01-02T07:00:00.000Z",
+  "windowHours": 12,
+  "postsAnalysed": 288,
+  "period": "La nuit de 20 h à 8 h",
+  "alert": "",
+  "lastCollection": "2027-01-02 08:01",
+  "baseDate": "2027-01-01",
+  "essential": [
+    {
+      "ref": "cachemire-gurez",
+      "text": "Des avalanches ont fait au moins 72 morts dans le Cachemire indien, selon la police locale."
+    },
+    {
+      "ref": "chine-loi-ia",
+      "text": "La Chine propose de donner aux autorités le pouvoir d’arrêter une IA qui échapperait à ses concepteurs."
+    },
+    {
+      "ref": "louie-perez-los-lobos",
+      "text": "Los Lobos annonce la mort de Louie Pérez, l’un des fondateurs du groupe qui avait repris La Bamba."
+    },
+    {
+      "ref": "tempete-eric",
+      "text": "Tempête Éric : la Gironde et les Landes restent en rouge ce matin. Le bilan monte à cinq blessés."
+    },
+    {
+      "ref": "reveillon-violences",
+      "text": "Le ministère de l’Intérieur recense 408 gardes à vue après la nuit du Nouvel An."
+    },
+    {
+      "ref": "rer-b-reprise",
+      "text": "RER B : un train toutes les quinze minutes prévu ce week-end sur la branche de Saint-Rémy."
+    }
+  ],
+  "sections": [
+    {
+      "id": "international",
+      "title": "International",
+      "topics": [
+        {
+          "id": "iran-frappes-janvier",
+          "title": "Washington et Israël confirment de nouvelles frappes en Iran",
+          "summary": "Plusieurs explosions ont secoué Téhéran et d’autres villes iraniennes dans la nuit de vendredi à samedi. Donald Trump et l’armée israélienne ont confirmé avoir mené une opération conjointe. L’armée israélienne a ensuite signalé de nouveaux tirs de missiles iraniens en direction de son territoire. À Tel-Aviv, un journaliste de l’Agence France-Presse a entendu plusieurs détonations dans la matinée.",
+          "detail": [
+            "Le président américain a menacé de frapper les installations énergétiques de l’Iran en cas d’attaque iranienne contre le secteur de l’énergie dans la région. Au même moment, les mesures de NetBlocks faisaient apparaître une chute presque totale de la connectivité à Internet en Iran. La coupure complique la transmission des témoignages depuis les villes touchées."
+          ],
+          "sourceCount": 2,
+          "sources": [
+            {
+              "kind": "article",
+              "label": "leparisien.fr",
+              "url": "https://www.leparisien.fr/international/iran/iran-des-explosions-entendues-a-teheran-et-machhad-01-01-2027-7RE53WNLRRFKXK7MQY3FMGDMS4.php"
+            },
+            {
+              "kind": "article",
+              "label": "Sud Radio",
+              "url": "https://www.sudradio.fr/sud-radio/de-nouveaux-bombardements-massifs-lances-contre-liran-par-les-etats-unis-et-israel"
+            },
+            {
+              "kind": "article",
+              "label": "Le Figaro",
+              "url": "https://www.lefigaro.fr/international/en-direct-guerre-en-iran-de-nouvelles-frappes-americano-israeliennes-auraient-ete-lancees-20270101"
+            },
+            {
+              "kind": "post",
+              "label": "Le Parisien · 00:56",
+              "url": "https://x.com/le_Parisien/status/2139148792326730072",
+              "photo": "https://pbs.twimg.com/media/Ha_IfJZWIAAJzCT.jpg"
+            },
+            {
+              "kind": "post",
+              "label": "Le Parisien | politique · 00:59",
+              "url": "https://x.com/leparisien_pol/status/2139149667602440516",
+              "photo": "https://pbs.twimg.com/media/Ha_JSFXXcAAnQMi.jpg"
+            },
+            {
+              "kind": "post",
+              "label": "Sud Radio · 06:49",
+              "url": "https://x.com/SudRadio/status/2139237714331574272"
+            },
+            {
+              "kind": "post",
+              "label": "ThinkerView · 01:29",
+              "url": "https://x.com/Thinker_View/status/2139157070469537964",
+              "photo": "https://pbs.twimg.com/media/Ha_E6GOXsAA1-_U.jpg"
+            },
+            {
+              "kind": "post",
+              "label": "Jon De Lorraine · 01:15",
+              "url": "https://x.com/jon_delorraine/status/2139153470309445885"
+            }
+          ]
+        },
+        {
+          "id": "cachemire-gurez",
+          "title": "Au Cachemire, les secours progressent à pied dans la neige",
+          "summary": "Des avalanches ont enseveli des habitations dans des villages de la vallée de Gurez, dans la partie du Cachemire administrée par l’Inde. La police du Jammu-et-Cachemire annonçait vendredi soir avoir retrouvé 72 corps. Dix personnes manquaient encore à l’appel. L’épaisseur de la neige a coupé les routes et retardé la remontée des premiers bilans depuis les hameaux isolés.",
+          "detail": [
+            "Dans la vallée de Tulail, près de la frontière avec le Pakistan, les équipes ont dû parcourir à pied une partie du trajet pendant la nuit. Le ministère indien de la Défense a mobilisé l’armée de terre et l’aviation en appui aux secouristes locaux."
+          ],
+          "sourceCount": 2,
+          "sources": [
+            {
+              "kind": "article",
+              "label": "europe1.fr",
+              "url": "https://www.europe1.fr/international/avalanches-dans-le-cachemire-indien-au-moins-72-morts-et-10-disparus-1267414"
+            },
+            {
+              "kind": "article",
+              "label": "The Guardian",
+              "url": "https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir"
+            },
+            {
+              "kind": "post",
+              "label": "Agence France-Presse · 20:15",
+              "url": "https://x.com/afpfr/status/2139078044098658353",
+              "photo": "https://pbs.twimg.com/media/Ha-IJUlXkAEFxOt.jpg"
+            },
+            {
+              "kind": "post",
+              "label": "Europe 1 · 22:38",
+              "url": "https://x.com/Europe1/status/2139113950008537186"
+            }
+          ]
+        },
+        {
+          "id": "manhattan-explosion",
+          "title": "À Manhattan, une explosion dans un camion fait plusieurs blessés",
+          "summary": "Les pompiers de New York sont intervenus vendredi sur la 10ᵉ Rue Est, à Manhattan, après l’explosion d’un petit camion. Les images diffusées par les secours montrent une carcasse entourée de débris et des vitres brisées dans les immeubles voisins. Le Figaro fait état d’au moins trois blessés. Les enquêteurs privilégient la piste d’un accident, selon la presse américaine.",
+          "detail": [
+            "Des sources policières citées par la chaîne locale ABC évoquent un réchaud portatif utilisé à l’intérieur du véhicule. Les premières constatations rapportées par la presse ne permettent pas de déterminer précisément ce qui a provoqué la déflagration."
+          ],
+          "sourceCount": 1,
+          "sources": [
+            {
+              "kind": "article",
+              "label": "europe1.fr",
+              "url": "https://www.europe1.fr/international/etats-unis-plusieurs-blesses-a-new-york-apres-lexplosion-dun-camion-1267384"
+            },
+            {
+              "kind": "article",
+              "label": "Le Figaro",
+              "url": "https://www.lefigaro.fr/international/au-moins-trois-blesses-a-new-york-apres-l-explosion-d-un-camion-au-coeur-de-manhattan-20270101"
+            },
+            {
+              "kind": "article",
+              "label": "Le Parisien",
+              "url": "https://www.leparisien.fr/faits-divers/plusieurs-blesses-dont-deux-gravement-a-new-york-apres-lexplosion-dun-camion-01-01-2027-K6NHUD7QJRGAFH2PRTJEMUB7PA.php"
+            },
+            {
+              "kind": "post",
+              "label": "Europe 1 · 21:18",
+              "url": "https://x.com/Europe1/status/2139093847778996280"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sciences",
+      "title": "Sciences",
+      "topics": [
+        {
+          "id": "chine-loi-ia",
+          "title": "Pékin veut pouvoir arrêter les modèles d’intelligence artificielle devenus incontrôlables",
+          "summary": "Un projet de loi rendu public vendredi en Chine donnerait aux autorités le pouvoir d’imposer l’arrêt de systèmes d’intelligence artificielle qui échapperaient au contrôle de leurs concepteurs. Les fournisseurs s’exposeraient à des sanctions financières en cas de manquement. Le texte de 81 articles vise les systèmes proposés ou utilisés dans le pays, y compris dans les administrations.",
+          "detail": [
+            "Le projet laisse ouverte la question du contrôle extérieur. Selon The Guardian, il ne rend pas obligatoire une évaluation de sécurité par un organisme indépendant. Les entreprises conserveraient donc un rôle central pour détecter les défaillances de leurs propres modèles et en limiter les effets."
+          ],
+          "sourceCount": 1,
+          "sources": [
+            {
+              "kind": "article",
+              "label": "europe1.fr",
+              "url": "https://www.europe1.fr/international/la-chine-devoile-un-projet-de-reglementation-pour-encadrer-les-risques-extremes-de-lia-1267516"
+            },
+            {
+              "kind": "article",
+              "label": "Associated Press",
+              "url": "https://apnews.com/article/china-proposal-ai-regulations-law-security-e34d158cbfe2de7c2b17d6243a0eba77"
+            },
+            {
+              "kind": "article",
+              "label": "The Guardian",
+              "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact"
+            },
+            {
+              "kind": "post",
+              "label": "Europe 1 · 07:40",
+              "url": "https://x.com/Europe1/status/2139250345620406432"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "culture",
+      "title": "Culture",
+      "topics": [
+        {
+          "id": "louie-perez-los-lobos",
+          "title": "Louie Pérez, cofondateur de Los Lobos, est mort à 73 ans",
+          "summary": "Les musiciens de Los Lobos ont annoncé la mort de Louie Pérez, survenue le 31 décembre. Avec ses compagnons de scène, le musicien américain d’origine mexicaine avait fait connaître au grand public un répertoire mêlant rock et traditions populaires du Mexique. Leur reprise de La Bamba avait atteint la première place du classement américain des singles en 1987.",
+          "detail": [
+            "Le morceau accompagnait le film consacré à Ritchie Valens, qui avait popularisé cet air traditionnel près de trente ans plus tôt. Avant ce succès international, Los Lobos avait joué dans les mariages et les fêtes de quartier. Le groupe avait percé aux États-Unis au début des années 1980 avec Anselma."
+          ],
+          "sourceCount": 2,
+          "sources": [
+            {
+              "kind": "article",
+              "label": "leparisien.fr",
+              "url": "https://www.leparisien.fr/culture-loisirs/musique/louie-perez-cofondateur-du-groupe-los-lobos-et-celebre-pour-le-tube-la-bamba-sest-eteint-a-lage-de-73-ans-01-01-2027-4GRBWQOOHJBRXP4NAS7WX2TW7Y.php"
+            },
+            {
+              "kind": "article",
+              "label": "europe1.fr",
+              "url": "https://www.europe1.fr/culture/louie-perez-co-fondateur-du-groupe-los-lobos-auteur-du-tube-la-bamba-est-mort-1267408"
+            },
+            {
+              "kind": "article",
+              "label": "Los Lobos",
+              "url": "https://www.loslobos.org/news/2026-12-31/louie-perez-1953-2026/"
+            },
+            {
+              "kind": "post",
+              "label": "Le Parisien · 20:51",
+              "url": "https://x.com/le_Parisien/status/2139087043590291581",
+              "photo": "https://pbs.twimg.com/media/Ha-QU4tXYAAXi6l.jpg"
+            },
+            {
+              "kind": "post",
+              "label": "Europe 1 · 22:18",
+              "url": "https://x.com/Europe1/status/2139108915832897566"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "updates": [
+    {
+      "ref": "tempete-eric",
+      "kind": "ajout",
+      "text": "La Gironde et les Landes restent en vigilance rouge pour pluie et inondation samedi matin. Le bilan rapporté par Le Parisien passe de trois à cinq blessés, dont deux graves. Dans la Manche, un homme de 55 ans est tombé d’un toit. Vendredi soir, Sébastien Lecornu faisait état de 550 000 foyers privés de courant. La Bourgogne-Franche-Comté était alors la région la plus touchée selon Enedis, avec 118 000 foyers sans électricité à 19 h.",
+      "sourceCount": 3,
+      "sources": [
+        {
+          "kind": "article",
+          "label": "leparisien.fr",
+          "url": "https://www.leparisien.fr/meteo/tempete-eric-la-gironde-et-les-landes-maintenus-en-vigilance-rouge-aux-pluies-et-inondations-21-departements-en-vigilance-orange-02-01-2027-DYHN6AYSFVCYHLIVRQNQX4CLDU.php"
+        },
+        {
+          "kind": "article",
+          "label": "europe1.fr",
+          "url": "https://www.europe1.fr/societe/tempete-eric-fortes-pluies-neige-gelees-ce-qui-nous-attend-pour-les-prochains-jours-1267360"
+        },
+        {
+          "kind": "article",
+          "label": "leparisien.fr",
+          "url": "https://www.leparisien.fr/societe/apparemment-tous-les-trains-sont-supprimes-face-a-la-tempete-eric-ces-voyageurs-nous-racontent-leurs-galeres-01-01-2027-JJRSCPRZ3REA5FZHVICELKUWUE.php"
+        },
+        {
+          "kind": "post",
+          "label": "Le Parisien · 06:52",
+          "url": "https://x.com/le_Parisien/status/2139238412305801324",
+          "photo": "https://pbs.twimg.com/media/HbAZ_olXUAAMltN.jpg"
+        },
+        {
+          "kind": "post",
+          "label": "Europe 1 · 20:13",
+          "url": "https://x.com/Europe1/status/2139077462122205676"
+        },
+        {
+          "kind": "post",
+          "label": "Le Parisien · 23:58",
+          "url": "https://x.com/le_Parisien/status/2139134071368515824",
+          "photo": "https://pbs.twimg.com/media/Ha-7GMkWUAAaW7-.jpg"
+        }
+      ]
+    },
+    {
+      "ref": "reveillon-violences",
+      "kind": "ajout",
+      "text": "Sur les 552 personnes interpellées pendant la Saint-Sylvestre, 408 ont été placées en garde à vue, selon le bilan du ministère de l’Intérieur relayé par CNEWS. Lors du précédent réveillon, les forces de l’ordre avaient procédé à 505 interpellations. Le nombre de policiers et de gendarmes blessés est passé de 26 à 50 en un an.",
+      "sourceCount": 3,
+      "sources": [
+        {
+          "kind": "article",
+          "label": "CNEWS",
+          "url": "https://www.cnews.fr/france/2027-01-01/552-personnes-interpellees-821-vehicules-incendies-le-bilan-des-incidents-du"
+        },
+        {
+          "kind": "post",
+          "label": "CNEWS · 20:02",
+          "url": "https://x.com/CNEWS/status/2139074902426599699",
+          "photo": "https://pbs.twimg.com/media/Ha-FRnMXcAAFqZu.jpg"
+        }
+      ]
+    },
+    {
+      "ref": "rer-b-reprise",
+      "kind": "ajout",
+      "text": "Pour ce premier week-end de reprise, la RATP annonce un train toutes les cinq minutes sur le tronçon central et un toutes les quinze minutes sur la branche de Saint-Rémy-lès-Chevreuse. À Massy-Palaiseau, les essais de signalisation se sont achevés jeudi après-midi. Il restait à faire circuler des rames sur les voies avant de reprendre le service avec des voyageurs.",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "kind": "article",
+          "label": "CNEWS",
+          "url": "https://www.cnews.fr/france/2027-01-01/rer-b-le-trafic-va-reprendre-au-sud-de-paris-partir-de-ce-samedi-1982272"
+        },
+        {
+          "kind": "article",
+          "label": "Actu.fr",
+          "url": "https://actu.fr/ile-de-france/antony_92002/rer-b-des-trains-de-nouveau-sur-toute-la-ligne-avant-la-rentree-voici-ce-qui-change-pour-les-voyageurs_65240186.html"
+        },
+        {
+          "kind": "article",
+          "label": "Le Figaro",
+          "url": "https://www.lefigaro.fr/conjoncture/rer-b-coupee-depuis-deux-semaines-apres-un-incendie-la-ligne-va-rouvrir-samedi-matin-20270101"
+        },
+        {
+          "kind": "post",
+          "label": "CNEWS · 21:56",
+          "url": "https://x.com/CNEWS/status/2139103460058451976",
+          "photo": "https://pbs.twimg.com/media/Ha-fP6JXAAAvC3g.jpg"
+        }
+      ]
+    }
+  ],
+  "brief": [],
+  "changed": [],
+  "watch": [],
+  "sourcesArticles": [
+    {
+      "media": "leparisien.fr",
+      "title": "Explosions à Téhéran, riposte sur Tel-Aviv… Ce que l’on sait des nouvelles frappes des États-Unis et d’Israël en Iran",
+      "url": "https://www.leparisien.fr/international/iran/iran-des-explosions-entendues-a-teheran-et-machhad-01-01-2027-7RE53WNLRRFKXK7MQY3FMGDMS4.php"
+    },
+    {
+      "media": "Sud Radio",
+      "title": "Des bombardements lancés contre l'Iran par les États-Unis et ...",
+      "url": "https://www.sudradio.fr/sud-radio/de-nouveaux-bombardements-massifs-lances-contre-liran-par-les-etats-unis-et-israel"
+    },
+    {
+      "media": "Le Figaro",
+      "title": "Frappes en Iran : les annonces de Washington et la riposte iranienne",
+      "url": "https://www.lefigaro.fr/international/en-direct-guerre-en-iran-de-nouvelles-frappes-americano-israeliennes-auraient-ete-lancees-20270101"
+    },
+    {
+      "media": "europe1.fr",
+      "title": "Au Cachemire, les secours progressent à pied dans la neige",
+      "url": "https://www.europe1.fr/international/avalanches-dans-le-cachemire-indien-au-moins-72-morts-et-10-disparus-1267414"
+    },
+    {
+      "media": "The Guardian",
+      "title": "Au Cachemire, la neige freine les secours après les avalanches",
+      "url": "https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir"
+    },
+    {
+      "media": "europe1.fr",
+      "title": "À Manhattan, une explosion dans un camion fait plusieurs blessés",
+      "url": "https://www.europe1.fr/international/etats-unis-plusieurs-blesses-a-new-york-apres-lexplosion-dun-camion-1267384"
+    },
+    {
+      "media": "Le Figaro",
+      "title": "Explosion d’un camion à Manhattan : au moins trois blessés",
+      "url": "https://www.lefigaro.fr/international/au-moins-trois-blesses-a-new-york-apres-l-explosion-d-un-camion-au-coeur-de-manhattan-20270101"
+    },
+    {
+      "media": "Le Parisien",
+      "title": "Plusieurs blessés après une explosion à New York",
+      "url": "https://www.leparisien.fr/faits-divers/plusieurs-blesses-dont-deux-gravement-a-new-york-apres-lexplosion-dun-camion-01-01-2027-K6NHUD7QJRGAFH2PRTJEMUB7PA.php"
+    },
+    {
+      "media": "europe1.fr",
+      "title": "Pékin veut pouvoir arrêter les modèles d’intelligence artificielle devenus incontrôlables",
+      "url": "https://www.europe1.fr/international/la-chine-devoile-un-projet-de-reglementation-pour-encadrer-les-risques-extremes-de-lia-1267516"
+    },
+    {
+      "media": "Associated Press",
+      "title": "Pékin propose de nouvelles règles pour encadrer les risques de l’IA",
+      "url": "https://apnews.com/article/china-proposal-ai-regulations-law-security-e34d158cbfe2de7c2b17d6243a0eba77"
+    },
+    {
+      "media": "The Guardian",
+      "title": "Les pouvoirs de contrôle prévus par le projet de loi chinois",
+      "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact"
+    },
+    {
+      "media": "leparisien.fr",
+      "title": "Louie Pérez, cofondateur du groupe Los Lobos et célèbre pour le tube « La Bamba » s’est éteint à l’âge de 73 ans",
+      "url": "https://www.leparisien.fr/culture-loisirs/musique/louie-perez-cofondateur-du-groupe-los-lobos-et-celebre-pour-le-tube-la-bamba-sest-eteint-a-lage-de-73-ans-01-01-2027-4GRBWQOOHJBRXP4NAS7WX2TW7Y.php"
+    },
+    {
+      "media": "europe1.fr",
+      "title": "Louie Pérez, cofondateur de Los Lobos, est mort à 73 ans",
+      "url": "https://www.europe1.fr/culture/louie-perez-co-fondateur-du-groupe-los-lobos-auteur-du-tube-la-bamba-est-mort-1267408"
+    },
+    {
+      "media": "Los Lobos",
+      "title": "Louie Pérez, 1953-2026 : le communiqué du groupe",
+      "url": "https://www.loslobos.org/news/2026-12-31/louie-perez-1953-2026/"
+    },
+    {
+      "media": "leparisien.fr",
+      "title": "Tempête Éric : cinq personnes blessées, la Gironde et les Landes maintenus en vigilance rouge aux pluies et inondations",
+      "url": "https://www.leparisien.fr/meteo/tempete-eric-la-gironde-et-les-landes-maintenus-en-vigilance-rouge-aux-pluies-et-inondations-21-departements-en-vigilance-orange-02-01-2027-DYHN6AYSFVCYHLIVRQNQX4CLDU.php"
+    },
+    {
+      "media": "europe1.fr",
+      "title": "Tempête Éric : deux départements en vigilance rouge, 550 000 foyers sans courant",
+      "url": "https://www.europe1.fr/societe/tempete-eric-fortes-pluies-neige-gelees-ce-qui-nous-attend-pour-les-prochains-jours-1267360"
+    },
+    {
+      "media": "leparisien.fr",
+      "title": "« Apparemment, tous les trains sont supprimés ! » : face à la tempête Éric, ces voyageurs nous racontent leurs galères",
+      "url": "https://www.leparisien.fr/societe/apparemment-tous-les-trains-sont-supprimes-face-a-la-tempete-eric-ces-voyageurs-nous-racontent-leurs-galeres-01-01-2027-JJRSCPRZ3REA5FZHVICELKUWUE.php"
+    },
+    {
+      "media": "CNEWS",
+      "title": "552 personnes interpellées, 821 véhicules incendiés... Le bilan des incidents du réveillon du Nouvel An",
+      "url": "https://www.cnews.fr/france/2027-01-01/552-personnes-interpellees-821-vehicules-incendies-le-bilan-des-incidents-du"
+    },
+    {
+      "media": "CNEWS",
+      "title": "RER B : le trafic va reprendre au sud de Paris à partir de ce samedi",
+      "url": "https://www.cnews.fr/france/2027-01-01/rer-b-le-trafic-va-reprendre-au-sud-de-paris-partir-de-ce-samedi-1982272"
+    },
+    {
+      "media": "Actu.fr",
+      "title": "Le calendrier de reprise de la ligne B après l’incendie de Massy",
+      "url": "https://actu.fr/ile-de-france/antony_92002/rer-b-des-trains-de-nouveau-sur-toute-la-ligne-avant-la-rentree-voici-ce-qui-change-pour-les-voyageurs_65240186.html"
+    },
+    {
+      "media": "Le Figaro",
+      "title": "Le RER B doit reprendre sur toute la ligne ce samedi",
+      "url": "https://www.lefigaro.fr/conjoncture/rer-b-coupee-depuis-deux-semaines-apres-un-incendie-la-ligne-va-rouvrir-samedi-matin-20270101"
+    }
+  ],
+  "sourcesAccounts": [
+    {
+      "name": "Le Parisien",
+      "url": "https://x.com/le_Parisien"
+    },
+    {
+      "name": "Le Parisien | politique",
+      "url": "https://x.com/leparisien_pol"
+    },
+    {
+      "name": "Sud Radio",
+      "url": "https://x.com/SudRadio"
+    },
+    {
+      "name": "ThinkerView",
+      "url": "https://x.com/Thinker_View"
+    },
+    {
+      "name": "Jon De Lorraine",
+      "url": "https://x.com/jon_delorraine"
+    },
+    {
+      "name": "Agence France-Presse",
+      "url": "https://x.com/afpfr"
+    },
+    {
+      "name": "Europe 1",
+      "url": "https://x.com/Europe1"
+    },
+    {
+      "name": "CNEWS",
+      "url": "https://x.com/CNEWS"
+    }
+  ]
+}
