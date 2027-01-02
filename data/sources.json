@@ -3,9 +3,9 @@
   "edition": 8,
   "period_start": "2027-01-01T19:00:00.000Z",
   "period_end": "2027-01-02T07:00:00.000Z",
-  "generated_at": "2027-01-02T04:01:01.667Z",
-  "coverage": "Publications non couvertes du 02/01 de 05 h 01 à 08 h 00.",
-  "post_count": 226,
+  "generated_at": "2027-01-02T04:31:01.660Z",
+  "coverage": "Publications non couvertes du 02/01 de 05 h 31 à 08 h 00.",
+  "post_count": 230,
   "entries": [
     {
       "number": 674,
@@ -2798,6 +2798,23 @@
       "articles": []
     },
     {
+      "number": 876,
+      "aliases": [
+        876
+      ],
+      "source_count": 1,
+      "story": 876,
+      "posts": [
+        {
+          "account": "Cercle Aristote",
+          "published_at": "2027-01-02 05:29",
+          "url": "https://x.com/Cercle_Aristote/status/2139217458284118192",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
       "number": 675,
       "aliases": [
         675
@@ -3883,6 +3900,59 @@
           "published_at": "2027-01-02 03:23",
           "url": "https://x.com/tanguy_france/status/2139185713048351230",
           "photo": "https://pbs.twimg.com/media/Ha_pwzEW0AAduwY.png",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 21,
+      "aliases": [
+        21
+      ],
+      "source_count": 1,
+      "story": 21,
+      "posts": [
+        {
+          "account": "Régis Le Sommier",
+          "published_at": "2027-01-02 05:03",
+          "url": "https://x.com/LeSommierRgis/status/2139211003032395821",
+          "photo": "https://pbs.twimg.com/media/Ha_8AtbWwAAgGCg.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 22,
+      "aliases": [
+        22
+      ],
+      "source_count": 1,
+      "story": 22,
+      "posts": [
+        {
+          "account": "Aldo Sterone",
+          "published_at": "2027-01-02 05:15",
+          "url": "https://x.com/AldoSterone111/status/2139214051905605935",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 23,
+      "aliases": [
+        23
+      ],
+      "source_count": 1,
+      "story": 23,
+      "posts": [
+        {
+          "account": "Ni Oubli Ni Pardon",
+          "published_at": "2027-01-02 05:17",
+          "url": "https://x.com/NiONiPardon/status/2139214422618898463",
+          "photo": "https://pbs.twimg.com/media/HbAELg2XoAAwoG2.jpg",
           "role": "publication"
         }
       ],
