@@ -260,10 +260,54 @@ section h2 .sign{stroke-width:1.4}
 
 /* Le sommaire suit la hauteur de la une et possède son propre défilement. */
 .grid{align-items:start}
-#essentiel{height:var(--lead-height,auto);min-height:0;overflow:hidden;align-self:start}
+/* Manchette de une : une seule ligne de composition, dans l'encre de la rubrique. */
+.lead .headline-band {
+  display:flex;
+  align-items:center;
+  gap:12px;
+  margin-bottom:11px;
+  color:var(--tone,var(--red));
+  font:780 13px/1.2 'Libre Franklin',Arial,sans-serif;
+  text-transform:uppercase;
+  letter-spacing:.155em;
+}
+.night .lead .headline-band {color:var(--pale,var(--red))}
+.headline-band::before {
+  content:"";
+  flex:none;
+  width:32px;
+  height:6px;
+  border-block:1px solid;
+}
+.headline-band::after {
+  content:"";
+  flex:1;
+  min-width:8px;
+  border-bottom:1px solid var(--filet);
+}
+.headline-band .sign {width:1.3em;height:1.3em;flex:none}
+.headline-band .separator {letter-spacing:0}
+
+#essentiel{height:auto;min-height:0;overflow:hidden;align-self:start}
 .essentials-panel{height:100%;margin:0}
-.essentials-toggle{display:none}
-.essentials-content{height:var(--lead-height);max-height:var(--lead-height);overflow-y:auto;overscroll-behavior-y:contain;scrollbar-width:thin;scrollbar-color:var(--filet) transparent;padding:2px 10px 3px 2px;scroll-padding-block:12px}
+.essentials-toggle {
+  display:flex;
+  align-items:center;
+  gap:10px;
+  color:var(--red);
+  min-height:52px;
+  padding:0 0 10px;
+  border-bottom:3px double var(--ink);
+  font:710 13px/1.2 'Libre Franklin',Arial,sans-serif;
+}
+.essentials-toggle>span {margin-left:auto;white-space:nowrap}
+.essentials-toggle>svg {flex:none;width:14px;height:14px}
+#essentiel .essentials-toggle b {
+  font:900 clamp(22px,2.4vw,28px)/1.08 Play,Georgia,serif;
+  letter-spacing:-.5px;
+  text-transform:none;
+}
+.essentials-content{height:calc(var(--lead-height) - 52px);overflow-y:auto;overscroll-behavior-y:contain;scrollbar-width:thin;scrollbar-color:var(--filet) transparent;padding:2px 10px 3px 2px;scroll-padding-block:12px}
 .essentials-content::-webkit-scrollbar{width:5px}
 .essentials-content::-webkit-scrollbar-thumb{background:var(--filet);border-radius:2px}
 .essentials-content .list{font-size:17px}
@@ -272,10 +316,14 @@ section h2 .sign{stroke-width:1.4}
 @media(max-width:740px){
 
   #essentiel{height:auto;padding:0;margin-top:20px;border:0;overflow:visible}
-  .essentials-panel{height:auto;border-top:3px double var(--filet);border-bottom:1px solid var(--filet)}
-  .essentials-toggle{display:flex;align-items:center;gap:8px;min-height:38px;font:600 13px/1.4 'Libre Franklin',Arial,sans-serif;letter-spacing:.1px}
-  .essentials-toggle span{margin-left:auto;color:var(--red);font-size:11px}
-  .essentials-toggle>svg{width:14px;height:14px;flex:none}
+  .essentials-panel{height:auto;border-block:3px double var(--ink)}
+  .essentials-toggle{min-height:44px;gap:9px;padding:0;border:none;font-size:12px}
+  .essentials-toggle>svg{width:12px;height:12px}
+  .essentials-panel[open] .essentials-toggle{border-bottom:1px solid var(--filet)}
+  #essentiel .essentials-toggle b{font-size:20px}
+  .lead .headline-band{gap:clamp(6px,2.45vw,11px);font-size:clamp(10px,2.84vw,12.5px);margin-bottom:8px}
+  .headline-band::before{width:clamp(17px,6.35vw,36px);height:5px}
+  .headline-band .sign{width:1.38em;height:1.38em}
   .essentials-content{height:auto;max-height:min(var(--lead-height,65vh),65vh);max-height:min(var(--lead-height,65svh),65svh);padding:10px 8px 12px 2px}
   .essentials-content h2{font-size:26px}
   .essentials-content .list{font-size:17px}
@@ -575,14 +623,12 @@ body main article .actions .read-toggle[aria-expanded] + details:last-child > su
 .top #date-label {
   -webkit-text-stroke:.25px currentColor;
 }
-#essentiel .essentials-toggle b,
 #essentiel .essentials-content h2 {
   font-family:Georgia,'Times New Roman',serif;
   font-weight:700;
   letter-spacing:normal;
   text-transform:none;
 }
-#essentiel .essentials-toggle b {font-size:14px}
 
 /* Retrait du filet horizontal uniquement, sans déplacer les colonnes. */
 section .columns article {
@@ -596,8 +642,7 @@ section .columns article {
   font-size:1.08em;
 }
 #essentiel .essentials-toggle b .essential-star {
-  display:inline;
-  margin:0 .38em 0 0;
+  margin-inline-end:.38em;
   color:inherit;
   font:inherit;
 }

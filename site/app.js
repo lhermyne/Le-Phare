@@ -694,19 +694,24 @@ let refreshNavigation;
         showCoverage(keepOpen);
         toggleCoverage.onclick = () => showCoverage(info.hidden);
       }
-      const essentials=(items,title)=>items.length?'<div class="row"><h2>'+title+'</h2><span class="sub" style="color:var(--red)">'+items.length+' point'+(items.length>1?'s clés':' clé')+'</span></div>'+items.map((item,i)=>{
-        const found=topics.get(item.ref);
-        const mark=found?.s.mark??0;
-        return '<a class="list" style="'+tone(mark)+'" href="#'+(found?topicDomId(item.ref):'essentiel')+'"><strong>'+String(i+1).padStart(2,'0')+'</strong><em>'+icons[mark]+esc(found?.s.title||'Actualité')+'</em>'+esc(item.text)+'</a>';
-      }).join(''):'';
-      const essentialHtml=essentials(selectedEssentials.morning,'Ce matin')+essentials(selectedEssentials.evening,morning?'Hier soir':'L’essentiel');
+      function essentials(items,title){
+        if(!items.length)return '';
+        const heading=title?'<div class="row"><h2>'+title+'</h2><span class="sub" style="color:var(--red)">'+items.length+' point'+(items.length>1?'s clés':' clé')+'</span></div>':'';
+        return heading+items.map((item,i)=>{
+          const found=topics.get(item.ref);
+          const mark=found?.s.mark??0;
+          return '<a class="list" style="'+tone(mark)+'" href="#'+(found?topicDomId(item.ref):'essentiel')+'"><strong>'+String(i+1).padStart(2,'0')+'</strong><em>'+icons[mark]+esc(found?.s.title||'Actualité')+'</em>'+esc(item.text)+'</a>';
+        }).join('');
+      }
+      const essentialCount=selectedEssentials.morning.length+selectedEssentials.evening.length;
+      const essentialHtml=essentials(selectedEssentials.morning,'Ce matin')+essentials(selectedEssentials.evening,morning?'Hier soir':'');
       navItems.push(essentialHtml?'<a href="#essentiel">✦ &nbsp; L’essentiel</a>':'<a href="#'+topicDomId(lead.id)+'">✦ &nbsp; La une</a>');
       const anchor=item=>topics.has(item.ref)?'#'+topicDomId(item.ref):'#essentiel';
       const feature=relatedTopic(topics,lead);
       const photo=leadPhoto(view,lead);
-      const leadHtml='<div class="grid"><div class="lead" style="'+tone(mainSection.mark)+'"><div class="row"><div class="category" style="'+tone(mainSection.mark)+'">'+icons[mainSection.mark]+esc(mainSection.title)+'</div><span class="sub">À la une</span></div>'+
+      const leadHtml='<div class="grid"><div class="lead" style="'+tone(mainSection.mark)+'"><div class="headline-band">'+icons[mainSection.mark]+'<span>'+esc(mainSection.title)+' <span class="separator">/</span> À la une</span></div>'+
         article(lead,photo)+(feature?'<a class="focus" href="'+anchor(feature)+'"><b>À voir aussi</b>'+esc(feature.text)+'</a>':'')+
-        '</div>'+(essentialHtml?'<aside id="essentiel"><details class="essentials-panel"'+(!phoneLayout.matches||mobileEssentialsOpen?' open':'')+'><summary class="essentials-toggle"><b><span aria-hidden="true" class="essential-star">✦</span>L’essentiel</b><span>'+String(selectedEssentials.morning.length+selectedEssentials.evening.length)+' sujets</span>'+arrow+'</summary><div class="essentials-content" role="region" aria-label="Sommaire des essentiels" tabindex="0">'+essentialHtml+'</div></details></aside>':'')+'</div>';
+        '</div>'+(essentialHtml?'<aside id="essentiel"><details class="essentials-panel"'+(!phoneLayout.matches||mobileEssentialsOpen?' open':'')+'><summary class="essentials-toggle"><b><span aria-hidden="true" class="essential-star">✦</span>L’essentiel</b><span>'+essentialCount+(essentialCount===1?' sujet':' sujets')+'</span>'+arrow+'</summary><div class="essentials-content" role="region" aria-label="Sommaire des essentiels" tabindex="0">'+essentialHtml+'</div></details></aside>':'')+'</div>';
       // Le classement du menu ne doit pas changer la une choisie par la rédaction.
       rankSections(view.sections, lead).forEach(({s, rest}) => {
         let illustrated = false;
@@ -752,7 +757,7 @@ let refreshNavigation;
         essentialsPanel.addEventListener('toggle',()=>{
           if(phoneLayout.matches)mobileEssentialsOpen=essentialsPanel.open;
         });
-        document.querySelector('nav a[href="#essentiel"]').onclick=()=>{if(phoneLayout.matches)essentialsPanel.open=true};
+        document.querySelector('nav a[href="#essentiel"]').onclick=()=>{essentialsPanel.open=true};
       }
       app.querySelectorAll('.news-photo img').forEach(preparePhoto);
       // Chaque feuille recouvre la suivante, quel que soit le nombre de rubriques.
