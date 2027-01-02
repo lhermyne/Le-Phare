@@ -1,3 +1,4 @@
+import {encode} from './uqr.mjs';
 import {findPhoto, photoPath, linkedPhoto} from './photo-article.mjs?v=tweet4';
 
 // Préparation locale des cartes de presse. Ce module ne se charge qu’au premier partage.
@@ -254,27 +255,48 @@ function justified(row,x,y,bs,last){
  }
 }
 /** Réserver la hauteur du tirage et du bandeau de sources avant de composer le texte. */
-function layout(title,summary,H,source){
+function articleCode(url){
+ const {size,data}=encode(url,{ecc:'M',border:0});
+ const step=Math.max(2,Math.round(100/size));
+ const width=size*step;
+ return {
+   height:width+8*step+20,
+   draw(H,floor){
+     const left=1020-width;
+     const top=Math.round((H+floor-width)/2)+6;
+     ctx.fillStyle='#fbefd6';
+     data.forEach((row,y)=>row.forEach((dark,x)=>{
+       if(dark)ctx.fillRect(left+x*step,top+y*step,step,step);
+     }));
+   }
+ };
+}
+
+function layout(title,summary,updates,H,source,code){
  const sourceLines=lines(source,'italic 23px Georgia',652);
- const floor=H-82-28*(sourceLines.length-1);
- const photoH={1080:242,1350:390,1920:715}[H];
- const headSpace=floor-241-photoH-50;
+ const floor=H-Math.max(code.height,94+28*(sourceLines.length-1));
+ const maxPhoto={1080:242,1350:390,1920:715}[H];
  const maxTitle=H===1080?60:H===1350?72:82;
  const maxText=H===1080?37:H===1350?43:51;
  let best=null;
  for(let ts=maxTitle;ts>=26;ts--){
    const headline=lines(title,'900 '+ts+'px Play,Georgia');
    const top=Math.round(241+headline.length*ts*1.065);
-   const room=headSpace-(top-241);
+   const room=floor-top-50;
    if(room<100)continue;
    let low=14,high=maxText;
    while(low<=high){
      const bs=Math.floor((low+high)/2);
      const body=bodyLines(summary,bs);
-     const free=room-body.rows.length*bs*1.255;
-     if(free<0){high=bs-1;continue}
-     const score=Math.min(ts/maxTitle,bs/maxText)*2+ts/maxTitle+bs/maxText-free/H;
-     if(!best||score>best.score)best={score,ts,bs,headline,body,sourceLines,top,photoH,floor};
+     const line=bs*1.235;
+     const gap=Math.max(40,bs*1.55);
+     const parts=updates.map(({label,text})=>({label,rows:lines(text,bs+'px Georgia')}));
+     const height=body.rows.length*line+parts.reduce((n,p)=>n+gap+p.rows.length*line,0);
+     const photoH=Math.min(maxPhoto,Math.floor(room-height));
+     if(photoH<maxPhoto*.68){high=bs-1;continue}
+     const spare=room-height-photoH;
+     const score=Math.min(ts/maxTitle,bs/maxText)*2+ts/maxTitle+bs/maxText+photoH/maxPhoto*.65-spare/H;
+     if(!best||score>best.score)best={score,ts,bs,headline,body,sourceLines,top,photoH,floor,parts,gap,line,spare};
      low=bs+1;
    }
  }
@@ -352,15 +374,21 @@ async function compose(){
  const H=card.height;
  const title=target.querySelector('h3').cloneNode(true);
  title.querySelector('.morning-stamp')?.remove();
- const summary=target.querySelector('p.summary').textContent;
+ const [intro,...paragraphs]=target.querySelectorAll('p.summary');
+ const updates=paragraphs.map(p=>{
+   const prefix=p.querySelector('strong')?.textContent||'';
+   const label=prefix.startsWith('Correction')?'CORRECTION DU MATIN':'MISE À JOUR DU MATIN';
+   return {label,text:p.textContent.slice(prefix.length).trim()};
+ });
+ const code=articleCode($('#share-url').textContent);
  const section=target.dataset.category?.trim() || 'Actualité';
  const color=getComputedStyle(target.closest('section,.lead')||target).getPropertyValue('--tone').trim()||red;
 
  const sources=references(target);
  const source=(sources.length===1?'Source : ':'Sources : ')+(sources.join('  ·  ')||'Voir l’article');
- const result=layout(title.textContent,summary,H,source);
+ const result=layout(title.textContent,intro.textContent,updates,H,source,code);
  if(!result){showDirect(true);$('#share-state').textContent='Texte trop long pour ce format : choisis un format plus haut.';return}
- const {headline,body,ts,bs,photoH,top,sourceLines,floor}=result;
+ const {headline,body,ts,bs,photoH,top,sourceLines,floor,parts,gap,line,spare}=result;
  ctx.fillStyle='#f6ead0';ctx.fillRect(0,0,1080,H);
  masthead(logo,seal);
  print(section.toUpperCase(),60,216,'bold 24px Georgia',color);
@@ -389,18 +417,33 @@ async function compose(){
  }else engraving(photoH,color,await logoReady,section);
  ctx.strokeStyle=ink;ctx.lineWidth=2;ctx.strokeRect(56,209,968,photoH+8);
  ctx.restore();
- const spare=floor-top-photoH-50-body.rows.length*bs*1.255;
- let y=top+photoH+31+bs*.86+Math.max(0,spare*.32);
- print(body.first,58,y+bs*1.255,'900 '+(bs*2.86)+'px Play,Georgia',color);
+ let y=top+photoH+29+bs*.86+Math.max(0,spare*.32);
+ print(body.first,58,y+line,'900 '+(bs*2.86)+'px Play,Georgia',color);
  for(const [index,row] of body.rows.entries()){
    justified(row,60+(index<2?body.indent:0),y,bs,index===body.rows.length-1);
-   y+=bs*1.255;
+   y+=line;
+ }
+ for(const part of parts){
+   const size=Math.max(18,Math.min(30,Math.round(bs*.8)));
+   const font='bold '+size+'px Georgia';
+   const middle=y-line+gap*.62;
+   ctx.font=font;
+   const offset=ctx.measureText(part.label).width/2+22;
+   rule(middle,60,540-offset,color);
+   rule(middle,540+offset,1020,color);
+   print(part.label,540,middle+size*.34,font,color,'center');
+   y+=gap;
+   for(const [i,row] of part.rows.entries()){
+     justified(row,60,y,bs,i===part.rows.length-1);
+     y+=line;
+   }
  }
  const footerInk='#fbefd6';
  paperBand(floor+9,true);
-
- for(const [i,row] of sourceLines.entries())print(row,60,floor+55+i*28,'italic 23px Georgia',footerInk);
- print('lhermyne.github.io/Le-Phare',1020,H-27,'italic 22px Georgia',footerInk,'right');
+ const baseline=(floor+H)/2-5-(sourceLines.length-1)*14;
+ for(const [i,row] of sourceLines.entries())print(row,60,baseline+i*28,'italic 23px Georgia',footerInk);
+ print('lhermyne.github.io/Le-Phare',60,baseline+28*sourceLines.length+5,'italic 22px Georgia',footerInk);
+ code.draw(H,floor);
  ctx.globalAlpha=.42;
  ctx.fillStyle=ctx.createPattern(paper,'repeat');ctx.fillRect(0,0,1080,H);ctx.globalAlpha=1;
  const blob=await new Promise(resolve=>card.toBlob(resolve,'image/png'));
