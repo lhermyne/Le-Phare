@@ -3,9 +3,9 @@
   "edition": 20,
   "period_start": "2027-01-01T19:00:00.000Z",
   "period_end": "2027-01-02T19:00:00.000Z",
-  "generated_at": "2027-01-02T10:01:01.604Z",
-  "coverage": "Publications non couvertes du 02/01 de 11 h 01 à 20 h 00.",
-  "post_count": 499,
+  "generated_at": "2027-01-02T10:11:56.955Z",
+  "coverage": "Publications non couvertes du 02/01 de 11 h 11 à 20 h 00.",
+  "post_count": 512,
   "entries": [
     {
       "number": 674,
@@ -73,136 +73,6 @@
           "title": "",
           "description": "",
           "published_at": null
-        }
-      ]
-    },
-    {
-      "number": 35,
-      "aliases": [
-        35
-      ],
-      "source_count": 3,
-      "story": 35,
-      "posts": [
-        {
-          "account": "Le Parisien",
-          "published_at": "2027-01-02 06:52",
-          "url": "https://x.com/le_Parisien/status/2139238412305801324",
-          "photo": "https://pbs.twimg.com/media/HbAZ_olXUAAMltN.jpg",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.leparisien.fr/meteo/tempete-eric-la-gironde-et-les-landes-maintenus-en-vigilance-rouge-aux-pluies-et-inondations-21-departements-en-vigilance-orange-02-01-2027-DYHN6AYSFVCYHLIVRQNQX4CLDU.php",
-          "media": "leparisien.fr",
-          "title": "Tempête Éric : cinq personnes blessées, la Gironde et les Landes maintenus en vigilance rouge aux pluies et inondations",
-          "description": "Météo France a maintenu ce samedi la Gironde et les Landes sont maintenus en vigilance rouge aux pluies et inondations en raison de la tempê",
-          "published_at": "2027-01-02T06:34:00+01:00"
-        }
-      ]
-    },
-    {
-      "number": 100,
-      "aliases": [
-        1028,
-        100
-      ],
-      "source_count": 3,
-      "story": 35,
-      "posts": [
-        {
-          "account": "Europe 1",
-          "published_at": "2027-01-02 07:15",
-          "url": "https://x.com/Europe1/status/2139244056777478597",
-          "role": "publication"
-        },
-        {
-          "account": "Le Parisien",
-          "published_at": "2027-01-02 10:01",
-          "url": "https://x.com/le_Parisien/status/2139285927482843623",
-          "photo": "https://pbs.twimg.com/media/HbBFNVZWUAAyRBx.jpg",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.europe1.fr/meteo/tempete-eric-vigilance-rouge-dans-les-landes-et-en-gironde-cinq-blesses-1267498",
-          "media": "europe1.fr",
-          "title": "",
-          "description": "",
-          "published_at": null
-        }
-      ]
-    },
-    {
-      "number": 43,
-      "aliases": [
-        43,
-        882
-      ],
-      "source_count": 3,
-      "story": 35,
-      "posts": [
-        {
-          "account": "Sud Radio",
-          "published_at": "2027-01-02 07:47",
-          "url": "https://x.com/SudRadio/status/2139252123275517953",
-          "role": "publication"
-        },
-        {
-          "account": "Sud Radio",
-          "published_at": "2027-01-02 08:06",
-          "url": "https://x.com/SudRadio/status/2139257111800410527",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.sudradio.fr/societe/tempete-eric-appel-a-la-vigilance-pour-le-jour-de-lan",
-          "media": "Sud Radio",
-          "title": "Tempête Éric : 64 départements en vigilance orange",
-          "description": "La tempête Éric en France entraîne une vigilance orange dans 64 départements. Rafales jusqu’à 130 km/h, fortes pluies et neige en montagne.",
-          "published_at": "2027-01-01T00:42:41+00:00"
-        }
-      ]
-    },
-    {
-      "number": 1078,
-      "aliases": [
-        53,
-        1078
-      ],
-      "source_count": 3,
-      "story": 35,
-      "posts": [
-        {
-          "account": "Europe 1",
-          "published_at": "2027-01-02 08:31",
-          "url": "https://x.com/Europe1/status/2139263221605310608",
-          "role": "publication"
-        },
-        {
-          "account": "Sud Radio",
-          "published_at": "2027-01-02 10:29",
-          "url": "https://x.com/SudRadio/status/2139293032193368357",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.europe1.fr/meteo/en-direct-tempete-eric-fin-de-vigilance-rouge-en-gironde-et-dans-les-landes-13-departements-en-orange-1267546",
-          "media": "europe1.fr",
-          "title": "",
-          "description": "",
-          "published_at": null
-        },
-        {
-          "url": "https://www.sudradio.fr/societe/tempete-eric-fin-de-vigilance-rouge-en-gironde-et-dans-les-landes-13-departements-en-orange-2",
-          "media": "Sud Radio",
-          "title": "Tempête Éric : 13 départements restent en vigilance orange",
-          "description": "La vigilance rouge pluie-inondation dans les Landes et en Gironde, liée au passage de la tempête Éric, a été levée ce samedi matin",
-          "published_at": "2027-01-02T09:05:41+00:00"
         }
       ]
     },
@@ -742,6 +612,194 @@
       ]
     },
     {
+      "number": 43,
+      "aliases": [
+        43,
+        882
+      ],
+      "source_count": 2,
+      "story": 43,
+      "posts": [
+        {
+          "account": "Sud Radio",
+          "published_at": "2027-01-02 07:47",
+          "url": "https://x.com/SudRadio/status/2139252123275517953",
+          "role": "publication"
+        },
+        {
+          "account": "Sud Radio",
+          "published_at": "2027-01-02 08:06",
+          "url": "https://x.com/SudRadio/status/2139257111800410527",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.sudradio.fr/societe/tempete-eric-appel-a-la-vigilance-pour-le-jour-de-lan",
+          "media": "Sud Radio",
+          "title": "Tempête Éric : 64 départements en vigilance orange",
+          "description": "La tempête Éric en France entraîne une vigilance orange dans 64 départements. Rafales jusqu’à 130 km/h, fortes pluies et neige en montagne.",
+          "published_at": "2027-01-01T00:42:41+00:00"
+        }
+      ]
+    },
+    {
+      "number": 1078,
+      "aliases": [
+        53,
+        1078
+      ],
+      "source_count": 2,
+      "story": 43,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2027-01-02 08:31",
+          "url": "https://x.com/Europe1/status/2139263221605310608",
+          "role": "publication"
+        },
+        {
+          "account": "Sud Radio",
+          "published_at": "2027-01-02 10:29",
+          "url": "https://x.com/SudRadio/status/2139293032193368357",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/meteo/en-direct-tempete-eric-fin-de-vigilance-rouge-en-gironde-et-dans-les-landes-13-departements-en-orange-1267546",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        },
+        {
+          "url": "https://www.sudradio.fr/societe/tempete-eric-fin-de-vigilance-rouge-en-gironde-et-dans-les-landes-13-departements-en-orange-2",
+          "media": "Sud Radio",
+          "title": "Tempête Éric : 13 départements restent en vigilance orange",
+          "description": "La vigilance rouge pluie-inondation dans les Landes et en Gironde, liée au passage de la tempête Éric, a été levée ce samedi matin",
+          "published_at": "2027-01-02T09:05:41+00:00"
+        }
+      ]
+    },
+    {
+      "number": 67,
+      "aliases": [
+        67
+      ],
+      "source_count": 2,
+      "story": 67,
+      "posts": [
+        {
+          "account": "Boulevard Voltaire",
+          "published_at": "2027-01-02 09:04",
+          "url": "https://x.com/BVoltaire/status/2139271486980444643",
+          "photo": "https://pbs.twimg.com/media/HbA4FGrWwAAVh9g.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.bvoltaire.fr/iran-trump-lance-des-bombardements-massifs-sur-liran-avec-le-soutien-disrael/",
+          "media": "Boulevard Voltaire",
+          "title": "Iran : Trump lance des bombardements massifs sur l'Iran avec le soutien d'Israël - Boulevard Voltaire",
+          "description": "L'offensive a ciblé, entre autres, le Guide suprême, Mojtaba Khamenei, ainsi que le chef des gardiens de la Révolution.",
+          "published_at": "2027-01-02T07:47:40+00:00"
+        }
+      ]
+    },
+    {
+      "number": 93,
+      "aliases": [
+        93,
+        1082
+      ],
+      "source_count": 2,
+      "story": 67,
+      "posts": [
+        {
+          "account": "Le Figaro",
+          "published_at": "2027-01-02 09:42",
+          "url": "https://x.com/Le_Figaro/status/2139281244894466206",
+          "role": "publication"
+        },
+        {
+          "account": "Le Figaro",
+          "published_at": "2027-01-02 10:30",
+          "url": "https://x.com/Le_Figaro/status/2139293344564170974",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.lefigaro.fr/international/mere-de-toutes-les-bombes-guide-supreme-cible-pays-du-golfe-touches-le-recit-de-la-nuit-ou-la-guerre-en-iran-a-redemarre-20270102",
+          "media": "Le Figaro",
+          "title": "«Mère de toutes les bombes», guide suprême ciblé, pays du Golfe touchés : le récit de la nuit où la guerre en Iran a redémarré",
+          "description": "Les États-Unis et Israël ont lancé l’opération «True Alliance» avec des bombardements massifs contre l’Iran dans la nuit de vendredi à samedi. Le régime a répliqué en ciblant tous les pays de la région.",
+          "published_at": "2027-01-02T05:50:21+01:00"
+        }
+      ]
+    },
+    {
+      "number": 100,
+      "aliases": [
+        35,
+        100
+      ],
+      "source_count": 2,
+      "story": 100,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2027-01-02 06:52",
+          "url": "https://x.com/le_Parisien/status/2139238412305801324",
+          "photo": "https://pbs.twimg.com/media/HbAZ_olXUAAMltN.jpg",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien",
+          "published_at": "2027-01-02 10:01",
+          "url": "https://x.com/le_Parisien/status/2139285927482843623",
+          "photo": "https://pbs.twimg.com/media/HbBFNVZWUAAyRBx.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/meteo/tempete-eric-la-gironde-et-les-landes-maintenus-en-vigilance-rouge-aux-pluies-et-inondations-21-departements-en-vigilance-orange-02-01-2027-DYHN6AYSFVCYHLIVRQNQX4CLDU.php",
+          "media": "leparisien.fr",
+          "title": "Tempête Éric : cinq personnes blessées, la Gironde et les Landes maintenus en vigilance rouge aux pluies et inondations",
+          "description": "Météo France a maintenu ce samedi la Gironde et les Landes sont maintenus en vigilance rouge aux pluies et inondations en raison de la tempê",
+          "published_at": "2027-01-02T06:34:00+01:00"
+        }
+      ]
+    },
+    {
+      "number": 1028,
+      "aliases": [
+        1028
+      ],
+      "source_count": 2,
+      "story": 100,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2027-01-02 07:15",
+          "url": "https://x.com/Europe1/status/2139244056777478597",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/meteo/tempete-eric-vigilance-rouge-dans-les-landes-et-en-gironde-cinq-blesses-1267498",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
       "number": 1054,
       "aliases": [
         1054,
@@ -789,7 +847,15 @@
           "role": "publication"
         }
       ],
-      "articles": []
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/international/iran/guerre-en-iran-quest-ce-que-la-gbu-43-la-mere-de-toutes-les-bombes-que-les-etats-unis-disent-avoir-utilisee-contre-teheran-02-01-2027-WSV3SXXIENDL3GYU7CUT3RLB4Q.php",
+          "media": "leparisien.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
     },
     {
       "number": 942,
@@ -4896,32 +4962,6 @@
       "articles": []
     },
     {
-      "number": 67,
-      "aliases": [
-        67
-      ],
-      "source_count": 1,
-      "story": 67,
-      "posts": [
-        {
-          "account": "Boulevard Voltaire",
-          "published_at": "2027-01-02 09:04",
-          "url": "https://x.com/BVoltaire/status/2139271486980444643",
-          "photo": "https://pbs.twimg.com/media/HbA4FGrWwAAVh9g.jpg",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.bvoltaire.fr/iran-trump-lance-des-bombardements-massifs-sur-liran-avec-le-soutien-disrael/",
-          "media": "Boulevard Voltaire",
-          "title": "Iran : Trump lance des bombardements massifs sur l'Iran avec le soutien d'Israël - Boulevard Voltaire",
-          "description": "L'offensive a ciblé, entre autres, le Guide suprême, Mojtaba Khamenei, ainsi que le chef des gardiens de la Révolution.",
-          "published_at": "2027-01-02T07:47:40+00:00"
-        }
-      ]
-    },
-    {
       "number": 68,
       "aliases": [
         68
@@ -5925,7 +5965,15 @@
           "role": "publication"
         }
       ],
-      "articles": []
+      "articles": [
+        {
+          "url": "https://www.lepoint.fr/culture/gilbert-brisbois-jaimerais-manger-une-tarte-flambee-avec-elon-musk-et-thierry-henry-2KC4AXBL7BB4VIQ3NBWUJXK3XI/",
+          "media": "lepoint.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
     },
     {
       "number": 937,
@@ -5995,7 +6043,15 @@
           "role": "publication"
         }
       ],
-      "articles": []
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/societe/je-prefere-avoir-les-traces-en-papier-feuilles-de-soins-voeux-ces-irreductibles-qui-envoient-toujours-du-courrier-02-01-2027-4FRZYLA5QNHUDDAVVBUOD4YL5U.php",
+          "media": "leparisien.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
     },
     {
       "number": 1065,
@@ -6149,7 +6205,15 @@
           "role": "publication"
         }
       ],
-      "articles": []
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/bien-manger/top-chef-a-change-la-vie-de-viviana-pisacane-mais-pas-ses-gouts-je-pourrais-manger-la-sauce-tomate-a-la-cuillere-02-01-2027-AJ7I2YMI3NF43ADBYFTZ3WOZQE.php",
+          "media": "leparisien.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
     },
     {
       "number": 1076,
@@ -6191,7 +6255,15 @@
           "role": "publication"
         }
       ],
-      "articles": []
+      "articles": [
+        {
+          "url": "https://www.lepoint.fr/monde/puissance-de-feu-inegalee-objectifs-strategiques-mal-definis-letrange-nouvelle-guerre-de-trump-en-3EZLOFEW7RDCBNXDBXECKRCGMI/",
+          "media": "lepoint.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
     },
     {
       "number": 1079,
@@ -6205,30 +6277,6 @@
           "account": "Stourm!",
           "published_at": "2027-01-02 10:30",
           "url": "https://x.com/Stourm39280/status/2139293138631995533",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
-      "number": 93,
-      "aliases": [
-        93,
-        1082
-      ],
-      "source_count": 1,
-      "story": 93,
-      "posts": [
-        {
-          "account": "Le Figaro",
-          "published_at": "2027-01-02 09:42",
-          "url": "https://x.com/Le_Figaro/status/2139281244894466206",
-          "role": "publication"
-        },
-        {
-          "account": "Le Figaro",
-          "published_at": "2027-01-02 10:30",
-          "url": "https://x.com/Le_Figaro/status/2139293344564170974",
           "role": "publication"
         }
       ],
@@ -6601,6 +6649,243 @@
           "published_at": "2027-01-02 11:00",
           "url": "https://x.com/Le_Figaro/status/2139300816544493621",
           "photo": "https://pbs.twimg.com/media/HbBSwCYW0AA2kl-.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 148,
+      "aliases": [
+        148
+      ],
+      "source_count": 1,
+      "story": 148,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2027-01-02 11:01",
+          "url": "https://x.com/Europe1/status/2139300934895202637",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/international/espace-aerien-ferme-services-de-sante-mobilises-apres-les-frappes-en-iran-israel-se-prepare-a-un-conflit-longue-duree-1267588",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 149,
+      "aliases": [
+        149
+      ],
+      "source_count": 1,
+      "story": 149,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2027-01-02 11:01",
+          "url": "https://x.com/Europe1/status/2139300932227674504",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/international/iran-jean-luc-melenchon-et-marine-tondelier-denoncent-des-frappes-americaines-liees-a-des-questions-de-politique-interieure-1267612",
+          "media": "Europe 1",
+          "title": "Iran : Jean-Luc Mélenchon et Marine Tondelier dénoncent des frappes américaines liées à des questions de politique intérieure",
+          "description": "Après de nouveaux bombardements israélo-américains en Iran ce 2 janvier, les réactions se multiplient. En France, Jean-Luc Mélenchon et Marine Tondelier ont dénoncé",
+          "published_at": "2027-01-02T10:55:00+01:00"
+        }
+      ]
+    },
+    {
+      "number": 151,
+      "aliases": [
+        151
+      ],
+      "source_count": 1,
+      "story": 151,
+      "posts": [
+        {
+          "account": "Causeur.fr",
+          "published_at": "2027-01-02 11:01",
+          "url": "https://x.com/Causeur/status/2139301167041540485",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.causeur.fr/belgique-l-entre-soi-pluraliste-medias-nationalisme-340158",
+          "media": "Causeur",
+          "title": "Belgique: l’entre-soi pluraliste",
+          "description": "En Belgique francophone, les médias s’engagent à ne pas donner la parole aux responsables classés à l’extrême droite. Appliqué par la RTBF depuis 1991, puis confirmé par décret en 2009, ce cordon sanitaire médiatique interdit toute émergence d'un parti nationaliste.",
+          "published_at": "2027-01-02T09:59:00+00:00"
+        }
+      ]
+    },
+    {
+      "number": 152,
+      "aliases": [
+        152
+      ],
+      "source_count": 1,
+      "story": 152,
+      "posts": [
+        {
+          "account": "Le Média en 4⃣-4⃣-2⃣",
+          "published_at": "2027-01-02 11:02",
+          "url": "https://x.com/LeMediaEn442/status/2139301176021516754",
+          "photo": "https://pbs.twimg.com/media/HbBTEcNWwAAwEip.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://lemediaen442.fr/harry-potter-franceinfo-jk-rowling-encombrante/",
+          "media": "lemediaen442.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 153,
+      "aliases": [
+        153
+      ],
+      "source_count": 1,
+      "story": 153,
+      "posts": [
+        {
+          "account": "Boulevard Voltaire",
+          "published_at": "2027-01-02 11:02",
+          "url": "https://x.com/BVoltaire/status/2139301191343350130",
+          "photo": "https://pbs.twimg.com/media/HbBTF1TW4AAvG31.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.bvoltaire.fr/tribune-les-dix-piteuses-de-la-macronie-la-france-devisse-3-3/",
+          "media": "Boulevard Voltaire",
+          "title": "[TRIBUNE] Les Dix Piteuses de la Macronie : la France dévisse (3/3) - Boulevard Voltaire",
+          "description": "Sous les mandats Macron, le sentiment de décrépitude et de déclassement correspond désormais à une réalité chiffrée.",
+          "published_at": "2027-01-02T09:45:38+00:00"
+        }
+      ]
+    },
+    {
+      "number": 154,
+      "aliases": [
+        154
+      ],
+      "source_count": 1,
+      "story": 154,
+      "posts": [
+        {
+          "account": "Tribune Populaire🌐",
+          "published_at": "2027-01-02 11:02",
+          "url": "https://x.com/TribunePop23/status/2139301406989594787",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 155,
+      "aliases": [
+        155
+      ],
+      "source_count": 1,
+      "story": 155,
+      "posts": [
+        {
+          "account": "TVL",
+          "published_at": "2027-01-02 11:03",
+          "url": "https://x.com/tvlofficiel/status/2139301645888446844",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 157,
+      "aliases": [
+        157
+      ],
+      "source_count": 1,
+      "story": 157,
+      "posts": [
+        {
+          "account": "Tocsin",
+          "published_at": "2027-01-02 11:06",
+          "url": "https://x.com/Tocsin_Media/status/2139302178456252689",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 158,
+      "aliases": [
+        158
+      ],
+      "source_count": 1,
+      "story": 158,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2027-01-02 11:06",
+          "url": "https://x.com/Europe1/status/2139302288137015519",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/international/guerre-en-iran-air-france-suspend-ses-vols-en-partance-et-a-destination-de-plusieurs-pays-du-moyen-orient-1267615",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 159,
+      "aliases": [
+        159
+      ],
+      "source_count": 1,
+      "story": 159,
+      "posts": [
+        {
+          "account": "Alain Weber",
+          "published_at": "2027-01-02 11:08",
+          "url": "https://x.com/alainpaulweber/status/2139302869463335075",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 160,
+      "aliases": [
+        160
+      ],
+      "source_count": 1,
+      "story": 160,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2027-01-02 11:11",
+          "url": "https://x.com/Europe1/status/2139303677500244298",
           "role": "publication"
         }
       ],
@@ -8763,6 +9048,42 @@
           "published_at": "2027-01-02 10:51",
           "url": "https://x.com/jon_delorraine/status/2139298449480716670",
           "photo": "https://pbs.twimg.com/media/HbBQmfuWAAAhgI_.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 150,
+      "aliases": [
+        150
+      ],
+      "source_count": 1,
+      "story": 150,
+      "posts": [
+        {
+          "account": "Régis Le Sommier",
+          "published_at": "2027-01-02 11:01",
+          "url": "https://x.com/LeSommierRgis/status/2139301131649999170",
+          "photo": "https://pbs.twimg.com/media/HbBJ49VbYAA6ovV.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 156,
+      "aliases": [
+        156
+      ],
+      "source_count": 1,
+      "story": 156,
+      "posts": [
+        {
+          "account": "French Report",
+          "published_at": "2027-01-02 11:04",
+          "url": "https://x.com/french_report78/status/2139301901946499548",
+          "photo": "https://pbs.twimg.com/media/HbBTvVXXoAAkXAD.jpg",
           "role": "publication"
         }
       ],
