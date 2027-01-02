@@ -525,7 +525,7 @@ let refreshNavigation;
       const article=button.closest('article');
       button.disabled=true;
       try{
-        const {openCard}=await import('./partage.mjs?v=carteqr1');
+        const {openCard}=await import('./partage.mjs?v=carteqr2');
         openCard(article, photos);
       }catch(error){
         console.warn('Partage indisponible',error);

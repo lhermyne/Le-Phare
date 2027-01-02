@@ -329,20 +329,19 @@ function paperBand(y,lower){
 }
 function masthead(logo,seal){
  const ivory='#f8ecd3';
- paperBand(172,false);
- rule(19,60,1020,ivory);rule(25,60,1020,ivory);
- if(logo)ctx.drawImage(logo,45,34,182,124);
+ paperBand(156,false);
+ if(logo)ctx.drawImage(logo,45,18,182,124);
  const font='900 110px Play,Georgia';
  ctx.font=font;
  const m=ctx.measureText('Le Phare');
  const scale=Math.min(530/m.width,97/(m.actualBoundingBoxAscent+m.actualBoundingBoxDescent));
- ctx.save();ctx.translate(533,97);ctx.scale(scale,scale);
+ ctx.save();ctx.translate(533,81);ctx.scale(scale,scale);
  print('Le Phare',0,(m.actualBoundingBoxAscent-m.actualBoundingBoxDescent)/2,font,ivory,'center');
  ctx.restore();
  if(seal){
-   ctx.save();ctx.translate(932,97);ctx.rotate(.095);ctx.globalAlpha=.95;
+   ctx.save();ctx.translate(932,81);ctx.rotate(.095);ctx.globalAlpha=.95;
    ctx.drawImage(seal,-64,-64,128,128);ctx.restore();
- }else print(evening?'ÉDITION DU SOIR':'ÉDITION DU MATIN',1016,111,'bold 23px Georgia',ivory,'right');
+ }else print(evening?'ÉDITION DU SOIR':'ÉDITION DU MATIN',1016,95,'bold 23px Georgia',ivory,'right');
 
 }
 function draw(){
@@ -391,8 +390,24 @@ async function compose(){
  const {headline,body,ts,bs,photoH,top,sourceLines,floor,parts,gap,line,spare}=result;
  ctx.fillStyle='#f6ead0';ctx.fillRect(0,0,1080,H);
  masthead(logo,seal);
- print(section.toUpperCase(),60,216,'bold 24px Georgia',color);
- print(issueDate,1020,216,'bold 21px Georgia',ink,'right');
+ const container=target.closest('.lead,section');
+ const symbol=container?.querySelector('.headline-band .sign path,h2 .sign path');
+ if(symbol){
+   ctx.save();
+   ctx.translate(60,174);
+   ctx.scale(1.4,1.4);
+   ctx.lineWidth=1.65;
+   ctx.lineCap=ctx.lineJoin='round';
+   ctx.strokeStyle=ctx.fillStyle=color;
+   const path=new Path2D(symbol.getAttribute('d'));
+   if(symbol.getAttribute('stroke')==='none')ctx.fill(path);
+   else ctx.stroke(path);
+   ctx.restore();
+ }
+ print(section.toUpperCase(),symbol?106:60,202,'bold 24px Georgia',color);
+ rule(216);
+ rule(222);
+ print(issueDate,1020,202,'bold 21px Georgia',ink,'right');
  let titleY=232+ts*.9;
  for(const row of headline){
    print(row,60,titleY,'900 '+ts+'px Play,Georgia');
