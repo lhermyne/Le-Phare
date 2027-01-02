@@ -525,7 +525,7 @@ let refreshNavigation;
       const article=button.closest('article');
       button.disabled=true;
       try{
-        const {openCard}=await import('./partage.mjs?v=secours1');
+        const {openCard}=await import('./partage.mjs?v=carte2');
         openCard(article, photos);
       }catch(error){
         console.warn('Partage indisponible',error);
@@ -605,7 +605,7 @@ let refreshNavigation;
         + '<figcaption>Source de l’image · ' + link(credit.url, credit.label) + '</figcaption></figure>';
     }
 
-    function article(t, picture=''){
+    function article(t, sectionTitle, picture=''){
       const id=topicDomId(t.id);
       const sources = t.sources.map(source => link(source.url, source.label, source.kind === 'article'));
       const details=t.detail.length?'<div id="d-'+id+'" class="expanded" hidden>'+paragraphs(t.detail)+'</div><button type="button" class="read-toggle" aria-expanded="false" aria-controls="d-'+id+'"><span>Lire les détails</span>'+arrow+'</button>':'';
@@ -622,7 +622,7 @@ let refreshNavigation;
         const label = item.kind === 'correction' ? 'Correction du matin' : 'Mise à jour';
         return '<p class="summary"><strong><em>'+label+' —</em></strong> '+esc(item.text)+'</p>';
       }).join('');
-      return '<article id="'+id+'">'+'<h3>'+(t.isNew?'<span class="morning-stamp">Nouveauté</span>':'')+esc(t.title)+'</h3>'+picture+'<p class="summary">'+esc(t.summary)+'</p>'+additions+'<div class="actions">'+details+shareButton+references+'</div></article>';
+      return '<article id="'+id+'" data-category="'+esc(sectionTitle)+'">'+'<h3>'+(t.isNew?'<span class="morning-stamp">Nouveauté</span>':'')+esc(t.title)+'</h3>'+picture+'<p class="summary">'+esc(t.summary)+'</p>'+additions+'<div class="actions">'+details+shareButton+references+'</div></article>';
     }
 
     const phoneLayout=matchMedia('(max-width:740px)');
@@ -710,7 +710,7 @@ let refreshNavigation;
       const feature=relatedTopic(topics,lead);
       const photo=leadPhoto(view,lead);
       const leadHtml='<div class="grid"><div class="lead" style="'+tone(mainSection.mark)+'"><div class="headline-band">'+icons[mainSection.mark]+'<span>'+esc(mainSection.title)+' <span class="separator">/</span> À la une</span></div>'+
-        article(lead,photo)+(feature?'<a class="focus" href="'+anchor(feature)+'"><b>À voir aussi</b>'+esc(feature.text)+'</a>':'')+
+        article(lead,mainSection.title,photo)+(feature?'<a class="focus" href="'+anchor(feature)+'"><b>À voir aussi</b>'+esc(feature.text)+'</a>':'')+
         '</div>'+(essentialHtml?'<aside id="essentiel"><details class="essentials-panel"'+(!phoneLayout.matches||mobileEssentialsOpen?' open':'')+'><summary class="essentials-toggle"><b><span aria-hidden="true" class="essential-star">✦</span>L’essentiel</b><span>'+essentialCount+(essentialCount===1?' sujet':' sujets')+'</span>'+arrow+'</summary><div class="essentials-content" role="region" aria-label="Sommaire des essentiels" tabindex="0">'+essentialHtml+'</div></details></aside>':'')+'</div>';
       // Le classement du menu ne doit pas changer la une choisie par la rédaction.
       rankSections(view.sections, lead).forEach(({s, rest}) => {
@@ -718,7 +718,7 @@ let refreshNavigation;
         const articles = rest.map(topic => {
           const photo = illustrated ? '' : openingPhoto(topic);
           if (photo) illustrated = true;
-          return article(topic, photo);
+          return article(topic, s.title, photo);
         });
         const id='rub-'+s.id;
         const target=rest.length?id:topicDomId(lead.id);

@@ -353,7 +353,7 @@ async function compose(){
  const title=target.querySelector('h3').cloneNode(true);
  title.querySelector('.morning-stamp')?.remove();
  const summary=target.querySelector('p.summary').textContent;
- const section=target.closest('section')?.querySelector('h2')?.textContent||$('.lead .category').textContent;
+ const section=target.dataset.category?.trim() || 'Actualité';
  const color=getComputedStyle(target.closest('section,.lead')||target).getPropertyValue('--tone').trim()||red;
 
  const sources=references(target);
@@ -363,7 +363,7 @@ async function compose(){
  const {headline,body,ts,bs,photoH,top,sourceLines,floor}=result;
  ctx.fillStyle='#f6ead0';ctx.fillRect(0,0,1080,H);
  masthead(logo,seal);
- print(section.trim().toUpperCase(),60,216,'bold 24px Georgia',color);
+ print(section.toUpperCase(),60,216,'bold 24px Georgia',color);
  print(issueDate,1020,216,'bold 21px Georgia',ink,'right');
  let titleY=232+ts*.9;
  for(const row of headline){
