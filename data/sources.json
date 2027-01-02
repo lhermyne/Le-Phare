@@ -3,9 +3,9 @@
   "edition": 20,
   "period_start": "2027-01-01T19:00:00.000Z",
   "period_end": "2027-01-02T19:00:00.000Z",
-  "generated_at": "2027-01-02T12:01:01.660Z",
-  "coverage": "Publications non couvertes du 02/01 de 13 h 01 à 20 h 00.",
-  "post_count": 681,
+  "generated_at": "2027-01-02T12:31:01.668Z",
+  "coverage": "Publications non couvertes du 02/01 de 13 h 31 à 20 h 00.",
+  "post_count": 712,
   "entries": [
     {
       "number": 100,
@@ -446,7 +446,15 @@
           "role": "publication"
         }
       ],
-      "articles": []
+      "articles": [
+        {
+          "url": "https://www.lepoint.fr/monde/gbu-43-quelle-est-cette-mere-de-toutes-les-bombes-que-les-etats-unis-viennent-de-larguer-sur-liran-MTEOTIIRLRBF5FLHZVECU4OH7Y/",
+          "media": "lepoint.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
     },
     {
       "number": 200,
@@ -1356,6 +1364,38 @@
         }
       ],
       "articles": []
+    },
+    {
+      "number": 1097,
+      "aliases": [
+        1097,
+        286
+      ],
+      "source_count": 2,
+      "story": 1097,
+      "posts": [
+        {
+          "account": "Revue éléments",
+          "published_at": "2027-01-02 11:58",
+          "url": "https://x.com/Revue_elements/status/2139315264399516036",
+          "role": "publication"
+        },
+        {
+          "account": "Jean-Yves Le Gallou",
+          "published_at": "2027-01-02 13:28",
+          "url": "https://x.com/jylgallou/status/2139338066313568641",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.revue-elements.com/lempire-de-lor-rose/",
+          "media": "Revue Éléments",
+          "title": "Revue Éléments - L’Empire de l’or rose",
+          "description": "Le saumon est le roi des poissons. Sa savoureuse chair rose est sur toutes les tables, pendant les fêtes comme toute l’année. L’industrie du saumon est prospère, à tel point que l’on parle d’or rose. Mais cette industrie a son envers, ses coulisses et ses petits secrets, nettement moins roses.",
+          "published_at": "2026-12-31T15:38:37+00:00"
+        }
+      ]
     },
     {
       "number": 789,
@@ -5084,24 +5124,6 @@
       "articles": []
     },
     {
-      "number": 1049,
-      "aliases": [
-        1049
-      ],
-      "source_count": 1,
-      "story": 1049,
-      "posts": [
-        {
-          "account": "Le Parisien",
-          "published_at": "2027-01-02 08:26",
-          "url": "https://x.com/le_Parisien/status/2139262014295790047",
-          "photo": "https://pbs.twimg.com/media/HbAvdcRWYAAT8G0.jpg",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
       "number": 1050,
       "aliases": [
         1050
@@ -8124,31 +8146,6 @@
       "articles": []
     },
     {
-      "number": 1097,
-      "aliases": [
-        1097
-      ],
-      "source_count": 1,
-      "story": 1097,
-      "posts": [
-        {
-          "account": "Revue éléments",
-          "published_at": "2027-01-02 11:58",
-          "url": "https://x.com/Revue_elements/status/2139315264399516036",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.revue-elements.com/lempire-de-lor-rose/",
-          "media": "Revue Éléments",
-          "title": "Revue Éléments - L’Empire de l’or rose",
-          "description": "Le saumon est le roi des poissons. Sa savoureuse chair rose est sur toutes les tables, pendant les fêtes comme toute l’année. L’industrie du saumon est prospère, à tel point que l’on parle d’or rose. Mais cette industrie a son envers, ses coulisses et ses petits secrets, nettement moins roses.",
-          "published_at": "2026-12-31T15:38:37+00:00"
-        }
-      ]
-    },
-    {
       "number": 1099,
       "aliases": [
         1099
@@ -9255,6 +9252,325 @@
           "account": "Sud Radio",
           "published_at": "2027-01-02 13:00",
           "url": "https://x.com/SudRadio/status/2139331053680558403",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 258,
+      "aliases": [
+        258
+      ],
+      "source_count": 1,
+      "story": 258,
+      "posts": [
+        {
+          "account": "Une Bonne Droite 🥊",
+          "published_at": "2027-01-02 13:01",
+          "url": "https://x.com/BonneDroite/status/2139331119787212833",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 261,
+      "aliases": [
+        261
+      ],
+      "source_count": 1,
+      "story": 261,
+      "posts": [
+        {
+          "account": "Fdesouche.com",
+          "published_at": "2027-01-02 13:03",
+          "url": "https://x.com/F_Desouche/status/2139331634235142361",
+          "photo": "https://pbs.twimg.com/media/HbBuyNRWUAAXRFN.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.fdesouche.com/2027/01/02/romainville-93-un-chauffeur-vtc-en-garde-a-vue-pour-viol-apres-la-plainte-dune-cliente-il-affirme-que-cet-acte-faisait-office-de-paiement-car-la-cliente-ne-pouvait-pas-regler-le-montant/",
+          "media": "Fdesouche",
+          "title": "Romainville (93) : un chauffeur VTC en garde à vue pour viol après la plainte d’une cliente. Il affirme que cet acte faisait office de paiement car la cliente ne pouvait pas régler le montant de sa course",
+          "description": "Une femme accuse son chauffeur Uber de viol àl’issue d’un trajet au matin du Nouvel An. L’homme nie les faits et évoque un acte « consenti » pour régler une…",
+          "published_at": "2027-01-02T12:00:09+00:00"
+        }
+      ]
+    },
+    {
+      "number": 262,
+      "aliases": [
+        262
+      ],
+      "source_count": 1,
+      "story": 262,
+      "posts": [
+        {
+          "account": "Valeurs actuelles",
+          "published_at": "2027-01-02 13:04",
+          "url": "https://x.com/Valeurs/status/2139332013270430064",
+          "photo": "https://pbs.twimg.com/media/HbBvHy8WkAApFDi.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 263,
+      "aliases": [
+        263
+      ],
+      "source_count": 1,
+      "story": 263,
+      "posts": [
+        {
+          "account": "Fdesouche.com",
+          "published_at": "2027-01-02 13:05",
+          "url": "https://x.com/F_Desouche/status/2139332187514134620",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.fdesouche.com/2027/01/02/la-france-des-villages-11-louresse-rochemenier-falun/",
+          "media": "Fdesouche",
+          "title": "Louresse-Rochemenier (49) – Comment les paysans d’Anjou ont-ils pu creuser des maisons sous la plaine ?",
+          "description": "Tu marches dans une plaine. Quelques pas plus loin, des fenêtres donnent sur une cour plusieurs mètres sous tes pieds. Comment les paysans ont-ils trouvé une paroi rocheuse au milieu…",
+          "published_at": "2027-01-02T12:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "number": 264,
+      "aliases": [
+        264
+      ],
+      "source_count": 1,
+      "story": 264,
+      "posts": [
+        {
+          "account": "Le Point",
+          "published_at": "2027-01-02 13:06",
+          "url": "https://x.com/LePoint/status/2139332422747758743",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 266,
+      "aliases": [
+        266
+      ],
+      "source_count": 1,
+      "story": 266,
+      "posts": [
+        {
+          "account": "Une Bonne Droite 🥊",
+          "published_at": "2027-01-02 13:11",
+          "url": "https://x.com/BonneDroite/status/2139333875302064596",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 271,
+      "aliases": [
+        271
+      ],
+      "source_count": 1,
+      "story": 271,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2027-01-02 13:15",
+          "url": "https://x.com/CNEWS/status/2139334732479394081",
+          "photo": "https://pbs.twimg.com/media/HbBxlvpXoAAG3XS.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.cnews.fr/monde/2027-01-02/securite-routiere-la-belgique-experimente-un-depistage-de-la-fatigue-au-volant",
+          "media": "cnews.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 272,
+      "aliases": [
+        272
+      ],
+      "source_count": 1,
+      "story": 272,
+      "posts": [
+        {
+          "account": "Le Point",
+          "published_at": "2027-01-02 13:15",
+          "url": "https://x.com/LePoint/status/2139334816050913742",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 273,
+      "aliases": [
+        273
+      ],
+      "source_count": 1,
+      "story": 273,
+      "posts": [
+        {
+          "account": "Le Figaro",
+          "published_at": "2027-01-02 13:15",
+          "url": "https://x.com/Le_Figaro/status/2139334837932847603",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 274,
+      "aliases": [
+        274
+      ],
+      "source_count": 1,
+      "story": 274,
+      "posts": [
+        {
+          "account": "Boulevard Voltaire",
+          "published_at": "2027-01-02 13:17",
+          "url": "https://x.com/BVoltaire/status/2139335164417159498",
+          "photo": "https://pbs.twimg.com/media/HbBx_J0XIAAhKza.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.bvoltaire.fr/bien-mieux-quune-eolienne-une-hydrolienne-une-electricite-gratuite-pour-tout-un-village/",
+          "media": "Boulevard Voltaire",
+          "title": "Bien mieux qu’une éolienne, une hydrolienne ! Une électricité gratuite pour tout un village - Boulevard Voltaire",
+          "description": "Les micro-turbines de rivière se vendent déjà aux quatre coins du monde, et elles arrivent en France.",
+          "published_at": "2027-01-02T12:00:12+00:00"
+        }
+      ]
+    },
+    {
+      "number": 277,
+      "aliases": [
+        277
+      ],
+      "source_count": 1,
+      "story": 277,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2027-01-02 13:18",
+          "url": "https://x.com/le_Parisien/status/2139335499944960177",
+          "photo": "https://pbs.twimg.com/media/HbByS5vWEAAiusC.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 278,
+      "aliases": [
+        278
+      ],
+      "source_count": 1,
+      "story": 278,
+      "posts": [
+        {
+          "account": "Stourm!",
+          "published_at": "2027-01-02 13:19",
+          "url": "https://x.com/Stourm39280/status/2139335766123970675",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1049,
+      "aliases": [
+        1049,
+        281
+      ],
+      "source_count": 1,
+      "story": 1049,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2027-01-02 08:26",
+          "url": "https://x.com/le_Parisien/status/2139262014295790047",
+          "photo": "https://pbs.twimg.com/media/HbAvdcRWYAAT8G0.jpg",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien",
+          "published_at": "2027-01-02 13:24",
+          "url": "https://x.com/le_Parisien/status/2139337070791606735",
+          "photo": "https://pbs.twimg.com/media/HbBzuP8WQAAPtyg.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 283,
+      "aliases": [
+        283
+      ],
+      "source_count": 1,
+      "story": 283,
+      "posts": [
+        {
+          "account": "Le Point",
+          "published_at": "2027-01-02 13:26",
+          "url": "https://x.com/LePoint/status/2139337641183055891",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 284,
+      "aliases": [
+        284
+      ],
+      "source_count": 1,
+      "story": 284,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2027-01-02 13:27",
+          "url": "https://x.com/CNEWS/status/2139337787258056856",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 288,
+      "aliases": [
+        288
+      ],
+      "source_count": 1,
+      "story": 288,
+      "posts": [
+        {
+          "account": "Le Figaro",
+          "published_at": "2027-01-02 13:30",
+          "url": "https://x.com/Le_Figaro/status/2139338600709812429",
+          "photo": "https://pbs.twimg.com/media/HbB1HfnXYAAk2eO.jpg",
           "role": "publication"
         }
       ],
@@ -11293,6 +11609,23 @@
       "articles": []
     },
     {
+      "number": 259,
+      "aliases": [
+        259
+      ],
+      "source_count": 1,
+      "story": 120,
+      "posts": [
+        {
+          "account": "Agence France-Presse",
+          "published_at": "2027-01-02 13:01",
+          "url": "https://x.com/afpfr/status/2139331250049450139",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
       "number": 125,
       "aliases": [
         125
@@ -12087,6 +12420,217 @@
           "account": "Ni Oubli Ni Pardon",
           "published_at": "2027-01-02 12:55",
           "url": "https://x.com/NiONiPardon/status/2139329858953994408",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 265,
+      "aliases": [
+        265
+      ],
+      "source_count": 1,
+      "story": 265,
+      "posts": [
+        {
+          "account": "Ministère de l'Intérieur",
+          "published_at": "2027-01-02 13:08",
+          "url": "https://x.com/Interieur_Gouv/status/2139333006284439819",
+          "photo": "https://pbs.twimg.com/media/HbBkMgCWAAAL7gO.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 267,
+      "aliases": [
+        267
+      ],
+      "source_count": 1,
+      "story": 267,
+      "posts": [
+        {
+          "account": "Régis Le Sommier",
+          "published_at": "2027-01-02 13:13",
+          "url": "https://x.com/LeSommierRgis/status/2139334250788683897",
+          "photo": "https://pbs.twimg.com/media/HbBI6NFbAAIvpK0.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 268,
+      "aliases": [
+        268
+      ],
+      "source_count": 1,
+      "story": 268,
+      "posts": [
+        {
+          "account": "Régis Le Sommier",
+          "published_at": "2027-01-02 13:14",
+          "url": "https://x.com/LeSommierRgis/status/2139334562756874320",
+          "photo": "https://pbs.twimg.com/media/HbAwl6FWYAAVgyW.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 269,
+      "aliases": [
+        269
+      ],
+      "source_count": 1,
+      "story": 269,
+      "posts": [
+        {
+          "account": "Psyhodelik",
+          "published_at": "2027-01-02 13:15",
+          "url": "https://x.com/Psyhodelikus/status/2139334698673312205",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 270,
+      "aliases": [
+        270
+      ],
+      "source_count": 1,
+      "story": 270,
+      "posts": [
+        {
+          "account": "Régis Le Sommier",
+          "published_at": "2027-01-02 13:15",
+          "url": "https://x.com/LeSommierRgis/status/2139334701370552506",
+          "photo": "https://pbs.twimg.com/media/HbBsqSCXcAAioHI.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 275,
+      "aliases": [
+        275
+      ],
+      "source_count": 1,
+      "story": 275,
+      "posts": [
+        {
+          "account": "Jon De Lorraine",
+          "published_at": "2027-01-02 13:17",
+          "url": "https://x.com/jon_delorraine/status/2139335216774644086",
+          "photo": "https://pbs.twimg.com/media/HbByCgMWIAAFeLQ.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 276,
+      "aliases": [
+        276
+      ],
+      "source_count": 1,
+      "story": 276,
+      "posts": [
+        {
+          "account": "Psyhodelik",
+          "published_at": "2027-01-02 13:17",
+          "url": "https://x.com/Psyhodelikus/status/2139335388279734320",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 279,
+      "aliases": [
+        279
+      ],
+      "source_count": 1,
+      "story": 279,
+      "posts": [
+        {
+          "account": "Jean-Yves Le Gallou",
+          "published_at": "2027-01-02 13:21",
+          "url": "https://x.com/jylgallou/status/2139336363971363207",
+          "photo": "https://pbs.twimg.com/media/HbBU_TLXsAAYuyp.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 280,
+      "aliases": [
+        280
+      ],
+      "source_count": 1,
+      "story": 280,
+      "posts": [
+        {
+          "account": "Aldo Sterone",
+          "published_at": "2027-01-02 13:22",
+          "url": "https://x.com/AldoSterone111/status/2139336488580182147",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 282,
+      "aliases": [
+        282
+      ],
+      "source_count": 1,
+      "story": 282,
+      "posts": [
+        {
+          "account": "Ni Oubli Ni Pardon",
+          "published_at": "2027-01-02 13:25",
+          "url": "https://x.com/NiONiPardon/status/2139337268066226224",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 285,
+      "aliases": [
+        285
+      ],
+      "source_count": 1,
+      "story": 285,
+      "posts": [
+        {
+          "account": "Jean-Yves Le Gallou",
+          "published_at": "2027-01-02 13:28",
+          "url": "https://x.com/jylgallou/status/2139337928669085785",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 287,
+      "aliases": [
+        287
+      ],
+      "source_count": 1,
+      "story": 287,
+      "posts": [
+        {
+          "account": "Le Crayon",
+          "published_at": "2027-01-02 13:30",
+          "url": "https://x.com/lecrayonmedia/status/2139338418651857395",
+          "photo": "https://pbs.twimg.com/media/Ha-sOwbW0AAlTix.jpg",
           "role": "publication"
         }
       ],
