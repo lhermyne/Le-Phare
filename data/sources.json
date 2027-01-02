@@ -3,9 +3,9 @@
   "edition": 8,
   "period_start": "2027-01-01T19:00:00.000Z",
   "period_end": "2027-01-02T07:00:00.000Z",
-  "generated_at": "2027-01-02T05:31:01.676Z",
-  "coverage": "Publications non couvertes du 02/01 de 06 h 31 à 08 h 00.",
-  "post_count": 250,
+  "generated_at": "2027-01-02T06:01:01.694Z",
+  "coverage": "Publications non couvertes du 02/01 de 07 h 01 à 08 h 00.",
+  "post_count": 262,
   "entries": [
     {
       "number": 674,
@@ -157,6 +157,49 @@
           "title": "",
           "description": "",
           "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 772,
+      "aliases": [
+        772
+      ],
+      "source_count": 2,
+      "story": 772,
+      "posts": [
+        {
+          "account": "Le Figaro",
+          "published_at": "2027-01-02 00:10",
+          "url": "https://x.com/Le_Figaro/status/2139137266190590420",
+          "photo": "https://pbs.twimg.com/media/Ha--AO7XkAA5NWA.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 32,
+      "aliases": [
+        32
+      ],
+      "source_count": 2,
+      "story": 772,
+      "posts": [
+        {
+          "account": "Sud Radio",
+          "published_at": "2027-01-02 06:49",
+          "url": "https://x.com/SudRadio/status/2139237714331574272",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.sudradio.fr/sud-radio/de-nouveaux-bombardements-massifs-lances-contre-liran-par-les-etats-unis-et-israel",
+          "media": "Sud Radio",
+          "title": "Des bombardements lancés contre l'Iran par les États-Unis et ...",
+          "description": "Les États-Unis et Israël ont lancé samedi une nouvelle série de bombardements d'envergure contre l'Iran, qui a riposté",
+          "published_at": "2027-01-02T05:39:00+00:00"
         }
       ]
     },
@@ -1469,24 +1512,6 @@
       "articles": []
     },
     {
-      "number": 772,
-      "aliases": [
-        772
-      ],
-      "source_count": 1,
-      "story": 772,
-      "posts": [
-        {
-          "account": "Le Figaro",
-          "published_at": "2027-01-02 00:10",
-          "url": "https://x.com/Le_Figaro/status/2139137266190590420",
-          "photo": "https://pbs.twimg.com/media/Ha--AO7XkAA5NWA.jpg",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
       "number": 775,
       "aliases": [
         775
@@ -2363,7 +2388,8 @@
     {
       "number": 1007,
       "aliases": [
-        1007
+        1007,
+        29
       ],
       "source_count": 1,
       "story": 850,
@@ -2373,6 +2399,13 @@
           "published_at": "2027-01-02 06:11",
           "url": "https://x.com/leparisien_pol/status/2139228036864356411",
           "photo": "https://pbs.twimg.com/media/HbAQjo8XMAAE49m.jpg",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien",
+          "published_at": "2027-01-02 06:39",
+          "url": "https://x.com/le_Parisien/status/2139235000230768929",
+          "photo": "https://pbs.twimg.com/media/HbAW5FnWwAA1CkW.jpg",
           "role": "publication"
         }
       ],
@@ -3047,6 +3080,32 @@
       "articles": []
     },
     {
+      "number": 33,
+      "aliases": [
+        33
+      ],
+      "source_count": 1,
+      "story": 1012,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2027-01-02 06:50",
+          "url": "https://x.com/CNEWS/status/2139237872372777145",
+          "photo": "https://pbs.twimg.com/media/HbAZfwNWMAA3276.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.cnews.fr/monde/2027-01-02/les-iraniens-etaient-quelques-semaines-de-produire-des-armes-chimiques-explique",
+          "media": "cnews.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
       "number": 1013,
       "aliases": [
         1013
@@ -3083,6 +3142,23 @@
           "account": "CNEWS",
           "published_at": "2027-01-02 06:20",
           "url": "https://x.com/CNEWS/status/2139230377755500743",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1022,
+      "aliases": [
+        1022
+      ],
+      "source_count": 1,
+      "story": 1014,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2027-01-02 06:58",
+          "url": "https://x.com/CNEWS/status/2139239796320919768",
           "role": "publication"
         }
       ],
@@ -3160,6 +3236,135 @@
           "account": "Alain Weber",
           "published_at": "2027-01-02 06:30",
           "url": "https://x.com/alainpaulweber/status/2139232765073662166",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 26,
+      "aliases": [
+        26
+      ],
+      "source_count": 1,
+      "story": 26,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2027-01-02 06:35",
+          "url": "https://x.com/Europe1/status/2139233987654566296",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/politique/presidentielle-2027-a-moins-de-100-jours-du-premier-tour-le-mois-de-janvier-sannonce-decisif-pour-la-suite-de-la-campagne-1267405",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 28,
+      "aliases": [
+        28
+      ],
+      "source_count": 1,
+      "story": 28,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2027-01-02 06:37",
+          "url": "https://x.com/CNEWS/status/2139234707468415180",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 30,
+      "aliases": [
+        30
+      ],
+      "source_count": 1,
+      "story": 30,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2027-01-02 06:44",
+          "url": "https://x.com/CNEWS/status/2139236322770325869",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 34,
+      "aliases": [
+        34
+      ],
+      "source_count": 1,
+      "story": 34,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2027-01-02 06:51",
+          "url": "https://x.com/CNEWS/status/2139238244323590169",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 35,
+      "aliases": [
+        35
+      ],
+      "source_count": 1,
+      "story": 35,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2027-01-02 06:52",
+          "url": "https://x.com/le_Parisien/status/2139238412305801324",
+          "photo": "https://pbs.twimg.com/media/HbAZ_olXUAAMltN.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1020,
+      "aliases": [
+        1020
+      ],
+      "source_count": 1,
+      "story": 1020,
+      "posts": [
+        {
+          "account": "Alain Weber",
+          "published_at": "2027-01-02 06:54",
+          "url": "https://x.com/alainpaulweber/status/2139238767722438696",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1021,
+      "aliases": [
+        1021
+      ],
+      "source_count": 1,
+      "story": 1021,
+      "posts": [
+        {
+          "account": "Sud Radio",
+          "published_at": "2027-01-02 06:55",
+          "url": "https://x.com/SudRadio/status/2139239120002220334",
+          "photo": "https://pbs.twimg.com/media/HbAamkgW8AAR57D.jpg",
           "role": "publication"
         }
       ],
