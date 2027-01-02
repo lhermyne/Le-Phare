@@ -3,9 +3,9 @@
   "edition": 8,
   "period_start": "2027-01-01T19:00:00.000Z",
   "period_end": "2027-01-02T07:00:00.000Z",
-  "generated_at": "2027-01-02T06:31:01.649Z",
-  "coverage": "Publications non couvertes du 02/01 de 07 h 31 à 08 h 00.",
-  "post_count": 274,
+  "generated_at": "2027-01-02T07:01:01.704Z",
+  "coverage": "",
+  "post_count": 288,
   "entries": [
     {
       "number": 674,
@@ -75,6 +75,74 @@
           "published_at": null
         }
       ]
+    },
+    {
+      "number": 35,
+      "aliases": [
+        35
+      ],
+      "source_count": 3,
+      "story": 35,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2027-01-02 06:52",
+          "url": "https://x.com/le_Parisien/status/2139238412305801324",
+          "photo": "https://pbs.twimg.com/media/HbAZ_olXUAAMltN.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/meteo/tempete-eric-la-gironde-et-les-landes-maintenus-en-vigilance-rouge-aux-pluies-et-inondations-21-departements-en-vigilance-orange-02-01-2027-DYHN6AYSFVCYHLIVRQNQX4CLDU.php",
+          "media": "leparisien.fr",
+          "title": "Tempête Éric : cinq personnes blessées, la Gironde et les Landes maintenus en vigilance rouge aux pluies et inondations",
+          "description": "Météo France a maintenu ce samedi la Gironde et les Landes sont maintenus en vigilance rouge aux pluies et inondations en raison de la tempê",
+          "published_at": "2027-01-02T06:34:00+01:00"
+        }
+      ]
+    },
+    {
+      "number": 1028,
+      "aliases": [
+        1028
+      ],
+      "source_count": 3,
+      "story": 35,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2027-01-02 07:15",
+          "url": "https://x.com/Europe1/status/2139244056777478597",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/meteo/tempete-eric-vigilance-rouge-dans-les-landes-et-en-gironde-cinq-blesses-1267498",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 43,
+      "aliases": [
+        43
+      ],
+      "source_count": 3,
+      "story": 35,
+      "posts": [
+        {
+          "account": "Sud Radio",
+          "published_at": "2027-01-02 07:47",
+          "url": "https://x.com/SudRadio/status/2139252123275517953",
+          "role": "publication"
+        }
+      ],
+      "articles": []
     },
     {
       "number": 701,
@@ -303,6 +371,40 @@
       "articles": []
     },
     {
+      "number": 850,
+      "aliases": [
+        850,
+        851,
+        38
+      ],
+      "source_count": 2,
+      "story": 850,
+      "posts": [
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2027-01-02 01:41",
+          "url": "https://x.com/leparisien_pol/status/2139160211529306139",
+          "photo": "https://pbs.twimg.com/media/Ha_S3uJXAAArawG.jpg",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien",
+          "published_at": "2027-01-02 01:41",
+          "url": "https://x.com/le_Parisien/status/2139160233330999694",
+          "photo": "https://pbs.twimg.com/media/Ha_S49TWIAApaZy.jpg",
+          "role": "publication"
+        },
+        {
+          "account": "ThinkerView",
+          "published_at": "2027-01-02 02:42",
+          "url": "https://x.com/Thinker_View/status/2139175374219313609",
+          "photo": "https://pbs.twimg.com/media/Ha_S49TWIAApaZy.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
       "number": 855,
       "aliases": [
         855,
@@ -327,57 +429,6 @@
         }
       ],
       "articles": []
-    },
-    {
-      "number": 35,
-      "aliases": [
-        35
-      ],
-      "source_count": 2,
-      "story": 35,
-      "posts": [
-        {
-          "account": "Le Parisien",
-          "published_at": "2027-01-02 06:52",
-          "url": "https://x.com/le_Parisien/status/2139238412305801324",
-          "photo": "https://pbs.twimg.com/media/HbAZ_olXUAAMltN.jpg",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.leparisien.fr/meteo/tempete-eric-la-gironde-et-les-landes-maintenus-en-vigilance-rouge-aux-pluies-et-inondations-21-departements-en-vigilance-orange-02-01-2027-DYHN6AYSFVCYHLIVRQNQX4CLDU.php",
-          "media": "leparisien.fr",
-          "title": "Tempête Éric : cinq personnes blessées, la Gironde et les Landes maintenus en vigilance rouge aux pluies et inondations",
-          "description": "Météo France a maintenu ce samedi la Gironde et les Landes sont maintenus en vigilance rouge aux pluies et inondations en raison de la tempê",
-          "published_at": "2027-01-02T06:34:00+01:00"
-        }
-      ]
-    },
-    {
-      "number": 1028,
-      "aliases": [
-        1028
-      ],
-      "source_count": 2,
-      "story": 35,
-      "posts": [
-        {
-          "account": "Europe 1",
-          "published_at": "2027-01-02 07:15",
-          "url": "https://x.com/Europe1/status/2139244056777478597",
-          "role": "publication"
-        }
-      ],
-      "articles": [
-        {
-          "url": "https://www.europe1.fr/meteo/tempete-eric-vigilance-rouge-dans-les-landes-et-en-gironde-cinq-blesses-1267498",
-          "media": "europe1.fr",
-          "title": "",
-          "description": "",
-          "published_at": null
-        }
-      ]
     },
     {
       "number": 672,
@@ -2453,32 +2504,6 @@
       "articles": []
     },
     {
-      "number": 850,
-      "aliases": [
-        850,
-        851
-      ],
-      "source_count": 1,
-      "story": 850,
-      "posts": [
-        {
-          "account": "Le Parisien | politique",
-          "published_at": "2027-01-02 01:41",
-          "url": "https://x.com/leparisien_pol/status/2139160211529306139",
-          "photo": "https://pbs.twimg.com/media/Ha_S3uJXAAArawG.jpg",
-          "role": "publication"
-        },
-        {
-          "account": "Le Parisien",
-          "published_at": "2027-01-02 01:41",
-          "url": "https://x.com/le_Parisien/status/2139160233330999694",
-          "photo": "https://pbs.twimg.com/media/Ha_S49TWIAApaZy.jpg",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
       "number": 852,
       "aliases": [
         852
@@ -3586,6 +3611,209 @@
           "published_at": "2027-01-01T19:30:00+01:00"
         }
       ]
+    },
+    {
+      "number": 39,
+      "aliases": [
+        39
+      ],
+      "source_count": 1,
+      "story": 39,
+      "posts": [
+        {
+          "account": "Fdesouche.com",
+          "published_at": "2027-01-02 07:36",
+          "url": "https://x.com/F_Desouche/status/2139249444747083911",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 40,
+      "aliases": [
+        40
+      ],
+      "source_count": 1,
+      "story": 40,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2027-01-02 07:40",
+          "url": "https://x.com/Europe1/status/2139250345620406432",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.europe1.fr/international/la-chine-devoile-un-projet-de-reglementation-pour-encadrer-les-risques-extremes-de-lia-1267516",
+          "media": "europe1.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 41,
+      "aliases": [
+        41
+      ],
+      "source_count": 1,
+      "story": 41,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2027-01-02 07:46",
+          "url": "https://x.com/CNEWS/status/2139251909869395991",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 44,
+      "aliases": [
+        44
+      ],
+      "source_count": 1,
+      "story": 44,
+      "posts": [
+        {
+          "account": "Le Point",
+          "published_at": "2027-01-02 07:50",
+          "url": "https://x.com/LePoint/status/2139252994663387448",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 31,
+      "aliases": [
+        31,
+        45
+      ],
+      "source_count": 1,
+      "story": 31,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2027-01-02 06:47",
+          "url": "https://x.com/CNEWS/status/2139237019901366615",
+          "photo": "https://pbs.twimg.com/media/HbAYuFjWwAABVLR.jpg",
+          "role": "publication"
+        },
+        {
+          "account": "CNEWS",
+          "published_at": "2027-01-02 07:50",
+          "url": "https://x.com/CNEWS/status/2139253098656743912",
+          "photo": "https://pbs.twimg.com/media/HbAnWAyW0AE_T-e.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.cnews.fr/monde/2027-01-02/guerre-au-moyen-orient-au-moins-27-provinces-iraniennes-visees-par-les-frappes",
+          "media": "cnews.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        },
+        {
+          "url": "https://www.cnews.fr/france/2027-01-02/tempete-eric-2-departements-en-vigilance-rouge-12-autres-en-orange-ce-samedi",
+          "media": "CNEWS",
+          "title": "🔴 En direct - Tempête Éric : 2 départements en vigilance rouge, 12 autres en orange ce samedi",
+          "description": "La tempête Éric continue de sévir en France avec plus de 550.000 foyers privés d'électricité ce vendredi soir. Deux départements sont actuellement en vigilance rouge",
+          "published_at": "2027-01-02T06:54:49+01:00"
+        }
+      ]
+    },
+    {
+      "number": 46,
+      "aliases": [
+        46
+      ],
+      "source_count": 1,
+      "story": 46,
+      "posts": [
+        {
+          "account": "Sud Radio",
+          "published_at": "2027-01-02 07:51",
+          "url": "https://x.com/SudRadio/status/2139253251681763551",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 47,
+      "aliases": [
+        47
+      ],
+      "source_count": 1,
+      "story": 47,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2027-01-02 07:52",
+          "url": "https://x.com/Europe1/status/2139253488525676589",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1034,
+      "aliases": [
+        1034
+      ],
+      "source_count": 1,
+      "story": 1034,
+      "posts": [
+        {
+          "account": "Valeurs actuelles",
+          "published_at": "2027-01-02 07:54",
+          "url": "https://x.com/Valeurs/status/2139253933596090651",
+          "photo": "https://pbs.twimg.com/media/HbAoG4sXUAAZcDt.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1036,
+      "aliases": [
+        1036
+      ],
+      "source_count": 1,
+      "story": 1036,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2027-01-02 07:55",
+          "url": "https://x.com/Europe1/status/2139254300308083079",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 1037,
+      "aliases": [
+        1037
+      ],
+      "source_count": 1,
+      "story": 1037,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2027-01-02 07:58",
+          "url": "https://x.com/CNEWS/status/2139255112702824792",
+          "role": "publication"
+        }
+      ],
+      "articles": []
     },
     {
       "number": 675,
@@ -4783,6 +5011,57 @@
         }
       ],
       "articles": []
+    },
+    {
+      "number": 42,
+      "aliases": [
+        42
+      ],
+      "source_count": 1,
+      "story": 42,
+      "posts": [
+        {
+          "account": "Florian Philippot",
+          "published_at": "2027-01-02 07:46",
+          "url": "https://x.com/f_philippot/status/2139251971211018614",
+          "photo": "https://pbs.twimg.com/media/Ha89u44XoAAfP9C.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://les-patriotes.fr/frexit-au-coeur-de-la-campagne-presidentielle/",
+          "media": "Les Patriotes",
+          "title": "Le Frexit au cœur de la campagne présidentielle !",
+          "description": "C’est en janvier 2027 que le vrai débat de l’élection présidentielle française va démarrer. Après la mise en appétit de l’automne, bien peu convaincante, c’est véritablement en janvier que tout va se…",
+          "published_at": "2026-12-30T09:25:07+00:00"
+        }
+      ]
+    },
+    {
+      "number": 1035,
+      "aliases": [
+        1035
+      ],
+      "source_count": 1,
+      "story": 1035,
+      "posts": [
+        {
+          "account": "Étienne Chouard",
+          "published_at": "2027-01-02 07:55",
+          "url": "https://x.com/Etienne_Chouard/status/2139254152488226830",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://biblio.chouard.org/t/plan/institutions/comprendre-la-constitution/qu-est-ce-que-la-constitution/constitution-un-contrat-social/constitution-enjeux-politiques",
+          "media": "biblio.chouard.org",
+          "title": "ENJEUX politiques",
+          "description": "",
+          "published_at": null
+        }
+      ]
     }
   ]
 }
