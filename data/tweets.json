@@ -1,14 +1,29 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2027-01-02T04:31:01.660Z",
+  "updated_at": "2027-01-02T05:01:01.662Z",
   "window_hours": 24,
-  "window_start": "2027-01-01T04:31:01.660Z",
+  "window_start": "2027-01-01T05:01:01.662Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": true,
   "possible_gaps": [],
   "count": 1042,
   "tweets": [
+    {
+      "number": 24,
+      "id": "2139222727873413266",
+      "created_at": "2027-01-02T04:50:17.000Z",
+      "author": "NiONiPardon",
+      "author_name": "Ni Oubli Ni Pardon",
+      "type": "tweet",
+      "photo": "https://pbs.twimg.com/media/HbALu-eXgAAtxXs.jpg",
+      "text": "11/2021 En Belgique, une partie du corps médical exprime un profond ras-le-bol face aux patients non vaccinés. Confrontés à une surcharge de travail et à des hospitalisations dominées, selon eux, par les non-vaccinés, certains médecins vont jusqu’à s’interroger sur la poursuite",
+      "retweeted_author": null,
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/NiONiPardon/status/2139222727873413266"
+    },
     {
       "number": 876,
       "id": "2139217458284118192",
@@ -15229,21 +15244,6 @@
       "quoted_text": null,
       "lang": "fr",
       "url": "https://x.com/le_Parisien/status/2138863952792592397"
-    },
-    {
-      "number": 25,
-      "id": "2138862954531418366",
-      "created_at": "2027-01-01T05:00:41.000Z",
-      "author": "Causeur",
-      "author_name": "Causeur.fr",
-      "type": "tweet",
-      "photo": "https://pbs.twimg.com/media/Ha7EhfGWwAA3pnL.jpg",
-      "text": "Afrique du Sud: la jeunesse afrikaner entre survie et fantômes de l'apartheid. \nTrente-deux ans après les premières élections multiraciales, les jeunes Afrikaners, nés pour la plupart après l’apartheid, héritent d’une histoire qu’ils n’ont pas écrite. Entre regard critique,",
-      "retweeted_author": null,
-      "quoted_author": null,
-      "quoted_text": null,
-      "lang": "fr",
-      "url": "https://x.com/Causeur/status/2138862954531418366"
     }
   ],
   "links": {
@@ -19061,17 +19061,6 @@
       "attempts": 3,
       "done": true,
       "article": null
-    },
-    "https://l.leparisien.fr/EJ8p": {
-      "attempts": 3,
-      "done": true,
-      "article": {
-        "url": "https://www.leparisien.fr/politique/quiz-avez-vous-vraiment-vraiment-bien-suivi-lactualite-politique-en-2026-31-12-2026-EFNFO4NQ45HHVOSRASWJNAAA5E.php",
-        "media": "leparisien.fr",
-        "title": "Quiz : avez-vous (vraiment, vraiment) bien suivi l’actualité politique en 2026 ?",
-        "description": "Le Parisien vous propose de tester en vingt questions votre mémoire et vos connaissances sur l’actualité politique de l’année écoulée.",
-        "published_at": "2026-12-31T08:21:00+01:00"
-      }
     }
   }
 }
