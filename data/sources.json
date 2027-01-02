@@ -3,9 +3,9 @@
   "edition": 8,
   "period_start": "2027-01-01T19:00:00.000Z",
   "period_end": "2027-01-02T07:00:00.000Z",
-  "generated_at": "2027-01-01T23:31:01.745Z",
-  "coverage": "Publications non couvertes du 02/01 de 00 h 31 à 08 h 00.",
-  "post_count": 123,
+  "generated_at": "2027-01-02T00:01:02.474Z",
+  "coverage": "Publications non couvertes du 02/01 de 01 h 01 à 08 h 00.",
+  "post_count": 152,
   "entries": [
     {
       "number": 674,
@@ -1358,7 +1358,15 @@
           "role": "publication"
         }
       ],
-      "articles": []
+      "articles": [
+        {
+          "url": "https://www.leparisien.fr/societe/apparemment-tous-les-trains-sont-supprimes-face-a-la-tempete-eric-ces-voyageurs-nous-racontent-leurs-galeres-01-01-2027-JJRSCPRZ3REA5FZHVICELKUWUE.php",
+          "media": "leparisien.fr",
+          "title": "« Apparemment, tous les trains sont supprimés ! » : face à la tempête Éric, ces voyageurs nous racontent leurs galères",
+          "description": "Réveillons ou week-end annulés, retour anticipé en voiture… Avec les annulations de trains liées aux intempéries, ces Français ont dû revoir",
+          "published_at": "2027-01-01T18:13:23+01:00"
+        }
+      ]
     },
     {
       "number": 27,
@@ -1531,6 +1539,13 @@
           "published_at": "2027-01-02 00:28",
           "url": "https://x.com/TribunePop23/status/2139141830524727391",
           "role": "publication"
+        },
+        {
+          "account": "Tribune Populaire🌐",
+          "published_at": "2027-01-02 00:48",
+          "url": "https://x.com/TribunePop23/status/2139146720210763834",
+          "photo": "https://pbs.twimg.com/media/Ha_Gl6pWUAAbr8W.jpg",
+          "role": "relais"
         }
       ],
       "articles": []
@@ -1548,6 +1563,312 @@
           "published_at": "2027-01-02 00:30",
           "url": "https://x.com/le_Parisien/status/2139142135420993950",
           "photo": "https://pbs.twimg.com/media/Ha_Cbt9XwAEDIpR.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 36,
+      "aliases": [
+        36
+      ],
+      "source_count": 1,
+      "story": 36,
+      "posts": [
+        {
+          "account": "Le Figaro",
+          "published_at": "2027-01-02 00:32",
+          "url": "https://x.com/Le_Figaro/status/2139142681356042726",
+          "photo": "https://pbs.twimg.com/media/Ha_C7YAX0AAoi4Y.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 794,
+      "aliases": [
+        794
+      ],
+      "source_count": 1,
+      "story": 794,
+      "posts": [
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2027-01-02 00:34",
+          "url": "https://x.com/leparisien_pol/status/2139143177345081851",
+          "photo": "https://pbs.twimg.com/media/Ha_DYENWQAAHRNa.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 795,
+      "aliases": [
+        795
+      ],
+      "source_count": 1,
+      "story": 795,
+      "posts": [
+        {
+          "account": "Alain Weber",
+          "published_at": "2027-01-02 00:34",
+          "url": "https://x.com/alainpaulweber/status/2139143236543521048",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 796,
+      "aliases": [
+        796
+      ],
+      "source_count": 1,
+      "story": 796,
+      "posts": [
+        {
+          "account": "Tribune Populaire🌐",
+          "published_at": "2027-01-02 00:36",
+          "url": "https://x.com/TribunePop23/status/2139143778493661637",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 797,
+      "aliases": [
+        797
+      ],
+      "source_count": 1,
+      "story": 797,
+      "posts": [
+        {
+          "account": "ThinkerView",
+          "published_at": "2027-01-02 00:39",
+          "url": "https://x.com/Thinker_View/status/2139144483812028868",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 798,
+      "aliases": [
+        798
+      ],
+      "source_count": 1,
+      "story": 798,
+      "posts": [
+        {
+          "account": "Alain Weber",
+          "published_at": "2027-01-02 00:39",
+          "url": "https://x.com/alainpaulweber/status/2139144515734880447",
+          "photo": "https://pbs.twimg.com/media/Ha_EmWXXYAA-qAC.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 800,
+      "aliases": [
+        800
+      ],
+      "source_count": 1,
+      "story": 800,
+      "posts": [
+        {
+          "account": "Le Figaro",
+          "published_at": "2027-01-02 00:39",
+          "url": "https://x.com/Le_Figaro/status/2139144610483966442",
+          "photo": "https://pbs.twimg.com/media/Ha_EruyWwAAWgGx.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 805,
+      "aliases": [
+        805
+      ],
+      "source_count": 1,
+      "story": 805,
+      "posts": [
+        {
+          "account": "ThinkerView",
+          "published_at": "2027-01-02 00:45",
+          "url": "https://x.com/Thinker_View/status/2139145976455532699",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 807,
+      "aliases": [
+        807
+      ],
+      "source_count": 1,
+      "story": 807,
+      "posts": [
+        {
+          "account": "ThinkerView",
+          "published_at": "2027-01-02 00:47",
+          "url": "https://x.com/Thinker_View/status/2139146494875709743",
+          "photo": "https://pbs.twimg.com/media/Ha4eyIHWoAAphX2.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 808,
+      "aliases": [
+        808
+      ],
+      "source_count": 1,
+      "story": 808,
+      "posts": [
+        {
+          "account": "Tribune Populaire🌐",
+          "published_at": "2027-01-02 00:48",
+          "url": "https://x.com/TribunePop23/status/2139146720210763834",
+          "photo": "https://pbs.twimg.com/media/Ha_Gl6pWUAAbr8W.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 809,
+      "aliases": [
+        809
+      ],
+      "source_count": 1,
+      "story": 809,
+      "posts": [
+        {
+          "account": "Une Bonne Droite 🥊",
+          "published_at": "2027-01-02 00:49",
+          "url": "https://x.com/BonneDroite/status/2139146978252423377",
+          "photo": "https://pbs.twimg.com/media/Ha_Gyh5XwAA-3an.png",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 811,
+      "aliases": [
+        811
+      ],
+      "source_count": 1,
+      "story": 811,
+      "posts": [
+        {
+          "account": "Le Point",
+          "published_at": "2027-01-02 00:51",
+          "url": "https://x.com/LePoint/status/2139147464313626978",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 814,
+      "aliases": [
+        814
+      ],
+      "source_count": 1,
+      "story": 814,
+      "posts": [
+        {
+          "account": "ThinkerView",
+          "published_at": "2027-01-02 00:53",
+          "url": "https://x.com/Thinker_View/status/2139148052799643728",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 815,
+      "aliases": [
+        815
+      ],
+      "source_count": 1,
+      "story": 815,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2027-01-02 00:55",
+          "url": "https://x.com/CNEWS/status/2139148568061485474",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 817,
+      "aliases": [
+        817
+      ],
+      "source_count": 1,
+      "story": 817,
+      "posts": [
+        {
+          "account": "ThinkerView",
+          "published_at": "2027-01-02 00:56",
+          "url": "https://x.com/Thinker_View/status/2139148825377874149",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 818,
+      "aliases": [
+        818
+      ],
+      "source_count": 1,
+      "story": 818,
+      "posts": [
+        {
+          "account": "ThinkerView",
+          "published_at": "2027-01-02 00:59",
+          "url": "https://x.com/Thinker_View/status/2139149612921315366",
+          "photo": "https://pbs.twimg.com/media/Ha_JJBeWMAEzzvA.png",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 816,
+      "aliases": [
+        816,
+        819
+      ],
+      "source_count": 1,
+      "story": 816,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2027-01-02 00:56",
+          "url": "https://x.com/le_Parisien/status/2139148792326730072",
+          "photo": "https://pbs.twimg.com/media/Ha_IfJZWIAAJzCT.jpg",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien | politique",
+          "published_at": "2027-01-02 00:59",
+          "url": "https://x.com/leparisien_pol/status/2139149667602440516",
+          "photo": "https://pbs.twimg.com/media/Ha_JSFXXcAAnQMi.jpg",
           "role": "publication"
         }
       ],
@@ -1836,6 +2157,12 @@
           "account": "Jon De Lorraine",
           "published_at": "2027-01-01 23:47",
           "url": "https://x.com/jon_delorraine/status/2139131501061013579",
+          "role": "relais"
+        },
+        {
+          "account": "Jon De Lorraine",
+          "published_at": "2027-01-02 00:50",
+          "url": "https://x.com/jon_delorraine/status/2139147272466141657",
           "role": "relais"
         }
       ],
@@ -2204,6 +2531,163 @@
           "account": "Bouli ☃️",
           "published_at": "2027-01-02 00:25",
           "url": "https://x.com/bouliboulibouli/status/2139140998584275155",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 793,
+      "aliases": [
+        793
+      ],
+      "source_count": 1,
+      "story": 793,
+      "posts": [
+        {
+          "account": "Bouli ☃️",
+          "published_at": "2027-01-02 00:32",
+          "url": "https://x.com/bouliboulibouli/status/2139142716667683130",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 799,
+      "aliases": [
+        799
+      ],
+      "source_count": 1,
+      "story": 799,
+      "posts": [
+        {
+          "account": "Jon De Lorraine",
+          "published_at": "2027-01-02 00:39",
+          "url": "https://x.com/jon_delorraine/status/2139144575289532820",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 801,
+      "aliases": [
+        801
+      ],
+      "source_count": 1,
+      "story": 801,
+      "posts": [
+        {
+          "account": "French Report",
+          "published_at": "2027-01-02 00:39",
+          "url": "https://x.com/french_report78/status/2139144638573478209",
+          "photo": "https://pbs.twimg.com/media/Ha_EtfcXsAABGQx.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 804,
+      "aliases": [
+        804
+      ],
+      "source_count": 1,
+      "story": 804,
+      "posts": [
+        {
+          "account": "French Report",
+          "published_at": "2027-01-02 00:44",
+          "url": "https://x.com/french_report78/status/2139145763837882796",
+          "photo": "https://pbs.twimg.com/media/Ha_Fu8GWUAAa1pK.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 806,
+      "aliases": [
+        806
+      ],
+      "source_count": 1,
+      "story": 806,
+      "posts": [
+        {
+          "account": "Jon De Lorraine",
+          "published_at": "2027-01-02 00:45",
+          "url": "https://x.com/jon_delorraine/status/2139146060027089008",
+          "photo": "https://pbs.twimg.com/media/Ha_GARpWMAAhhfr.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 810,
+      "aliases": [
+        810
+      ],
+      "source_count": 1,
+      "story": 810,
+      "posts": [
+        {
+          "account": "Jon De Lorraine",
+          "published_at": "2027-01-02 00:50",
+          "url": "https://x.com/jon_delorraine/status/2139147272466141657",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 812,
+      "aliases": [
+        812
+      ],
+      "source_count": 1,
+      "story": 812,
+      "posts": [
+        {
+          "account": "French Report",
+          "published_at": "2027-01-02 00:53",
+          "url": "https://x.com/french_report78/status/2139147950693794015",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 813,
+      "aliases": [
+        813
+      ],
+      "source_count": 1,
+      "story": 813,
+      "posts": [
+        {
+          "account": "Jon De Lorraine",
+          "published_at": "2027-01-02 00:53",
+          "url": "https://x.com/jon_delorraine/status/2139147968724762865",
+          "photo": "https://pbs.twimg.com/media/Ha_HvWxXQAETNG3.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 820,
+      "aliases": [
+        820
+      ],
+      "source_count": 1,
+      "story": 820,
+      "posts": [
+        {
+          "account": "Jon De Lorraine",
+          "published_at": "2027-01-02 01:00",
+          "url": "https://x.com/jon_delorraine/status/2139149826633916740",
           "role": "publication"
         }
       ],
