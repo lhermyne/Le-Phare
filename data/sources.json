@@ -3,9 +3,9 @@
   "edition": 8,
   "period_start": "2027-01-01T19:00:00.000Z",
   "period_end": "2027-01-02T07:00:00.000Z",
-  "generated_at": "2027-01-02T02:01:01.675Z",
-  "coverage": "Publications non couvertes du 02/01 de 03 h 01 à 08 h 00.",
-  "post_count": 208,
+  "generated_at": "2027-01-02T02:31:02.504Z",
+  "coverage": "Publications non couvertes du 02/01 de 03 h 31 à 08 h 00.",
+  "post_count": 211,
   "entries": [
     {
       "number": 674,
@@ -2549,6 +2549,41 @@
       "articles": []
     },
     {
+      "number": 12,
+      "aliases": [
+        12
+      ],
+      "source_count": 1,
+      "story": 12,
+      "posts": [
+        {
+          "account": "ThinkerView",
+          "published_at": "2027-01-02 03:04",
+          "url": "https://x.com/Thinker_View/status/2139180906485367089",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 13,
+      "aliases": [
+        13
+      ],
+      "source_count": 1,
+      "story": 13,
+      "posts": [
+        {
+          "account": "ThinkerView",
+          "published_at": "2027-01-02 03:05",
+          "url": "https://x.com/Thinker_View/status/2139181200040186083",
+          "photo": "https://pbs.twimg.com/media/Ha_jR7XWYAEcJlW.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
       "number": 675,
       "aliases": [
         675
@@ -3634,6 +3669,24 @@
           "published_at": "2027-01-02 02:50",
           "url": "https://x.com/tanguy_france/status/2139177363527311857",
           "photo": "https://pbs.twimg.com/media/Ha_h4pKWIAA_L7S.png",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 866,
+      "aliases": [
+        866
+      ],
+      "source_count": 1,
+      "story": 866,
+      "posts": [
+        {
+          "account": "Tanguy David",
+          "published_at": "2027-01-02 03:23",
+          "url": "https://x.com/tanguy_france/status/2139185713048351230",
+          "photo": "https://pbs.twimg.com/media/Ha_pwzEW0AAduwY.png",
           "role": "publication"
         }
       ],
