@@ -3,9 +3,9 @@
   "edition": 20,
   "period_start": "2027-01-01T19:00:00.000Z",
   "period_end": "2027-01-02T19:00:00.000Z",
-  "generated_at": "2027-01-02T11:31:02.552Z",
-  "coverage": "Publications non couvertes du 02/01 de 12 h 31 à 20 h 00.",
-  "post_count": 650,
+  "generated_at": "2027-01-02T12:01:01.660Z",
+  "coverage": "Publications non couvertes du 02/01 de 13 h 01 à 20 h 00.",
+  "post_count": 681,
   "entries": [
     {
       "number": 100,
@@ -1287,7 +1287,8 @@
     {
       "number": 1121,
       "aliases": [
-        1121
+        1121,
+        254
       ],
       "source_count": 2,
       "story": 935,
@@ -1297,6 +1298,13 @@
           "published_at": "2027-01-02 12:29",
           "url": "https://x.com/leparisien_pol/status/2139323079742423460",
           "photo": "https://pbs.twimg.com/media/HbBm_1mXcAADaYI.jpg",
+          "role": "publication"
+        },
+        {
+          "account": "Le Parisien",
+          "published_at": "2027-01-02 12:58",
+          "url": "https://x.com/le_Parisien/status/2139330363231273450",
+          "photo": "https://pbs.twimg.com/media/HbBtn26XEAAPzch.jpg",
           "role": "publication"
         }
       ],
@@ -8813,6 +8821,446 @@
       "articles": []
     },
     {
+      "number": 227,
+      "aliases": [
+        227
+      ],
+      "source_count": 1,
+      "story": 227,
+      "posts": [
+        {
+          "account": "Une Bonne Droite 🥊",
+          "published_at": "2027-01-02 12:31",
+          "url": "https://x.com/BonneDroite/status/2139323569276641298",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 228,
+      "aliases": [
+        228
+      ],
+      "source_count": 1,
+      "story": 228,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2027-01-02 12:31",
+          "url": "https://x.com/CNEWS/status/2139323668324925807",
+          "photo": "https://pbs.twimg.com/media/HbBnhqAWYAAxOjm.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.cnews.fr/france/2027-01-02/meurthe-et-moselle-un-pompier-de-29-ans-meurt-en-luttant-contre-un-violent",
+          "media": "CNEWS",
+          "title": "Meurthe-et-Moselle : un pompier de 29 ans meurt en luttant contre un violent incendie, son collègue grièvement intoxiqué",
+          "description": "Un sapeur-pompier de 29 ans est décédé dans la nuit du vendredi 1er au samedi 2 janvier, alors qu’il intervenait sur un incendie dans un immeuble à Longwy",
+          "published_at": "2027-01-02T11:26:26+01:00"
+        }
+      ]
+    },
+    {
+      "number": 229,
+      "aliases": [
+        229
+      ],
+      "source_count": 1,
+      "story": 229,
+      "posts": [
+        {
+          "account": "L'Incorrect",
+          "published_at": "2027-01-02 12:31",
+          "url": "https://x.com/MagLincorrect/status/2139323736473973159",
+          "photo": "https://pbs.twimg.com/media/HbBnmYuXYAAR9E-.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://lincorrect.org/concert-tres-chic-de-michel-fau-la-meta-castafiore/",
+          "media": "L'Incorrect",
+          "title": "« Concert très chic » de Michel Fau : la méta-Castafiore - L'Incorrect",
+          "description": "Après les succès de L’Impardonnable revue, Récital emphatique et Névrotik hôtel, Michel Fau reprend son irrésistible personnage de diva outrancière pour",
+          "published_at": "2027-01-01T08:00:56+00:00"
+        }
+      ]
+    },
+    {
+      "number": 230,
+      "aliases": [
+        230
+      ],
+      "source_count": 1,
+      "story": 230,
+      "posts": [
+        {
+          "account": "Boulevard Voltaire",
+          "published_at": "2027-01-02 12:32",
+          "url": "https://x.com/BVoltaire/status/2139323833123283019",
+          "photo": "https://pbs.twimg.com/media/HbBnsFFXQAAAI39.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.bvoltaire.fr/strictement-personnel-voeux-presidentiels-oraison-et-sentiment/",
+          "media": "Boulevard Voltaire",
+          "title": "[STRICTEMENT PERSONNEL] Vœux présidentiels : oraison et sentiment - Boulevard Voltaire",
+          "description": "Douze minutes de temps perdu.",
+          "published_at": "2027-01-02T11:15:24+00:00"
+        }
+      ]
+    },
+    {
+      "number": 232,
+      "aliases": [
+        232
+      ],
+      "source_count": 1,
+      "story": 232,
+      "posts": [
+        {
+          "account": "Le Parisien",
+          "published_at": "2027-01-02 12:33",
+          "url": "https://x.com/le_Parisien/status/2139324150468706603",
+          "photo": "https://pbs.twimg.com/media/HbBn-L3XoAAHuuF.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 235,
+      "aliases": [
+        235
+      ],
+      "source_count": 1,
+      "story": 235,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2027-01-02 12:36",
+          "url": "https://x.com/CNEWS/status/2139324847888961907",
+          "photo": "https://pbs.twimg.com/media/HbBomVRWgAA1z6o.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.cnews.fr/monde/2027-01-02/making-murderer-condamne-perpetuite-pour-viol-et-meurtre-un-protagoniste-de-la",
+          "media": "cnews.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 237,
+      "aliases": [
+        237
+      ],
+      "source_count": 1,
+      "story": 237,
+      "posts": [
+        {
+          "account": "Le Point",
+          "published_at": "2027-01-02 12:38",
+          "url": "https://x.com/LePoint/status/2139325433694851116",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 238,
+      "aliases": [
+        238
+      ],
+      "source_count": 1,
+      "story": 238,
+      "posts": [
+        {
+          "account": "Sud Radio",
+          "published_at": "2027-01-02 12:39",
+          "url": "https://x.com/SudRadio/status/2139325645406474506",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 240,
+      "aliases": [
+        240
+      ],
+      "source_count": 1,
+      "story": 240,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2027-01-02 12:41",
+          "url": "https://x.com/CNEWS/status/2139326183049179208",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 241,
+      "aliases": [
+        241
+      ],
+      "source_count": 1,
+      "story": 241,
+      "posts": [
+        {
+          "account": "Une Bonne Droite 🥊",
+          "published_at": "2027-01-02 12:45",
+          "url": "https://x.com/BonneDroite/status/2139327092672123009",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 242,
+      "aliases": [
+        242
+      ],
+      "source_count": 1,
+      "story": 242,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2027-01-02 12:45",
+          "url": "https://x.com/CNEWS/status/2139327126587179163",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 243,
+      "aliases": [
+        243
+      ],
+      "source_count": 1,
+      "story": 243,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2027-01-02 12:48",
+          "url": "https://x.com/CNEWS/status/2139327992211939780",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 244,
+      "aliases": [
+        244
+      ],
+      "source_count": 1,
+      "story": 244,
+      "posts": [
+        {
+          "account": "Alain Weber",
+          "published_at": "2027-01-02 12:49",
+          "url": "https://x.com/alainpaulweber/status/2139328206641442875",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 246,
+      "aliases": [
+        246
+      ],
+      "source_count": 1,
+      "story": 246,
+      "posts": [
+        {
+          "account": "Le Point",
+          "published_at": "2027-01-02 12:50",
+          "url": "https://x.com/LePoint/status/2139328408945651972",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.lepoint.fr/politique/cest-lhomme-des-fidelites-successives-colere-a-lr-apres-le-ralliement-surprise-du-tresorier-de-bruno-Y6YJWUWDQRERRHZRNCDCKYNVZY/",
+          "media": "lepoint.fr",
+          "title": "",
+          "description": "",
+          "published_at": null
+        }
+      ]
+    },
+    {
+      "number": 247,
+      "aliases": [
+        247
+      ],
+      "source_count": 1,
+      "story": 247,
+      "posts": [
+        {
+          "account": "CNEWS",
+          "published_at": "2027-01-02 12:50",
+          "url": "https://x.com/CNEWS/status/2139328557872480764",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 249,
+      "aliases": [
+        249
+      ],
+      "source_count": 1,
+      "story": 249,
+      "posts": [
+        {
+          "account": "Le Point",
+          "published_at": "2027-01-02 12:52",
+          "url": "https://x.com/LePoint/status/2139328906586988843",
+          "photo": "https://pbs.twimg.com/media/HbBsS1GWYAAWgpQ.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 250,
+      "aliases": [
+        250
+      ],
+      "source_count": 1,
+      "story": 250,
+      "posts": [
+        {
+          "account": "Europe 1",
+          "published_at": "2027-01-02 12:52",
+          "url": "https://x.com/Europe1/status/2139329023490601023",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 252,
+      "aliases": [
+        252
+      ],
+      "source_count": 1,
+      "story": 252,
+      "posts": [
+        {
+          "account": "Boulevard Voltaire",
+          "published_at": "2027-01-02 12:56",
+          "url": "https://x.com/BVoltaire/status/2139329878818447662",
+          "photo": "https://pbs.twimg.com/media/Ha74GrIWoAAfTfs.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.bvoltaire.fr/livre-trois-petits-degres-qui-fachent/",
+          "media": "Boulevard Voltaire",
+          "title": "[LIVRE] Trois petits degrés qui fâchent - Boulevard Voltaire",
+          "description": "Le GIEC a revu de 3° à la baisse ses prévisions de réchauffement climatique. Cela semble rien, mais c’est énorme.",
+          "published_at": "2027-01-01T08:29:19+00:00"
+        }
+      ]
+    },
+    {
+      "number": 253,
+      "aliases": [
+        253
+      ],
+      "source_count": 1,
+      "story": 253,
+      "posts": [
+        {
+          "account": "Le Point",
+          "published_at": "2027-01-02 12:56",
+          "url": "https://x.com/LePoint/status/2139329888880583106",
+          "photo": "https://pbs.twimg.com/media/HbBtMBkXcAEy7Rk.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 255,
+      "aliases": [
+        255
+      ],
+      "source_count": 1,
+      "story": 255,
+      "posts": [
+        {
+          "account": "Parti National Breton | Strollad Broadel Breizh",
+          "published_at": "2027-01-02 13:00",
+          "url": "https://x.com/pnbsbb/status/2139330924248715325",
+          "photo": "https://pbs.twimg.com/media/HbBrbDOaYAAzGZS.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://partinationalbreton.com/contact/",
+          "media": "Parti National Breton - Découvrez l'action du PNB pour une Bretagne fière, forte et libre",
+          "title": "Contact - Parti National Breton",
+          "description": "",
+          "published_at": "2025-04-24T07:39:36+00:00"
+        }
+      ]
+    },
+    {
+      "number": 256,
+      "aliases": [
+        256
+      ],
+      "source_count": 1,
+      "story": 256,
+      "posts": [
+        {
+          "account": "Le Figaro",
+          "published_at": "2027-01-02 13:00",
+          "url": "https://x.com/Le_Figaro/status/2139330965801504836",
+          "photo": "https://pbs.twimg.com/media/HbBuK_bWIAAFPm6.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 257,
+      "aliases": [
+        257
+      ],
+      "source_count": 1,
+      "story": 257,
+      "posts": [
+        {
+          "account": "Sud Radio",
+          "published_at": "2027-01-02 13:00",
+          "url": "https://x.com/SudRadio/status/2139331053680558403",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
       "number": 675,
       "aliases": [
         675
@@ -11240,6 +11688,13 @@
           "url": "https://x.com/jon_delorraine/status/2139314655646433754",
           "photo": "https://pbs.twimg.com/media/HbBfVtIWUAAq2ha.jpg",
           "role": "publication"
+        },
+        {
+          "account": "Jon De Lorraine",
+          "published_at": "2027-01-02 12:35",
+          "url": "https://x.com/jon_delorraine/status/2139324635560788395",
+          "photo": "https://pbs.twimg.com/media/HbBoav9XgAAOFqG.jpg",
+          "role": "relais"
         }
       ],
       "articles": []
@@ -11491,6 +11946,147 @@
           "published_at": "2027-01-02 12:30",
           "url": "https://x.com/RNational_off/status/2139323325960564832",
           "photo": "https://pbs.twimg.com/media/HaS-WEcX0AAVuLy.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 231,
+      "aliases": [
+        231
+      ],
+      "source_count": 1,
+      "story": 231,
+      "posts": [
+        {
+          "account": "Damien Rieu",
+          "published_at": "2027-01-02 12:33",
+          "url": "https://x.com/DamienRieu/status/2139324145817055391",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 233,
+      "aliases": [
+        233
+      ],
+      "source_count": 1,
+      "story": 233,
+      "posts": [
+        {
+          "account": "Jon De Lorraine",
+          "published_at": "2027-01-02 12:33",
+          "url": "https://x.com/jon_delorraine/status/2139324209679433804",
+          "photo": "https://pbs.twimg.com/media/HbBoB3zXEAAcIql.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 234,
+      "aliases": [
+        234
+      ],
+      "source_count": 1,
+      "story": 234,
+      "posts": [
+        {
+          "account": "Jon De Lorraine",
+          "published_at": "2027-01-02 12:35",
+          "url": "https://x.com/jon_delorraine/status/2139324635560788395",
+          "photo": "https://pbs.twimg.com/media/HbBoav9XgAAOFqG.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 236,
+      "aliases": [
+        236
+      ],
+      "source_count": 1,
+      "story": 236,
+      "posts": [
+        {
+          "account": "French Report",
+          "published_at": "2027-01-02 12:38",
+          "url": "https://x.com/french_report78/status/2139325409556562277",
+          "photo": "https://pbs.twimg.com/media/HbBokz8XMAA0dFl.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 239,
+      "aliases": [
+        239
+      ],
+      "source_count": 1,
+      "story": 239,
+      "posts": [
+        {
+          "account": "Damien Rieu",
+          "published_at": "2027-01-02 12:40",
+          "url": "https://x.com/DamienRieu/status/2139325982926356600",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 245,
+      "aliases": [
+        245
+      ],
+      "source_count": 1,
+      "story": 245,
+      "posts": [
+        {
+          "account": "Police nationale",
+          "published_at": "2027-01-02 12:49",
+          "url": "https://x.com/PoliceNationale/status/2139328276682207509",
+          "photo": "https://pbs.twimg.com/media/HbBrugKWMAEbwaF.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 248,
+      "aliases": [
+        248
+      ],
+      "source_count": 1,
+      "story": 248,
+      "posts": [
+        {
+          "account": "French Report",
+          "published_at": "2027-01-02 12:51",
+          "url": "https://x.com/french_report78/status/2139328685190840730",
+          "photo": "https://pbs.twimg.com/media/HbBsGUlW4AAieYC.jpg",
+          "role": "publication"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 251,
+      "aliases": [
+        251
+      ],
+      "source_count": 1,
+      "story": 251,
+      "posts": [
+        {
+          "account": "Ni Oubli Ni Pardon",
+          "published_at": "2027-01-02 12:55",
+          "url": "https://x.com/NiONiPardon/status/2139329858953994408",
           "role": "publication"
         }
       ],
