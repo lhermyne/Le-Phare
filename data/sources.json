@@ -3,9 +3,9 @@
   "edition": 8,
   "period_start": "2027-01-01T19:00:00.000Z",
   "period_end": "2027-01-02T07:00:00.000Z",
-  "generated_at": "2027-01-02T02:53:57.210Z",
-  "coverage": "Publications non couvertes du 02/01 de 03 h 53 à 08 h 00.",
-  "post_count": 211,
+  "generated_at": "2027-01-02T03:01:02.325Z",
+  "coverage": "Publications non couvertes du 02/01 de 04 h 01 à 08 h 00.",
+  "post_count": 212,
   "entries": [
     {
       "number": 674,
@@ -255,6 +255,32 @@
           "published_at": "2027-01-02 01:15",
           "url": "https://x.com/jon_delorraine/status/2139153470309445885",
           "role": "relais"
+        }
+      ],
+      "articles": []
+    },
+    {
+      "number": 855,
+      "aliases": [
+        855,
+        14
+      ],
+      "source_count": 2,
+      "story": 855,
+      "posts": [
+        {
+          "account": "Tanguy David",
+          "published_at": "2027-01-02 02:00",
+          "url": "https://x.com/tanguy_france/status/2139164802370941134",
+          "photo": "https://pbs.twimg.com/media/Ha_WyujWwAAZ4Y_.jpg",
+          "role": "publication"
+        },
+        {
+          "account": "ThinkerView",
+          "published_at": "2027-01-02 03:57",
+          "url": "https://x.com/Thinker_View/status/2139194262659191128",
+          "photo": "https://pbs.twimg.com/media/Ha_WyujWwAAZ4Y_.jpg",
+          "role": "publication"
         }
       ],
       "articles": []
@@ -3598,24 +3624,6 @@
           "account": "Jon De Lorraine",
           "published_at": "2027-01-02 01:38",
           "url": "https://x.com/jon_delorraine/status/2139159456927653992",
-          "role": "publication"
-        }
-      ],
-      "articles": []
-    },
-    {
-      "number": 855,
-      "aliases": [
-        855
-      ],
-      "source_count": 1,
-      "story": 855,
-      "posts": [
-        {
-          "account": "Tanguy David",
-          "published_at": "2027-01-02 02:00",
-          "url": "https://x.com/tanguy_france/status/2139164802370941134",
-          "photo": "https://pbs.twimg.com/media/Ha_WyujWwAAZ4Y_.jpg",
           "role": "publication"
         }
       ],

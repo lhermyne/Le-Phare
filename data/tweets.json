@@ -1,14 +1,30 @@
 {
   "list_id": "1896274078501126399",
   "list_name": "Info Patrie France",
-  "updated_at": "2027-01-02T02:53:57.210Z",
+  "updated_at": "2027-01-02T03:01:02.325Z",
   "window_hours": 24,
-  "window_start": "2027-01-01T02:53:57.210Z",
+  "window_start": "2027-01-01T03:01:02.325Z",
   "covered_since": "2026-11-02T22:44:33.000Z",
   "coverage_complete": true,
   "possible_gaps": [],
-  "count": 1032,
+  "count": 1033,
   "tweets": [
+    {
+      "number": 14,
+      "id": "2139194262659191128",
+      "created_at": "2027-01-02T02:57:11.000Z",
+      "author": "Thinker_View",
+      "author_name": "ThinkerView",
+      "type": "retweet",
+      "photo": "https://pbs.twimg.com/media/Ha_WyujWwAAZ4Y_.jpg",
+      "original_url": "https://x.com/L_ThinkTank/status/2139164695039033742",
+      "text": "‼️ [ 🇮🇷 IRAN | 🇺🇸 ÉTATS-UNIS ]\n\n🔴 Selon CNN, un bombardier américain B-1 a largué une MOAB, surnommée « la mère de toutes les bombes », sur une cible en Iran. C'est la deuxième fois qu'elle est utilisée au combat.",
+      "retweeted_author": "L_ThinkTank",
+      "quoted_author": null,
+      "quoted_text": null,
+      "lang": "fr",
+      "url": "https://x.com/Thinker_View/status/2139194262659191128"
+    },
     {
       "number": 866,
       "id": "2139185713048351230",
@@ -18942,11 +18958,6 @@
         "description": "Somatic resistance mutations in human cancers alter drug-binding pockets so clinical inhibitors lose affinity or cause toxicity via wild-type paralogs,…",
         "published_at": null
       }
-    },
-    "https://l.leparisien.fr/1RPm": {
-      "attempts": 3,
-      "done": true,
-      "article": null
     }
   }
 }
